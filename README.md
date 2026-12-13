@@ -3,9 +3,9 @@ Our mission is to build capable, efficient, and open-source AI models while maki
 
 ## Our Models
 
-EquinoxAI-OSS 30M – An upcoming lightweight, open-source language model.
+EquinoxAI-OSS 30M – An upcoming lightweight, open-source language model. (Open Source and 30M parameters)
 
-EquinoxAI 1.0 – Currently in development. Our first major language model project, built from the ground up.
+EquinoxAI 1.0 – Currently in development. Our first major language model project, built from the ground up. (our goal is 1B parameters.)
 
 ## What We're Working On
 
