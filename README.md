@@ -25,6 +25,6 @@ You are free to use, copy, modify, merge, publish, distribute, sublicense, and s
 
 See the LICENSE file for the full license text.
 
-Copyright (c) 2026 Bilal Cantekin
+Copyright (c) 2026 Equinox Team
 
 #### Built with curiosity, developed with passion.
