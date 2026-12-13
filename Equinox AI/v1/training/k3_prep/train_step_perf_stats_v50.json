@@ -1,0 +1,15 @@
+{
+  "n_steps": 50,
+  "batch_size": 2,
+  "seq_len": 1000,
+  "mean_ms": 238.1,
+  "median_ms": 239.8,
+  "stdev_ms": 40.9,
+  "min_ms": 220.8,
+  "max_ms": 512.9,
+  "peak_mem_MB": 10121.1,
+  "total_params_M": 145.93,
+  "estimated_flops_G": 1751.17,
+  "mean_time_s": 0.2381,
+  "throughput_tok_per_s": 8399.2
+}

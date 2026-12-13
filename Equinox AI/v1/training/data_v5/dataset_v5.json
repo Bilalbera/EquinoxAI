@@ -1,0 +1,90 @@
+{
+  "schema_version": 2,
+  "dataset_version": "5.0",
+  "total_target_documents": 253002,
+  "total_actual_documents": 253002,
+  "total_train_documents": 227698,
+  "total_validation_documents": 25304,
+  "total_tokens": 9031924,
+  "total_size_bytes": 18569852,
+  "total_size_kb": 18134.5,
+  "seed": 42,
+  "validation_fraction": 10.007801217105015,
+  "train_fraction": 89.99219878289499,
+  "source": "EquinoxAI V5 generated",
+  "license": "generated",
+  "categories": {
+    "qa_chat": {
+      "document_count": 37245,
+      "tokens": 1859966,
+      "train_documents": 33520,
+      "validation_documents": 3725,
+      "target_score_percent": 95,
+      "train_tokens": 1640630,
+      "validation_tokens": 182091
+    },
+    "general_knowledge": {
+      "document_count": 43253,
+      "tokens": 1395000,
+      "train_documents": 38927,
+      "validation_documents": 4326,
+      "target_score_percent": 95,
+      "train_tokens": 1216369,
+      "validation_tokens": 135378
+    },
+    "mathematics_logic": {
+      "document_count": 28602,
+      "tokens": 929996,
+      "train_documents": 25741,
+      "validation_documents": 2861,
+      "target_score_percent": 80,
+      "train_tokens": 811216,
+      "validation_tokens": 90178
+    },
+    "coding_programming": {
+      "document_count": 34517,
+      "tokens": 1394994,
+      "train_documents": 31065,
+      "validation_documents": 3452,
+      "target_score_percent": 85,
+      "train_tokens": 1224335,
+      "validation_tokens": 136142
+    },
+    "science_technology": {
+      "document_count": 23249,
+      "tokens": 929977,
+      "train_documents": 20924,
+      "validation_documents": 2325,
+      "target_score_percent": 90,
+      "train_tokens": 816046,
+      "validation_tokens": 90682
+    },
+    "instruction_following": {
+      "document_count": 28195,
+      "tokens": 929994,
+      "train_documents": 25375,
+      "validation_documents": 2820,
+      "target_score_percent": 85,
+      "train_tokens": 811397,
+      "validation_tokens": 90402
+    },
+    "english_translation": {
+      "document_count": 20930,
+      "tokens": 450012,
+      "train_documents": 18837,
+      "validation_documents": 2093,
+      "target_score_percent": 15,
+      "train_tokens": 386166,
+      "validation_tokens": 42916
+    },
+    "technical_explanations": {
+      "document_count": 37011,
+      "tokens": 1394987,
+      "train_documents": 33309,
+      "validation_documents": 3702,
+      "target_score_percent": 85,
+      "train_tokens": 1221868,
+      "validation_tokens": 136108
+    }
+  }
+}

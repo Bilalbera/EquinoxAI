@@ -1,0 +1,231 @@
+{
+  "schema_version": 1,
+  "categories": {
+    "turkish_general_knowledge": {
+      "target_score_percent": 95,
+      "documents": [
+        {
+          "path": "data/turkish_general_knowledge/wiki_tr_general.jsonl",
+          "title": "Türkiye (bölüm 1/11) ve 201 belge daha",
+          "document_count": 202,
+          "source": "Vikipedi (Türkçe), özgür ansiklopedi",
+          "license": "CC BY-SA 4.0",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye"
+        }
+      ]
+    },
+    "coding_programming": {
+      "target_score_percent": 85,
+      "documents": [
+        {
+          "path": "data/coding_programming/coding_python_01.jsonl",
+          "title": "Python'e giriş ve yorumlayıcı ve 3 belge daha",
+          "document_count": 4,
+          "source": "Python Software Foundation, The Python Tutorial",
+          "license": "Python Software Foundation License 2.0",
+          "url": "https://docs.python.org/3/tutorial/appetite.html",
+          "sources": [
+            {
+              "url": "https://docs.python.org/3/tutorial/appetite.html",
+              "source": "Python Software Foundation, The Python Tutorial",
+              "license": "Python Software Foundation License 2.0"
+            },
+            {
+              "url": "https://docs.python.org/3/tutorial/interpreter.html",
+              "source": "Python Software Foundation, The Python Tutorial",
+              "license": "Python Software Foundation License 2.0"
+            }
+          ]
+        },
+        {
+          "path": "data/coding_programming/coding_python_02.jsonl",
+          "title": "Modüller ve 3 belge daha",
+          "document_count": 4,
+          "source": "Python Software Foundation, The Python Tutorial",
+          "license": "Python Software Foundation License 2.0",
+          "url": "https://docs.python.org/3/tutorial/modules.html",
+          "sources": [
+            {
+              "url": "https://docs.python.org/3/tutorial/modules.html",
+              "source": "Python Software Foundation, The Python Tutorial",
+              "license": "Python Software Foundation License 2.0"
+            }
+          ]
+        },
+        {
+          "path": "data/coding_programming/coding_python_03.jsonl",
+          "title": "Standart kütüphane turu ve 3 belge daha",
+          "document_count": 4,
+          "source": "Python Software Foundation, The Python Tutorial",
+          "license": "Python Software Foundation License 2.0",
+          "url": "https://docs.python.org/3/tutorial/stdlib.html",
+          "sources": [
+            {
+              "url": "https://docs.python.org/3/tutorial/stdlib.html",
+              "source": "Python Software Foundation, The Python Tutorial",
+              "license": "Python Software Foundation License 2.0"
+            }
+          ]
+        },
+        {
+          "path": "data/coding_programming/coding_python_advanced.jsonl",
+          "title": "Python'e giriş ve gayri resmî anlatım (bölüm 1/3) ve 26 belge daha",
+          "document_count": 27,
+          "source": "Python Software Foundation, The Python Tutorial",
+          "license": "Python Software Foundation License 2.0",
+          "url": "https://docs.python.org/3/tutorial/introduction.html"
+        }
+      ]
+    },
+    "mathematics_logic": {
+      "target_score_percent": 80,
+      "documents": [
+        {
+          "path": "data/mathematics_logic/math_original_01.jsonl",
+          "title": "Yüzdeler ve alışveriş problemleri ve 3 belge daha",
+          "document_count": 4,
+          "source": "EquinoxAI proje içi özgün matematik içeriği",
+          "license": "Proje içi özgün içerik"
+        },
+        {
+          "path": "data/mathematics_logic/math_original_02.jsonl",
+          "title": "Mantık ve önermeler ve 3 belge daha",
+          "document_count": 4,
+          "source": "EquinoxAI proje içi özgün matematik içeriği",
+          "license": "Proje içi özgün içerik"
+        },
+        {
+          "path": "data/mathematics_logic/math_original_03.jsonl",
+          "title": "Kombinatorik ve permütasyon ve 3 belge daha",
+          "document_count": 4,
+          "source": "EquinoxAI proje içi özgün matematik içeriği",
+          "license": "Proje içi özgün içerik"
+        },
+        {
+          "path": "data/mathematics_logic/math_original_04.jsonl",
+          "title": "Olasılık temelleri ve 3 belge daha",
+          "document_count": 4,
+          "source": "EquinoxAI proje içi özgün matematik içeriği",
+          "license": "Proje içi özgün içerik"
+        },
+        {
+          "path": "data/mathematics_logic/math_original_05.jsonl",
+          "title": "İstatistik: merkezi eğilim ve yayılım ve 3 belge daha",
+          "document_count": 4,
+          "source": "EquinoxAI proje içi özgün matematik içeriği",
+          "license": "Proje içi özgün içerik"
+        }
+      ]
+    },
+    "science_technology": {
+      "target_score_percent": 90,
+      "documents": [
+        {
+          "path": "data/science_technology/wiki_tr_science.jsonl",
+          "title": "Fizik (bölüm 1/4) ve 183 belge daha",
+          "document_count": 184,
+          "source": "Vikipedi (Türkçe), özgür ansiklopedi",
+          "license": "CC BY-SA 4.0",
+          "url": "https://tr.wikipedia.org/wiki/Fizik"
+        }
+      ]
+    },
+    "qa_chat": {
+      "target_score_percent": 95,
+      "documents": [
+        {
+          "path": "data/qa_chat/qa_chat_01.jsonl",
+          "title": "Mahallede ilk gün ve 3 belge daha",
+          "document_count": 4,
+          "source": "EquinoxAI proje içi üretilmiş eğitim diyaloğu",
+          "license": "Proje içi özgün içerik"
+        },
+        {
+          "path": "data/qa_chat/qa_chat_02.jsonl",
+          "title": "Alışveriş ve bütçe ve 3 belge daha",
+          "document_count": 4,
+          "source": "EquinoxAI proje içi üretilmiş eğitim diyaloğu",
+          "license": "Proje içi özgün içerik"
+        },
+        {
+          "path": "data/qa_chat/qa_chat_03.jsonl",
+          "title": "Türkiye'nin coğrafi bölgeleri ve 3 belge daha",
+          "document_count": 4,
+          "source": "EquinoxAI proje içi üretilmiş eğitim diyaloğu",
+          "license": "Proje içi özgün içerik"
+        },
+        {
+          "path": "data/qa_chat/qa_chat_04.jsonl",
+          "title": "Geri dönüşüm ve çevre ve 3 belge daha",
+          "document_count": 4,
+          "source": "EquinoxAI proje içi üretilmiş eğitim diyaloğu",
+          "license": "Proje içi özgün içerik"
+        },
+        {
+          "path": "data/qa_chat/qa_chat_05.jsonl",
+          "title": "İş görüşmesine hazırlık ve 3 belge daha",
+          "document_count": 4,
+          "source": "EquinoxAI proje içi üretilmiş eğitim diyaloğu",
+          "license": "Proje içi özgün içerik"
+        },
+        {
+          "path": "data/qa_chat/qa_chat_06.jsonl",
+          "title": "Tatil anıları ve 3 belge daha",
+          "document_count": 4,
+          "source": "EquinoxAI proje içi üretilmiş eğitim diyaloğu",
+          "license": "Proje içi özgün içerik"
+        },
+        {
+          "path": "data/qa_chat/qa_chat_07.jsonl",
+          "title": "Uyku düzeni ve dinlenme ve 3 belge daha",
+          "document_count": 4,
+          "source": "EquinoxAI proje içi üretilmiş eğitim diyaloğu",
+          "license": "Proje içi özgün içerik"
+        },
+        {
+          "path": "data/qa_chat/qa_chat_08.jsonl",
+          "title": "Telefon depolama alanı yönetimi ve 3 belge daha",
+          "document_count": 4,
+          "source": "EquinoxAI proje içi üretilmiş eğitim diyaloğu",
+          "license": "Proje içi özgün içerik"
+        },
+        {
+          "path": "data/qa_chat/k2_qa_dialogues.jsonl",
+          "title": "K2 hedef formatlı QA diyalogları (45 diyalog)",
+          "document_count": 45,
+          "source": "EquinoxAI proje içi K2 hazırlık diyalogları",
+          "license": "Proje içi özgün içerik",
+          "source_type": "generated",
+          "provenance": "k2_prep/qa_chat_k2_dialogues.jsonl",
+          "split": "train"
+        }
+      ]
+    },
+    "technical_explanations": {
+      "target_score_percent": 85,
+      "documents": [
+        {
+          "path": "data/technical_explanations/wiki_tr_technical.jsonl",
+          "title": "Yapay zekâ (bölüm 1/4) ve 91 belge daha",
+          "document_count": 92,
+          "source": "Vikipedi (Türkçe), özgür ansiklopedi",
+          "license": "CC BY-SA 4.0",
+          "url": "https://tr.wikipedia.org/wiki/Yapay_zek%C3%A2"
+        }
+      ]
+    },
+    "english_other_languages": {
+      "target_score_percent": 15,
+      "documents": [
+        {
+          "path": "data/english_other_languages/wiki_en_language.jsonl",
+          "title": "English language (bölüm 1/13) ve 257 belge daha",
+          "document_count": 258,
+          "source": "Wikipedia (English), the free encyclopedia",
+          "license": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/English_language"
+        }
+      ]
+    }
+  }
+}

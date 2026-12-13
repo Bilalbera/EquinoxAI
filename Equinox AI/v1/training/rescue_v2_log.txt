@@ -1,0 +1,75 @@
+Device: cuda | NVIDIA GeForce RTX 5060 Ti
+BF16 supported: True
+eos_token_id = 248046 (must be 248046); wrong 88807 forbidden
+Loading dataset...
+Dataset: {'turkish_general_knowledge': 182, 'coding_programming': 34, 'mathematics_logic': 18, 'science_technology': 162, 'qa_chat': 272, 'technical_explanations': 77, 'english_other_languages': 233}
+Validation: {'turkish_general_knowledge': 20, 'coding_programming': 5, 'mathematics_logic': 2, 'science_technology': 22, 'qa_chat': 27, 'technical_explanations': 15, 'english_other_languages': 25}
+Checkpoint: step=100 best_val_loss=9.184895833333334 keys=['step', 'model_state_dict', 'best_val_loss']
+Checkpoint has optimizer: False | scheduler: False | config: False (weights-only snapshot)
+Model params (tied counted once): 145,930,752
+emb==lm_head in checkpoint: True
+
+=== GENERATIONS BEFORE (original weights) ===
+[Selam!] ids=[8490, 8490, 10259, 70954, 220, 16, 16, 16, 16, 16, 16, 16, 16, 17, 17, 17, 17, 17, 17, 18, 17, 11, 220, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 15, 198, 23734]
+  text=' Mer Merhab ActionController 1111111122222232, 111111111111110\nEqu' eos_hit=False
+[Türkiye'nin başkenti neresidir?] ids=[8490, 8490, 21363, 82052, 82052, 82052, 82052, 45376, 45376, 220, 16, 16, 16, 17, 13, 198, 23734, 3204, 14252, 40, 25, 25, 25, 237888, 237888, 237888, 2773, 198, 23734, 3204, 14252, 40, 25, 198, 23734, 3204, 14252, 40, 25, 233480]
+  text=' Mer Mer/public Yad Yad Yad Yadneknek 1112.\nEquinoxAI::: Çev Çev Çevirection\nEquinoxAI:\nEquinoxAI: Çocuk' eos_hit=False
+[Python nedir?] ids=[8490, 8490, 10259, 70954, 220, 16, 16, 16, 16, 16, 16, 16, 16, 17, 17, 17, 17, 17, 17, 18, 17, 11, 220, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 15, 198, 23734]
+  text=' Mer Merhab ActionController 1111111122222232, 111111111111110\nEqu' eos_hit=False
+[2 + 2 kaç eder?] ids=[8490, 8490, 21363, 21363, 21363, 75412, 75412, 75412, 198, 23734, 3204, 14252, 40, 25, 25, 16, 17, 304, 91645, 233548, 186277, 52451, 52451, 52451, 52451, 52451, 52451, 198, 23734, 3204, 14252, 40, 25, 198, 23734, 3204, 14252, 40, 25, 233480]
+  text=' Mer Mer/public/public/public disguised disguised disguised\nEquinoxAI::12 hTexto frustraeniu ``` ``` ``` ``` ``` ```\nEquinoxAI:\nEquinoxAI: Çocuk' eos_hit=False
+[Yapay zekâ nedir?] ids=[8490, 8490, 21363, 21363, 21363, 75412, 75412, 75412, 198, 23734, 3204, 14252, 40, 25, 25, 16, 17, 304, 91645, 233548, 107503, 107503, 204484, 108990, 13, 198, 23734, 3204, 14252, 40, 25, 198, 23734, 3204, 14252, 40, 25, 8490, 113782, 233480]
+  text=' Mer Mer/public/public/public disguised disguised disguised\nEquinoxAI::12 hTexto frustra违法和不良违法和不良といっても警方.\nEquinoxAI:\nEquinoxAI: Mer恶心 Çocuk' eos_hit=False
+
+Validation BEFORE: {'loss': 11.294275249135913, 'tokens': 46147, 'eos_count': 92, 'eos_top1_acc': 0.0, 'eos_mean_rank': 27073.108695652172, 'wrong_eos_88807_top1': 0}
+step    1 | loss 11.3053 | grad_norm 3.783 | lr 1.60e-05 | 1.42s
+step   10 | loss 10.4375 | grad_norm 1.267 | lr 8.00e-05 | 1.17s
+step   20 | loss 9.9062 | grad_norm 1.101 | lr 7.95e-05 | 1.15s
+step   30 | loss 9.5100 | grad_norm 0.934 | lr 7.78e-05 | 1.14s
+step   40 | loss 8.5848 | grad_norm 0.782 | lr 7.52e-05 | 1.13s
+step   50 | loss 8.4592 | grad_norm 0.840 | lr 7.16e-05 | 1.17s
+  VALIDATION step 50: loss 8.3906 | eos_top1 0.0 | eos_rank 172.7608695652174
+step   60 | loss 8.0793 | grad_norm 0.845 | lr 6.71e-05 | 1.13s
+step   70 | loss 7.9784 | grad_norm 0.630 | lr 6.19e-05 | 1.18s
+step   80 | loss 8.0024 | grad_norm 0.591 | lr 5.61e-05 | 1.14s
+step   90 | loss 7.3870 | grad_norm 0.601 | lr 4.98e-05 | 1.16s
+step  100 | loss 7.3751 | grad_norm 0.527 | lr 4.33e-05 | 1.12s
+  VALIDATION step 100: loss 7.7369 | eos_top1 0.010869565217391304 | eos_rank 7.891304347826087
+step  110 | loss 7.0537 | grad_norm 0.651 | lr 3.67e-05 | 1.18s
+step  120 | loss 7.4071 | grad_norm 0.481 | lr 3.02e-05 | 1.22s
+step  130 | loss 7.5415 | grad_norm 0.558 | lr 2.39e-05 | 1.13s
+step  140 | loss 7.5326 | grad_norm 0.499 | lr 1.81e-05 | 1.23s
+step  150 | loss 7.4012 | grad_norm 0.467 | lr 1.29e-05 | 1.13s
+  VALIDATION step 150: loss 7.6084 | eos_top1 0.17391304347826086 | eos_rank 4.815217391304348
+step  160 | loss 7.4514 | grad_norm 0.524 | lr 8.43e-06 | 1.15s
+step  170 | loss 7.5519 | grad_norm 0.447 | lr 4.82e-06 | 1.22s
+step  180 | loss 7.3190 | grad_norm 0.878 | lr 2.17e-06 | 1.19s
+step  190 | loss 7.3460 | grad_norm 0.544 | lr 5.46e-07 | 1.21s
+step  200 | loss 7.3758 | grad_norm 0.445 | lr 0.00e+00 | 1.21s
+  VALIDATION step 200: loss 7.5887 | eos_top1 0.22826086956521738 | eos_rank 4.467391304347826
+
+Training done: 200 steps in 240.1s (1.20s/step)
+Loss first=11.3053 last=7.3758 last20_mean=7.5033
+Grad norm: min=0.427 max=3.783
+EOS target tokens seen=13010 kept_in_loss=13010 (100.0%)
+param delta embedding.weight: max_abs=1.023e-02
+param delta lm_head.weight: max_abs=1.023e-02
+param delta blocks.0.attention.qkv.weight: max_abs=8.618e-03
+param delta blocks.5.feed_forward.linear2.weight: max_abs=7.193e-03
+param delta final_layer_norm.weight: max_abs=1.084e-02
+
+Validation AFTER: {'loss': 7.5887454213911525, 'tokens': 46147, 'eos_count': 92, 'eos_top1_acc': 0.22826086956521738, 'eos_mean_rank': 4.467391304347826, 'wrong_eos_88807_top1': 0}
+
+=== GENERATIONS AFTER (200-step rescue copy) ===
+[Selam!] ids=[198, 275, 303, 11, 220, 16, 15, 13, 198, 42, 13, 248046]
+  text='\nit in, 10.\nK.' eos_hit=True
+[Türkiye'nin başkenti neresidir?] ids=[220, 17, 16, 13, 248046]
+  text=' 21.' eos_hit=True
+[Python nedir?] ids=[220, 17, 16, 13, 248046]
+  text=' 21.' eos_hit=True
+[2 + 2 kaç eder?] ids=[220, 16, 16, 13, 248046]
+  text=' 11.' eos_hit=True
+[Yapay zekâ nedir?] ids=[198, 13, 248046]
+  text='\n.' eos_hit=True
+
+Saved test checkpoint: training\checkpoints\rescue_v2_step200.pt

@@ -1,0 +1,4466 @@
+{
+  "summary": {
+    "records": 140,
+    "valid_records": 108,
+    "valid_rate": 0.7714,
+    "tokens": 28181,
+    "turkish_records": 140,
+    "turkish_rate": 1.0,
+    "single_turn": 88,
+    "multi_turn": 52,
+    "multi_turn_rate": 0.3714,
+    "avg_user_chars": 37.2,
+    "avg_assistant_chars": 84.3,
+    "eos_targets": 140,
+    "eos_ratio": 0.004968,
+    "issue_counts": {
+      "provenance_header": 32,
+      "wrong_role_names": 32,
+      "missing_or_reversed_user": 32,
+      "missing_assistant": 32
+    }
+  },
+  "files": {
+    "k2_qa_dialogues.jsonl": {
+      "records": 45,
+      "tokens": 3199,
+      "valid": 45,
+      "            keys": [
+        "license",
+        "source",
+        "source_type",
+        "text",
+        "title",
+        "topic",
+        "url"
+      ]
+    },
+    "k3_chat_train.jsonl": {
+      "records": 55,
+      "tokens": 3544,
+      "valid": 55,
+      "            keys": [
+        "license",
+        "source",
+        "source_type",
+        "text",
+        "title",
+        "topic",
+        "url"
+      ]
+    },
+    "k3_chat_validation.jsonl": {
+      "records": 8,
+      "tokens": 357,
+      "valid": 8,
+      "            keys": [
+        "license",
+        "source",
+        "source_type",
+        "text",
+        "title",
+        "topic",
+        "url"
+      ]
+    },
+    "qa_chat_01.jsonl": {
+      "records": 4,
+      "tokens": 2559,
+      "valid": 0,
+      "            keys": [
+        "license",
+        "source",
+        "source_type",
+        "text",
+        "title",
+        "topic",
+        "url"
+      ]
+    },
+    "qa_chat_02.jsonl": {
+      "records": 4,
+      "tokens": 2402,
+      "valid": 0,
+      "            keys": [
+        "license",
+        "source",
+        "source_type",
+        "text",
+        "title",
+        "topic",
+        "url"
+      ]
+    },
+    "qa_chat_03.jsonl": {
+      "records": 4,
+      "tokens": 2504,
+      "valid": 0,
+      "            keys": [
+        "license",
+        "source",
+        "source_type",
+        "text",
+        "title",
+        "topic",
+        "url"
+      ]
+    },
+    "qa_chat_04.jsonl": {
+      "records": 4,
+      "tokens": 2510,
+      "valid": 0,
+      "            keys": [
+        "license",
+        "source",
+        "source_type",
+        "text",
+        "title",
+        "topic",
+        "url"
+      ]
+    },
+    "qa_chat_05.jsonl": {
+      "records": 4,
+      "tokens": 2573,
+      "valid": 0,
+      "            keys": [
+        "license",
+        "source",
+        "source_type",
+        "text",
+        "title",
+        "topic",
+        "url"
+      ]
+    },
+    "qa_chat_06.jsonl": {
+      "records": 4,
+      "tokens": 2619,
+      "valid": 0,
+      "            keys": [
+        "license",
+        "source",
+        "source_type",
+        "text",
+        "title",
+        "topic",
+        "url"
+      ]
+    },
+    "qa_chat_07.jsonl": {
+      "records": 4,
+      "tokens": 2813,
+      "valid": 0,
+      "            keys": [
+        "license",
+        "source",
+        "source_type",
+        "text",
+        "title",
+        "topic",
+        "url"
+      ]
+    },
+    "qa_chat_08.jsonl": {
+      "records": 4,
+      "tokens": 3101,
+      "valid": 0,
+      "            keys": [
+        "license",
+        "source",
+        "source_type",
+        "text",
+        "title",
+        "topic",
+        "url"
+      ]
+    }
+  },
+  "rows": [
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 4,
+      "exchanges": 2,
+      "multi_turn": true,
+      "user_chars": [
+        18,
+        44
+      ],
+      "assistant_chars": [
+        38,
+        68
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI",
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k2_qa_dialogues.jsonl",
+      "index": 0,
+      "id": "k2_qa_001",
+      "title": "Selamlama ve hal hatır",
+      "split_hint": null,
+      "tokens": 84
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        31
+      ],
+      "assistant_chars": [
+        32
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k2_qa_dialogues.jsonl",
+      "index": 1,
+      "id": "k2_qa_002",
+      "title": "Türkiye'nin başkenti",
+      "split_hint": null,
+      "tokens": 30
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        39
+      ],
+      "assistant_chars": [
+        116
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k2_qa_dialogues.jsonl",
+      "index": 2,
+      "id": "k2_qa_003",
+      "title": "En kalabalık şehir",
+      "split_hint": null,
+      "tokens": 56
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        33
+      ],
+      "assistant_chars": [
+        118
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k2_qa_dialogues.jsonl",
+      "index": 3,
+      "id": "k2_qa_004",
+      "title": "Coğrafi bölge sayısı",
+      "split_hint": null,
+      "tokens": 65
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 4,
+      "exchanges": 2,
+      "multi_turn": true,
+      "user_chars": [
+        49,
+        28
+      ],
+      "assistant_chars": [
+        104,
+        100
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI",
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k2_qa_dialogues.jsonl",
+      "index": 4,
+      "id": "k2_qa_005",
+      "title": "Bölgelerin belirlenme ölçütleri",
+      "split_hint": null,
+      "tokens": 119
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        41
+      ],
+      "assistant_chars": [
+        109
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k2_qa_dialogues.jsonl",
+      "index": 5,
+      "id": "k2_qa_006",
+      "title": "Marmara'nın nüfus yoğunluğu",
+      "split_hint": null,
+      "tokens": 64
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        28
+      ],
+      "assistant_chars": [
+        88
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k2_qa_dialogues.jsonl",
+      "index": 6,
+      "id": "k2_qa_007",
+      "title": "Karadeniz iklimi",
+      "split_hint": null,
+      "tokens": 53
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        51
+      ],
+      "assistant_chars": [
+        82
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k2_qa_dialogues.jsonl",
+      "index": 7,
+      "id": "k2_qa_008",
+      "title": "Akdeniz'de tarım",
+      "split_hint": null,
+      "tokens": 60
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        34
+      ],
+      "assistant_chars": [
+        121
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k2_qa_dialogues.jsonl",
+      "index": 8,
+      "id": "k2_qa_009",
+      "title": "Bozkır ve yağış",
+      "split_hint": null,
+      "tokens": 64
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        13
+      ],
+      "assistant_chars": [
+        157
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k2_qa_dialogues.jsonl",
+      "index": 9,
+      "id": "k2_qa_010",
+      "title": "Python nedir",
+      "split_hint": null,
+      "tokens": 60
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        60
+      ],
+      "assistant_chars": [
+        86
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k2_qa_dialogues.jsonl",
+      "index": 10,
+      "id": "k2_qa_011",
+      "title": "Ekrana yazı yazdırma",
+      "split_hint": null,
+      "tokens": 59
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 4,
+      "exchanges": 2,
+      "multi_turn": true,
+      "user_chars": [
+        36,
+        22
+      ],
+      "assistant_chars": [
+        68,
+        77
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI",
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k2_qa_dialogues.jsonl",
+      "index": 11,
+      "id": "k2_qa_012",
+      "title": "Değişken tanımlama",
+      "split_hint": null,
+      "tokens": 88
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        39
+      ],
+      "assistant_chars": [
+        136
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k2_qa_dialogues.jsonl",
+      "index": 12,
+      "id": "k2_qa_013",
+      "title": "Listeye eleman ekleme",
+      "split_hint": null,
+      "tokens": 66
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        35
+      ],
+      "assistant_chars": [
+        126
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k2_qa_dialogues.jsonl",
+      "index": 13,
+      "id": "k2_qa_014",
+      "title": "For döngüsü",
+      "split_hint": null,
+      "tokens": 62
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 4,
+      "exchanges": 2,
+      "multi_turn": true,
+      "user_chars": [
+        37,
+        34
+      ],
+      "assistant_chars": [
+        123,
+        106
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI",
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k2_qa_dialogues.jsonl",
+      "index": 14,
+      "id": "k2_qa_015",
+      "title": "Fonksiyon tanımlama",
+      "split_hint": null,
+      "tokens": 124
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        36
+      ],
+      "assistant_chars": [
+        117
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k2_qa_dialogues.jsonl",
+      "index": 15,
+      "id": "k2_qa_016",
+      "title": "Modül içe aktarma",
+      "split_hint": null,
+      "tokens": 56
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        35
+      ],
+      "assistant_chars": [
+        113
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k2_qa_dialogues.jsonl",
+      "index": 16,
+      "id": "k2_qa_017",
+      "title": "Hata yakalama",
+      "split_hint": null,
+      "tokens": 54
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        40
+      ],
+      "assistant_chars": [
+        103
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k2_qa_dialogues.jsonl",
+      "index": 17,
+      "id": "k2_qa_018",
+      "title": "Metin birleştirme",
+      "split_hint": null,
+      "tokens": 64
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        23
+      ],
+      "assistant_chars": [
+        131
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k2_qa_dialogues.jsonl",
+      "index": 18,
+      "id": "k2_qa_019",
+      "title": "Sözlük kullanımı",
+      "split_hint": null,
+      "tokens": 63
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        37
+      ],
+      "assistant_chars": [
+        95
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k2_qa_dialogues.jsonl",
+      "index": 19,
+      "id": "k2_qa_020",
+      "title": "Yorum satırı",
+      "split_hint": null,
+      "tokens": 52
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        18
+      ],
+      "assistant_chars": [
+        17
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k2_qa_dialogues.jsonl",
+      "index": 20,
+      "id": "k2_qa_021",
+      "title": "Çarpma işlemi",
+      "split_hint": null,
+      "tokens": 32
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        46
+      ],
+      "assistant_chars": [
+        106
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k2_qa_dialogues.jsonl",
+      "index": 21,
+      "id": "k2_qa_022",
+      "title": "Yüzde hesabı",
+      "split_hint": null,
+      "tokens": 91
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        68
+      ],
+      "assistant_chars": [
+        71
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k2_qa_dialogues.jsonl",
+      "index": 22,
+      "id": "k2_qa_023",
+      "title": "İndirimli fiyat",
+      "split_hint": null,
+      "tokens": 75
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        77
+      ],
+      "assistant_chars": [
+        127
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k2_qa_dialogues.jsonl",
+      "index": 23,
+      "id": "k2_qa_024",
+      "title": "Birim fiyat karşılaştırması",
+      "split_hint": null,
+      "tokens": 94
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        59
+      ],
+      "assistant_chars": [
+        82
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k2_qa_dialogues.jsonl",
+      "index": 24,
+      "id": "k2_qa_025",
+      "title": "Kombinasyon",
+      "split_hint": null,
+      "tokens": 53
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        55
+      ],
+      "assistant_chars": [
+        79
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k2_qa_dialogues.jsonl",
+      "index": 25,
+      "id": "k2_qa_026",
+      "title": "Permütasyon",
+      "split_hint": null,
+      "tokens": 61
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        59
+      ],
+      "assistant_chars": [
+        105
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k2_qa_dialogues.jsonl",
+      "index": 26,
+      "id": "k2_qa_027",
+      "title": "Zar olasılığı",
+      "split_hint": null,
+      "tokens": 77
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        48
+      ],
+      "assistant_chars": [
+        84
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k2_qa_dialogues.jsonl",
+      "index": 27,
+      "id": "k2_qa_028",
+      "title": "Ortalama hesabı",
+      "split_hint": null,
+      "tokens": 79
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        30
+      ],
+      "assistant_chars": [
+        92
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k2_qa_dialogues.jsonl",
+      "index": 28,
+      "id": "k2_qa_029",
+      "title": "Medyan",
+      "split_hint": null,
+      "tokens": 52
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        73
+      ],
+      "assistant_chars": [
+        81
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k2_qa_dialogues.jsonl",
+      "index": 29,
+      "id": "k2_qa_030",
+      "title": "Dikdörtgen alanı",
+      "split_hint": null,
+      "tokens": 71
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        33
+      ],
+      "assistant_chars": [
+        86
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k2_qa_dialogues.jsonl",
+      "index": 30,
+      "id": "k2_qa_031",
+      "title": "Basit denklem",
+      "split_hint": null,
+      "tokens": 62
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        12
+      ],
+      "assistant_chars": [
+        171
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k2_qa_dialogues.jsonl",
+      "index": 31,
+      "id": "k2_qa_032",
+      "title": "Fizik nedir",
+      "split_hint": null,
+      "tokens": 79
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        17
+      ],
+      "assistant_chars": [
+        173
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k2_qa_dialogues.jsonl",
+      "index": 32,
+      "id": "k2_qa_033",
+      "title": "Yapay zekâ nedir",
+      "split_hint": null,
+      "tokens": 72
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 4,
+      "exchanges": 2,
+      "multi_turn": true,
+      "user_chars": [
+        45,
+        22
+      ],
+      "assistant_chars": [
+        159,
+        120
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI",
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k2_qa_dialogues.jsonl",
+      "index": 33,
+      "id": "k2_qa_034",
+      "title": "Programlama öğrenme sırası",
+      "split_hint": null,
+      "tokens": 136
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        50
+      ],
+      "assistant_chars": [
+        146
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k2_qa_dialogues.jsonl",
+      "index": 34,
+      "id": "k2_qa_035",
+      "title": "Günlük plan",
+      "split_hint": null,
+      "tokens": 70
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        38
+      ],
+      "assistant_chars": [
+        184
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k2_qa_dialogues.jsonl",
+      "index": 35,
+      "id": "k2_qa_036",
+      "title": "Uyku düzeni",
+      "split_hint": null,
+      "tokens": 82
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        40
+      ],
+      "assistant_chars": [
+        153
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k2_qa_dialogues.jsonl",
+      "index": 36,
+      "id": "k2_qa_037",
+      "title": "Geri dönüşüm",
+      "split_hint": null,
+      "tokens": 75
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        37
+      ],
+      "assistant_chars": [
+        170
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k2_qa_dialogues.jsonl",
+      "index": 37,
+      "id": "k2_qa_038",
+      "title": "Bütçe planlama",
+      "split_hint": null,
+      "tokens": 77
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        37
+      ],
+      "assistant_chars": [
+        125
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k2_qa_dialogues.jsonl",
+      "index": 38,
+      "id": "k2_qa_039",
+      "title": "İş görüşmesi hazırlığı",
+      "split_hint": null,
+      "tokens": 65
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        49
+      ],
+      "assistant_chars": [
+        165
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k2_qa_dialogues.jsonl",
+      "index": 39,
+      "id": "k2_qa_040",
+      "title": "Telefon depolama",
+      "split_hint": null,
+      "tokens": 83
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        29
+      ],
+      "assistant_chars": [
+        77
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k2_qa_dialogues.jsonl",
+      "index": 40,
+      "id": "k2_qa_041",
+      "title": "Suyun formülü ve hâlleri",
+      "split_hint": null,
+      "tokens": 51
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        48
+      ],
+      "assistant_chars": [
+        152
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k2_qa_dialogues.jsonl",
+      "index": 41,
+      "id": "k2_qa_042",
+      "title": "Kitap okuma alışkanlığı",
+      "split_hint": null,
+      "tokens": 77
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 4,
+      "exchanges": 2,
+      "multi_turn": true,
+      "user_chars": [
+        47,
+        47
+      ],
+      "assistant_chars": [
+        141,
+        117
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI",
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k2_qa_dialogues.jsonl",
+      "index": 42,
+      "id": "k2_qa_043",
+      "title": "Hata mesajını anlama",
+      "split_hint": null,
+      "tokens": 140
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        41
+      ],
+      "assistant_chars": [
+        139
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k2_qa_dialogues.jsonl",
+      "index": 43,
+      "id": "k2_qa_044",
+      "title": "Kod okunabilirliği",
+      "split_hint": null,
+      "tokens": 65
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        30
+      ],
+      "assistant_chars": [
+        54
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k2_qa_dialogues.jsonl",
+      "index": 44,
+      "id": "k2_qa_045",
+      "title": "Teşekkür ve kapanış",
+      "split_hint": null,
+      "tokens": 37
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        8
+      ],
+      "assistant_chars": [
+        18
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k3_chat_train.jsonl",
+      "index": 0,
+      "id": "k3_chat_001",
+      "title": "Selamlama",
+      "split_hint": "train",
+      "tokens": 22
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 4,
+      "exchanges": 2,
+      "multi_turn": true,
+      "user_chars": [
+        9,
+        34
+      ],
+      "assistant_chars": [
+        38,
+        58
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI",
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k3_chat_train.jsonl",
+      "index": 1,
+      "id": "k3_chat_002",
+      "title": "Hal hatır",
+      "split_hint": "train",
+      "tokens": 71
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        45
+      ],
+      "assistant_chars": [
+        68
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k3_chat_train.jsonl",
+      "index": 2,
+      "id": "k3_chat_003",
+      "title": "Günlük olay",
+      "split_hint": "train",
+      "tokens": 54
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        45
+      ],
+      "assistant_chars": [
+        75
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k3_chat_train.jsonl",
+      "index": 3,
+      "id": "k3_chat_004",
+      "title": "Fikir alışverişi",
+      "split_hint": "train",
+      "tokens": 52
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        31
+      ],
+      "assistant_chars": [
+        89
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k3_chat_train.jsonl",
+      "index": 4,
+      "id": "k3_chat_005",
+      "title": "Basit soru",
+      "split_hint": "train",
+      "tokens": 52
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 4,
+      "exchanges": 2,
+      "multi_turn": true,
+      "user_chars": [
+        26,
+        56
+      ],
+      "assistant_chars": [
+        44,
+        41
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI",
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k3_chat_train.jsonl",
+      "index": 5,
+      "id": "k3_chat_006",
+      "title": "Teşekkür, özür ve veda",
+      "split_hint": "train",
+      "tokens": 74
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 4,
+      "exchanges": 2,
+      "multi_turn": true,
+      "user_chars": [
+        33,
+        32
+      ],
+      "assistant_chars": [
+        49,
+        82
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI",
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k3_chat_train.jsonl",
+      "index": 6,
+      "id": "k3_chat_007",
+      "title": "Animasyon çalışması",
+      "split_hint": "train",
+      "tokens": 77
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 4,
+      "exchanges": 2,
+      "multi_turn": true,
+      "user_chars": [
+        48,
+        41
+      ],
+      "assistant_chars": [
+        46,
+        66
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI",
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k3_chat_train.jsonl",
+      "index": 7,
+      "id": "k3_chat_008",
+      "title": "Kod hatası takibi",
+      "split_hint": "train",
+      "tokens": 84
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 4,
+      "exchanges": 2,
+      "multi_turn": true,
+      "user_chars": [
+        51,
+        28
+      ],
+      "assistant_chars": [
+        89,
+        49
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI",
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k3_chat_train.jsonl",
+      "index": 8,
+      "id": "k3_chat_009",
+      "title": "Matematik adım adım",
+      "split_hint": "train",
+      "tokens": 120
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 4,
+      "exchanges": 2,
+      "multi_turn": true,
+      "user_chars": [
+        46,
+        25
+      ],
+      "assistant_chars": [
+        120,
+        65
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI",
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k3_chat_train.jsonl",
+      "index": 9,
+      "id": "k3_chat_010",
+      "title": "Seyahat planı",
+      "split_hint": "train",
+      "tokens": 113
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 4,
+      "exchanges": 2,
+      "multi_turn": true,
+      "user_chars": [
+        43,
+        30
+      ],
+      "assistant_chars": [
+        109,
+        53
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI",
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k3_chat_train.jsonl",
+      "index": 10,
+      "id": "k3_chat_011",
+      "title": "Yemek tarifi",
+      "split_hint": "train",
+      "tokens": 109
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 4,
+      "exchanges": 2,
+      "multi_turn": true,
+      "user_chars": [
+        32,
+        33
+      ],
+      "assistant_chars": [
+        107,
+        102
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI",
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k3_chat_train.jsonl",
+      "index": 11,
+      "id": "k3_chat_012",
+      "title": "Kitap önerisi takibi",
+      "split_hint": "train",
+      "tokens": 116
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        13
+      ],
+      "assistant_chars": [
+        132
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k3_chat_train.jsonl",
+      "index": 12,
+      "id": "k3_chat_013",
+      "title": "Python nedir",
+      "split_hint": "train",
+      "tokens": 52
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        32
+      ],
+      "assistant_chars": [
+        91
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k3_chat_train.jsonl",
+      "index": 13,
+      "id": "k3_chat_014",
+      "title": "Değişken nedir",
+      "split_hint": "train",
+      "tokens": 54
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        19
+      ],
+      "assistant_chars": [
+        109
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k3_chat_train.jsonl",
+      "index": 14,
+      "id": "k3_chat_015",
+      "title": "Döngü nedir",
+      "split_hint": "train",
+      "tokens": 60
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        10
+      ],
+      "assistant_chars": [
+        109
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k3_chat_train.jsonl",
+      "index": 15,
+      "id": "k3_chat_016",
+      "title": "CSS nedir",
+      "split_hint": "train",
+      "tokens": 46
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        23
+      ],
+      "assistant_chars": [
+        101
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k3_chat_train.jsonl",
+      "index": 16,
+      "id": "k3_chat_017",
+      "title": "Yüzde hesabı anlatımı",
+      "split_hint": "train",
+      "tokens": 71
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        34
+      ],
+      "assistant_chars": [
+        139
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k3_chat_train.jsonl",
+      "index": 17,
+      "id": "k3_chat_018",
+      "title": "Fotosentez",
+      "split_hint": "train",
+      "tokens": 73
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        48
+      ],
+      "assistant_chars": [
+        11
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k3_chat_train.jsonl",
+      "index": 18,
+      "id": "k3_chat_019",
+      "title": "Türkiye'nin başkenti",
+      "split_hint": "train",
+      "tokens": 30
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        39
+      ],
+      "assistant_chars": [
+        113
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k3_chat_train.jsonl",
+      "index": 19,
+      "id": "k3_chat_020",
+      "title": "En kalabalık şehir",
+      "split_hint": "train",
+      "tokens": 57
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        39
+      ],
+      "assistant_chars": [
+        90
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k3_chat_train.jsonl",
+      "index": 20,
+      "id": "k3_chat_021",
+      "title": "İkinci Dünya Savaşı",
+      "split_hint": "train",
+      "tokens": 65
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        29
+      ],
+      "assistant_chars": [
+        57
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k3_chat_train.jsonl",
+      "index": 21,
+      "id": "k3_chat_022",
+      "title": "Suyun formülü",
+      "split_hint": "train",
+      "tokens": 45
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        34
+      ],
+      "assistant_chars": [
+        68
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k3_chat_train.jsonl",
+      "index": 22,
+      "id": "k3_chat_023",
+      "title": "Güneş Sistemi",
+      "split_hint": "train",
+      "tokens": 46
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        51
+      ],
+      "assistant_chars": [
+        160
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k3_chat_train.jsonl",
+      "index": 23,
+      "id": "k3_chat_024",
+      "title": "Animasyon tarihi",
+      "split_hint": "train",
+      "tokens": 90
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        15
+      ],
+      "assistant_chars": [
+        56
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k3_chat_train.jsonl",
+      "index": 24,
+      "id": "k3_chat_025",
+      "title": "Toplama",
+      "split_hint": "train",
+      "tokens": 52
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        15
+      ],
+      "assistant_chars": [
+        58
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k3_chat_train.jsonl",
+      "index": 25,
+      "id": "k3_chat_026",
+      "title": "Çıkarma",
+      "split_hint": "train",
+      "tokens": 52
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        14
+      ],
+      "assistant_chars": [
+        20
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k3_chat_train.jsonl",
+      "index": 26,
+      "id": "k3_chat_027",
+      "title": "Çarpma",
+      "split_hint": "train",
+      "tokens": 35
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        16
+      ],
+      "assistant_chars": [
+        49
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k3_chat_train.jsonl",
+      "index": 27,
+      "id": "k3_chat_028",
+      "title": "Bölme",
+      "split_hint": "train",
+      "tokens": 47
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        22
+      ],
+      "assistant_chars": [
+        28
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k3_chat_train.jsonl",
+      "index": 28,
+      "id": "k3_chat_029",
+      "title": "Yüzde",
+      "split_hint": "train",
+      "tokens": 47
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        25
+      ],
+      "assistant_chars": [
+        50
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k3_chat_train.jsonl",
+      "index": 29,
+      "id": "k3_chat_030",
+      "title": "Basit cebir",
+      "split_hint": "train",
+      "tokens": 49
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        72
+      ],
+      "assistant_chars": [
+        42
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k3_chat_train.jsonl",
+      "index": 30,
+      "id": "k3_chat_031",
+      "title": "Mantık",
+      "split_hint": "train",
+      "tokens": 47
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        60
+      ],
+      "assistant_chars": [
+        43
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k3_chat_train.jsonl",
+      "index": 31,
+      "id": "k3_chat_032",
+      "title": "Ekrana yazdırma",
+      "split_hint": "train",
+      "tokens": 43
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        36
+      ],
+      "assistant_chars": [
+        59
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k3_chat_train.jsonl",
+      "index": 32,
+      "id": "k3_chat_033",
+      "title": "Değişken tanımlama",
+      "split_hint": "train",
+      "tokens": 45
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        46
+      ],
+      "assistant_chars": [
+        79
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k3_chat_train.jsonl",
+      "index": 33,
+      "id": "k3_chat_034",
+      "title": "For döngüsü",
+      "split_hint": "train",
+      "tokens": 65
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        42
+      ],
+      "assistant_chars": [
+        69
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k3_chat_train.jsonl",
+      "index": 34,
+      "id": "k3_chat_035",
+      "title": "Fonksiyon",
+      "split_hint": "train",
+      "tokens": 59
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        39
+      ],
+      "assistant_chars": [
+        57
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k3_chat_train.jsonl",
+      "index": 35,
+      "id": "k3_chat_036",
+      "title": "Liste",
+      "split_hint": "train",
+      "tokens": 43
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        44
+      ],
+      "assistant_chars": [
+        48
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k3_chat_train.jsonl",
+      "index": 36,
+      "id": "k3_chat_037",
+      "title": "JavaScript yazdırma",
+      "split_hint": "train",
+      "tokens": 34
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        34
+      ],
+      "assistant_chars": [
+        142
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k3_chat_train.jsonl",
+      "index": 37,
+      "id": "k3_chat_038",
+      "title": "HTML ve CSS farkı",
+      "split_hint": "train",
+      "tokens": 62
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        53
+      ],
+      "assistant_chars": [
+        7
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k3_chat_train.jsonl",
+      "index": 38,
+      "id": "k3_chat_039",
+      "title": "Kısa cevap",
+      "split_hint": "train",
+      "tokens": 30
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        44
+      ],
+      "assistant_chars": [
+        90
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k3_chat_train.jsonl",
+      "index": 39,
+      "id": "k3_chat_040",
+      "title": "Liste isteği",
+      "split_hint": "train",
+      "tokens": 61
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        134
+      ],
+      "assistant_chars": [
+        88
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k3_chat_train.jsonl",
+      "index": 40,
+      "id": "k3_chat_041",
+      "title": "Özetleme",
+      "split_hint": "train",
+      "tokens": 85
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        51
+      ],
+      "assistant_chars": [
+        31
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k3_chat_train.jsonl",
+      "index": 41,
+      "id": "k3_chat_042",
+      "title": "Türkçeden İngilizceye çeviri",
+      "split_hint": "train",
+      "tokens": 34
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        53
+      ],
+      "assistant_chars": [
+        30
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k3_chat_train.jsonl",
+      "index": 42,
+      "id": "k3_chat_043",
+      "title": "İngilizceden Türkçeye çeviri",
+      "split_hint": "train",
+      "tokens": 31
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        74
+      ],
+      "assistant_chars": [
+        66
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k3_chat_train.jsonl",
+      "index": 43,
+      "id": "k3_chat_044",
+      "title": "Yeniden yazma",
+      "split_hint": "train",
+      "tokens": 56
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        43
+      ],
+      "assistant_chars": [
+        90
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k3_chat_train.jsonl",
+      "index": 44,
+      "id": "k3_chat_045",
+      "title": "Bilmiyorum",
+      "split_hint": "train",
+      "tokens": 60
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        19
+      ],
+      "assistant_chars": [
+        95
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k3_chat_train.jsonl",
+      "index": 45,
+      "id": "k3_chat_046",
+      "title": "Emin değilim",
+      "split_hint": "train",
+      "tokens": 52
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        40
+      ],
+      "assistant_chars": [
+        58
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k3_chat_train.jsonl",
+      "index": 46,
+      "id": "k3_chat_047",
+      "title": "Yanlış bilgiyi düzeltme",
+      "split_hint": "train",
+      "tokens": 39
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        39
+      ],
+      "assistant_chars": [
+        127
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k3_chat_train.jsonl",
+      "index": 47,
+      "id": "k3_chat_048",
+      "title": "Kaynak sınırı",
+      "split_hint": "train",
+      "tokens": 61
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        37
+      ],
+      "assistant_chars": [
+        121
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k3_chat_train.jsonl",
+      "index": 48,
+      "id": "k3_chat_049",
+      "title": "Sağlık tavsiyesi sınırı",
+      "split_hint": "train",
+      "tokens": 63
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 6,
+      "exchanges": 3,
+      "multi_turn": true,
+      "user_chars": [
+        35,
+        20,
+        32
+      ],
+      "assistant_chars": [
+        17,
+        92,
+        84
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI",
+        "Kullanıcı",
+        "EquinoxAI",
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k3_chat_train.jsonl",
+      "index": 49,
+      "id": "k3_chat_050",
+      "title": "Sabah planı",
+      "split_hint": "train",
+      "tokens": 134
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 6,
+      "exchanges": 3,
+      "multi_turn": true,
+      "user_chars": [
+        39,
+        27,
+        27
+      ],
+      "assistant_chars": [
+        26,
+        88,
+        67
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI",
+        "Kullanıcı",
+        "EquinoxAI",
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k3_chat_train.jsonl",
+      "index": 50,
+      "id": "k3_chat_051",
+      "title": "Alışveriş planı",
+      "split_hint": "train",
+      "tokens": 132
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 6,
+      "exchanges": 3,
+      "multi_turn": true,
+      "user_chars": [
+        42,
+        36,
+        25
+      ],
+      "assistant_chars": [
+        106,
+        46,
+        72
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI",
+        "Kullanıcı",
+        "EquinoxAI",
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k3_chat_train.jsonl",
+      "index": 51,
+      "id": "k3_chat_052",
+      "title": "Hata ayıklama oturumu",
+      "split_hint": "train",
+      "tokens": 136
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 4,
+      "exchanges": 2,
+      "multi_turn": true,
+      "user_chars": [
+        43,
+        24
+      ],
+      "assistant_chars": [
+        28,
+        25
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI",
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k3_chat_train.jsonl",
+      "index": 52,
+      "id": "k3_chat_053",
+      "title": "Cumhuriyet tarihi",
+      "split_hint": "train",
+      "tokens": 70
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 6,
+      "exchanges": 3,
+      "multi_turn": true,
+      "user_chars": [
+        27,
+        3,
+        3
+      ],
+      "assistant_chars": [
+        13,
+        35,
+        43
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI",
+        "Kullanıcı",
+        "EquinoxAI",
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k3_chat_train.jsonl",
+      "index": 53,
+      "id": "k3_chat_054",
+      "title": "Matematik alıştırması",
+      "split_hint": "train",
+      "tokens": 84
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 4,
+      "exchanges": 2,
+      "multi_turn": true,
+      "user_chars": [
+        67,
+        28
+      ],
+      "assistant_chars": [
+        63,
+        50
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI",
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k3_chat_train.jsonl",
+      "index": 54,
+      "id": "k3_chat_055",
+      "title": "Metni düzeltme",
+      "split_hint": "train",
+      "tokens": 103
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        21
+      ],
+      "assistant_chars": [
+        85
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k3_chat_validation.jsonl",
+      "index": 0,
+      "id": "k3_chat_val_001",
+      "title": "Hava durumu sohbeti",
+      "split_hint": "validation",
+      "tokens": 41
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        15
+      ],
+      "assistant_chars": [
+        7
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k3_chat_validation.jsonl",
+      "index": 1,
+      "id": "k3_chat_val_002",
+      "title": "Elli eksi on sekiz",
+      "split_hint": "validation",
+      "tokens": 25
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        17
+      ],
+      "assistant_chars": [
+        146
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k3_chat_validation.jsonl",
+      "index": 2,
+      "id": "k3_chat_val_003",
+      "title": "JavaScript tanımı",
+      "split_hint": "validation",
+      "tokens": 61
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        29
+      ],
+      "assistant_chars": [
+        94
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k3_chat_validation.jsonl",
+      "index": 3,
+      "id": "k3_chat_val_004",
+      "title": "İzmir ve Ege Bölgesi",
+      "split_hint": "validation",
+      "tokens": 49
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        35
+      ],
+      "assistant_chars": [
+        9
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k3_chat_validation.jsonl",
+      "index": 4,
+      "id": "k3_chat_val_005",
+      "title": "Sabah selamı çevirisi",
+      "split_hint": "validation",
+      "tokens": 19
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        37
+      ],
+      "assistant_chars": [
+        59
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k3_chat_validation.jsonl",
+      "index": 5,
+      "id": "k3_chat_val_006",
+      "title": "CSS renk özelliği",
+      "split_hint": "validation",
+      "tokens": 41
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        32
+      ],
+      "assistant_chars": [
+        62
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k3_chat_validation.jsonl",
+      "index": 6,
+      "id": "k3_chat_val_007",
+      "title": "Kişisel bilgi sınırı",
+      "split_hint": "validation",
+      "tokens": 42
+    },
+    {
+      "issues": [],
+      "valid": true,
+      "turns": 2,
+      "exchanges": 1,
+      "multi_turn": false,
+      "user_chars": [
+        121
+      ],
+      "assistant_chars": [
+        67
+      ],
+      "turkish": true,
+      "roles": [
+        "Kullanıcı",
+        "EquinoxAI"
+      ],
+      "file": "k3_chat_validation.jsonl",
+      "index": 7,
+      "id": "k3_chat_val_008",
+      "title": "Su hakkında kısa özet",
+      "split_hint": "validation",
+      "tokens": 79
+    },
+    {
+      "issues": [
+        "provenance_header",
+        "wrong_role_names",
+        "missing_or_reversed_user",
+        "missing_assistant"
+      ],
+      "valid": false,
+      "turns": 23,
+      "exchanges": 11,
+      "multi_turn": true,
+      "user_chars": [],
+      "assistant_chars": [],
+      "turkish": true,
+      "roles": [
+        "Elif",
+        "Mehmet",
+        "Elif",
+        "Mehmet",
+        "Elif",
+        "Mehmet",
+        "Elif",
+        "Mehmet",
+        "Elif",
+        "Mehmet",
+        "Elif",
+        "Mehmet",
+        "Elif",
+        "Mehmet",
+        "Elif",
+        "Mehmet",
+        "Elif",
+        "Mehmet",
+        "Elif",
+        "Mehmet",
+        "Elif",
+        "Mehmet",
+        "Elif"
+      ],
+      "file": "qa_chat_01.jsonl",
+      "index": 0,
+      "id": null,
+      "title": "Mahallede ilk gün",
+      "split_hint": null,
+      "tokens": 690
+    },
+    {
+      "issues": [
+        "provenance_header",
+        "wrong_role_names",
+        "missing_or_reversed_user",
+        "missing_assistant"
+      ],
+      "valid": false,
+      "turns": 24,
+      "exchanges": 12,
+      "multi_turn": true,
+      "user_chars": [],
+      "assistant_chars": [],
+      "turkish": true,
+      "roles": [
+        "Ayla",
+        "Burak",
+        "Ayla",
+        "Burak",
+        "Ayla",
+        "Burak",
+        "Ayla",
+        "Burak",
+        "Ayla",
+        "Burak",
+        "Ayla",
+        "Burak",
+        "Ayla",
+        "Burak",
+        "Ayla",
+        "Burak",
+        "Ayla",
+        "Burak",
+        "Ayla",
+        "Burak",
+        "Ayla",
+        "Burak",
+        "Ayla",
+        "Burak"
+      ],
+      "file": "qa_chat_01.jsonl",
+      "index": 1,
+      "id": null,
+      "title": "Kahvaltı sofrası",
+      "split_hint": null,
+      "tokens": 645
+    },
+    {
+      "issues": [
+        "provenance_header",
+        "wrong_role_names",
+        "missing_or_reversed_user",
+        "missing_assistant"
+      ],
+      "valid": false,
+      "turns": 18,
+      "exchanges": 9,
+      "multi_turn": true,
+      "user_chars": [],
+      "assistant_chars": [],
+      "turkish": true,
+      "roles": [
+        "Deniz",
+        "Selin",
+        "Deniz",
+        "Selin",
+        "Deniz",
+        "Selin",
+        "Deniz",
+        "Selin",
+        "Deniz",
+        "Selin",
+        "Deniz",
+        "Selin",
+        "Deniz",
+        "Selin",
+        "Deniz",
+        "Selin",
+        "Deniz",
+        "Selin"
+      ],
+      "file": "qa_chat_01.jsonl",
+      "index": 2,
+      "id": null,
+      "title": "Hava durumu ve mevsimler",
+      "split_hint": null,
+      "tokens": 571
+    },
+    {
+      "issues": [
+        "provenance_header",
+        "wrong_role_names",
+        "missing_or_reversed_user",
+        "missing_assistant"
+      ],
+      "valid": false,
+      "turns": 24,
+      "exchanges": 12,
+      "multi_turn": true,
+      "user_chars": [],
+      "assistant_chars": [],
+      "turkish": true,
+      "roles": [
+        "Kerem",
+        "Görevli",
+        "Kerem",
+        "Görevli",
+        "Kerem",
+        "Görevli",
+        "Kerem",
+        "Görevli",
+        "Kerem",
+        "Görevli",
+        "Kerem",
+        "Görevli",
+        "Kerem",
+        "Görevli",
+        "Kerem",
+        "Görevli",
+        "Kerem",
+        "Görevli",
+        "Kerem",
+        "Görevli",
+        "Kerem",
+        "Görevli",
+        "Kerem",
+        "Görevli"
+      ],
+      "file": "qa_chat_01.jsonl",
+      "index": 3,
+      "id": null,
+      "title": "Şehirde yol tarifi",
+      "split_hint": null,
+      "tokens": 653
+    },
+    {
+      "issues": [
+        "provenance_header",
+        "wrong_role_names",
+        "missing_or_reversed_user",
+        "missing_assistant"
+      ],
+      "valid": false,
+      "turns": 20,
+      "exchanges": 10,
+      "multi_turn": true,
+      "user_chars": [],
+      "assistant_chars": [],
+      "turkish": true,
+      "roles": [
+        "Merve",
+        "Okan",
+        "Merve",
+        "Okan",
+        "Merve",
+        "Okan",
+        "Merve",
+        "Okan",
+        "Merve",
+        "Okan",
+        "Merve",
+        "Okan",
+        "Merve",
+        "Okan",
+        "Merve",
+        "Okan",
+        "Merve",
+        "Okan",
+        "Merve",
+        "Okan"
+      ],
+      "file": "qa_chat_02.jsonl",
+      "index": 0,
+      "id": null,
+      "title": "Alışveriş ve bütçe",
+      "split_hint": null,
+      "tokens": 594
+    },
+    {
+      "issues": [
+        "provenance_header",
+        "wrong_role_names",
+        "missing_or_reversed_user",
+        "missing_assistant"
+      ],
+      "valid": false,
+      "turns": 20,
+      "exchanges": 10,
+      "multi_turn": true,
+      "user_chars": [],
+      "assistant_chars": [],
+      "turkish": true,
+      "roles": [
+        "Hasta",
+        "Doktor",
+        "Hasta",
+        "Doktor",
+        "Hasta",
+        "Doktor",
+        "Hasta",
+        "Doktor",
+        "Hasta",
+        "Doktor",
+        "Hasta",
+        "Doktor",
+        "Hasta",
+        "Doktor",
+        "Hasta",
+        "Doktor",
+        "Hasta",
+        "Doktor",
+        "Hasta",
+        "Doktor"
+      ],
+      "file": "qa_chat_02.jsonl",
+      "index": 1,
+      "id": null,
+      "title": "Doktor randevusu",
+      "split_hint": null,
+      "tokens": 574
+    },
+    {
+      "issues": [
+        "provenance_header",
+        "wrong_role_names",
+        "missing_or_reversed_user",
+        "missing_assistant"
+      ],
+      "valid": false,
+      "turns": 22,
+      "exchanges": 11,
+      "multi_turn": true,
+      "user_chars": [],
+      "assistant_chars": [],
+      "turkish": true,
+      "roles": [
+        "Zeynep",
+        "Emre",
+        "Zeynep",
+        "Emre",
+        "Zeynep",
+        "Emre",
+        "Zeynep",
+        "Emre",
+        "Zeynep",
+        "Emre",
+        "Zeynep",
+        "Emre",
+        "Zeynep",
+        "Emre",
+        "Zeynep",
+        "Emre",
+        "Zeynep",
+        "Emre",
+        "Zeynep",
+        "Emre",
+        "Zeynep",
+        "Emre"
+      ],
+      "file": "qa_chat_02.jsonl",
+      "index": 2,
+      "id": null,
+      "title": "Kapadokya seyahat planı",
+      "split_hint": null,
+      "tokens": 616
+    },
+    {
+      "issues": [
+        "provenance_header",
+        "wrong_role_names",
+        "missing_or_reversed_user",
+        "missing_assistant"
+      ],
+      "valid": false,
+      "turns": 20,
+      "exchanges": 10,
+      "multi_turn": true,
+      "user_chars": [],
+      "assistant_chars": [],
+      "turkish": true,
+      "roles": [
+        "Ali",
+        "Ayşe",
+        "Ali",
+        "Ayşe",
+        "Ali",
+        "Ayşe",
+        "Ali",
+        "Ayşe",
+        "Ali",
+        "Ayşe",
+        "Ali",
+        "Ayşe",
+        "Ali",
+        "Ayşe",
+        "Ali",
+        "Ayşe",
+        "Ali",
+        "Ayşe",
+        "Ali",
+        "Ayşe"
+      ],
+      "file": "qa_chat_02.jsonl",
+      "index": 3,
+      "id": null,
+      "title": "Tarih sohbeti",
+      "split_hint": null,
+      "tokens": 618
+    },
+    {
+      "issues": [
+        "provenance_header",
+        "wrong_role_names",
+        "missing_or_reversed_user",
+        "missing_assistant"
+      ],
+      "valid": false,
+      "turns": 22,
+      "exchanges": 11,
+      "multi_turn": true,
+      "user_chars": [],
+      "assistant_chars": [],
+      "turkish": true,
+      "roles": [
+        "Can",
+        "Ece",
+        "Can",
+        "Ece",
+        "Can",
+        "Ece",
+        "Can",
+        "Ece",
+        "Can",
+        "Ece",
+        "Can",
+        "Ece",
+        "Can",
+        "Ece",
+        "Can",
+        "Ece",
+        "Can",
+        "Ece",
+        "Can",
+        "Ece",
+        "Can",
+        "Ece"
+      ],
+      "file": "qa_chat_03.jsonl",
+      "index": 0,
+      "id": null,
+      "title": "Türkiye'nin coğrafi bölgeleri",
+      "split_hint": null,
+      "tokens": 623
+    },
+    {
+      "issues": [
+        "provenance_header",
+        "wrong_role_names",
+        "missing_or_reversed_user",
+        "missing_assistant"
+      ],
+      "valid": false,
+      "turns": 24,
+      "exchanges": 12,
+      "multi_turn": true,
+      "user_chars": [],
+      "assistant_chars": [],
+      "turkish": true,
+      "roles": [
+        "Bora",
+        "Sude",
+        "Bora",
+        "Sude",
+        "Bora",
+        "Sude",
+        "Bora",
+        "Sude",
+        "Bora",
+        "Sude",
+        "Bora",
+        "Sude",
+        "Bora",
+        "Sude",
+        "Bora",
+        "Sude",
+        "Bora",
+        "Sude",
+        "Bora",
+        "Sude",
+        "Bora",
+        "Sude",
+        "Bora",
+        "Sude"
+      ],
+      "file": "qa_chat_03.jsonl",
+      "index": 1,
+      "id": null,
+      "title": "Güneş Sistemi sohbeti",
+      "split_hint": null,
+      "tokens": 621
+    },
+    {
+      "issues": [
+        "provenance_header",
+        "wrong_role_names",
+        "missing_or_reversed_user",
+        "missing_assistant"
+      ],
+      "valid": false,
+      "turns": 24,
+      "exchanges": 12,
+      "multi_turn": true,
+      "user_chars": [],
+      "assistant_chars": [],
+      "turkish": true,
+      "roles": [
+        "Efe",
+        "Naz",
+        "Efe",
+        "Naz",
+        "Efe",
+        "Naz",
+        "Efe",
+        "Naz",
+        "Efe",
+        "Naz",
+        "Efe",
+        "Naz",
+        "Efe",
+        "Naz",
+        "Efe",
+        "Naz",
+        "Efe",
+        "Naz",
+        "Efe",
+        "Naz",
+        "Efe",
+        "Naz",
+        "Efe",
+        "Naz"
+      ],
+      "file": "qa_chat_03.jsonl",
+      "index": 2,
+      "id": null,
+      "title": "Bilgisayar nasıl çalışır",
+      "split_hint": null,
+      "tokens": 647
+    },
+    {
+      "issues": [
+        "provenance_header",
+        "wrong_role_names",
+        "missing_or_reversed_user",
+        "missing_assistant"
+      ],
+      "valid": false,
+      "turns": 22,
+      "exchanges": 11,
+      "multi_turn": true,
+      "user_chars": [],
+      "assistant_chars": [],
+      "turkish": true,
+      "roles": [
+        "Selin",
+        "Kaan",
+        "Selin",
+        "Kaan",
+        "Selin",
+        "Kaan",
+        "Selin",
+        "Kaan",
+        "Selin",
+        "Kaan",
+        "Selin",
+        "Kaan",
+        "Selin",
+        "Kaan",
+        "Selin",
+        "Kaan",
+        "Selin",
+        "Kaan",
+        "Selin",
+        "Kaan",
+        "Selin",
+        "Kaan"
+      ],
+      "file": "qa_chat_03.jsonl",
+      "index": 3,
+      "id": null,
+      "title": "Ders çalışma yöntemi",
+      "split_hint": null,
+      "tokens": 613
+    },
+    {
+      "issues": [
+        "provenance_header",
+        "wrong_role_names",
+        "missing_or_reversed_user",
+        "missing_assistant"
+      ],
+      "valid": false,
+      "turns": 22,
+      "exchanges": 11,
+      "multi_turn": true,
+      "user_chars": [],
+      "assistant_chars": [],
+      "turkish": true,
+      "roles": [
+        "Derya",
+        "Onur",
+        "Derya",
+        "Onur",
+        "Derya",
+        "Onur",
+        "Derya",
+        "Onur",
+        "Derya",
+        "Onur",
+        "Derya",
+        "Onur",
+        "Derya",
+        "Onur",
+        "Derya",
+        "Onur",
+        "Derya",
+        "Onur",
+        "Derya",
+        "Onur",
+        "Derya",
+        "Onur"
+      ],
+      "file": "qa_chat_04.jsonl",
+      "index": 0,
+      "id": null,
+      "title": "Geri dönüşüm ve çevre",
+      "split_hint": null,
+      "tokens": 615
+    },
+    {
+      "issues": [
+        "provenance_header",
+        "wrong_role_names",
+        "missing_or_reversed_user",
+        "missing_assistant"
+      ],
+      "valid": false,
+      "turns": 22,
+      "exchanges": 11,
+      "multi_turn": true,
+      "user_chars": [],
+      "assistant_chars": [],
+      "turkish": true,
+      "roles": [
+        "Leyla",
+        "Mert",
+        "Leyla",
+        "Mert",
+        "Leyla",
+        "Mert",
+        "Leyla",
+        "Mert",
+        "Leyla",
+        "Mert",
+        "Leyla",
+        "Mert",
+        "Leyla",
+        "Mert",
+        "Leyla",
+        "Mert",
+        "Leyla",
+        "Mert",
+        "Leyla",
+        "Mert",
+        "Leyla",
+        "Mert"
+      ],
+      "file": "qa_chat_04.jsonl",
+      "index": 1,
+      "id": null,
+      "title": "Kitap ve edebiyat",
+      "split_hint": null,
+      "tokens": 600
+    },
+    {
+      "issues": [
+        "provenance_header",
+        "wrong_role_names",
+        "missing_or_reversed_user",
+        "missing_assistant"
+      ],
+      "valid": false,
+      "turns": 24,
+      "exchanges": 12,
+      "multi_turn": true,
+      "user_chars": [],
+      "assistant_chars": [],
+      "turkish": true,
+      "roles": [
+        "Ebru",
+        "Cem",
+        "Ebru",
+        "Cem",
+        "Ebru",
+        "Cem",
+        "Ebru",
+        "Cem",
+        "Ebru",
+        "Cem",
+        "Ebru",
+        "Cem",
+        "Ebru",
+        "Cem",
+        "Ebru",
+        "Cem",
+        "Ebru",
+        "Cem",
+        "Ebru",
+        "Cem",
+        "Ebru",
+        "Cem",
+        "Ebru",
+        "Cem"
+      ],
+      "file": "qa_chat_04.jsonl",
+      "index": 2,
+      "id": null,
+      "title": "Müzik ve sanat",
+      "split_hint": null,
+      "tokens": 640
+    },
+    {
+      "issues": [
+        "provenance_header",
+        "wrong_role_names",
+        "missing_or_reversed_user",
+        "missing_assistant"
+      ],
+      "valid": false,
+      "turns": 24,
+      "exchanges": 12,
+      "multi_turn": true,
+      "user_chars": [],
+      "assistant_chars": [],
+      "turkish": true,
+      "roles": [
+        "Buse",
+        "Emre",
+        "Buse",
+        "Emre",
+        "Buse",
+        "Emre",
+        "Buse",
+        "Emre",
+        "Buse",
+        "Emre",
+        "Buse",
+        "Emre",
+        "Buse",
+        "Emre",
+        "Buse",
+        "Emre",
+        "Buse",
+        "Emre",
+        "Buse",
+        "Emre",
+        "Buse",
+        "Emre",
+        "Buse",
+        "Emre"
+      ],
+      "file": "qa_chat_04.jsonl",
+      "index": 3,
+      "id": null,
+      "title": "Spor ve sağlıklı yaşam",
+      "split_hint": null,
+      "tokens": 655
+    },
+    {
+      "issues": [
+        "provenance_header",
+        "wrong_role_names",
+        "missing_or_reversed_user",
+        "missing_assistant"
+      ],
+      "valid": false,
+      "turns": 22,
+      "exchanges": 11,
+      "multi_turn": true,
+      "user_chars": [],
+      "assistant_chars": [],
+      "turkish": true,
+      "roles": [
+        "Selin",
+        "Murat",
+        "Selin",
+        "Murat",
+        "Selin",
+        "Murat",
+        "Selin",
+        "Murat",
+        "Selin",
+        "Murat",
+        "Selin",
+        "Murat",
+        "Selin",
+        "Murat",
+        "Selin",
+        "Murat",
+        "Selin",
+        "Murat",
+        "Selin",
+        "Murat",
+        "Selin",
+        "Murat"
+      ],
+      "file": "qa_chat_05.jsonl",
+      "index": 0,
+      "id": null,
+      "title": "İş görüşmesine hazırlık",
+      "split_hint": null,
+      "tokens": 611
+    },
+    {
+      "issues": [
+        "provenance_header",
+        "wrong_role_names",
+        "missing_or_reversed_user",
+        "missing_assistant"
+      ],
+      "valid": false,
+      "turns": 24,
+      "exchanges": 12,
+      "multi_turn": true,
+      "user_chars": [],
+      "assistant_chars": [],
+      "turkish": true,
+      "roles": [
+        "Okan",
+        "İpek",
+        "Okan",
+        "İpek",
+        "Okan",
+        "İpek",
+        "Okan",
+        "İpek",
+        "Okan",
+        "İpek",
+        "Okan",
+        "İpek",
+        "Okan",
+        "İpek",
+        "Okan",
+        "İpek",
+        "Okan",
+        "İpek",
+        "Okan",
+        "İpek",
+        "Okan",
+        "İpek",
+        "Okan",
+        "İpek"
+      ],
+      "file": "qa_chat_05.jsonl",
+      "index": 1,
+      "id": null,
+      "title": "Para yönetimi ve banka",
+      "split_hint": null,
+      "tokens": 658
+    },
+    {
+      "issues": [
+        "provenance_header",
+        "wrong_role_names",
+        "missing_or_reversed_user",
+        "missing_assistant"
+      ],
+      "valid": false,
+      "turns": 24,
+      "exchanges": 12,
+      "multi_turn": true,
+      "user_chars": [],
+      "assistant_chars": [],
+      "turkish": true,
+      "roles": [
+        "Deniz",
+        "Ece",
+        "Deniz",
+        "Ece",
+        "Deniz",
+        "Ece",
+        "Deniz",
+        "Ece",
+        "Deniz",
+        "Ece",
+        "Deniz",
+        "Ece",
+        "Deniz",
+        "Ece",
+        "Deniz",
+        "Ece",
+        "Deniz",
+        "Ece",
+        "Deniz",
+        "Ece",
+        "Deniz",
+        "Ece",
+        "Deniz",
+        "Ece"
+      ],
+      "file": "qa_chat_05.jsonl",
+      "index": 2,
+      "id": null,
+      "title": "İnternet güvenliği",
+      "split_hint": null,
+      "tokens": 652
+    },
+    {
+      "issues": [
+        "provenance_header",
+        "wrong_role_names",
+        "missing_or_reversed_user",
+        "missing_assistant"
+      ],
+      "valid": false,
+      "turns": 24,
+      "exchanges": 12,
+      "multi_turn": true,
+      "user_chars": [],
+      "assistant_chars": [],
+      "turkish": true,
+      "roles": [
+        "Aslı",
+        "Hakan",
+        "Aslı",
+        "Hakan",
+        "Aslı",
+        "Hakan",
+        "Aslı",
+        "Hakan",
+        "Aslı",
+        "Hakan",
+        "Aslı",
+        "Hakan",
+        "Aslı",
+        "Hakan",
+        "Aslı",
+        "Hakan",
+        "Aslı",
+        "Hakan",
+        "Aslı",
+        "Hakan",
+        "Aslı",
+        "Hakan",
+        "Aslı",
+        "Hakan"
+      ],
+      "file": "qa_chat_05.jsonl",
+      "index": 3,
+      "id": null,
+      "title": "Mercimek çorbası tarifi",
+      "split_hint": null,
+      "tokens": 652
+    },
+    {
+      "issues": [
+        "provenance_header",
+        "wrong_role_names",
+        "missing_or_reversed_user",
+        "missing_assistant"
+      ],
+      "valid": false,
+      "turns": 22,
+      "exchanges": 11,
+      "multi_turn": true,
+      "user_chars": [],
+      "assistant_chars": [],
+      "turkish": true,
+      "roles": [
+        "Zeynep",
+        "Mert",
+        "Zeynep",
+        "Mert",
+        "Zeynep",
+        "Mert",
+        "Zeynep",
+        "Mert",
+        "Zeynep",
+        "Mert",
+        "Zeynep",
+        "Mert",
+        "Zeynep",
+        "Mert",
+        "Zeynep",
+        "Mert",
+        "Zeynep",
+        "Mert",
+        "Zeynep",
+        "Mert",
+        "Zeynep",
+        "Mert"
+      ],
+      "file": "qa_chat_06.jsonl",
+      "index": 0,
+      "id": null,
+      "title": "Tatil anıları",
+      "split_hint": null,
+      "tokens": 615
+    },
+    {
+      "issues": [
+        "provenance_header",
+        "wrong_role_names",
+        "missing_or_reversed_user",
+        "missing_assistant"
+      ],
+      "valid": false,
+      "turns": 22,
+      "exchanges": 11,
+      "multi_turn": true,
+      "user_chars": [],
+      "assistant_chars": [],
+      "turkish": true,
+      "roles": [
+        "Hale",
+        "Kemal",
+        "Hale",
+        "Kemal",
+        "Hale",
+        "Kemal",
+        "Hale",
+        "Kemal",
+        "Hale",
+        "Kemal",
+        "Hale",
+        "Kemal",
+        "Hale",
+        "Kemal",
+        "Hale",
+        "Kemal",
+        "Hale",
+        "Kemal",
+        "Hale",
+        "Kemal",
+        "Hale",
+        "Kemal"
+      ],
+      "file": "qa_chat_06.jsonl",
+      "index": 1,
+      "id": null,
+      "title": "Komşuluk ve günlük yaşam",
+      "split_hint": null,
+      "tokens": 627
+    },
+    {
+      "issues": [
+        "provenance_header",
+        "wrong_role_names",
+        "missing_or_reversed_user",
+        "missing_assistant"
+      ],
+      "valid": false,
+      "turns": 24,
+      "exchanges": 12,
+      "multi_turn": true,
+      "user_chars": [],
+      "assistant_chars": [],
+      "turkish": true,
+      "roles": [
+        "Ela",
+        "Bora",
+        "Ela",
+        "Bora",
+        "Ela",
+        "Bora",
+        "Ela",
+        "Bora",
+        "Ela",
+        "Bora",
+        "Ela",
+        "Bora",
+        "Ela",
+        "Bora",
+        "Ela",
+        "Bora",
+        "Ela",
+        "Bora",
+        "Ela",
+        "Bora",
+        "Ela",
+        "Bora",
+        "Ela",
+        "Bora"
+      ],
+      "file": "qa_chat_06.jsonl",
+      "index": 2,
+      "id": null,
+      "title": "Hayvanlar ve doğa",
+      "split_hint": null,
+      "tokens": 666
+    },
+    {
+      "issues": [
+        "provenance_header",
+        "wrong_role_names",
+        "missing_or_reversed_user",
+        "missing_assistant"
+      ],
+      "valid": false,
+      "turns": 24,
+      "exchanges": 12,
+      "multi_turn": true,
+      "user_chars": [],
+      "assistant_chars": [],
+      "turkish": true,
+      "roles": [
+        "Seda",
+        "Oğuz",
+        "Seda",
+        "Oğuz",
+        "Seda",
+        "Oğuz",
+        "Seda",
+        "Oğuz",
+        "Seda",
+        "Oğuz",
+        "Seda",
+        "Oğuz",
+        "Seda",
+        "Oğuz",
+        "Seda",
+        "Oğuz",
+        "Seda",
+        "Oğuz",
+        "Seda",
+        "Oğuz",
+        "Seda",
+        "Oğuz",
+        "Seda",
+        "Oğuz"
+      ],
+      "file": "qa_chat_06.jsonl",
+      "index": 3,
+      "id": null,
+      "title": "Günlük matematik",
+      "split_hint": null,
+      "tokens": 711
+    },
+    {
+      "issues": [
+        "provenance_header",
+        "wrong_role_names",
+        "missing_or_reversed_user",
+        "missing_assistant"
+      ],
+      "valid": false,
+      "turns": 20,
+      "exchanges": 10,
+      "multi_turn": true,
+      "user_chars": [],
+      "assistant_chars": [],
+      "turkish": true,
+      "roles": [
+        "Deniz",
+        "Ece",
+        "Deniz",
+        "Ece",
+        "Deniz",
+        "Ece",
+        "Deniz",
+        "Ece",
+        "Deniz",
+        "Ece",
+        "Deniz",
+        "Ece",
+        "Deniz",
+        "Ece",
+        "Deniz",
+        "Ece",
+        "Deniz",
+        "Ece",
+        "Deniz",
+        "Ece"
+      ],
+      "file": "qa_chat_07.jsonl",
+      "index": 0,
+      "id": null,
+      "title": "Uyku düzeni ve dinlenme",
+      "split_hint": null,
+      "tokens": 660
+    },
+    {
+      "issues": [
+        "provenance_header",
+        "wrong_role_names",
+        "missing_or_reversed_user",
+        "missing_assistant"
+      ],
+      "valid": false,
+      "turns": 22,
+      "exchanges": 11,
+      "multi_turn": true,
+      "user_chars": [],
+      "assistant_chars": [],
+      "turkish": true,
+      "roles": [
+        "Burak",
+        "Selin",
+        "Burak",
+        "Selin",
+        "Burak",
+        "Selin",
+        "Burak",
+        "Selin",
+        "Burak",
+        "Selin",
+        "Burak",
+        "Selin",
+        "Burak",
+        "Selin",
+        "Burak",
+        "Selin",
+        "Burak",
+        "Selin",
+        "Burak",
+        "Selin",
+        "Burak",
+        "Selin"
+      ],
+      "file": "qa_chat_07.jsonl",
+      "index": 1,
+      "id": null,
+      "title": "Spora başlama planı",
+      "split_hint": null,
+      "tokens": 719
+    },
+    {
+      "issues": [
+        "provenance_header",
+        "wrong_role_names",
+        "missing_or_reversed_user",
+        "missing_assistant"
+      ],
+      "valid": false,
+      "turns": 20,
+      "exchanges": 10,
+      "multi_turn": true,
+      "user_chars": [],
+      "assistant_chars": [],
+      "turkish": true,
+      "roles": [
+        "Ayşe",
+        "Kerem",
+        "Ayşe",
+        "Kerem",
+        "Ayşe",
+        "Kerem",
+        "Ayşe",
+        "Kerem",
+        "Ayşe",
+        "Kerem",
+        "Ayşe",
+        "Kerem",
+        "Ayşe",
+        "Kerem",
+        "Ayşe",
+        "Kerem",
+        "Ayşe",
+        "Kerem",
+        "Ayşe",
+        "Kerem"
+      ],
+      "file": "qa_chat_07.jsonl",
+      "index": 2,
+      "id": null,
+      "title": "Besin etiketi okuma",
+      "split_hint": null,
+      "tokens": 723
+    },
+    {
+      "issues": [
+        "provenance_header",
+        "wrong_role_names",
+        "missing_or_reversed_user",
+        "missing_assistant"
+      ],
+      "valid": false,
+      "turns": 20,
+      "exchanges": 10,
+      "multi_turn": true,
+      "user_chars": [],
+      "assistant_chars": [],
+      "turkish": true,
+      "roles": [
+        "Emre",
+        "Derya",
+        "Emre",
+        "Derya",
+        "Emre",
+        "Derya",
+        "Emre",
+        "Derya",
+        "Emre",
+        "Derya",
+        "Emre",
+        "Derya",
+        "Emre",
+        "Derya",
+        "Emre",
+        "Derya",
+        "Emre",
+        "Derya",
+        "Emre",
+        "Derya"
+      ],
+      "file": "qa_chat_07.jsonl",
+      "index": 3,
+      "id": null,
+      "title": "Su tüketimi ve günlük alışkanlıklar",
+      "split_hint": null,
+      "tokens": 711
+    },
+    {
+      "issues": [
+        "provenance_header",
+        "wrong_role_names",
+        "missing_or_reversed_user",
+        "missing_assistant"
+      ],
+      "valid": false,
+      "turns": 22,
+      "exchanges": 11,
+      "multi_turn": true,
+      "user_chars": [],
+      "assistant_chars": [],
+      "turkish": true,
+      "roles": [
+        "Zeynep",
+        "Mert",
+        "Zeynep",
+        "Mert",
+        "Zeynep",
+        "Mert",
+        "Zeynep",
+        "Mert",
+        "Zeynep",
+        "Mert",
+        "Zeynep",
+        "Mert",
+        "Zeynep",
+        "Mert",
+        "Zeynep",
+        "Mert",
+        "Zeynep",
+        "Mert",
+        "Zeynep",
+        "Mert",
+        "Zeynep",
+        "Mert"
+      ],
+      "file": "qa_chat_08.jsonl",
+      "index": 0,
+      "id": null,
+      "title": "Telefon depolama alanı yönetimi",
+      "split_hint": null,
+      "tokens": 706
+    },
+    {
+      "issues": [
+        "provenance_header",
+        "wrong_role_names",
+        "missing_or_reversed_user",
+        "missing_assistant"
+      ],
+      "valid": false,
+      "turns": 22,
+      "exchanges": 11,
+      "multi_turn": true,
+      "user_chars": [],
+      "assistant_chars": [],
+      "turkish": true,
+      "roles": [
+        "Can",
+        "Ece",
+        "Can",
+        "Ece",
+        "Can",
+        "Ece",
+        "Can",
+        "Ece",
+        "Can",
+        "Ece",
+        "Can",
+        "Ece",
+        "Can",
+        "Ece",
+        "Can",
+        "Ece",
+        "Can",
+        "Ece",
+        "Can",
+        "Ece",
+        "Can",
+        "Ece"
+      ],
+      "file": "qa_chat_08.jsonl",
+      "index": 1,
+      "id": null,
+      "title": "Güçlü şifre ve hesap güvenliği",
+      "split_hint": null,
+      "tokens": 811
+    },
+    {
+      "issues": [
+        "provenance_header",
+        "wrong_role_names",
+        "missing_or_reversed_user",
+        "missing_assistant"
+      ],
+      "valid": false,
+      "turns": 22,
+      "exchanges": 11,
+      "multi_turn": true,
+      "user_chars": [],
+      "assistant_chars": [],
+      "turkish": true,
+      "roles": [
+        "Selin",
+        "Murat",
+        "Selin",
+        "Murat",
+        "Selin",
+        "Murat",
+        "Selin",
+        "Murat",
+        "Selin",
+        "Murat",
+        "Selin",
+        "Murat",
+        "Selin",
+        "Murat",
+        "Selin",
+        "Murat",
+        "Selin",
+        "Murat",
+        "Selin",
+        "Murat",
+        "Selin",
+        "Murat"
+      ],
+      "file": "qa_chat_08.jsonl",
+      "index": 2,
+      "id": null,
+      "title": "Veri yedekleme alışkanlığı",
+      "split_hint": null,
+      "tokens": 816
+    },
+    {
+      "issues": [
+        "provenance_header",
+        "wrong_role_names",
+        "missing_or_reversed_user",
+        "missing_assistant"
+      ],
+      "valid": false,
+      "turns": 22,
+      "exchanges": 11,
+      "multi_turn": true,
+      "user_chars": [],
+      "assistant_chars": [],
+      "turkish": true,
+      "roles": [
+        "Okan",
+        "Merve",
+        "Okan",
+        "Merve",
+        "Okan",
+        "Merve",
+        "Okan",
+        "Merve",
+        "Okan",
+        "Merve",
+        "Okan",
+        "Merve",
+        "Okan",
+        "Merve",
+        "Okan",
+        "Merve",
+        "Okan",
+        "Merve",
+        "Okan",
+        "Merve",
+        "Okan",
+        "Merve"
+      ],
+      "file": "qa_chat_08.jsonl",
+      "index": 3,
+      "id": null,
+      "title": "Yavaş internet sorununu teşhis etme",
+      "split_hint": null,
+      "tokens": 768
+    }
+  ],
+  "duplicates": [],
+  "split": {
+    "train_docs": 129,
+    "validation_docs": 11,
+    "train_tokens": 25734,
+    "validation_tokens": 2587,
+    "train_groups": [
+      "title:qa_chat:akdeniz'de tarım",
+      "title:qa_chat:alışveriş planı",
+      "title:qa_chat:alışveriş ve bütçe",
+      "title:qa_chat:animasyon tarihi",
+      "title:qa_chat:animasyon çalışması",
+      "title:qa_chat:basit cebir",
+      "title:qa_chat:basit denklem",
+      "title:qa_chat:basit soru",
+      "title:qa_chat:bilgisayar nasıl çalışır",
+      "title:qa_chat:bilmiyorum",
+      "title:qa_chat:birim fiyat karşılaştırması",
+      "title:qa_chat:bozkır ve yağış",
+      "title:qa_chat:bölgelerin belirlenme ölçütleri",
+      "title:qa_chat:bölme",
+      "title:qa_chat:bütçe planlama",
+      "title:qa_chat:coğrafi bölge sayısı",
+      "title:qa_chat:css nedir",
+      "title:qa_chat:cumhuriyet tarihi",
+      "title:qa_chat:ders çalışma yöntemi",
+      "title:qa_chat:değişken nedir",
+      "title:qa_chat:değişken tanımlama",
+      "title:qa_chat:dikdörtgen alanı",
+      "title:qa_chat:doktor randevusu",
+      "title:qa_chat:döngü nedir",
+      "title:qa_chat:ekrana yazdırma",
+      "title:qa_chat:ekrana yazı yazdırma",
+      "title:qa_chat:emin değilim",
+      "title:qa_chat:en kalabalık şehir",
+      "title:qa_chat:fikir alışverişi",
+      "title:qa_chat:fizik nedir",
+      "title:qa_chat:fonksiyon",
+      "title:qa_chat:fonksiyon tanımlama",
+      "title:qa_chat:for döngüsü",
+      "title:qa_chat:fotosentez",
+      "title:qa_chat:geri dönüşüm",
+      "title:qa_chat:geri dönüşüm ve çevre",
+      "title:qa_chat:güneş sistemi",
+      "title:qa_chat:güneş sistemi sohbeti",
+      "title:qa_chat:günlük matematik",
+      "title:qa_chat:günlük olay",
+      "title:qa_chat:günlük plan",
+      "title:qa_chat:hal hatır",
+      "title:qa_chat:hata ayıklama oturumu",
+      "title:qa_chat:hata mesajını anlama",
+      "title:qa_chat:hata yakalama",
+      "title:qa_chat:hava durumu ve mevsimler",
+      "title:qa_chat:hayvanlar ve doğa",
+      "title:qa_chat:html ve css farkı",
+      "title:qa_chat:i̇kinci dünya savaşı",
+      "title:qa_chat:i̇ndirimli fiyat",
+      "title:qa_chat:i̇ngilizceden türkçeye çeviri",
+      "title:qa_chat:i̇nternet güvenliği",
+      "title:qa_chat:i̇ş görüşmesi hazırlığı",
+      "title:qa_chat:i̇ş görüşmesine hazırlık",
+      "title:qa_chat:javascript yazdırma",
+      "title:qa_chat:kahvaltı sofrası",
+      "title:qa_chat:kapadokya seyahat planı",
+      "title:qa_chat:karadeniz iklimi",
+      "title:qa_chat:kaynak sınırı",
+      "title:qa_chat:kitap okuma alışkanlığı",
+      "title:qa_chat:kitap ve edebiyat",
+      "title:qa_chat:kitap önerisi takibi",
+      "title:qa_chat:kod hatası takibi",
+      "title:qa_chat:kod okunabilirliği",
+      "title:qa_chat:kombinasyon",
+      "title:qa_chat:komşuluk ve günlük yaşam",
+      "title:qa_chat:kısa cevap",
+      "title:qa_chat:liste",
+      "title:qa_chat:liste isteği",
+      "title:qa_chat:listeye eleman ekleme",
+      "title:qa_chat:mahallede ilk gün",
+      "title:qa_chat:mantık",
+      "title:qa_chat:marmara'nın nüfus yoğunluğu",
+      "title:qa_chat:matematik adım adım",
+      "title:qa_chat:matematik alıştırması",
+      "title:qa_chat:medyan",
+      "title:qa_chat:mercimek çorbası tarifi",
+      "title:qa_chat:metin birleştirme",
+      "title:qa_chat:metni düzeltme",
+      "title:qa_chat:modül içe aktarma",
+      "title:qa_chat:ortalama hesabı",
+      "title:qa_chat:para yönetimi ve banka",
+      "title:qa_chat:permütasyon",
+      "title:qa_chat:programlama öğrenme sırası",
+      "title:qa_chat:python nedir",
+      "title:qa_chat:sabah planı",
+      "title:qa_chat:sağlık tavsiyesi sınırı",
+      "title:qa_chat:selamlama",
+      "title:qa_chat:selamlama ve hal hatır",
+      "title:qa_chat:seyahat planı",
+      "title:qa_chat:spor ve sağlıklı yaşam",
+      "title:qa_chat:suyun formülü",
+      "title:qa_chat:suyun formülü ve hâlleri",
+      "title:qa_chat:sözlük kullanımı",
+      "title:qa_chat:tarih sohbeti",
+      "title:qa_chat:tatil anıları",
+      "title:qa_chat:telefon depolama",
+      "title:qa_chat:teşekkür ve kapanış",
+      "title:qa_chat:teşekkür, özür ve veda",
+      "title:qa_chat:toplama",
+      "title:qa_chat:türkiye'nin başkenti",
+      "title:qa_chat:türkiye'nin coğrafi bölgeleri",
+      "title:qa_chat:türkçeden i̇ngilizceye çeviri",
+      "title:qa_chat:uyku düzeni",
+      "title:qa_chat:yanlış bilgiyi düzeltme",
+      "title:qa_chat:yapay zekâ nedir",
+      "title:qa_chat:yemek tarifi",
+      "title:qa_chat:yeniden yazma",
+      "title:qa_chat:yorum satırı",
+      "title:qa_chat:yüzde",
+      "title:qa_chat:yüzde hesabı",
+      "title:qa_chat:yüzde hesabı anlatımı",
+      "title:qa_chat:zar olasılığı",
+      "title:qa_chat:çarpma",
+      "title:qa_chat:çarpma işlemi",
+      "title:qa_chat:çıkarma",
+      "title:qa_chat:özetleme",
+      "title:qa_chat:şehirde yol tarifi",
+      "topic:qa_chat:besin etiketi okuma",
+      "topic:qa_chat:spora başlama planı",
+      "topic:qa_chat:su tüketimi ve günlük alışkanlıklar",
+      "topic:qa_chat:telefon depolama alanı yönetimi",
+      "topic:qa_chat:uyku düzeni ve dinlenme",
+      "topic:qa_chat:veri yedekleme alışkanlığı"
+    ],
+    "validation_groups": [
+      "title:qa_chat:css renk özelliği",
+      "title:qa_chat:elli eksi on sekiz",
+      "title:qa_chat:hava durumu sohbeti",
+      "title:qa_chat:i̇zmir ve ege bölgesi",
+      "title:qa_chat:javascript tanımı",
+      "title:qa_chat:kişisel bilgi sınırı",
+      "title:qa_chat:müzik ve sanat",
+      "title:qa_chat:sabah selamı çevirisi",
+      "title:qa_chat:su hakkında kısa özet",
+      "topic:qa_chat:güçlü şifre ve hesap güvenliği",
+      "topic:qa_chat:yavaş internet sorununu teşhis etme"
+    ],
+    "all_train_tokens": 1410189,
+    "all_validation_tokens": 180721,
+    "chat_share_train": 1.8249,
+    "chat_share_all": 1.7922
+  }
+}

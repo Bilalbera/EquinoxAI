@@ -1,0 +1,114 @@
+==================================================================
+EQUINOXAI V2 - CHECKPOINT RESCUE AUDIT
+==================================================================
+eos_token_id(tokenizer)         = 248046
+token_to_id('<|im_end|>')       = 248046
+token_to_id('<|endoftext|>')    = 248044
+token_to_id('<|im_start|>')     = 248045
+token_to_id(' ')                = None
+vocab size                      = 248077
+
+=== REAL SAMPLE 0 ===
+turns=6 assistant_turns=3 tokens=146 kept=73
+eos occurrences in ids: 3  (expected >= 3)
+wrong EOS 88807 occurrences as inserted EOS: 0
+last token is EOS: True
+EOS positions: [55, 112, 145]
+EOS kept by mask: [True, True, True]
+token window around first assistant turn (idx | keep | id | piece):
+    24 | 0 |  23734 | 'Equ'
+    25 | 0 |   3204 | 'ino'
+    26 | 0 |  14252 | 'xA'
+    27 | 0 |     40 | 'I'
+    28 | 0 |     25 | ':'
+    29 | 1 |   8490 | ' Mer'
+    30 | 1 |  10259 | 'hab'
+    31 | 1 |     64 | 'a'
+    32 | 1 | 225126 | ' Deniz'
+    33 | 1 |      0 | '!'
+    34 | 1 |  14698 | ' Tab'
+    35 | 1 |   3680 | 'ii'
+    36 | 1 |     11 | ','
+    37 | 1 |    274 | ' s'
+    38 | 1 |    483 | 'orm'
+    39 | 1 |    570 | 'ak'
+    40 | 1 |   5810 | ' ist'
+    41 | 1 |  18475 | 'edi'
+shift check: len(y)=145 len(mask)=145 equal=True
+first kept target index: 22
+EOS kept in target stream: True
+user-region tokens kept (should all be 0): {False}
+
+=== REAL SAMPLE 1 ===
+turns=6 assistant_turns=3 tokens=157 kept=88
+eos occurrences in ids: 3  (expected >= 3)
+wrong EOS 88807 occurrences as inserted EOS: 0
+last token is EOS: True
+EOS positions: [57, 120, 156]
+EOS kept by mask: [True, True, True]
+token window around first assistant turn (idx | keep | id | piece):
+    25 | 0 |  23734 | 'Equ'
+    26 | 0 |   3204 | 'ino'
+    27 | 0 |  14252 | 'xA'
+    28 | 0 |     40 | 'I'
+    29 | 0 |     25 | ':'
+    30 | 1 |   8490 | ' Mer'
+    31 | 1 |  10259 | 'hab'
+    32 | 1 |     64 | 'a'
+    33 | 1 |  12015 | ' Bur'
+    34 | 1 |    570 | 'ak'
+    35 | 1 |      0 | '!'
+    36 | 1 |  14698 | ' Tab'
+    37 | 1 |   3680 | 'ii'
+    38 | 1 |     11 | ','
+    39 | 1 |    274 | ' s'
+    40 | 1 |    483 | 'orm'
+    41 | 1 |    570 | 'ak'
+    42 | 1 |   5810 | ' ist'
+shift check: len(y)=156 len(mask)=156 equal=True
+first kept target index: 23
+EOS kept in target stream: True
+user-region tokens kept (should all be 0): {False}
+
+=== REAL SAMPLE 2 ===
+turns=6 assistant_turns=3 tokens=161 kept=95
+eos occurrences in ids: 3  (expected >= 3)
+wrong EOS 88807 occurrences as inserted EOS: 0
+last token is EOS: True
+EOS positions: [55, 110, 160]
+EOS kept by mask: [True, True, True]
+token window around first assistant turn (idx | keep | id | piece):
+    24 | 0 |  23734 | 'Equ'
+    25 | 0 |   3204 | 'ino'
+    26 | 0 |  14252 | 'xA'
+    27 | 0 |     40 | 'I'
+    28 | 0 |     25 | ':'
+    29 | 1 |   8490 | ' Mer'
+    30 | 1 |  10259 | 'hab'
+    31 | 1 |     64 | 'a'
+    32 | 1 | 218458 | ' Mehmet'
+    33 | 1 |      0 | '!'
+    34 | 1 |  14698 | ' Tab'
+    35 | 1 |   3680 | 'ii'
+    36 | 1 |     11 | ','
+    37 | 1 |    274 | ' s'
+    38 | 1 |    483 | 'orm'
+    39 | 1 |    570 | 'ak'
+    40 | 1 |   5810 | ' ist'
+    41 | 1 |  18475 | 'edi'
+shift check: len(y)=160 len(mask)=160 equal=True
+first kept target index: 22
+EOS kept in target stream: True
+user-region tokens kept (should all be 0): {False}
+
+==================================================================
+AUDIT SUMMARY
+==================================================================
+sample 0: asst_turns=3 eos=3 wrong_eos=0 last_eos=True eos_kept=True user_masked=True -> OK
+sample 1: asst_turns=3 eos=3 wrong_eos=0 last_eos=True eos_kept=True user_masked=True -> OK
+sample 2: asst_turns=3 eos=3 wrong_eos=0 last_eos=True eos_kept=True user_masked=True -> OK
+
+Non-chat document fallback check:
+  plain text: last_is_eos=True all_kept=True
+
+OVERALL: PASS

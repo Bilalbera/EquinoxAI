@@ -1,0 +1,47 @@
+
+========== EQUINOXAI TRAINING ==========
+Device: cuda
+torch CUDA: 13.4
+GPU: NVIDIA GeForce RTX 5060 Ti
+Vocabulary: 248,077
+
+Loading dataset...
+Dataset manifest: C:\Users\musab\OneDrive\Belgeler\VisualStudioCode\EquinoxAI\Equinox AI\v1\training\dataset_v5_clean.json
+Dataset token cache: training\.token_cache\ede6f4c4162e99ae
+Dataset summary: {'source_count': 8, 'duplicate_sources': 0, 'cache_id': 'ede6f4c4162e99ae', 'cache_version': 'token-cache-v5', 'cache_metadata_status': 'reused', 'cache_index': 'loaded', 'stale_cache_files_discarded': 0, 'tokenizer_fingerprint': {'fingerprint_version': 'tokenizer-fingerprint-v1', 'tokenizer_sha256': '2495c99f8cb85c286c11867e4dc49852dfa02c7efa696a3dcafc1a216b498f8e', 'sha256_source': 'file', 'vocab_size': 248077, 'pad_id': 248044, 'bos_id': 248045, 'eos_id': 248046, 'cache_eos_id': 248046}, 'train_documents': {'qa_chat': 87, 'general_knowledge': 225, 'mathematics_logic': 7411, 'coding_programming': 238, 'science_technology': 117, 'instruction_following': 361, 'english_translation': 231, 'technical_explanations': 98}, 'validation_documents': {'qa_chat': 9, 'general_knowledge': 24, 'mathematics_logic': 823, 'coding_programming': 26, 'science_technology': 13, 'instruction_following': 40, 'english_translation': 25, 'technical_explanations': 10}, 'train_tokens': {'qa_chat': 4159, 'general_knowledge': 8456, 'mathematics_logic': 263891, 'coding_programming': 12999, 'science_technology': 4853, 'instruction_following': 17906, 'english_translation': 9029, 'technical_explanations': 3957}, 'validation_tokens': {'qa_chat': 437, 'general_knowledge': 906, 'mathematics_logic': 29053, 'coding_programming': 1444, 'science_technology': 588, 'instruction_following': 1949, 'english_translation': 949, 'technical_explanations': 454}, 'categories_without_validation': [], 'invalid_documents': 0, 'too_short_documents': 9738, 'token_cache': 'training\\.token_cache\\ede6f4c4162e99ae'}
+Category weights (v5-clean): ['coding_programming', 'english_translation', 'general_knowledge', 'instruction_following', 'mathematics_logic', 'qa_chat', 'science_technology', 'technical_explanations']
+Mixed precision: BF16
+Model parameters: 145,930,752
+
+========== TRAINING STARTED ==========
+
+Stage: 0 -> 300 (300 optimizer steps) | LR horizon: 10000
+Step 1/300 | Loss: 12.3988 | LR: 0.00000160 | Grad norm: 3.1984 | Step time: 2.66s | Tokens/s: 6,025 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 6.90 GB | Elapsed: 2.7s
+Step 10/300 | Loss: 12.1902 | LR: 0.00000880 | Grad norm: 3.1787 | Step time: 2.02s | Tokens/s: 7,909 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 20.9s
+Step 20/300 | Loss: 11.9415 | LR: 0.00001680 | Grad norm: 2.4210 | Step time: 1.87s | Tokens/s: 8,572 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 41.0s
+Step 30/300 | Loss: 11.5204 | LR: 0.00002480 | Grad norm: 2.1629 | Step time: 1.91s | Tokens/s: 8,389 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 60.8s
+Step 40/300 | Loss: 10.7275 | LR: 0.00003280 | Grad norm: 2.9196 | Step time: 1.96s | Tokens/s: 8,145 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 80.6s
+Step 50/300 | Loss: 10.4314 | LR: 0.00004080 | Grad norm: 2.7470 | Step time: 2.08s | Tokens/s: 7,682 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 101.9s
+Step 60/300 | Loss: 9.4903 | LR: 0.00004880 | Grad norm: 3.3907 | Step time: 2.08s | Tokens/s: 7,674 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 122.2s
+Step 70/300 | Loss: 8.5110 | LR: 0.00005680 | Grad norm: 3.7493 | Step time: 2.12s | Tokens/s: 7,553 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 142.9s
+Step 80/300 | Loss: 7.9102 | LR: 0.00006480 | Grad norm: 3.4670 | Step time: 1.95s | Tokens/s: 8,203 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 164.0s
+Step 90/300 | Loss: 6.8708 | LR: 0.00007280 | Grad norm: 3.6706 | Step time: 2.07s | Tokens/s: 7,719 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 184.1s
+Step 100/300 | Loss: 6.6868 | LR: 0.00008000 | Grad norm: 2.9942 | Step time: 2.01s | Tokens/s: 7,973 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 204.8s
+
+[VALIDATION] Step: 100 | Train Loss: 6.6868
+Step 100/300 | Train Loss: 6.6868 | Answer Loss: 8.4385 | All Token Loss: 9.1229 | LR: 0.00008000 | Tok/s: 3,994 | GPU: 2.56 GB
+  assistant_answer_loss (masked, overall)   : 8.4385 | ppl 4622 | acc 12.329% | tokens 96577
+  all_token_loss        (unmasked, overall) : 9.1229 | ppl 9163 | acc 7.143% | tokens 200000
+  assistant_answer_loss (macro, 8 categories): 7.9504
+  all_token_loss        (macro, 8 categories): 8.9317
+  [qa_chat] assistant_answer_loss 9.0211 | acc 8.453% | tokens 128355 | all_token_loss 9.4478
+  [general_knowledge] assistant_answer_loss 8.2505 | acc 16.965% | tokens 93328 | all_token_loss 9.1881
+  [mathematics_logic] assistant_answer_loss 4.7122 | acc 41.063% | tokens 86227 | all_token_loss 6.8545
+  [coding_programming] assistant_answer_loss 7.5082 | acc 13.321% | tokens 80144 | all_token_loss 8.5104
+  [science_technology] assistant_answer_loss 9.0006 | acc 8.994% | tokens 124626 | all_token_loss 9.4956
+  [instruction_following] assistant_answer_loss 7.7429 | acc 18.073% | tokens 54606 | all_token_loss 9.0726
+  [english_translation] assistant_answer_loss 8.4399 | acc 13.099% | tokens 50651 | all_token_loss 9.3921
+  [technical_explanations] assistant_answer_loss 8.9276 | acc 8.788% | tokens 125844 | all_token_loss 9.4927
+[BEST MODEL] Saved: training\checkpoints\equinoxai_v5_clean_300_best.pt (assistant_answer_macro=7.9504, all_token_macro=8.9317)
+[MILESTONE] Saved: training\checkpoints\equinoxai_v5_clean_100.pt
+[CHECKPOINT] Saved: training\checkpoints\equinoxai_v5_clean_300.pt

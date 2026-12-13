@@ -1,0 +1,109 @@
+{
+  "schema_version": 2,
+  "categories": {
+    "qa_chat": {
+      "target_score_percent": 90,
+      "documents": [
+        {
+          "path": "data_v3/chat.jsonl",
+          "title": "V3 qa_chat",
+          "document_count": 244,
+          "source": "EquinoxAI V2 iceriginden temizlenerek + elle yazilmis ornekler",
+          "license": "Proje ici ozgun icerik",
+          "source_type": "synthetic_derived+synthetic_authored"
+        }
+      ]
+    },
+    "general_knowledge": {
+      "target_score_percent": 90,
+      "documents": [
+        {
+          "path": "data_v3/general_knowledge.jsonl",
+          "title": "V3 general_knowledge",
+          "document_count": 893,
+          "source": "EquinoxAI V2 iceriginden temizlenerek + elle yazilmis ornekler",
+          "license": "Proje ici ozgun icerik",
+          "source_type": "synthetic_derived+synthetic_authored"
+        }
+      ]
+    },
+    "mathematics_logic": {
+      "target_score_percent": 90,
+      "documents": [
+        {
+          "path": "data_v3/math_logic.jsonl",
+          "title": "V3 mathematics_logic",
+          "document_count": 1420,
+          "source": "EquinoxAI V2 iceriginden temizlenerek + elle yazilmis ornekler",
+          "license": "Proje ici ozgun icerik",
+          "source_type": "synthetic_derived+synthetic_authored"
+        }
+      ]
+    },
+    "coding_programming": {
+      "target_score_percent": 90,
+      "documents": [
+        {
+          "path": "data_v3/programming.jsonl",
+          "title": "V3 coding_programming",
+          "document_count": 181,
+          "source": "EquinoxAI V2 iceriginden temizlenerek + elle yazilmis ornekler",
+          "license": "Proje ici ozgun icerik",
+          "source_type": "synthetic_derived+synthetic_authored"
+        }
+      ]
+    },
+    "science_technology": {
+      "target_score_percent": 90,
+      "documents": [
+        {
+          "path": "data_v3/science_technology.jsonl",
+          "title": "V3 science_technology",
+          "document_count": 383,
+          "source": "EquinoxAI V2 iceriginden temizlenerek + elle yazilmis ornekler",
+          "license": "Proje ici ozgun icerik",
+          "source_type": "synthetic_derived+synthetic_authored"
+        }
+      ]
+    },
+    "instruction_following": {
+      "target_score_percent": 90,
+      "documents": [
+        {
+          "path": "data_v3/instruction_following.jsonl",
+          "title": "V3 instruction_following",
+          "document_count": 1630,
+          "source": "EquinoxAI V2 iceriginden temizlenerek + elle yazilmis ornekler",
+          "license": "Proje ici ozgun icerik",
+          "source_type": "synthetic_derived+synthetic_authored"
+        }
+      ]
+    },
+    "english_translation": {
+      "target_score_percent": 90,
+      "documents": [
+        {
+          "path": "data_v3/english_translation.jsonl",
+          "title": "V3 english_translation",
+          "document_count": 140,
+          "source": "EquinoxAI V2 iceriginden temizlenerek + elle yazilmis ornekler",
+          "license": "Proje ici ozgun icerik",
+          "source_type": "synthetic_derived+synthetic_authored"
+        }
+      ]
+    },
+    "technical_explanations": {
+      "target_score_percent": 90,
+      "documents": [
+        {
+          "path": "data_v3/technical_explanations.jsonl",
+          "title": "V3 technical_explanations",
+          "document_count": 1630,
+          "source": "EquinoxAI V2 iceriginden temizlenerek + elle yazilmis ornekler",
+          "license": "Proje ici ozgun icerik",
+          "source_type": "synthetic_derived+synthetic_authored"
+        }
+      ]
+    }
+  }
+}

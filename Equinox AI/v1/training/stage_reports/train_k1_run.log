@@ -1,0 +1,244 @@
+C:\Users\musab\OneDrive\Belgeler\VisualStudioCode\EquinoxAI\Equinox AI\.venv\Lib\site-packages\torch\_subclasses\functional_tensor.py:307: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:84.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+
+========== PRE-FLIGHT ==========
+config: {"VOCAB_SIZE": 151669, "D_MODEL": 512, "N_LAYERS": 6, "N_HEADS": 8, "FFN_DIM": 2048, "MAX_SEQ_LEN": 1000, "TIE_EMBEDDINGS": true}
+torch: 2.11.0+cu128 | CUDA: 12.8
+cuda available: True
+gpu: NVIDIA GeForce RTX 5060 Ti
+bf16 supported: True
+parameters: 96,569,856
+k1 check: {"source_has_scaling": true, "forward_embedding_calls": 1, "scale": 22.627416997969522, "runtime_max_abs_diff_vs_scaled": 0.0, "runtime_max_abs_diff_vs_unscaled": 1.5060652494430542, "raw_embedding_norm": 0.4439, "scaled_embedding_norm": 10.0452, "pe_norm": 16.0, "ok": true}
+dataset: {"source_count": 21, "duplicate_sources": 0, "train_documents": {"turkish_general_knowledge": 182, "coding_programming": 34, "mathematics_logic": 18, "science_technology": 162, "qa_chat": 29, "technical_explanations": 77, "english_other_languages": 233}, "validation_documents": {"turkish_general_knowledge": 20, "coding_programming": 5, "mathematics_logic": 2, "science_technology": 22, "qa_chat": 3, "technical_explanations": 15, "english_other_languages": 25}, "train_tokens": {"turkish_general_knowledge": 407673, "coding_programming": 103919, "mathematics_logic": 13280, "science_technology": 361906, "qa_chat": 18891, "technical_explanations": 157420, "english_other_languages": 361241}, "validation_tokens": {"turkish_general_knowledge": 49742, "coding_programming": 15058, "mathematics_logic": 1713, "science_technology": 49550, "qa_chat": 2222, "technical_explanations": 26631, "english_other_languages": 39039}, "categories_without_validation": [], "invalid_documents": 0, "too_short_documents": 101, "token_cache": "C:\\Users\\musab\\OneDrive\\Belgeler\\VisualStudioCode\\EquinoxAI\\Equinox AI\\v1\\training\\.token_cache\\ef74c1a95b95762f"}
+pre-flight: OK
+optimizer: AdamW(fused=True) lr=0.0003 wd=0.01
+scheduler: warmup=100 steps, cosine horizon=10000
+precision: BF16 autocast | grad checkpointing: True
+batch=2 x accum=8 x seq=1000 = 16,000 token positions/step
+
+========== TRAINING STARTED ==========
+step 1/2000 | loss 12.0277 | lr 3.000000e-06 | grad 1.002 | 2.20s/step | elapsed 2s | vram 5.15 GB
+step 10/2000 | loss 11.8028 | lr 3.000000e-05 | grad 1.022 | 1.06s/step | elapsed 12s | vram 6.28 GB
+step 20/2000 | loss 11.2966 | lr 6.000000e-05 | grad 1.254 | 1.06s/step | elapsed 22s | vram 6.28 GB
+step 30/2000 | loss 10.6732 | lr 9.000000e-05 | grad 1.310 | 1.22s/step | elapsed 33s | vram 6.28 GB
+step 40/2000 | loss 9.9707 | lr 1.200000e-04 | grad 1.261 | 1.07s/step | elapsed 44s | vram 6.28 GB
+step 50/2000 | loss 9.0468 | lr 1.500000e-04 | grad 1.119 | 1.13s/step | elapsed 54s | vram 6.28 GB
+step 60/2000 | loss 8.3036 | lr 1.800000e-04 | grad 0.858 | 1.12s/step | elapsed 66s | vram 6.28 GB
+step 70/2000 | loss 7.8291 | lr 2.100000e-04 | grad 0.560 | 1.08s/step | elapsed 77s | vram 6.28 GB
+step 80/2000 | loss 7.5115 | lr 2.400000e-04 | grad 0.493 | 1.06s/step | elapsed 87s | vram 6.28 GB
+step 90/2000 | loss 7.3122 | lr 2.700000e-04 | grad 0.410 | 0.99s/step | elapsed 98s | vram 6.28 GB
+step 100/2000 | loss 7.5908 | lr 3.000000e-04 | grad 0.419 | 1.10s/step | elapsed 108s | vram 6.28 GB
+step 110/2000 | loss 6.9520 | lr 2.999994e-04 | grad 0.609 | 1.15s/step | elapsed 119s | vram 6.28 GB
+step 120/2000 | loss 6.7746 | lr 2.999973e-04 | grad 0.590 | 1.03s/step | elapsed 129s | vram 6.28 GB
+step 130/2000 | loss 6.7746 | lr 2.999936e-04 | grad 0.522 | 1.03s/step | elapsed 141s | vram 6.28 GB
+step 140/2000 | loss 6.2888 | lr 2.999885e-04 | grad 0.547 | 1.02s/step | elapsed 152s | vram 6.28 GB
+step 150/2000 | loss 5.9970 | lr 2.999819e-04 | grad 0.507 | 0.92s/step | elapsed 162s | vram 6.28 GB
+step 160/2000 | loss 6.1047 | lr 2.999737e-04 | grad 0.450 | 0.99s/step | elapsed 172s | vram 6.28 GB
+step 170/2000 | loss 5.6890 | lr 2.999640e-04 | grad 0.502 | 1.10s/step | elapsed 183s | vram 6.28 GB
+step 180/2000 | loss 5.7594 | lr 2.999529e-04 | grad 0.549 | 1.06s/step | elapsed 193s | vram 6.28 GB
+step 190/2000 | loss 5.3810 | lr 2.999402e-04 | grad 0.552 | 1.01s/step | elapsed 204s | vram 6.28 GB
+step 200/2000 | loss 4.8586 | lr 2.999260e-04 | grad 0.560 | 0.95s/step | elapsed 214s | vram 6.28 GB
+step 210/2000 | loss 5.5131 | lr 2.999103e-04 | grad 0.493 | 1.01s/step | elapsed 225s | vram 6.28 GB
+step 220/2000 | loss 4.9826 | lr 2.998931e-04 | grad 0.501 | 1.19s/step | elapsed 236s | vram 6.28 GB
+step 230/2000 | loss 5.2016 | lr 2.998743e-04 | grad 0.498 | 1.05s/step | elapsed 246s | vram 6.28 GB
+step 240/2000 | loss 4.9629 | lr 2.998541e-04 | grad 0.563 | 1.05s/step | elapsed 257s | vram 6.28 GB
+step 250/2000 | loss 4.6774 | lr 2.998324e-04 | grad 0.549 | 1.08s/step | elapsed 268s | vram 6.28 GB
+step 260/2000 | loss 4.8527 | lr 2.998091e-04 | grad 0.511 | 1.07s/step | elapsed 279s | vram 6.28 GB
+step 270/2000 | loss 4.5476 | lr 2.997843e-04 | grad 0.471 | 0.97s/step | elapsed 289s | vram 6.28 GB
+step 280/2000 | loss 4.6715 | lr 2.997581e-04 | grad 0.512 | 1.02s/step | elapsed 299s | vram 6.28 GB
+step 290/2000 | loss 4.7963 | lr 2.997303e-04 | grad 0.456 | 1.05s/step | elapsed 310s | vram 6.28 GB
+step 300/2000 | loss 5.0607 | lr 2.997010e-04 | grad 0.483 | 0.99s/step | elapsed 320s | vram 6.28 GB
+step 310/2000 | loss 4.9101 | lr 2.996702e-04 | grad 0.488 | 1.14s/step | elapsed 331s | vram 6.28 GB
+step 320/2000 | loss 4.3871 | lr 2.996379e-04 | grad 0.450 | 1.15s/step | elapsed 343s | vram 6.28 GB
+step 330/2000 | loss 4.3668 | lr 2.996041e-04 | grad 0.453 | 1.12s/step | elapsed 354s | vram 6.28 GB
+step 340/2000 | loss 4.5681 | lr 2.995688e-04 | grad 0.524 | 1.38s/step | elapsed 367s | vram 6.28 GB
+step 350/2000 | loss 4.2505 | lr 2.995320e-04 | grad 0.470 | 1.10s/step | elapsed 379s | vram 6.28 GB
+step 360/2000 | loss 4.5004 | lr 2.994937e-04 | grad 0.454 | 1.40s/step | elapsed 392s | vram 6.28 GB
+step 370/2000 | loss 3.8851 | lr 2.994538e-04 | grad 0.461 | 1.38s/step | elapsed 406s | vram 6.28 GB
+step 380/2000 | loss 4.5173 | lr 2.994125e-04 | grad 0.470 | 1.38s/step | elapsed 419s | vram 6.28 GB
+step 390/2000 | loss 4.3085 | lr 2.993696e-04 | grad 0.505 | 1.15s/step | elapsed 432s | vram 6.28 GB
+step 400/2000 | loss 4.0972 | lr 2.993253e-04 | grad 0.480 | 1.06s/step | elapsed 442s | vram 6.28 GB
+step 410/2000 | loss 4.1175 | lr 2.992795e-04 | grad 0.544 | 1.08s/step | elapsed 453s | vram 6.28 GB
+step 420/2000 | loss 4.5724 | lr 2.992321e-04 | grad 0.525 | 0.98s/step | elapsed 464s | vram 6.28 GB
+step 430/2000 | loss 4.2286 | lr 2.991833e-04 | grad 0.490 | 1.05s/step | elapsed 474s | vram 6.28 GB
+step 440/2000 | loss 4.1761 | lr 2.991329e-04 | grad 0.427 | 1.07s/step | elapsed 486s | vram 6.28 GB
+step 450/2000 | loss 3.8092 | lr 2.990810e-04 | grad 0.470 | 1.09s/step | elapsed 497s | vram 6.28 GB
+step 460/2000 | loss 4.4907 | lr 2.990277e-04 | grad 0.499 | 1.06s/step | elapsed 508s | vram 6.28 GB
+step 470/2000 | loss 4.1714 | lr 2.989728e-04 | grad 0.505 | 0.93s/step | elapsed 518s | vram 6.28 GB
+step 480/2000 | loss 3.8614 | lr 2.989165e-04 | grad 0.485 | 1.19s/step | elapsed 528s | vram 6.28 GB
+step 490/2000 | loss 3.7870 | lr 2.988586e-04 | grad 0.455 | 1.08s/step | elapsed 540s | vram 6.28 GB
+step 500/2000 | loss 3.9476 | lr 2.987992e-04 | grad 0.492 | 1.00s/step | elapsed 550s | vram 6.28 GB
+step 510/2000 | loss 3.7452 | lr 2.987384e-04 | grad 0.461 | 1.07s/step | elapsed 561s | vram 6.28 GB
+step 520/2000 | loss 3.4819 | lr 2.986760e-04 | grad 0.500 | 1.10s/step | elapsed 572s | vram 6.28 GB
+step 530/2000 | loss 3.4459 | lr 2.986122e-04 | grad 0.495 | 1.01s/step | elapsed 583s | vram 6.28 GB
+step 540/2000 | loss 3.9558 | lr 2.985468e-04 | grad 0.498 | 1.07s/step | elapsed 594s | vram 6.28 GB
+step 550/2000 | loss 4.0564 | lr 2.984800e-04 | grad 0.504 | 1.08s/step | elapsed 605s | vram 6.28 GB
+step 560/2000 | loss 4.0819 | lr 2.984116e-04 | grad 0.462 | 1.02s/step | elapsed 617s | vram 6.28 GB
+step 570/2000 | loss 3.9346 | lr 2.983418e-04 | grad 0.462 | 1.08s/step | elapsed 628s | vram 6.28 GB
+step 580/2000 | loss 4.0963 | lr 2.982705e-04 | grad 0.452 | 0.99s/step | elapsed 638s | vram 6.28 GB
+step 590/2000 | loss 3.7166 | lr 2.981977e-04 | grad 0.491 | 1.13s/step | elapsed 649s | vram 6.28 GB
+step 600/2000 | loss 3.7440 | lr 2.981233e-04 | grad 0.532 | 1.02s/step | elapsed 660s | vram 6.28 GB
+step 610/2000 | loss 3.8306 | lr 2.980475e-04 | grad 0.468 | 1.25s/step | elapsed 670s | vram 6.28 GB
+step 620/2000 | loss 3.8003 | lr 2.979702e-04 | grad 0.460 | 1.07s/step | elapsed 681s | vram 6.28 GB
+step 630/2000 | loss 3.6265 | lr 2.978915e-04 | grad 0.446 | 0.96s/step | elapsed 691s | vram 6.28 GB
+step 640/2000 | loss 3.5972 | lr 2.978112e-04 | grad 0.488 | 1.04s/step | elapsed 702s | vram 6.28 GB
+step 650/2000 | loss 3.4088 | lr 2.977294e-04 | grad 0.461 | 1.09s/step | elapsed 713s | vram 6.28 GB
+step 660/2000 | loss 3.5966 | lr 2.976462e-04 | grad 0.449 | 1.11s/step | elapsed 724s | vram 6.28 GB
+step 670/2000 | loss 3.3331 | lr 2.975614e-04 | grad 0.468 | 1.01s/step | elapsed 734s | vram 6.28 GB
+step 680/2000 | loss 3.7932 | lr 2.974752e-04 | grad 0.513 | 1.08s/step | elapsed 745s | vram 6.28 GB
+step 690/2000 | loss 3.1945 | lr 2.973875e-04 | grad 0.467 | 1.15s/step | elapsed 756s | vram 6.28 GB
+step 700/2000 | loss 3.7929 | lr 2.972983e-04 | grad 0.508 | 1.05s/step | elapsed 767s | vram 6.28 GB
+step 710/2000 | loss 3.3999 | lr 2.972076e-04 | grad 0.584 | 1.03s/step | elapsed 777s | vram 6.28 GB
+step 720/2000 | loss 3.5481 | lr 2.971155e-04 | grad 0.466 | 1.10s/step | elapsed 788s | vram 6.28 GB
+step 730/2000 | loss 3.6752 | lr 2.970218e-04 | grad 0.466 | 1.10s/step | elapsed 799s | vram 6.28 GB
+step 740/2000 | loss 3.6470 | lr 2.969267e-04 | grad 0.470 | 1.08s/step | elapsed 811s | vram 6.28 GB
+step 750/2000 | loss 3.7169 | lr 2.968301e-04 | grad 0.462 | 1.07s/step | elapsed 822s | vram 6.28 GB
+step 760/2000 | loss 3.1062 | lr 2.967320e-04 | grad 0.479 | 1.05s/step | elapsed 833s | vram 6.28 GB
+step 770/2000 | loss 3.0227 | lr 2.966325e-04 | grad 0.455 | 0.97s/step | elapsed 844s | vram 6.28 GB
+step 780/2000 | loss 2.2541 | lr 2.965314e-04 | grad 0.524 | 1.03s/step | elapsed 855s | vram 6.28 GB
+step 790/2000 | loss 3.5592 | lr 2.964289e-04 | grad 0.522 | 1.14s/step | elapsed 867s | vram 6.28 GB
+step 800/2000 | loss 3.2822 | lr 2.963249e-04 | grad 0.474 | 0.97s/step | elapsed 878s | vram 6.28 GB
+step 810/2000 | loss 3.6708 | lr 2.962195e-04 | grad 0.461 | 1.08s/step | elapsed 888s | vram 6.28 GB
+step 820/2000 | loss 2.9464 | lr 2.961126e-04 | grad 0.519 | 1.07s/step | elapsed 899s | vram 6.28 GB
+step 830/2000 | loss 3.0077 | lr 2.960042e-04 | grad 0.479 | 1.08s/step | elapsed 910s | vram 6.28 GB
+step 840/2000 | loss 3.2766 | lr 2.958943e-04 | grad 0.522 | 1.00s/step | elapsed 921s | vram 6.28 GB
+step 850/2000 | loss 3.6799 | lr 2.957830e-04 | grad 0.510 | 1.09s/step | elapsed 931s | vram 6.28 GB
+step 860/2000 | loss 2.1640 | lr 2.956701e-04 | grad 0.505 | 1.07s/step | elapsed 942s | vram 6.28 GB
+step 870/2000 | loss 2.9765 | lr 2.955559e-04 | grad 0.552 | 1.10s/step | elapsed 953s | vram 6.28 GB
+step 880/2000 | loss 3.6000 | lr 2.954401e-04 | grad 0.496 | 1.08s/step | elapsed 964s | vram 6.28 GB
+step 890/2000 | loss 3.3187 | lr 2.953229e-04 | grad 0.474 | 1.04s/step | elapsed 975s | vram 6.28 GB
+step 900/2000 | loss 3.0353 | lr 2.952043e-04 | grad 0.449 | 1.27s/step | elapsed 987s | vram 6.28 GB
+step 910/2000 | loss 3.5024 | lr 2.950841e-04 | grad 0.490 | 1.07s/step | elapsed 998s | vram 6.28 GB
+step 920/2000 | loss 3.1856 | lr 2.949625e-04 | grad 0.483 | 1.08s/step | elapsed 1009s | vram 6.28 GB
+step 930/2000 | loss 3.0014 | lr 2.948395e-04 | grad 0.490 | 1.09s/step | elapsed 1020s | vram 6.28 GB
+step 940/2000 | loss 3.1940 | lr 2.947150e-04 | grad 0.504 | 1.05s/step | elapsed 1030s | vram 6.28 GB
+step 950/2000 | loss 3.2257 | lr 2.945890e-04 | grad 0.559 | 1.06s/step | elapsed 1041s | vram 6.28 GB
+step 960/2000 | loss 2.9465 | lr 2.944616e-04 | grad 0.484 | 1.10s/step | elapsed 1052s | vram 6.28 GB
+step 970/2000 | loss 3.3093 | lr 2.943327e-04 | grad 0.521 | 1.06s/step | elapsed 1063s | vram 6.28 GB
+step 980/2000 | loss 2.4692 | lr 2.942024e-04 | grad 0.514 | 1.11s/step | elapsed 1073s | vram 6.28 GB
+step 990/2000 | loss 2.8352 | lr 2.940706e-04 | grad 0.541 | 1.01s/step | elapsed 1085s | vram 6.28 GB
+step 1000/2000 | loss 2.4881 | lr 2.939373e-04 | grad 0.509 | 1.07s/step | elapsed 1096s | vram 6.28 GB
+
+[milestone] step 1000: running K1 evaluation
+[milestone] best checkpoint saved: C:\Users\musab\OneDrive\Belgeler\VisualStudioCode\EquinoxAI\Equinox AI\v1\training\checkpoints\equinoxai_k1_best.pt
+[milestone] report: C:\Users\musab\OneDrive\Belgeler\VisualStudioCode\EquinoxAI\Equinox AI\v1\training\stage_reports\stage_k1_1000.json / C:\Users\musab\OneDrive\Belgeler\VisualStudioCode\EquinoxAI\Equinox AI\v1\training\stage_reports\stage_k1_1000.md
+step 1010/2000 | loss 2.2384 | lr 2.938027e-04 | grad 0.522 | 0.96s/step | elapsed 1118s | vram 6.28 GB
+step 1020/2000 | loss 2.9168 | lr 2.936665e-04 | grad 0.499 | 1.07s/step | elapsed 1127s | vram 6.28 GB
+step 1030/2000 | loss 2.7957 | lr 2.935290e-04 | grad 0.497 | 1.03s/step | elapsed 1138s | vram 6.28 GB
+step 1040/2000 | loss 2.8480 | lr 2.933899e-04 | grad 0.509 | 1.05s/step | elapsed 1148s | vram 6.28 GB
+step 1050/2000 | loss 2.9240 | lr 2.932495e-04 | grad 0.514 | 1.06s/step | elapsed 1159s | vram 6.28 GB
+step 1060/2000 | loss 2.8714 | lr 2.931076e-04 | grad 0.503 | 1.07s/step | elapsed 1170s | vram 6.28 GB
+step 1070/2000 | loss 3.4854 | lr 2.929642e-04 | grad 0.526 | 0.98s/step | elapsed 1180s | vram 6.28 GB
+step 1080/2000 | loss 3.2453 | lr 2.928194e-04 | grad 0.526 | 0.97s/step | elapsed 1189s | vram 6.28 GB
+step 1090/2000 | loss 3.1925 | lr 2.926732e-04 | grad 0.482 | 0.84s/step | elapsed 1198s | vram 6.28 GB
+step 1100/2000 | loss 2.5164 | lr 2.925255e-04 | grad 0.502 | 0.84s/step | elapsed 1207s | vram 6.28 GB
+step 1110/2000 | loss 2.9167 | lr 2.923764e-04 | grad 0.511 | 0.84s/step | elapsed 1215s | vram 6.28 GB
+step 1120/2000 | loss 2.3662 | lr 2.922259e-04 | grad 0.489 | 0.85s/step | elapsed 1223s | vram 6.28 GB
+step 1130/2000 | loss 2.8581 | lr 2.920739e-04 | grad 0.543 | 0.84s/step | elapsed 1232s | vram 6.28 GB
+step 1140/2000 | loss 2.2332 | lr 2.919205e-04 | grad 0.483 | 0.84s/step | elapsed 1240s | vram 6.28 GB
+step 1150/2000 | loss 3.2469 | lr 2.917657e-04 | grad 0.526 | 0.84s/step | elapsed 1249s | vram 6.28 GB
+step 1160/2000 | loss 2.3847 | lr 2.916094e-04 | grad 0.519 | 0.84s/step | elapsed 1257s | vram 6.28 GB
+step 1170/2000 | loss 2.4546 | lr 2.914517e-04 | grad 0.481 | 0.90s/step | elapsed 1266s | vram 6.28 GB
+step 1180/2000 | loss 2.3007 | lr 2.912926e-04 | grad 0.477 | 0.92s/step | elapsed 1275s | vram 6.28 GB
+step 1190/2000 | loss 3.0390 | lr 2.911321e-04 | grad 0.507 | 0.91s/step | elapsed 1284s | vram 6.28 GB
+step 1200/2000 | loss 2.4958 | lr 2.909702e-04 | grad 0.484 | 0.92s/step | elapsed 1294s | vram 6.28 GB
+step 1210/2000 | loss 2.9044 | lr 2.908068e-04 | grad 0.530 | 0.92s/step | elapsed 1303s | vram 6.28 GB
+step 1220/2000 | loss 3.3528 | lr 2.906420e-04 | grad 0.555 | 0.92s/step | elapsed 1312s | vram 6.28 GB
+step 1230/2000 | loss 2.5201 | lr 2.904758e-04 | grad 0.489 | 0.92s/step | elapsed 1321s | vram 6.28 GB
+step 1240/2000 | loss 2.2406 | lr 2.903082e-04 | grad 0.509 | 0.92s/step | elapsed 1330s | vram 6.28 GB
+step 1250/2000 | loss 2.3751 | lr 2.901392e-04 | grad 0.497 | 0.91s/step | elapsed 1339s | vram 6.28 GB
+step 1260/2000 | loss 1.9519 | lr 2.899687e-04 | grad 0.507 | 0.91s/step | elapsed 1349s | vram 6.28 GB
+step 1270/2000 | loss 2.6182 | lr 2.897969e-04 | grad 0.534 | 0.88s/step | elapsed 1358s | vram 6.28 GB
+step 1280/2000 | loss 2.5083 | lr 2.896236e-04 | grad 0.534 | 0.92s/step | elapsed 1367s | vram 6.28 GB
+step 1290/2000 | loss 3.0427 | lr 2.894489e-04 | grad 0.542 | 0.96s/step | elapsed 1376s | vram 6.28 GB
+step 1300/2000 | loss 1.9254 | lr 2.892729e-04 | grad 0.536 | 0.81s/step | elapsed 1385s | vram 6.28 GB
+step 1310/2000 | loss 2.2894 | lr 2.890954e-04 | grad 0.524 | 0.86s/step | elapsed 1393s | vram 6.28 GB
+step 1320/2000 | loss 2.5880 | lr 2.889165e-04 | grad 0.537 | 0.88s/step | elapsed 1402s | vram 6.28 GB
+step 1330/2000 | loss 2.1346 | lr 2.887363e-04 | grad 0.528 | 1.69s/step | elapsed 1412s | vram 6.28 GB
+step 1340/2000 | loss 2.1616 | lr 2.885546e-04 | grad 0.505 | 1.75s/step | elapsed 1429s | vram 6.28 GB
+step 1350/2000 | loss 2.5629 | lr 2.883715e-04 | grad 0.514 | 0.77s/step | elapsed 1442s | vram 6.28 GB
+step 1360/2000 | loss 2.7680 | lr 2.881871e-04 | grad 0.524 | 1.27s/step | elapsed 1451s | vram 6.28 GB
+step 1370/2000 | loss 1.5598 | lr 2.880012e-04 | grad 0.510 | 0.92s/step | elapsed 1464s | vram 6.28 GB
+step 1380/2000 | loss 2.2239 | lr 2.878140e-04 | grad 0.491 | 1.57s/step | elapsed 1475s | vram 6.28 GB
+step 1390/2000 | loss 2.2523 | lr 2.876254e-04 | grad 0.522 | 1.51s/step | elapsed 1489s | vram 6.28 GB
+step 1400/2000 | loss 2.1902 | lr 2.874353e-04 | grad 0.502 | 1.22s/step | elapsed 1501s | vram 6.28 GB
+step 1410/2000 | loss 2.7224 | lr 2.872440e-04 | grad 0.530 | 1.30s/step | elapsed 1514s | vram 6.28 GB
+step 1420/2000 | loss 2.1058 | lr 2.870512e-04 | grad 0.510 | 1.27s/step | elapsed 1527s | vram 6.28 GB
+step 1430/2000 | loss 1.9433 | lr 2.868570e-04 | grad 0.493 | 1.35s/step | elapsed 1540s | vram 6.28 GB
+step 1440/2000 | loss 2.8066 | lr 2.866615e-04 | grad 0.558 | 1.36s/step | elapsed 1554s | vram 6.28 GB
+step 1450/2000 | loss 2.0803 | lr 2.864646e-04 | grad 0.516 | 1.32s/step | elapsed 1567s | vram 6.28 GB
+step 1460/2000 | loss 1.7157 | lr 2.862663e-04 | grad 0.467 | 1.35s/step | elapsed 1580s | vram 6.28 GB
+step 1470/2000 | loss 1.5076 | lr 2.860666e-04 | grad 0.460 | 1.30s/step | elapsed 1594s | vram 6.28 GB
+step 1480/2000 | loss 2.7773 | lr 2.858656e-04 | grad 0.525 | 1.34s/step | elapsed 1608s | vram 6.28 GB
+step 1490/2000 | loss 1.9393 | lr 2.856632e-04 | grad 0.491 | 1.32s/step | elapsed 1621s | vram 6.28 GB
+step 1500/2000 | loss 2.0160 | lr 2.854594e-04 | grad 0.480 | 1.34s/step | elapsed 1634s | vram 6.28 GB
+step 1510/2000 | loss 2.8680 | lr 2.852543e-04 | grad 0.529 | 1.31s/step | elapsed 1647s | vram 6.28 GB
+step 1520/2000 | loss 2.7694 | lr 2.850478e-04 | grad 0.530 | 1.39s/step | elapsed 1660s | vram 6.28 GB
+step 1530/2000 | loss 2.3531 | lr 2.848400e-04 | grad 0.537 | 1.26s/step | elapsed 1673s | vram 6.28 GB
+step 1540/2000 | loss 2.4109 | lr 2.846308e-04 | grad 0.533 | 1.19s/step | elapsed 1686s | vram 6.28 GB
+step 1550/2000 | loss 2.3832 | lr 2.844202e-04 | grad 0.535 | 1.28s/step | elapsed 1699s | vram 6.28 GB
+step 1560/2000 | loss 2.7393 | lr 2.842083e-04 | grad 0.544 | 1.20s/step | elapsed 1711s | vram 6.28 GB
+step 1570/2000 | loss 1.3697 | lr 2.839950e-04 | grad 0.460 | 1.45s/step | elapsed 1725s | vram 6.28 GB
+step 1580/2000 | loss 1.8704 | lr 2.837804e-04 | grad 0.500 | 1.24s/step | elapsed 1739s | vram 6.28 GB
+step 1590/2000 | loss 2.9627 | lr 2.835644e-04 | grad 0.553 | 1.19s/step | elapsed 1751s | vram 6.28 GB
+step 1600/2000 | loss 2.5304 | lr 2.833471e-04 | grad 0.526 | 1.28s/step | elapsed 1764s | vram 6.28 GB
+step 1610/2000 | loss 2.1809 | lr 2.831285e-04 | grad 0.534 | 1.32s/step | elapsed 1776s | vram 6.28 GB
+step 1620/2000 | loss 2.1811 | lr 2.829085e-04 | grad 0.527 | 1.16s/step | elapsed 1789s | vram 6.28 GB
+step 1630/2000 | loss 1.9102 | lr 2.826871e-04 | grad 0.570 | 1.30s/step | elapsed 1801s | vram 6.28 GB
+step 1640/2000 | loss 2.2133 | lr 2.824645e-04 | grad 0.504 | 1.29s/step | elapsed 1814s | vram 6.28 GB
+step 1650/2000 | loss 2.5594 | lr 2.822405e-04 | grad 0.577 | 1.24s/step | elapsed 1827s | vram 6.28 GB
+step 1660/2000 | loss 2.2653 | lr 2.820151e-04 | grad 0.528 | 1.24s/step | elapsed 1840s | vram 6.28 GB
+step 1670/2000 | loss 2.2119 | lr 2.817885e-04 | grad 0.522 | 1.37s/step | elapsed 1853s | vram 6.28 GB
+step 1680/2000 | loss 2.4268 | lr 2.815605e-04 | grad 0.549 | 1.37s/step | elapsed 1866s | vram 6.28 GB
+step 1690/2000 | loss 1.9453 | lr 2.813312e-04 | grad 0.534 | 1.28s/step | elapsed 1879s | vram 6.28 GB
+step 1700/2000 | loss 2.6815 | lr 2.811005e-04 | grad 0.566 | 1.20s/step | elapsed 1891s | vram 6.28 GB
+step 1710/2000 | loss 1.8302 | lr 2.808686e-04 | grad 0.528 | 1.22s/step | elapsed 1904s | vram 6.28 GB
+step 1720/2000 | loss 2.0067 | lr 2.806353e-04 | grad 0.507 | 1.29s/step | elapsed 1916s | vram 6.28 GB
+step 1730/2000 | loss 2.2976 | lr 2.804007e-04 | grad 0.531 | 1.22s/step | elapsed 1930s | vram 6.28 GB
+step 1740/2000 | loss 1.9681 | lr 2.801648e-04 | grad 0.531 | 1.26s/step | elapsed 1943s | vram 6.28 GB
+step 1750/2000 | loss 2.1549 | lr 2.799276e-04 | grad 0.519 | 1.37s/step | elapsed 1956s | vram 6.28 GB
+step 1760/2000 | loss 1.9598 | lr 2.796891e-04 | grad 0.560 | 1.35s/step | elapsed 1969s | vram 6.28 GB
+step 1770/2000 | loss 2.4011 | lr 2.794493e-04 | grad 0.578 | 1.50s/step | elapsed 1982s | vram 6.28 GB
+step 1780/2000 | loss 1.9319 | lr 2.792081e-04 | grad 0.518 | 1.21s/step | elapsed 1996s | vram 6.28 GB
+step 1790/2000 | loss 1.9015 | lr 2.789657e-04 | grad 0.515 | 1.23s/step | elapsed 2008s | vram 6.28 GB
+step 1800/2000 | loss 1.8911 | lr 2.787220e-04 | grad 0.564 | 1.19s/step | elapsed 2020s | vram 6.28 GB
+step 1810/2000 | loss 2.1071 | lr 2.784769e-04 | grad 0.526 | 1.44s/step | elapsed 2034s | vram 6.28 GB
+step 1820/2000 | loss 2.4686 | lr 2.782306e-04 | grad 0.574 | 1.45s/step | elapsed 2049s | vram 6.28 GB
+step 1830/2000 | loss 1.8992 | lr 2.779830e-04 | grad 0.520 | 1.46s/step | elapsed 2063s | vram 6.28 GB
+step 1840/2000 | loss 1.6095 | lr 2.777341e-04 | grad 0.500 | 1.36s/step | elapsed 2078s | vram 6.28 GB
+step 1850/2000 | loss 1.6777 | lr 2.774839e-04 | grad 0.512 | 1.25s/step | elapsed 2091s | vram 6.28 GB
+step 1860/2000 | loss 2.6071 | lr 2.772324e-04 | grad 0.617 | 1.39s/step | elapsed 2105s | vram 6.28 GB
+step 1870/2000 | loss 1.6923 | lr 2.769797e-04 | grad 0.485 | 1.14s/step | elapsed 2118s | vram 6.28 GB
+step 1880/2000 | loss 1.0503 | lr 2.767256e-04 | grad 0.492 | 1.31s/step | elapsed 2130s | vram 6.28 GB
+step 1890/2000 | loss 1.8528 | lr 2.764703e-04 | grad 0.534 | 1.40s/step | elapsed 2143s | vram 6.28 GB
+step 1900/2000 | loss 1.8479 | lr 2.762138e-04 | grad 0.531 | 1.42s/step | elapsed 2157s | vram 6.28 GB
+step 1910/2000 | loss 2.1045 | lr 2.759559e-04 | grad 0.534 | 1.15s/step | elapsed 2170s | vram 6.28 GB
+step 1920/2000 | loss 2.5042 | lr 2.756968e-04 | grad 0.597 | 1.26s/step | elapsed 2182s | vram 6.28 GB
+step 1930/2000 | loss 1.7524 | lr 2.754364e-04 | grad 0.534 | 1.22s/step | elapsed 2195s | vram 6.28 GB
+step 1940/2000 | loss 1.8507 | lr 2.751747e-04 | grad 0.544 | 1.21s/step | elapsed 2207s | vram 6.28 GB
+step 1950/2000 | loss 1.9342 | lr 2.749118e-04 | grad 0.563 | 1.24s/step | elapsed 2219s | vram 6.28 GB
+step 1960/2000 | loss 1.8029 | lr 2.746477e-04 | grad 0.528 | 1.22s/step | elapsed 2231s | vram 6.28 GB
+step 1970/2000 | loss 2.0904 | lr 2.743822e-04 | grad 0.576 | 1.33s/step | elapsed 2244s | vram 6.28 GB
+step 1980/2000 | loss 2.0833 | lr 2.741156e-04 | grad 0.590 | 1.25s/step | elapsed 2257s | vram 6.28 GB
+step 1990/2000 | loss 1.7076 | lr 2.738476e-04 | grad 0.590 | 1.44s/step | elapsed 2270s | vram 6.28 GB
+step 2000/2000 | loss 1.5375 | lr 2.735785e-04 | grad 0.567 | 1.31s/step | elapsed 2284s | vram 6.28 GB
+
+[milestone] step 2000: running K1 evaluation
+[milestone] final checkpoint saved: C:\Users\musab\OneDrive\Belgeler\VisualStudioCode\EquinoxAI\Equinox AI\v1\training\checkpoints\equinoxai_k1_2000.pt
+[milestone] report: C:\Users\musab\OneDrive\Belgeler\VisualStudioCode\EquinoxAI\Equinox AI\v1\training\stage_reports\stage_k1_2000.json / C:\Users\musab\OneDrive\Belgeler\VisualStudioCode\EquinoxAI\Equinox AI\v1\training\stage_reports\stage_k1_2000.md
+
+========== TRAINING FINISHED ==========
+{
+  "completed_optimizer_steps": 2000,
+  "avg_train_loss": 3.480447,
+  "stage_time_seconds": 2297.7,
+  "avg_step_seconds": 1.149,
+  "tokens_processed": 32000000,
+  "peak_allocated_gb": 5.031,
+  "peak_reserved_gb": 6.283,
+  "final_checkpoint": "C:\\Users\\musab\\OneDrive\\Belgeler\\VisualStudioCode\\EquinoxAI\\Equinox AI\\v1\\training\\checkpoints\\equinoxai_k1_2000.pt",
+  "best_checkpoint": "C:\\Users\\musab\\OneDrive\\Belgeler\\VisualStudioCode\\EquinoxAI\\Equinox AI\\v1\\training\\checkpoints\\equinoxai_k1_best.pt",
+  "best_val_loss": 4.7350436889648435,
+  "last_val_loss": 4.7350436889648435
+}
+Stopped at the requested step count; no further training was started.

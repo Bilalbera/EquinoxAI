@@ -1,0 +1,53 @@
+{
+  "approved": {
+    "turkish_general_knowledge": 0.220928,
+    "coding_programming": 0.105638,
+    "mathematics_logic": 0.040842,
+    "science_technology": 0.204616,
+    "qa_chat": 0.075106,
+    "technical_explanations": 0.135389,
+    "english_other_languages": 0.217481
+  },
+  "actual": {
+    "turkish_general_knowledge": 0.220928,
+    "coding_programming": 0.105638,
+    "mathematics_logic": 0.040842,
+    "science_technology": 0.204616,
+    "qa_chat": 0.075106,
+    "technical_explanations": 0.135389,
+    "english_other_languages": 0.217481
+  },
+  "exact_match": true,
+  "sum": 1.0,
+  "sum_is_one": true,
+  "keys_match_dataset_json": true,
+  "all_positive": true,
+  "qa_weight": 0.075106,
+  "sqrt_recomputed_match": true,
+  "sqrt_max_abs_deviation": 9.366501534935345e-07,
+  "split_load": {
+    "train": 144,
+    "validation": 16,
+    "qa_chat_preserved": true
+  },
+  "split_rows": {
+    "total": 160,
+    "train": 144,
+    "validation": 16,
+    "all_dataset_category_qa_chat": true,
+    "all_have_split_group": true
+  },
+  "protected": {
+    "files_checked": 65,
+    "changed": [
+      "config.py"
+    ],
+    "missing": [],
+    "cache_files_before": 9173,
+    "cache_files_after": 9173,
+    "cache_unchanged": true
+  },
+  "config_sha_before": "04a50c1c8410d6e169c05b3789a045c216a9d7dec72cffbad32d94b8dd6d1e6a",
+  "config_sha_after": "9e4b884b229cfb7d447246db6c85dc3eac893b459d1552ffe1691a86c1ea096a",
+  "sqrt_tolerance": 1e-06
+}

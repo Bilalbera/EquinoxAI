@@ -1,0 +1,116 @@
+{
+  "manifest": "training/dataset_v3.json",
+  "declared_counts_match_files": true,
+  "per_file": {
+    "qa_chat": {
+      "declared": 244,
+      "actual": 244
+    },
+    "general_knowledge": {
+      "declared": 893,
+      "actual": 893
+    },
+    "mathematics_logic": {
+      "declared": 1420,
+      "actual": 1420
+    },
+    "coding_programming": {
+      "declared": 181,
+      "actual": 181
+    },
+    "science_technology": {
+      "declared": 383,
+      "actual": 383
+    },
+    "instruction_following": {
+      "declared": 1630,
+      "actual": 1630
+    },
+    "english_translation": {
+      "declared": 140,
+      "actual": 140
+    },
+    "technical_explanations": {
+      "declared": 1630,
+      "actual": 1630
+    }
+  },
+  "dataset_built": true,
+  "cache_id": "983143700f25ab0b",
+  "invalid_documents": 0,
+  "short_documents": 6521,
+  "duplicate_sources": 0,
+  "loaded": {
+    "train": {
+      "qa_chat": {
+        "documents": 220,
+        "tokens": 20946
+      },
+      "general_knowledge": {
+        "documents": 852,
+        "tokens": 58849
+      },
+      "mathematics_logic": {
+        "documents": 1175,
+        "tokens": 81073
+      },
+      "coding_programming": {
+        "documents": 157,
+        "tokens": 13959
+      },
+      "science_technology": {
+        "documents": 352,
+        "tokens": 31366
+      },
+      "instruction_following": {
+        "documents": 1474,
+        "tokens": 241268
+      },
+      "english_translation": {
+        "documents": 136,
+        "tokens": 6347
+      },
+      "technical_explanations": {
+        "documents": 1503,
+        "tokens": 248438
+      }
+    },
+    "validation": {
+      "qa_chat": {
+        "documents": 24,
+        "tokens": 1980
+      },
+      "general_knowledge": {
+        "documents": 41,
+        "tokens": 2314
+      },
+      "mathematics_logic": {
+        "documents": 245,
+        "tokens": 18130
+      },
+      "coding_programming": {
+        "documents": 24,
+        "tokens": 1997
+      },
+      "science_technology": {
+        "documents": 31,
+        "tokens": 2867
+      },
+      "instruction_following": {
+        "documents": 156,
+        "tokens": 23433
+      },
+      "english_translation": {
+        "documents": 4,
+        "tokens": 169
+      },
+      "technical_explanations": {
+        "documents": 127,
+        "tokens": 20646
+      }
+    }
+  },
+  "split_group_overlap": 0,
+  "split_answer_overlap": 0,
+  "v2_files_unchanged": true
+}

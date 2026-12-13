@@ -1,0 +1,109 @@
+{
+  "generated_at": "2026-12-04T11:29:12",
+  "tokenizer_sha256": "2495c99f8cb85c286c11867e4dc49852dfa02c7efa696a3dcafc1a216b498f8e",
+  "tokenizer_vocab_size": 248077,
+  "eos_id": 248046,
+  "assistant_token_definition": "sum(len(tokenizer.encode(turn.body))) for assistant turns",
+  "documents": 160,
+  "assistant_turns": 180,
+  "assistant_tokens": 16236,
+  "target_assistant_tokens": 16000,
+  "code_tokens": 2519,
+  "code_share_percent": 15.515,
+  "supervised_tokens_added": 16959,
+  "eos_supervised_added": 180,
+  "overall_assistant_tokens": 30779,
+  "overall_supervised_tokens": 1495581,
+  "overall_assistant_ratio_percent": 2.058,
+  "categories": {
+    "genel_turkce_sohbet": {
+      "documents": 30,
+      "doc_target": 30,
+      "assistant_turns": 30,
+      "assistant_tokens": 1571,
+      "token_target": 1560,
+      "token_delta": 11,
+      "supervised_tokens_added": 1624,
+      "eos_supervised": 30
+    },
+    "bilgi_sorulari": {
+      "documents": 25,
+      "doc_target": 25,
+      "assistant_turns": 25,
+      "assistant_tokens": 3081,
+      "token_target": 3080,
+      "token_delta": 1,
+      "supervised_tokens_added": 3145,
+      "eos_supervised": 25
+    },
+    "matematik": {
+      "documents": 15,
+      "doc_target": 15,
+      "assistant_turns": 15,
+      "assistant_tokens": 2392,
+      "token_target": 2310,
+      "token_delta": 82,
+      "supervised_tokens_added": 2419,
+      "eos_supervised": 15
+    },
+    "python_programlama": {
+      "documents": 20,
+      "doc_target": 20,
+      "assistant_turns": 20,
+      "assistant_tokens": 1194,
+      "token_target": 1200,
+      "token_delta": -6,
+      "supervised_tokens_added": 1400,
+      "eos_supervised": 20
+    },
+    "javascript_programlama": {
+      "documents": 20,
+      "doc_target": 20,
+      "assistant_turns": 20,
+      "assistant_tokens": 1325,
+      "token_target": 1200,
+      "token_delta": 125,
+      "supervised_tokens_added": 1506,
+      "eos_supervised": 20
+    },
+    "ingilizce_ceviri": {
+      "documents": 15,
+      "doc_target": 15,
+      "assistant_turns": 15,
+      "assistant_tokens": 1566,
+      "token_target": 1560,
+      "token_delta": 6,
+      "supervised_tokens_added": 1602,
+      "eos_supervised": 15
+    },
+    "mantik_akil_yurutme": {
+      "documents": 15,
+      "doc_target": 15,
+      "assistant_turns": 15,
+      "assistant_tokens": 2030,
+      "token_target": 2010,
+      "token_delta": 20,
+      "supervised_tokens_added": 2073,
+      "eos_supervised": 15
+    },
+    "cok_turlu_konusma": {
+      "documents": 20,
+      "doc_target": 20,
+      "assistant_turns": 40,
+      "assistant_tokens": 3077,
+      "token_target": 3080,
+      "token_delta": -3,
+      "supervised_tokens_added": 3190,
+      "eos_supervised": 40
+    }
+  },
+  "rejected": [],
+  "integrity": {
+    "generated_at": "2026-12-04T11:29:12",
+    "protected_file_count": 53,
+    "changed": [],
+    "missing": [],
+    "unchanged": 53
+  },
+  "elapsed_seconds": 50.4
+}

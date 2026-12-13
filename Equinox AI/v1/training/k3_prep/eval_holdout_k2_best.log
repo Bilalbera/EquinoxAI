@@ -1,0 +1,11 @@
+Device: cuda
+Targets are reference goals; next-token accuracy is not task quality.
+category | target | documents | skipped | loss | perplexity | accuracy | tokens
+turkish_general_knowledge | 95% | 2 | 0 | 3.992397 | 54.1846 | 27.0115% | 348
+coding_programming | 85% | 2 | 0 | 5.383528 | 217.789 | 16.9643% | 336
+mathematics_logic | 80% | 2 | 0 | 3.497218 | 33.0234 | 37.1517% | 323
+science_technology | 90% | 2 | 0 | 4.364742 | 78.6291 | 23.6934% | 287
+qa_chat | 95% | 2 | 0 | 4.997570 | 148.053 | 23.6735% | 245
+technical_explanations | 85% | 2 | 0 | 3.857666 | 47.3547 | 31.0000% | 300
+english_other_languages | 15% | 2 | 0 | 7.488865 | 1788.02 | 9.2391% | 184
+overall | — | — | — | 4.616984 | 101.188 | 25.0618% | 2023

@@ -1,0 +1,137 @@
+{
+  "generated_at": "2026-12-02T16:59:21+00:00",
+  "dataset": "equinoxai_k3_new_sft_staging",
+  "files": [
+    "chat_single.jsonl",
+    "chat_multi.jsonl",
+    "instruction_following.jsonl",
+    "turkish_explanations.jsonl",
+    "math_qa.jsonl",
+    "math_reasoning.jsonl",
+    "python_coding.jsonl",
+    "python_debugging.jsonl",
+    "code_explanation.jsonl",
+    "general_reasoning.jsonl"
+  ],
+  "totals": {
+    "documents": 1306,
+    "tokens": 160625,
+    "supervised_tokens": 95213,
+    "train_supervised": 87600,
+    "validation_supervised": 7613,
+    "supervised_ratio": 0.5928,
+    "validation_share": 0.08
+  },
+  "per_category": {
+    "chat_single": {
+      "documents": 49,
+      "tokens": 6448,
+      "supervised": 5135,
+      "train": 46,
+      "val": 3,
+      "val_supervised": 328
+    },
+    "chat_multi": {
+      "documents": 16,
+      "tokens": 5232,
+      "supervised": 3967,
+      "train": 15,
+      "val": 1,
+      "val_supervised": 215
+    },
+    "instruction_following": {
+      "documents": 61,
+      "tokens": 4209,
+      "supervised": 1345,
+      "train": 55,
+      "val": 6,
+      "val_supervised": 400
+    },
+    "turkish_explanations": {
+      "documents": 19,
+      "tokens": 3910,
+      "supervised": 3442,
+      "train": 18,
+      "val": 1,
+      "val_supervised": 172
+    },
+    "math_qa": {
+      "documents": 467,
+      "tokens": 46523,
+      "supervised": 25701,
+      "train": 423,
+      "val": 44,
+      "val_supervised": 1645
+    },
+    "math_reasoning": {
+      "documents": 433,
+      "tokens": 49648,
+      "supervised": 30364,
+      "train": 401,
+      "val": 32,
+      "val_supervised": 2036
+    },
+    "python_coding": {
+      "documents": 138,
+      "tokens": 26934,
+      "supervised": 16593,
+      "train": 126,
+      "val": 12,
+      "val_supervised": 1569
+    },
+    "python_debugging": {
+      "documents": 41,
+      "tokens": 7454,
+      "supervised": 3170,
+      "train": 37,
+      "val": 4,
+      "val_supervised": 328
+    },
+    "code_explanation": {
+      "documents": 18,
+      "tokens": 4906,
+      "supervised": 3440,
+      "train": 17,
+      "val": 1,
+      "val_supervised": 231
+    },
+    "general_reasoning": {
+      "documents": 64,
+      "tokens": 5361,
+      "supervised": 2056,
+      "train": 50,
+      "val": 14,
+      "val_supervised": 689
+    }
+  },
+  "token_target": 740000,
+  "token_shortfall": 644787,
+  "checks": {
+    "jsonl_parse_errors": 0,
+    "tokenizer_mismatches": 0,
+    "format_errors": 0,
+    "empty_assistant": 0,
+    "missing_eos": 0,
+    "exact_duplicates": 0,
+    "near_duplicate_or_copy": 0,
+    "train_validation_leakage": 0,
+    "group_overlap": [],
+    "math_errors": 0,
+    "python_errors": 0,
+    "instruction_format_errors": 0,
+    "reasoning_answer_missing": 0,
+    "low_diversity_dialogues": 0,
+    "failed_records": 0,
+    "quarantined_this_run": 0,
+    "quarantine_total": 7
+  },
+  "errors": {
+    "structural": [],
+    "tokenizer": [],
+    "format": [],
+    "math": [],
+    "python": [],
+    "leakage": [],
+    "pattern": []
+  }
+}

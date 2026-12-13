@@ -1,0 +1,197 @@
+{
+  "per_category": {
+    "turkish_language": {
+      "docs": 118,
+      "content_tokens": 7545,
+      "eos_tokens": 175,
+      "loss_tokens": 4468,
+      "user_chars": 4354,
+      "assistant_turns": 175,
+      "truncated_answers": 0,
+      "eos_per_1000_content_tokens": 23.19,
+      "loss_token_share": 0.5922,
+      "endings": {
+        "terminal": 175
+      }
+    },
+    "general_knowledge": {
+      "docs": 247,
+      "content_tokens": 10020,
+      "eos_tokens": 247,
+      "loss_tokens": 5249,
+      "user_chars": 8067,
+      "assistant_turns": 247,
+      "truncated_answers": 0,
+      "eos_per_1000_content_tokens": 24.65,
+      "loss_token_share": 0.5239,
+      "endings": {
+        "terminal": 247
+      }
+    },
+    "mathematics_logic": {
+      "docs": 6324,
+      "content_tokens": 545501,
+      "eos_tokens": 6324,
+      "loss_tokens": 328300,
+      "user_chars": 380357,
+      "assistant_turns": 6324,
+      "truncated_answers": 0,
+      "eos_per_1000_content_tokens": 11.59,
+      "loss_token_share": 0.6018,
+      "endings": {
+        "terminal": 6324
+      }
+    },
+    "coding_programming": {
+      "docs": 73,
+      "content_tokens": 8620,
+      "eos_tokens": 73,
+      "loss_tokens": 6462,
+      "user_chars": 4951,
+      "assistant_turns": 73,
+      "truncated_answers": 0,
+      "eos_per_1000_content_tokens": 8.47,
+      "loss_token_share": 0.7497,
+      "endings": {
+        "terminal": 73
+      }
+    },
+    "science_technology": {
+      "docs": 119,
+      "content_tokens": 5149,
+      "eos_tokens": 119,
+      "loss_tokens": 3246,
+      "user_chars": 2683,
+      "assistant_turns": 119,
+      "truncated_answers": 0,
+      "eos_per_1000_content_tokens": 23.11,
+      "loss_token_share": 0.6304,
+      "endings": {
+        "terminal": 119
+      }
+    },
+    "instruction_following": {
+      "docs": 1804,
+      "content_tokens": 94414,
+      "eos_tokens": 1804,
+      "loss_tokens": 28207,
+      "user_chars": 116793,
+      "assistant_turns": 1804,
+      "truncated_answers": 0,
+      "eos_per_1000_content_tokens": 19.11,
+      "loss_token_share": 0.2988,
+      "endings": {
+        "terminal": 1552,
+        "list_or_constrained": 252
+      }
+    },
+    "technical_explanations": {
+      "docs": 105,
+      "content_tokens": 5095,
+      "eos_tokens": 105,
+      "loss_tokens": 3209,
+      "user_chars": 3166,
+      "assistant_turns": 105,
+      "truncated_answers": 0,
+      "eos_per_1000_content_tokens": 20.61,
+      "loss_token_share": 0.6298,
+      "endings": {
+        "terminal": 105
+      }
+    },
+    "english_translation": {
+      "docs": 237,
+      "content_tokens": 7898,
+      "eos_tokens": 237,
+      "loss_tokens": 2522,
+      "user_chars": 11128,
+      "assistant_turns": 237,
+      "truncated_answers": 0,
+      "eos_per_1000_content_tokens": 30.01,
+      "loss_token_share": 0.3193,
+      "endings": {
+        "terminal": 237
+      }
+    }
+  },
+  "totals": {
+    "docs": 9027,
+    "content_tokens": 684242,
+    "eos_tokens": 9084,
+    "eos_share_of_all_tokens": 0.0131,
+    "assistant_turns": 9084,
+    "loss_tokens": 381663,
+    "loss_token_share": 0.5578,
+    "truncated_answers": 0,
+    "padding_tokens": 0,
+    "eos_boundary_fraction_existing": 0.75,
+    "eos_boundary_fraction_used_by_new_records": null,
+    "note": "EOS_BOUNDARY_FRACTION yalnızca eski örnekleme kodunda pencere sınırı seçimini etkiler. Bu veri setinde her asistan turu kendi EOS'unu taşır; belge sonu EOS'u tur sonu EOS'uyla aynıdır."
+  },
+  "window_simulation": {
+    "turkish_language": {
+      "train_stream_tokens": 6781,
+      "windows_1000": 7,
+      "windows_with_mid_eos": 7,
+      "mid_eos_share": 1.0,
+      "padding_tokens": 0,
+      "note": "CategoryDataset belgeleri aynı split içinde birleştirir; pencere dolmazsa son pencere kısaltılır, PAD eklenmez."
+    },
+    "general_knowledge": {
+      "train_stream_tokens": 9087,
+      "windows_1000": 10,
+      "windows_with_mid_eos": 10,
+      "mid_eos_share": 1.0,
+      "padding_tokens": 0,
+      "note": "CategoryDataset belgeleri aynı split içinde birleştirir; pencere dolmazsa son pencere kısaltılır, PAD eklenmez."
+    },
+    "mathematics_logic": {
+      "train_stream_tokens": 488343,
+      "windows_1000": 489,
+      "windows_with_mid_eos": 489,
+      "mid_eos_share": 1.0,
+      "padding_tokens": 0,
+      "note": "CategoryDataset belgeleri aynı split içinde birleştirir; pencere dolmazsa son pencere kısaltılır, PAD eklenmez."
+    },
+    "coding_programming": {
+      "train_stream_tokens": 7742,
+      "windows_1000": 8,
+      "windows_with_mid_eos": 8,
+      "mid_eos_share": 1.0,
+      "padding_tokens": 0,
+      "note": "CategoryDataset belgeleri aynı split içinde birleştirir; pencere dolmazsa son pencere kısaltılır, PAD eklenmez."
+    },
+    "science_technology": {
+      "train_stream_tokens": 4630,
+      "windows_1000": 5,
+      "windows_with_mid_eos": 5,
+      "mid_eos_share": 1.0,
+      "padding_tokens": 0,
+      "note": "CategoryDataset belgeleri aynı split içinde birleştirir; pencere dolmazsa son pencere kısaltılır, PAD eklenmez."
+    },
+    "instruction_following": {
+      "train_stream_tokens": 84477,
+      "windows_1000": 85,
+      "windows_with_mid_eos": 85,
+      "mid_eos_share": 1.0,
+      "padding_tokens": 0,
+      "note": "CategoryDataset belgeleri aynı split içinde birleştirir; pencere dolmazsa son pencere kısaltılır, PAD eklenmez."
+    },
+    "technical_explanations": {
+      "train_stream_tokens": 4577,
+      "windows_1000": 5,
+      "windows_with_mid_eos": 5,
+      "mid_eos_share": 1.0,
+      "padding_tokens": 0,
+      "note": "CategoryDataset belgeleri aynı split içinde birleştirir; pencere dolmazsa son pencere kısaltılır, PAD eklenmez."
+    },
+    "english_translation": {
+      "train_stream_tokens": 7078,
+      "windows_1000": 8,
+      "windows_with_mid_eos": 8,
+      "mid_eos_share": 1.0,
+      "padding_tokens": 0,
+      "note": "CategoryDataset belgeleri aynı split içinde birleştirir; pencere dolmazsa son pencere kısaltılır, PAD eklenmez."
+    }
+  }
+}

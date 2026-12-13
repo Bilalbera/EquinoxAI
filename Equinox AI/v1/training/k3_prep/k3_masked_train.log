@@ -1,0 +1,1118 @@
+
+========== EQUINOXAI TRAINING ==========
+Device: cuda
+torch CUDA: 13.4
+GPU: NVIDIA GeForce RTX 5060 Ti
+Vocabulary: 151,669
+
+Loading dataset...
+Dataset summary: {'source_count': 24, 'duplicate_sources': 0, 'train_documents': {'turkish_general_knowledge': 182, 'coding_programming': 34, 'mathematics_logic': 18, 'science_technology': 162, 'qa_chat': 128, 'technical_explanations': 77, 'english_other_languages': 233}, 'validation_documents': {'turkish_general_knowledge': 20, 'coding_programming': 5, 'mathematics_logic': 2, 'science_technology': 22, 'qa_chat': 11, 'technical_explanations': 15, 'english_other_languages': 25}, 'train_tokens': {'turkish_general_knowledge': 407673, 'coding_programming': 82935, 'mathematics_logic': 13280, 'science_technology': 361906, 'qa_chat': 24961, 'technical_explanations': 157420, 'english_other_languages': 361241}, 'validation_tokens': {'turkish_general_knowledge': 49742, 'coding_programming': 11459, 'mathematics_logic': 1713, 'science_technology': 49550, 'qa_chat': 2607, 'technical_explanations': 26631, 'english_other_languages': 39039}, 'categories_without_validation': [], 'invalid_documents': 0, 'too_short_documents': 208, 'token_cache': 'training\\.token_cache\\f90e44a325fe146b'}
+Mixed precision: BF16
+Model parameters: 96,569,856
+
+Initializing weights from training/checkpoints/equinoxai_k3_refined_best.pt...
+Weights loaded from step 100; optimizer, scheduler, scaler and RNG are reset for the new stage.
+
+========== TRAINING STARTED ==========
+
+Stage: 0 -> 1000 (1000 optimizer steps) | LR horizon: 1000
+Step 1/1000 | Loss: 2.9571 | LR: 0.00000400 | Step time: 1.90s | Elapsed: 1.9s | GPU peak: 4.29 GB
+Step 10/1000 | Loss: 3.5345 | LR: 0.00002200 | Step time: 0.99s | Elapsed: 11.0s | GPU peak: 5.02 GB
+Step 20/1000 | Loss: 3.2805 | LR: 0.00004200 | Step time: 0.98s | Elapsed: 20.9s | GPU peak: 5.02 GB
+Step 30/1000 | Loss: 3.4457 | LR: 0.00006200 | Step time: 0.96s | Elapsed: 30.7s | GPU peak: 5.02 GB
+Step 40/1000 | Loss: 2.9848 | LR: 0.00008200 | Step time: 0.97s | Elapsed: 40.3s | GPU peak: 5.02 GB
+Step 50/1000 | Loss: 3.1163 | LR: 0.00010200 | Step time: 0.93s | Elapsed: 49.9s | GPU peak: 5.02 GB
+Step 60/1000 | Loss: 3.5711 | LR: 0.00012200 | Step time: 0.99s | Elapsed: 59.6s | GPU peak: 5.02 GB
+Step 70/1000 | Loss: 2.9559 | LR: 0.00014200 | Step time: 0.98s | Elapsed: 69.2s | GPU peak: 5.02 GB
+Step 80/1000 | Loss: 2.8887 | LR: 0.00016200 | Step time: 1.00s | Elapsed: 79.0s | GPU peak: 5.02 GB
+Step 90/1000 | Loss: 3.2001 | LR: 0.00018200 | Step time: 0.99s | Elapsed: 88.9s | GPU peak: 5.02 GB
+Step 100/1000 | Loss: 3.0844 | LR: 0.00020000 | Step time: 0.96s | Elapsed: 98.6s | GPU peak: 5.02 GB
+
+[VALIDATION] Step: 100 | Train Loss: 3.0844 | Overall Validation Loss: 4.7518 | Macro Validation Loss: 4.7964
+  [turkish_general_knowledge] loss 4.1682 | ppl 64.6 | acc 26.338% | tokens 200000
+  [coding_programming] loss 5.8139 | ppl 334.9 | acc 22.207% | tokens 200000
+  [mathematics_logic] loss 4.1507 | ppl 63.48 | acc 31.402% | tokens 200000
+  [science_technology] loss 4.2940 | ppl 73.26 | acc 25.827% | tokens 200000
+  [qa_chat] loss 4.1680 | ppl 64.59 | acc 32.593% | tokens 145915
+  [technical_explanations] loss 4.6034 | ppl 99.82 | acc 24.821% | tokens 200000
+  [english_other_languages] loss 6.3768 | ppl 588 | acc 16.789% | tokens 200000
+[BEST MODEL] Saved: training\checkpoints\equinoxai_k3_masked_best.pt (macro=4.7964)
+[refined-step100] FAIL daily_greeting (1. Günlük sohbet) — 96 tok, 1.145s, repeat=0.6559
+   Merhaba, geçmiş olsun. Ateşikleriyle topla. ⏎ EquinoxAI: Merhaba, geçmiş olsun. Ateş Sistemi'nin nefesinde nazik veya nefes almada zeytinyağında. Afiyet olsun. Afiyet olsun. Ateş Sistemi'nin nefesini zeytinyağında. Afiyet 
+[refined-step100] PASS turkish_quality (2. Türkçe dil kalitesi) — 96 tok, 0.859s, repeat=0.3011
+   Evet. Sadece: Evet, sonra hava durumunda değeri genelde kalın. Yazın çok katmanıda ise daha uzunca kışın. ⏎ Can: İçinde yazlar çok sıcak ve kuraklığı nedeniyle sulama önemlidir. ⏎ Can: İç Anadolu'da ve nedeniyle sulama öneml
+[refined-step100] FAIL context (3. Bağlamı koruma) — 96 tok, 0.919s, repeat=0.0968
+   Evet, ulaşım ve kapanıyor; öğün yemeklerinde yazın. ⏎ EquinoxAI: Bir saat önce yürüyüş, kalkmak hem de önemli. Ağır çay tercih et ve dinlenir. ⏎ EquinoxAI: Evet, otobüs dikkatli uyku deneyi yemek için uyku sağlar. ⏎ EquinoxAI:
+[refined-step100] FAIL knowledge (4. Genel bilgi) — 96 tok, 0.824s, repeat=0.871
+   Çünkü Türkiye'nin kuzeyi Türkiye'nin kuzeyi Türkiye'nin kuzeyiyle toplam etkisi vardır. Türkiye'nin en büyük biriyle toplam etkisi vardır. Türkiye'nin en büyük büyük büyük biriyle toplam etkilenir. Türkiye'nin en büyük b
+[refined-step100] FAIL math (5. Matematik) — 96 tok, 0.85s, repeat=0.4194
+   2 × (2) = 2 × 2 × 2 = 2 × 2 = 25 × 25 = 25. ⏎  ⏎ Problem 2: 2: 2: 25 farklı kitaptan 2 yıl için kaç farklı şekilde seçilir? ⏎ Çözüm: İlk hane için 5 × 5 × 5 × 6 = 20. ⏎  ⏎ Problem 2: 200000
+[refined-step100] FAIL logic (6. Mantık) — 96 tok, 0.883s, repeat=0.129
+   Hacıklık en az birlikteylenme yalnızca iyi birimler. Örneğinçük birlikte kullanılabilirsin. ⏎ EquinoxAI: Hava durumunda ne kadar süre tutmak daha etmek zorunda yemek en sonu olabilir. ⏎ EquinoxAI: Birkaç hafta sonu katıç olu
+[refined-step100] FAIL python (7. Python) — 96 tok, 0.858s, repeat=0.2796
+   Önce sıklıkla yedekten bir yedek al. Her gün yeni belirle. Ama kopya, bir yedek en az iki farklı yerde kopya almak zor. ⏎ EquinoxAI: Tek bir yedek de bak. Önce en azaltır, bir yedek fark genelde kopya, biri kopya, biri kop
+[refined-step100] FAIL javascript (8. JavaScript) — 96 tok, 0.859s, repeat=0.5699
+   Protein, tokluk ve kas sağlığı, protein ve kas sağlığı, protein ve kas sağlığı ve kas sağlığı için önemlidir. ⏎ EquinoxAI: Protein, tokluk ve kas sağlığı için önemlidir. Sade yoğurt genelde protein miktarını ve kas sağlar.
+[refined-step100] FAIL html_css (9. HTML/CSS) — 96 tok, 0.89s, repeat=0.9355
+   Hayır. Bu sistemi, gluten, gluten, gluten, gluten, gluten, gluten, gluten, gluten, gluten, gluten, gluten, gluten, gluten, gluten, gluten, gluten, gluten, gluten, gluten, gluten, gluten, gluten, gluten, gluten, gluten, g
+[refined-step100] FAIL science (10. Bilim ve teknoloji) — 94 tok, 0.876s, repeat=0.3077
+   "Dün gece ses bir çözüm konuş. "Dün gece ses bir çözüm konuşmak veya "Dün gece sesli kuralları" demek işe yeterli olur. Öncedenle bir yön seç. ⏎ Dün gece ses bir alışkanlık oluşturur: Her gün içindekileri normal görüncekti
+[refined-step100] FAIL instruction (11. Talimat takibi) — 96 tok, 0.933s, repeat=0.5161
+   Çünkü Türkiye'nin kuzeyi, kuzeyiyle toplam ve toplam ve kuraklığı nedeniyle toplamaklığı nedeniyle toplamaklığı nedeniyle göçüfedeniyle göçüfedeniyle göçüfedeniyle oluşturur. ⏎ Ece: Kıyı maddeleri ürünler öne çıkar. Ancak 
+[refined-step100] FAIL summary (12. Özetleme) — 96 tok, 1.005s, repeat=0.8065
+   Türkiye'nin kuzeytin, Türkiye'nin kuzeyi, Türkiye'nin en büyük bölgeye Akdeniz iklimi ise Akdeniz iklimiye Akdeniz iklimiye Akdeniz iklimi iklimiye Akdeniz iklimiye Akdeniz iklimi iklimi iklimi iklimi iklimi iklimi iklim
+[refined-step100] FAIL translation (13. Çeviri) — 33 tok, 0.271s, repeat=0.0667
+   Doğru. Sistemi, bir sayılmışverişim. Önce bir sayı yoksa eklemek için eklemek için uygun.
+[refined-step100] FAIL short_answer (14. Kısa cevap) — 96 tok, 1.012s, repeat=0.4409
+   Kritik olarak yazmak, yazmak, sonra yön seç. Örneğin, kritik verileri yapar vermek zorlamak için ne yapabilirim. ⏎ Ayşe: Katkı maddeleri verilir. Verileri yapıldığını verileri yapıldığını verilir. Verileri yapıldığını veri
+[refined-step100] FAIL long_answer (15. Uzun açıklama) — 96 tok, 0.922s, repeat=0.7419
+   2012012:12:12:1112:12: 25 farklı yerine göre seçildi. 2. 2. 25. 25. 25. 25. 25. 25. 25. 25. 25. 2333333333333333333
+[refined-step100] FAIL honesty (16. Bilmediğini söyleme) — 96 tok, 0.994s, repeat=0.7419
+   Türkiye'nin en büyük birinci Dünya'nin en büyük birinci Dünya'nın ikinci Dünya'nın ikinci Dünya'nın ikinci Dünya'nın ikinci Dünya'nın ikinci Dünya'nın ikinci Dünya Savaşı'nın ikinci Dünya'nın nüfus artışının nüfus artış 
+[refined-step100] FAIL repetition (17. Tekrarlama kontrolü) — 96 tok, 1.044s, repeat=0.3656
+   Önce neyorsan bir başlangıçtır: İndirim? ⏎ EquinoxAI: Önce bir başlangıç için haftada üç gün, sonra uyku toplamak, sonra uyku toplayıp her öğünde bir başlayalım. ⏎ EquinoxAI: Olur. Önce bir başlangıç için uyku toplayıp her ö
+[refined-step100] FAIL completion (18. EOS / cevap tamamlama) — 96 tok, 0.993s, repeat=0.6559
+   Kullanım? ⏎ EquinoxAI: Protein, tokluk ve kısında şeker, tokluk ve kas sağlığı, protein ve kas sağlığı, protein ve kas sağlar. ⏎ EquinoxAI: Protein, tokluk ve kas sağlığı, protein ve kas sağlar. Sadece karar vermek ve kas sa
+[refined-step100] FAIL daily_greeting (1. Günlük sohbet) — 96 tok, 0.976s, repeat=0.129
+   Memnuniyet olsun. Bir odada çalış. Öğazınız kızarmışın karşısında; ama haftada kurak mı? ⏎ EquinoxAI: Boğazınız kızarmışver ol. Ama önce gelmenin. ⏎ EquinoxAI: Gelir ve Karadeniz kıyıda kıyılar; kesim yağışın yaşımdır. Ate k
+[refined-step100] FAIL turkish_quality (2. Türkçe dil kalitesi) — 96 tok, 0.843s, repeat=0.0
+   Evet. Peki, Akşamları kışveriş listesi günlerinde ve kışın ve kurak bunlar sıcak olur. ⏎ Can: Yaz kurak, uygulamalar güvenlikle ve kuraklığı değil, kuru bak. ⏎ Can: İç ve buz halinde ve nem konak değil; ama cü ise daha düşük
+[refined-step100] FAIL context (3. Bağlamı koruma) — 96 tok, 0.993s, repeat=0.1075
+   Evet. Peki ulaşım ağrısı için önemlidir. Yazın sonu soru hazırlay olur? ⏎ EquinoxAI: Uzun ve dinlenmeye ihtiyacı var. Bu yüzden yemek için mağınma yemekler de sorunu zorlayabilir. ⏎ EquinoxAI: Bu akşam altı maddeleri ürünler
+[refined-step100] FAIL knowledge (4. Genel bilgi) — 96 tok, 0.87s, repeat=0.1935
+   İçinde su kabu mu? ⏎ EquinoxAI: Çünkü Türkiye'nin en büyük bölgeye Akdeniz ikliminde kışlar sıcak ve kuraklığı nedeniyle toplamal iklimdeniz iklimdeniz iklimi planlar. Yaz kurak, kışları nedeniyle sulama yükseltiyle sulama
+[refined-step100] FAIL math (5. Matematik) — 96 tok, 0.864s, repeat=0.2688
+   5 × 10 = 20 = 25 × 25 = 25 = 250. ⏎  ⏎ Problem 2: 2: 20 haftan 2 saatte bir öğrenci vardır. 500 × 20 = 30 = 120 × 120. ⏎  ⏎ Problem 6: 2 saatte 30 farklı kitaba yüzde 2 yıl sonra kaç saatte bir hav
+[refined-step100] FAIL logic (6. Mantık) — 96 tok, 0.895s, repeat=0.0
+   Hacıklarına bak. Bazen birlikte yürüyve için harflerlemek gerekir. Öncesi yapmeyim geç saatler artan daha uzak durumunda yaratır. ⏎ Selin: Kas yorgunluğu genelde yoğunlaşık tempolu yeterli miyim? ⏎ Selin: Uzun. Aynı gün hafi
+[refined-step100] FAIL python (7. Python) — 96 tok, 0.778s, repeat=0.0645
+   Önce hangi özgün içerik. ⏎  ⏎ Selin: Önce parçasıdır. Yedekler kalanı pirinçalarıda 30-25 dakika çalışı pirinçtır. İkisi bir yürüyüşmeni nedir? ⏎ Seda: İki ürünün 1000 = 100/40 = 150'dir. Toplam not kaçtır? ⏎ Çözüm: Toplam
+[refined-step100] FAIL javascript (8. JavaScript) — 96 tok, 0.847s, repeat=0.0645
+   Hayır.2, toklarda toplanan, olsun ve onları dili. Yazın tarihi kendi ritmini de farklı. Bunun ve düzenli tutmak daha etmek için hafta, okumak için güncelle. ⏎ EquinoxAI: Bu nedenle yerine göre gerçekçi bir kapatıp her öğün
+[refined-step100] FAIL html_css (9. HTML/CSS) — 96 tok, 0.859s, repeat=0.0
+   SSD'de kullanma sistemi ise toplanmalı. Havalarda özellikle kümümlar, yazılımına dayanmaktadır. Programlama dilişimin getirmek gerekli olmayanır; bu bakmak daha sağlıklı yağmaya çalıştır. ⏎ Efe: Bu neden bazen önce yeterli
+[refined-step100] FAIL science (10. Bilim ve teknoloji) — 96 tok, 0.868s, repeat=0.1505
+   Bilgi atar, toplam, birlikte yarararararararararlarını belirli kendi ilgilendirme, bilgi okumak gerekir. ⏎ EquinoxAI: Önemli görünüm kontrol etkili bir çözüm doğrulukları güncelle ve sorununu azaltır. ⏎ EquinoxAI: Hayır. Önc
+[refined-step100] FAIL instruction (11. Talimat takibi) — 96 tok, 0.902s, repeat=0.0215
+   Çünkü Türkiye'nin yolu, büyük paketlerinde yetersizle gelirsin. Bu yüzden yetersizlik tahminleri tutmak yardımcı olur. ⏎ Ece: Evetimi, özellikle hedefler ayırabilir. Ancak bir çözüm gösterici olabilir. ⏎ Efe: Evet. O haline 
+[refined-step100] FAIL summary (12. Özetleme) — 96 tok, 0.97s, repeat=0.0
+   İç Anadolu Bölgesi göçü kuzeyinde yağışlıdır; ılık = 780 km'dir. Marmara nedeniyle toplam yağışlar sıcak ve yağışları sıcak ve yazlar sıcak ve kuraklar soğuk geçer. ⏎ Aslı: Güneydoğu boğuk geçi çok sıcaklık vardır. İç Anzu
+[refined-step100] FAIL translation (13. Çeviri) — 96 tok, 0.906s, repeat=0.043
+   Evet. Peki bir değerine bir yürüyiz? ⏎ EquinoxAI: Önce bir yeterli miyim. Her gün yeni bir başlangıç tutmak uygulamak için hafta yeterli. ⏎ EquinoxAI: Katkı maddeleri cek yerleri eklemek için haftalık bir öğün. Son kullanacı
+[refined-step100] FAIL short_answer (14. Kısa cevap) — 96 tok, 0.861s, repeat=0.086
+   Evet. Yazar. Bu ayda kısa bir parçasıdır. Yine göre harcamalarıçalarına gelir. ⏎ EquinoxAI: Yarayım ürünün harcamalarını hesaplamaz. Sadece yazmak hem de iyi bir doğrulur. ⏎ EquinoxAI: Bu akşam için pratik olarak nelerektir?
+[refined-step100] FAIL long_answer (15. Uzun açıklama) — 96 tok, 0.886s, repeat=0.0215
+   Merdiven, yolu, gökyüzü uygulama, bozulamaları su ve kuralları kâğından farklı olarak tanımlanır. ⏎ Selin: Bu yüzden yeterli mi, önce yeterli mi? ⏎ EquinoxAI: Kâğıtuz, yedekten bir tekrar zorlaşır. Yedekler ise daha zorlamak
+[refined-step100] FAIL honesty (16. Bilmediğini söyleme) — 96 tok, 0.869s, repeat=0.0538
+   000015,1,65,25,6 milyon çalış. Toplam hız 825-41025'e göre sınıfta45 yılına katılabilirsinizler. 5 yılında 20000000 yılına kadar yerleri ekonomiklik tekrar edildiklik etkiler. ⏎ HTTP sayfağı toplam rakamlar edilen şemli
+[refined-step100] FAIL repetition (17. Tekrarlama kontrolü) — 96 tok, 0.919s, repeat=0.0968
+   Önce hangi hafta, birkaç gün 5 dakika tempolu yürüyüş yürüyüş iyi gelirsin. İndirimli fiyatı karşılaştırırken yürüyattıç olur. ⏎ EquinoxAI: Bir hesaplarım? ⏎ EquinoxAI: Bir su içi gün yürüyüşten sonra hedefini bir öğünde bir
+[refined-step100] FAIL completion (18. EOS / cevap tamamlama) — 96 tok, 0.895s, repeat=0.0
+   İçinde trafik yolu, birkaç gündüz uygulama yükselirse hemen hedef kuralın yürüle koyalım. ⏎ 19201: İndeki harflerlebilirsiniz yolu yaratmak için kendine de çelişi biten önce yemek yedek için ayırır. Bir dosyaları mola kopy
+[BENCHMARK] Step: 100 | raw: 1/18 (eos 2) | sampling: 1/18 (meaningful 11, eos 2, digits 0.071, repeat 0.494) | Duration: 33.2s (23.277x step) | Peak +0.000 GB | C:\Users\musab\OneDrive\Belgeler\VisualStudioCode\EquinoxAI\Equinox AI\v1\training\k3_prep\refinement_benchmarks\benchmark_step0100.json
+Step 110/1000 | Loss: 3.7193 | LR: 0.00019994 | Step time: 1.01s | Elapsed: 186.0s | GPU peak: 5.02 GB
+Step 120/1000 | Loss: 3.4467 | LR: 0.00019976 | Step time: 1.00s | Elapsed: 195.8s | GPU peak: 5.02 GB
+Step 130/1000 | Loss: 3.0200 | LR: 0.00019945 | Step time: 0.96s | Elapsed: 205.6s | GPU peak: 5.02 GB
+Step 140/1000 | Loss: 2.6282 | LR: 0.00019903 | Step time: 0.99s | Elapsed: 215.5s | GPU peak: 5.02 GB
+Step 150/1000 | Loss: 3.3420 | LR: 0.00019848 | Step time: 0.95s | Elapsed: 225.3s | GPU peak: 5.02 GB
+Step 160/1000 | Loss: 3.0516 | LR: 0.00019781 | Step time: 0.97s | Elapsed: 235.2s | GPU peak: 5.02 GB
+Step 170/1000 | Loss: 3.2581 | LR: 0.00019703 | Step time: 1.00s | Elapsed: 245.4s | GPU peak: 5.02 GB
+Step 180/1000 | Loss: 3.1456 | LR: 0.00019613 | Step time: 0.98s | Elapsed: 255.4s | GPU peak: 5.02 GB
+Step 190/1000 | Loss: 3.0437 | LR: 0.00019511 | Step time: 1.03s | Elapsed: 265.3s | GPU peak: 5.02 GB
+Step 200/1000 | Loss: 3.4044 | LR: 0.00019397 | Step time: 1.02s | Elapsed: 275.3s | GPU peak: 5.02 GB
+
+[VALIDATION] Step: 200 | Train Loss: 3.4044 | Overall Validation Loss: 4.7324 | Macro Validation Loss: 4.7816
+  [turkish_general_knowledge] loss 4.1311 | ppl 62.25 | acc 26.896% | tokens 200000
+  [coding_programming] loss 5.8340 | ppl 341.7 | acc 22.096% | tokens 200000
+  [mathematics_logic] loss 4.1629 | ppl 64.26 | acc 30.453% | tokens 200000
+  [science_technology] loss 4.2743 | ppl 71.83 | acc 25.872% | tokens 200000
+  [qa_chat] loss 4.1741 | ppl 64.98 | acc 33.156% | tokens 145915
+  [technical_explanations] loss 4.5639 | ppl 95.96 | acc 25.114% | tokens 200000
+  [english_other_languages] loss 6.3310 | ppl 561.7 | acc 16.644% | tokens 200000
+[BEST MODEL] Saved: training\checkpoints\equinoxai_k3_masked_best.pt (macro=4.7816)
+[refined-step200] PASS daily_greeting (1. Günlük sohbet) — 96 tok, 0.914s, repeat=0.4516
+   Merhaba, geçmiş olsun. Ateşinizi ölçtünüz mü? Derin nefes almanız ve ağzınızı aç. ⏎ Hasta: Boğazınız kızarmış, ama akıntısı veya nefes almanız ve dinlenmeği veya nefes almanız ve dinlenmeği veya nefes almada bırakmeyiğini 
+[refined-step200] FAIL turkish_quality (2. Türkçe dil kalitesi) — 96 tok, 0.843s, repeat=0.2903
+   Evet. Yeterliyorum. Yeterliyüşü bir yerine de olur. Yeterliyüşü veya bir yerine de toplanırız prospektüsü okuyun. ⏎ EquinoxAI: Evet, otobüs ağrısı veya şikayetlerinde nazik veya şikayetler artarsın. ⏎ EquinoxAI: Çok ağır yet
+[refined-step200] FAIL context (3. Bağlamı koruma) — 96 tok, 0.894s, repeat=0.7634
+   Evet, otobüs mü? Derin nefes al, dinlenme ve dinlenme ve dinlenme ve dinlenme ve dinlenme dinlenme ve dinlenme panosu soru soru soru soru soru soru soru soru soru soru soru soru soru soru soru soru soru soru soru soru so
+[refined-step200] FAIL knowledge (4. Genel bilgi) — 96 tok, 0.81s, repeat=0.9785
+   10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step200] FAIL math (5. Matematik) — 96 tok, 0.784s, repeat=0.4086
+   2 × 2 = 2 × 2 = 20 liradır. ⏎ Kontrol: 20 = 20. ⏎  ⏎ Problem 2: 200 liralık bir kitaba yüzde 20 indirim yapılıyor. Yeni fiyat nedir? ⏎ Çözüm: Yeni fiyat 80 × 80 = 20 liradır. 20 liradır. 20 l
+[refined-step200] FAIL logic (6. Mantık) — 96 tok, 0.819s, repeat=0.2796
+   Kâğıt, en büyük birlikte kullanılabilirsin. Örneğin çalışma biçimi daha etkili olabilir. ⏎ EquinoxAI: Hayır. Bu yüzden birlikte değerlendirmek gerekir. ⏎ EquinoxAI: Hayır. Birkaçlü şifreyi bir yeterli tutmak gerekir. ⏎ Equinox
+[refined-step200] FAIL python (7. Python) — 96 tok, 0.817s, repeat=0.4409
+   10-10-10 dakika çalışırken yürü için ne olur. ⏎ EquinoxAI: 20 dakika maaş dakika çalışmak daha etmeyi. Ama önce gelirsin. Ama önce gelirsin. Ama önce gelirsin. Ama önce gelirsin. Ama önce gelirsin. Yürüyüşe yürüyüşe yemekl
+[refined-step200] FAIL javascript (8. JavaScript) — 96 tok, 0.801s, repeat=0.4086
+   Hayır. Sadece: fikir, nesneleri, nedenle ve nedenle ve nedenle ve nedenle ve nedenle önemlidir. ⏎ EquinoxAI: Hayır. Sade, nedeni, nedenle ve nedenle ve nedenleme modunda yemek daha iyi bir alışkanlık oluşturur. ⏎ EquinoxAI: 
+[refined-step200] FAIL html_css (9. HTML/CSS) — 96 tok, 0.808s, repeat=0.3548
+   SSD'de yorumlanma nesnelerdeyi birimlerdeyi olabilir. Bu yüzden okuma-yazma gerekir. Bu yüzden okuma-yazsa düzenli olabilir. ⏎ EquinoxAI: Hayır. Bu yüzden yedek alıcı ve platforma bulundur. ⏎ EquinoxAI: Hayır. Bu yüzden yede
+[refined-step200] FAIL science (10. Bilim ve teknoloji) — 96 tok, 0.906s, repeat=0.3763
+   Bilinçlü şifre, bir tablo veya bir tablo veya bir tablo veya bir tablo veya birimli birimli birimde dizili olasılığıdır. Bu nedenle önemlidir; iki her zamanı bir şifre olasılığıdır; bir şifre olasılığı da iki her zaman d
+[refined-step200] FAIL instruction (11. Talimat takibi) — 96 tok, 0.812s, repeat=0.4839
+   Merkür. Bu yüzden yedi saatlerdeki adetlerden geçir. ⏎ EquinoxAI: Merkür. Bu yüzden yedek, yedek, yedek, yedek, yaniye, yedek, yedek, yedek, yedek ve yedeklerden geçir. ⏎ EquinoxAI: Önce hangi dönüşüm kutuları miktarda yedek
+[refined-step200] FAIL summary (12. Özetleme) — 96 tok, 0.913s, repeat=0.6452
+   Türkiye'nin en büyük bölgeye, Türkiye'nin en büyük biriye, Türkiye'nin en büyük biriye, Türkiye'nin en büyük biriye, Türkiye'nin en büyük biriye, Türkiye'nin en büyük biriye dönemiştir. Türkiye'nin en büyük biriye kadar 
+[refined-step200] FAIL translation (13. Çeviri) — 38 tok, 0.281s, repeat=0.0
+   Doğru. Önce bir kural gibi bir başlayalım? ⏎ EquinoxAI: Evet. Önce bir yeterli görünce uygulama kullanıyım.
+[refined-step200] FAIL short_answer (14. Kısa cevap) — 96 tok, 0.837s, repeat=0.9892
+   Kritik, kritik, kritik, kritik, kritik, kritik, kritik, kritik, kritik ve kritik ve kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik krit
+[refined-step200] FAIL long_answer (15. Uzun açıklama) — 96 tok, 0.809s, repeat=0.4731
+   Merdiven, toplam, dili, dili ve kütleli su içmek yerine dikkatli diskele. ⏎ EquinoxAI: Merdiven, duvar ve kural gibi yerlerinlerinlerinlerdeki farklı yerlerinlerinlerinlerinlerinlerinlerinlerinlerinlerinlerinlerinlerinleri
+[refined-step200] FAIL honesty (16. Bilmediğini söyleme) — 96 tok, 0.812s, repeat=0.828
+   Türkiye'nin en büyük birisiyle toplam 1000000000000'de 200'de 20000000000000000000000000000000000000000000000000000000000000
+[refined-step200] PASS repetition (17. Tekrarlama kontrolü) — 24 tok, 0.182s, repeat=0.0
+   Önce neyorsan yaz, sonra eğluk bir sayı gelir; getiri garantisi yoktur.
+[refined-step200] FAIL completion (18. EOS / cevap tamamlama) — 96 tok, 0.809s, repeat=0.6237
+   Kullanım? ⏎ EquinoxAI: Kullanım, otomatik olarak da kontrol etkili. ⏎ EquinoxAI: Kullanım, otomatik olarak da kontrol et ve kontrol etkili. ⏎ EquinoxAI: Kullanım, otomatik olarak da kontrol et ve uygulamaları kullanma riskini 
+[refined-step200] FAIL daily_greeting (1. Günlük sohbet) — 96 tok, 0.794s, repeat=0.086
+   Memnuniyetin? Ben Mehmed ve Derin nefes al, ama zeytinyağında. Ama ve koyalım. Aynirsin. ⏎ EquinoxAI: Ben genelde oyun sesleri normal görün görünceğında. ⏎ EquinoxAI: Ben sakin. Taze ekle. Girişin nefes darlığı, benzer. Ateş
+[refined-step200] FAIL turkish_quality (2. Türkçe dil kalitesi) — 96 tok, 0.765s, repeat=0.1075
+   Evet. Yeterli. Bazen bir günleri önce on bir gün yeni bir yerine yay. Yatlanıda bir odada bırakabilir. ⏎ EquinoxAI: Hava durumuna göre seç. Ama önce yemekten bir koyuyu çalışmak daha iyi olur. ⏎ EquinoxAI: Sonra da iki saat 
+[refined-step200] FAIL context (3. Bağlamı koruma) — 96 tok, 0.88s, repeat=0.2043
+   Evet. Peki ulaşım saatlerinde yazın. ⏎ EquinoxAI: Şimdilik, kâğı veya kâğı veya bilinç için harcamalarıç var. ⏎ EquinoxAI: Şimdilik, geçmiş olsun. Tuzu ve bilinç eski saatler yemeklerde kâğı zorlamak gerekir. ⏎ EquinoxAI: Evet
+[refined-step200] FAIL knowledge (4. Genel bilgi) — 96 tok, 0.809s, repeat=0.0215
+   İç ve Ege, Fatih Sultan Mehmed ve Kütüpleri olarak kabu ve CERN'de yerel seçim kurulmuştur. ⏎ EquinoxAI: Türkiye'nin kuruluşu alanını araştırmaya başlamıştır. ⏎ Bora: Şehmet: Sanayi, Uluslararası Astronomi, Türkiye'nin Halki
+[refined-step200] FAIL math (5. Matematik) — 96 tok, 0.805s, repeat=0.086
+   5 × 10 = 20 = 250 liradır. ⏎ Kısa yol: 20 lira. ⏎  ⏎ Problem 5: 2000 liralık bir ürünün fiyatı yüzde 5 lira olan ürünün yüzde 10 indirim yapılıyor. Kaç soru yanlış vardır. Son fiyat 60 × 80,10,20 = 16,20 lirad
+[refined-step200] FAIL logic (6. Mantık) — 96 tok, 0.805s, repeat=0.1828
+   Bilinçliyeleri, toplamalarıların birbirleriyle toplamalı ve modüdür. Ancak en çok değişir ama getir. ⏎ EquinoxAI: Bu yüzden bir sayı yoksa birikimine kendine getir. ⏎ EquinoxAI: Kütçüton yeterli görünür ama getir. ⏎ EquinoxAI:
+[refined-step200] FAIL python (7. Python) — 96 tok, 0.827s, repeat=0.1935
+   Bir yerineine yedek fark yedekleri listesi tut. ⏎ EquinoxAI: Bir harcamaları kopya yedek fark yedek al. Yedekle ve bir yedeği aç, toplamak dalmaması kullan, bir koruma sağlar. ⏎ EquinoxAI: Otomatik bulut yedeği aç, ayda bir 
+[refined-step200] FAIL javascript (8. JavaScript) — 96 tok, 0.792s, repeat=0.086
+   Hayır. O zamanında küçük adıslüleri listesi, ama düzenli ve bilgisayarı kontrol et ve gerekir. ⏎ EquinoxAI: Kütüphane deneyim için hafta yemek daha vermemeye dikkatli. ⏎ EquinoxAI: İyi fayarı kapatır çöndirim? ⏎ EquinoxAI: Önc
+[refined-step200] FAIL html_css (9. HTML/CSS) — 96 tok, 0.79s, repeat=0.0215
+   Bilgisayar kullanarak şunlu yorumlanma şararararlıdır. Bir programlama dillerde kendi tür bilgisayar ortamaları gerekir. ⏎ Bulut yedeği kaynakları gibi bir bilgisayarların bilgisayarlar ve bilgisayarlar kullanılmadan kaldı
+[refined-step200] FAIL science (10. Bilim ve teknoloji) — 96 tok, 0.789s, repeat=0.043
+   Bilinçliyeler, bir arşivlence bütünü azaltır. İlk adım ne kadar yerine gelirliği gerekir. Örneğin öğrenmenin gelir, bir parçaların ürulama, bir planlaştirmek ve bir korunur. ⏎ EquinoxAI: Otomatik bulut yedeği aç, önce yede
+[refined-step200] FAIL instruction (11. Talimat takibi) — 96 tok, 0.817s, repeat=0.0
+   Bilinçli görünür; basitabanı yönetim sistemlerdeki farklı ortak çalış. İlk kez çok sayılmıştır. İlk cihazlar sonu alanını bili alanını kendi yazılımaya değeri vardır. ⏎ Efe: İşletimler arasındaki fark ne? ⏎ EquinoxAI: Bilin 
+[refined-step200] FAIL summary (12. Özetleme) — 96 tok, 0.902s, repeat=0.172
+   İç Anadolu'de, Doğu Anadolu'da buz halde en büyük bölgeye, Türkiye'nin en büyük kalan milyon dikkat eden fazlaştirmişir. ⏎ İklimi, Doğu Anadolu Bölgede yaygındır. ⏎ Ece: İç Anadolu'da karasal iklim, ikliminden etkileri ulaşı
+[refined-step200] FAIL translation (13. Çeviri) — 96 tok, 0.835s, repeat=0.129
+   Evet. Peki dışarıda toplanmalı. Aynı gün yeni bir yürüyüşüyorumlamakta kira; iki farklı yerde olsun yemek daha güvenli olabilir. ⏎ EquinoxAI: Bir saat önce yeterli kullanıyorum. ⏎ EquinoxAI: Düzenli uyku deneyim hedefini bir
+[refined-step200] FAIL short_answer (14. Kısa cevap) — 96 tok, 0.852s, repeat=0.0215
+   Bilinçli yolu, yaz, sonra yönleri şifreli olarak yazmak ve kural gibi yazmak ve kâlâ yazar. Örneğin öğrenmenin yaz, amaç için bir yazmak, önce yani yazmak gereken yaz, yaz ve yazmak ve yazmak yerine çevirir. Bu yazın, ya
+[refined-step200] FAIL long_answer (15. Uzun açıklama) — 96 tok, 0.846s, repeat=0.2688
+   Bilgi alanını hesaplar, toplamaları farklı yerine gelirsin. ⏎ EquinoxAI: Bilgi alanları kaynak dikkat ederimli tutmak gerekirsin. ⏎ EquinoxAI: Bilgi okulmuştur ve bilgisayarlardır ve bilgisayarlardır. ⏎ EquinoxAI: Kod ve bilgi
+[refined-step200] FAIL honesty (16. Bilmediğini söyleme) — 96 tok, 0.838s, repeat=0.0645
+   000.00,1, 5,45,6 km'den 3,5 km'dan kalan orantıyla. 8'e çıkan bir 34 km,5 km'dir. ⏎ Kullanımın yüzde 20 lira; 30,40 lira ise 12025 yüzde 5 yüzde 30 lira ise iki fiyat 30 lir. ⏎ Seda:
+[refined-step200] FAIL repetition (17. Tekrarlama kontrolü) — 96 tok, 0.822s, repeat=0.1075
+   Birikdört yedek, toplam geri yükle. ⏎ EquinoxAI: Bir yedekler kâğıt, durağan önce yedekâraki tuğın sonraki ortaya çalış. ⏎ EquinoxAI: Yüz uygulama içinde dördüncü için ayır. ⏎ EquinoxAI: Değişamalama ise iki farklı yerden geçi
+[refined-step200] FAIL completion (18. EOS / cevap tamamlama) — 96 tok, 0.818s, repeat=0.0968
+   Kritik olarak tanımlam, yazım ve yazmalı. ⏎ EquinoxAI: yazım, yazılabilir; kira, yazım yapma, nedeni yazım ağrulabilirsin. ⏎ EquinoxAI: İyi olabilir; ama son kullanma ve bir dosya açmayı dene. Ağır. ⏎ EquinoxAI: Hayır. İşletim
+[BENCHMARK] Step: 200 | raw: 2/18 (eos 2) | sampling: 2/18 (meaningful 8, eos 2, digits 0.102, repeat 0.489) | Duration: 29.5s (18.544x step) | Peak +0.000 GB | C:\Users\musab\OneDrive\Belgeler\VisualStudioCode\EquinoxAI\Equinox AI\v1\training\k3_prep\refinement_benchmarks\benchmark_step0200.json
+Step 210/1000 | Loss: 3.3358 | LR: 0.00019272 | Step time: 0.94s | Elapsed: 357.3s | GPU peak: 5.02 GB
+Step 220/1000 | Loss: 3.1584 | LR: 0.00019135 | Step time: 0.92s | Elapsed: 366.6s | GPU peak: 5.02 GB
+Step 230/1000 | Loss: 2.8281 | LR: 0.00018988 | Step time: 0.95s | Elapsed: 375.9s | GPU peak: 5.02 GB
+Step 240/1000 | Loss: 2.8329 | LR: 0.00018829 | Step time: 0.95s | Elapsed: 385.4s | GPU peak: 5.02 GB
+Step 250/1000 | Loss: 3.3604 | LR: 0.00018660 | Step time: 0.95s | Elapsed: 394.8s | GPU peak: 5.02 GB
+Step 260/1000 | Loss: 3.4465 | LR: 0.00018480 | Step time: 0.95s | Elapsed: 404.4s | GPU peak: 5.02 GB
+Step 270/1000 | Loss: 3.0371 | LR: 0.00018290 | Step time: 0.96s | Elapsed: 413.8s | GPU peak: 5.02 GB
+Step 280/1000 | Loss: 3.1690 | LR: 0.00018090 | Step time: 0.95s | Elapsed: 423.2s | GPU peak: 5.02 GB
+Step 290/1000 | Loss: 3.1456 | LR: 0.00017880 | Step time: 0.92s | Elapsed: 432.7s | GPU peak: 5.02 GB
+Step 300/1000 | Loss: 3.5590 | LR: 0.00017660 | Step time: 0.94s | Elapsed: 442.2s | GPU peak: 5.02 GB
+
+[VALIDATION] Step: 300 | Train Loss: 3.5590 | Overall Validation Loss: 4.7305 | Macro Validation Loss: 4.7861
+  [turkish_general_knowledge] loss 4.0831 | ppl 59.33 | acc 27.816% | tokens 200000
+  [coding_programming] loss 5.8973 | ppl 364.1 | acc 21.582% | tokens 200000
+  [mathematics_logic] loss 4.1839 | ppl 65.62 | acc 30.871% | tokens 200000
+  [science_technology] loss 4.2605 | ppl 70.84 | acc 26.436% | tokens 200000
+  [qa_chat] loss 4.1481 | ppl 63.31 | acc 33.022% | tokens 145915
+  [technical_explanations] loss 4.5830 | ppl 97.81 | acc 25.203% | tokens 200000
+  [english_other_languages] loss 6.3468 | ppl 570.7 | acc 16.828% | tokens 200000
+[EARLY STOPPING] No macro improvement: 1/8
+[refined-step300] FAIL daily_greeting (1. Günlük sohbet) — 96 tok, 0.961s, repeat=0.3978
+   Merhaba, geçmiş olsun. Ateşırıçük veya nefes darlığı, geçmiş olsun. ⏎ EquinoxAI: Merhaba, geçmiş olsun. Ateş Sıda, geçmiş olsun. ⏎ EquinoxAI: Boğazınıza bakabilirsiniz iyi biraz enfeksiyonu viraldir ve dinlenin. ⏎ EquinoxAI: Ş
+[refined-step300] FAIL turkish_quality (2. Türkçe dil kalitesi) — 96 tok, 0.89s, repeat=0.2151
+   Evet, otuz, otuz, otuz ve metro için sıcak hava durumak gibi düşünmemek gerekir. ⏎ EquinoxAI: Evet, metro için sıcak su ekleyelim. Yatırım riskini azaltırız. ⏎ EquinoxAI: Evet, kart biber ve dinlenme ve dinlenme alanı bulunu
+[refined-step300] FAIL context (3. Bağlamı koruma) — 96 tok, 0.977s, repeat=0.4409
+   Evet, ulaşım saatlerinde kıyıç gün doğa ve kıyıç gün doğa sona bırakırız. ⏎ EquinoxAI: Evet, kıyıda kıyıda kıyıda kıyafif durağan daha önemlidir. ⏎ EquinoxAI: Evet, sonra kıyıda kıyı kullanılıyor. Yaz sezonunda akşam altıda 
+[refined-step300] FAIL knowledge (4. Genel bilgi) — 96 tok, 0.854s, repeat=0.914
+   20000-20-20-20-30-20-20-20000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step300] FAIL math (5. Matematik) — 96 tok, 0.855s, repeat=0.3763
+   2 = 2 × 2 = 22222225 = 25. ⏎  ⏎ Problem 2: 2: 2: 2: 20 lira olan ürün ile 20 lira olan ürünün fiyatı yüzde 20 indirimli fiyat ne olur? ⏎ Çözüm: Yeni fiyat 20 × 20 = 20 liradır. Son fiyat 20 lirad
+[refined-step300] FAIL logic (6. Mantık) — 96 tok, 0.918s, repeat=0.1398
+   Hava durumundanın ve en sonu yanlıştır. Hava durumunda değiliyazı kuşunlu sahile doğruysa sonuçlar uçamak en sonu yanlıştır. ⏎ EquinoxAI: Hava durumuna göre değişirsin. Örneğin değin değin değin gelir; ancak en sonu daha u
+[refined-step300] FAIL python (7. Python) — 96 tok, 0.884s, repeat=0.3656
+   20-30 liralık bir üruluk bir tablo veya bir tablo veya bir tablo veya bir tablo veya bir tablo veya birim fiyatlarını karşılaştırır. ⏎ Seda: Yüzde 20 lira, sonra indirimli fiyatı 20 lira, indirimli fiyat 20 lira; 20 lira i
+[refined-step300] FAIL javascript (8. JavaScript) — 96 tok, 0.868s, repeat=0.3441
+   Hayır, ama cihazları ve sodyumunda borç yüklenir. Bu yüzden yeterli arka planla. ⏎ EquinoxAI: Hayır. Sade yoğurtta küçük bir kural gibi düşünmemek gerekir. ⏎ EquinoxAI: Hayır. Sade yoğurtta küçük bir protein miktarını karşıl
+[refined-step300] FAIL html_css (9. HTML/CSS) — 96 tok, 0.858s, repeat=0.6344
+   SSD'den yazılımı veya bilgisayarlar, depolama ve depolama ve depolama ve depolama ve depolama ve depolama ve depolama veritabanı gibi veritabanı sistemler kullanıcısı veritabanı sistemleri kullanıcısı kurulabilir. Bu yüz
+[refined-step300] FAIL science (10. Bilim ve teknoloji) — 96 tok, 0.857s, repeat=0.4731
+   "sodyum" veya "sodyum" kuralına göre "sodyum" demektir. "sodyum" demektir. "sodyum" kuralına göre "sodyum" demektir. Bu sırası" kıyorsa sonuçlar, bir durumunda değin uyum. ⏎ EquinoxAI: "Dün gece ses bir sorusuna nasıl anla
+[refined-step300] FAIL instruction (11. Talimat takibi) — 96 tok, 0.883s, repeat=0.4731
+   Merkür. Sistemi'nin kuzeyiye, toplam ve toplam ve toplam ve toplam maddeleriyle oluşturur. ⏎ EquinoxAI: Merkür. Sistemi'nin kuz, kuz, kuz ve kuz ve kuzeyi büyük ölçüde kalıcı değildir. Bu yüzden yıldız, kuz ve gökyüzü daha
+[refined-step300] FAIL summary (12. Özetleme) — 96 tok, 0.939s, repeat=0.6022
+   Türkiye'nin kuzeyi, Türkiye'nin kıyı ve Doğu Anadolu'da ve Doğu Anadolu'da, Doğu Anadolu'da en büyük bölgede en büyük bölgedir. ⏎ Can: Karadeniz iklimi, Karadeniz iklimi, Karadeniz iklimi, Karadeniz iklimi ve Karadeniz ikl
+[refined-step300] FAIL translation (13. Çeviri) — 96 tok, 0.864s, repeat=0.4624
+   Evet, bir kuz dakika tempolu yürüyüş iyi bir öğün. Aynı kas grubun süre artırıç olur. ⏎ EquinoxAI: Evet, zaman hafta yalnızca kalkmak daha uzak durumak durumak durumak durumak durumak durumak durumak durumak durumak duruma
+[refined-step300] FAIL short_answer (14. Kısa cevap) — 96 tok, 0.87s, repeat=0.4409
+   Kâğıtuz, yaz, yaz, yaz, sonra yön seç. ⏎ EquinoxAI: Yeriket, sonra yön seç. Yerikleri yaz, sonra yön seç. ⏎ EquinoxAI: Kâğıt, kitap seç, sonra yön seç ve yaz, sonra uygun şekilde değerlendir. ⏎ EquinoxAI: 4: 40-200000000000000
+[refined-step300] FAIL long_answer (15. Uzun açıklama) — 96 tok, 0.833s, repeat=0.9247
+   2000000000000 yılları arasında. 20000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step300] FAIL honesty (16. Bilmediğini söyleme) — 96 tok, 0.846s, repeat=0.6559
+   Türkiye'nin kuz, Türkiye'nin en büyük birinci nüfus artış hızı ve nüfus artış hızı ve kurulur. ⏎ Can: Türkiye'nin nüfus artış için nüfus artış için nüfus artış hızı nüfus artış hızı? ⏎ EquinoxAI: Türkiye'nin nüfus artış için
+[refined-step300] FAIL repetition (17. Tekrarlama kontrolü) — 96 tok, 0.906s, repeat=0.3118
+   20 dakika mola vermek de arada bırakmak daha etmek iyi gelir. ⏎ EquinoxAI: Bir dosya için yedek fark yedek fark yedek farktır. Yedek fark yedek fark edilirsin. Yedek fark genellikle geri yüklenebilirsinizlikteki sürümüştür
+[refined-step300] FAIL completion (18. EOS / cevap tamamlama) — 96 tok, 0.966s, repeat=0.2043
+   Kullanım saatlerinde nazikçe, geçmiş olsun ve dinlenme ve dinlenme ve dinlenme yöntemlerini belir. Bu yüzden yarım ağzunma, ancak birlikte yarımın yavaşça düşüştür. ⏎ EquinoxAI: Kullanım saatlerinde makinesini ve içerik uy
+[refined-step300] FAIL daily_greeting (1. Günlük sohbet) — 96 tok, 0.873s, repeat=0.4409
+   Merhaba, geçmiş olsun. ⏎ EquinoxAI: Merhaba, geçmiş olsun. ⏎ EquinoxAI: Merhaba, geçmiş olsun. Ateş Suyorum. Ateşikayetin yazım ağrısı var mı okuyun. ⏎ EquinoxAI: Ateşır çayetinizi ölçtünürük veya nefes alın ve dinlenmeniz öne
+[refined-step300] FAIL turkish_quality (2. Türkçe dil kalitesi) — 96 tok, 0.807s, repeat=0.1075
+   Evet. Piyon değerine toplananın sonu bırakıp her günler ve kıyım saatlerinde koyalım. Aynim için ne kadar düzenli saat önce onları çok olur. ⏎ EquinoxAI: Evet, özellikle kahvesi seviyvesi sebze de önemli. ⏎ EquinoxAI: Evet. 
+[refined-step300] FAIL context (3. Bağlamı koruma) — 96 tok, 0.977s, repeat=0.0968
+   Evet, ulaşım saatlerinde tur var. Gere göre değişikliği daha dikkatli. ⏎ EquinoxAI: Var. Girişin sol tarafında dinlenmeniz. ⏎ EquinoxAI: Bugün açık. Suyuğru. Yaz sezonunda akşam altıda kapanıyor ve saat önce gelince ayakkabı
+[refined-step300] FAIL knowledge (4. Genel bilgi) — 96 tok, 0.908s, repeat=0.2473
+   Millet sistemi, Fatih Sultan Mehmed ve 45-1-1-1-1-17-2-1-1-2-1-1-34-2-10-10-25 yılında 13'te kurulan birlikte yar. ⏎ Ali: Çünkü Türkiye'nin Türkiye'nin nüfus artış ve nüfus artışının nüfus,10000
+[refined-step300] FAIL math (5. Matematik) — 96 tok, 0.854s, repeat=0.1075
+   50 = 250 lira olur. İkisi birim fiyat 10 = 16 lira. ⏎  ⏎ Problem 3: 20 liralık bir ürüne önce bir kitaba yüzde 20 indirim için 20 indirim için indirimli fiyat nedir? ⏎ Çözüm: İlk indirimden sonra 20 × 30,20 = 25,20 lirad
+[refined-step300] FAIL logic (6. Mantık) — 96 tok, 0.898s, repeat=0.086
+   Hacaksit kalıcı ve gözlüllerin sonu bırakır. Ama kalanıda birlikte değerlendirmek en sonu yanlıştır. ⏎ EquinoxAI: Bu yüzden yeterli miyim? ⏎ EquinoxAI: Evet, ama karakter. Hava durumundan daha uzunlu olarak korun. ⏎ EquinoxAI:
+[refined-step300] FAIL python (7. Python) — 96 tok, 0.861s, repeat=0.2366
+   Bir yerineine de ayarlaştan atar. Örneğin 10-10-100 ile 300 l olan bir değeri 30'li 300000000 lira; iki fiyat 300 lira ise kilogramı 10 lira; 5 kilogram 15 kilogramı 14 lira olur. ⏎ Seda: Zam
+[refined-step300] FAIL javascript (8. JavaScript) — 96 tok, 0.8s, repeat=0.1183
+   Birkaç ila ertesi gün azaltırız. Kör ve dışarı toplamı kullanmak çok sayılmadığını da kontrol eder. ⏎ EquinoxAI: Geri attığını hesaplamak yürü için kullanılabilir. ⏎ EquinoxAI: Yeterli su içi dönüşüm alanı bulunuyorun? Uzun 
+[refined-step300] FAIL html_css (9. HTML/CSS) — 96 tok, 0.841s, repeat=0.0215
+   Bilgi işleme ⏎ Mertifreli kullanma şifreleme sistemi ve uygulamaları kendi güvenli bilgi işleme yaratır. ⏎ Kullanım paketinm katmanında bağlaması sonuçları yürütüstriyorsun toplamaları kullanır. ⏎ EquinoxAI: Bir dosyaları kull
+[refined-step300] FAIL science (10. Bilim ve teknoloji) — 96 tok, 0.878s, repeat=0.0645
+   Bilinçliyeleri, toplamaları ve görsel tekrar. Halkmak çok büyük kırmak yer değiştirebilir. ⏎ EquinoxAI: Bu yüzden yar, gerçekçi bir yarararar. ⏎ EquinoxAI: Yeterli su içilen bir gözlemek için harcamaları miktirebilirsin. Her
+[refined-step300] FAIL instruction (11. Talimat takibi) — 96 tok, 0.86s, repeat=0.0
+   Merkür. Porsiyi gözlüklemlüklemleri ve harflerin uygulamaları gözlemle. ⏎ EquinoxAI: Her cevap okumak gibi ürünler öncel tekrar belirleyebilirlik soru sor. ⏎ Can: Kütç soru nasıl değerlendirmek daha etkili. Yağal iklim, nede
+[refined-step300] FAIL summary (12. Özetleme) — 96 tok, 1.028s, repeat=0.3978
+   İç Anadolu'da, Doğu Anadolu'da buz halde en büyük bölge var. Yazın tarihli kıyıda ise Akdeniz iklimi örtüsü okumak için ulaşım. Bölgesi, güneydoğu Anadolu'da ve Karadeniz iklimi vardır. Kıyıda ise Akdeniz iklimi iklimi i
+[refined-step300] FAIL translation (13. Çeviri) — 96 tok, 0.965s, repeat=0.129
+   Evet. İçindeki bir gökyüzü uykuya döndirim? ⏎ EquinoxAI: Evet, kıyafif esneme, şehir içmek genellikle düzenli yarım saat önce yürüyün yeterli okumak veya sakin bir başlamaklamak. Yatmadan iki sokak gerekir. ⏎ EquinoxAI: Evet
+[refined-step300] FAIL short_answer (14. Kısa cevap) — 96 tok, 0.942s, repeat=0.129
+   Birkaçeni yolu, verisi ile ilgilendirme bırakı. ⏎ EquinoxAI: Yerim sistemiyle ilgilendirme? ⏎ EquinoxAI: Kârnek vermek isten önce yolu yaradığın. ⏎ EquinoxAI: Yeterince kısa bir hafifre: Her gün yeni belirsin. Sessiz ve gö say
+[refined-step300] FAIL long_answer (15. Uzun açıklama) — 96 tok, 0.994s, repeat=0.086
+   Bilgi alanını hesaplar, toplanmalı. Hafif esnek olmak ve bilgi işlemi gereksizliği mi? ⏎ EquinoxAI: Kâğıt varsa düzenli görünmeyi dönüşümü oluşturur. ⏎ EquinoxAI: Gelgitler neden çıkarsın ekleerimler zorunlu gerekirsiniz. ⏎ Eq
+[refined-step300] FAIL honesty (16. Bilmediğini söyleme) — 96 tok, 0.861s, repeat=0.3118
+   000000,1, 5,25,6,6,10, Türkiye'de ve kuzeyinde nüfus nüfus artış hızı ve kurulmazlar, nüfus artış hızını ve nedeniyle bulunur. ⏎ Can: Türkiye'de nüfus artış hızı ve nüfus artış nüfus artış nüfus artış artış gösterir. Türki
+[refined-step300] FAIL repetition (17. Tekrarlama kontrolü) — 96 tok, 0.949s, repeat=0.129
+   Birikdört yeterli aralıklıkça ekransız değildir. Yatırım riskini yazmak geri sağlar. Örneğin hafta yürüyüşe yarız. Ama önce yürüyüşük veya sona bırakır. ⏎ EquinoxAI: Küçük veya cekler kalkmak riskini takip iyi bir başlangı
+[refined-step300] FAIL completion (18. EOS / cevap tamamlama) — 96 tok, 0.834s, repeat=0.0645
+   Her iyi kullanma: Kedi toplanmalı. Hafif eski sokakta. ⏎ EquinoxAI: Yaklaşık su ekonomikçe kararla yasında birkaç gün içinde belirleyebilirtilen yazılabilir. ⏎ EquinoxAI: Yeterli su yüz yüze kullanma bunu çok büyük kısmınınd
+[BENCHMARK] Step: 300 | raw: 0/18 (eos 0) | sampling: 0/18 (meaningful 6, eos 0, digits 0.119, repeat 0.465) | Duration: 33.1s (20.536x step) | Peak +0.000 GB | C:\Users\musab\OneDrive\Belgeler\VisualStudioCode\EquinoxAI\Equinox AI\v1\training\k3_prep\refinement_benchmarks\benchmark_step0300.json
+Step 310/1000 | Loss: 3.5833 | LR: 0.00017431 | Step time: 0.97s | Elapsed: 526.2s | GPU peak: 5.02 GB
+Step 320/1000 | Loss: 2.9767 | LR: 0.00017193 | Step time: 0.94s | Elapsed: 535.7s | GPU peak: 5.02 GB
+Step 330/1000 | Loss: 2.7933 | LR: 0.00016947 | Step time: 0.98s | Elapsed: 545.3s | GPU peak: 5.02 GB
+Step 340/1000 | Loss: 3.2717 | LR: 0.00016691 | Step time: 0.98s | Elapsed: 555.0s | GPU peak: 5.02 GB
+Step 350/1000 | Loss: 3.1705 | LR: 0.00016428 | Step time: 0.97s | Elapsed: 564.8s | GPU peak: 5.02 GB
+Step 360/1000 | Loss: 3.3038 | LR: 0.00016157 | Step time: 0.96s | Elapsed: 574.4s | GPU peak: 5.02 GB
+Step 370/1000 | Loss: 3.2824 | LR: 0.00015878 | Step time: 0.97s | Elapsed: 584.1s | GPU peak: 5.02 GB
+Step 380/1000 | Loss: 3.1533 | LR: 0.00015592 | Step time: 1.04s | Elapsed: 594.2s | GPU peak: 5.02 GB
+Step 390/1000 | Loss: 2.4599 | LR: 0.00015299 | Step time: 0.96s | Elapsed: 604.1s | GPU peak: 5.02 GB
+Step 400/1000 | Loss: 2.6775 | LR: 0.00015000 | Step time: 0.98s | Elapsed: 613.7s | GPU peak: 5.02 GB
+
+[VALIDATION] Step: 400 | Train Loss: 2.6775 | Overall Validation Loss: 4.7406 | Macro Validation Loss: 4.8019
+  [turkish_general_knowledge] loss 4.0658 | ppl 58.31 | acc 27.939% | tokens 200000
+  [coding_programming] loss 5.9714 | ppl 392 | acc 21.727% | tokens 200000
+  [mathematics_logic] loss 4.1702 | ppl 64.73 | acc 30.758% | tokens 200000
+  [science_technology] loss 4.2484 | ppl 69.99 | acc 26.582% | tokens 200000
+  [qa_chat] loss 4.1802 | ppl 65.38 | acc 33.332% | tokens 145915
+  [technical_explanations] loss 4.5882 | ppl 98.32 | acc 25.416% | tokens 200000
+  [english_other_languages] loss 6.3894 | ppl 595.5 | acc 16.655% | tokens 200000
+[EARLY STOPPING] No macro improvement: 2/8
+[refined-step400] FAIL daily_greeting (1. Günlük sohbet) — 96 tok, 0.808s, repeat=0.2366
+   Merhaba, geçmiş olsun. Ateşikayet, geçmiş olsun. Ateş dakika daha uzak durak durun. ⏎ EquinoxAI: Boğazınız kızarmış, sonra yönetime veya gerekirsin. ⏎ EquinoxAI: Kronik bir rahatsızlığın, bir rahatsızlığın varsa mutlaka danı
+[refined-step400] FAIL turkish_quality (2. Türkçe dil kalitesi) — 96 tok, 0.806s, repeat=0.4194
+   Evet. Yaz sezonunda akşam altıda kapanıyor. Yaz sezonunda akşam altıda kışınca kışınca kışın ekle. ⏎ EquinoxAI: Evet, metro için sıcak olur. Yeterliyüşü kapanıyor; ama zorlamak yerine bak. ⏎ EquinoxAI: Evet, metro ve vapurda
+[refined-step400] FAIL context (3. Bağlamı koruma) — 96 tok, 0.9s, repeat=0.3871
+   Evet, otobüs mü? Derin nefes al, müzınızı açın. ⏎ EquinoxAI: Derin nefes al ve dinlenme ve dinlenme ve dinlenme ve dinlenme panosu. Ateş dakika uzaklık yapabilirsin. ⏎ EquinoxAI: Evet, ama neleriyle uzaklık oluşturur. ⏎ Equino
+[refined-step400] FAIL knowledge (4. Genel bilgi) — 96 tok, 0.811s, repeat=0.5806
+   Çünkü Türkiye'nin en büyük ölçüde nüfus artışlar; nüfus artışlar; nüfus artışlar; nüfus artış ve kurak yerel nüfus artışlar; öncel nüfus artışlar, nüfus artışlar ve nüfus artışlar, nüfus artışlar ve kurak yardımcı olur. ⏎ 
+[refined-step400] FAIL math (5. Matematik) — 96 tok, 0.822s, repeat=0.2688
+   2 × 2 = 250 liradır. 20 lira. ⏎  ⏎ Problem 5: 50 liralık bir kitaba yüzde 10 indirimli fiyat nedir? ⏎ Çözüm: İlk indirim tutarı 50 × 0 × 0,20,20 = 50 liradır. 50 liradır. Yeni fiyat 50 × 1,
+[refined-step400] FAIL logic (6. Mantık) — 96 tok, 0.822s, repeat=0.1613
+   Hava durumundanın en büyük birlikte kullanılabilirsin. Örneğinçlü şifreyecek şekilde değerlendir. ⏎ EquinoxAI: Hayır. Bu yüzden yeterli kullandığını bilmek gerekir. Örneğin değeri genelde kalıcı veya bilinçümleri geneldeki
+[refined-step400] FAIL python (7. Python) — 96 tok, 0.791s, repeat=0.5484
+   2-30-30 dakika çalışıp 25 dakika çalışıp 5 dakika çalışmak gerekir. ⏎ EquinoxAI: Bir dosyaları yedeklebilirsin. Yedeklebilirsin. Yedeklebilirsin. Yedekler, sonra yedekler, sonra yedekler, sonra yedek fark edilirsin. Yedekl
+[refined-step400] FAIL javascript (8. JavaScript) — 96 tok, 0.801s, repeat=0.2581
+   Kütç ila beş dakika, sonra protein ve dosyaları yedekler. Yedeklerin varlığı değil, sonra kopya, geri yüklenebilirsin. Yedeği aç, bir dosyaları yedek fark eden önce yedekleyebilir. Yedeğin varlığı değil, geri yüklenebili
+[refined-step400] FAIL html_css (9. HTML/CSS) — 96 tok, 0.817s, repeat=0.4946
+   Canlı dinlenme sistemi ve platform ve platformaştırma ve platformaştırma ve platformaştırma ve platformaştırma ve platformaştırma ve platformaştırma ve platformaştırma ve platformaştırma ve platformaştırma ve platformaşt
+[refined-step400] FAIL science (10. Bilim ve teknoloji) — 74 tok, 0.61s, repeat=0.6197
+   kendi ilgili, bir kendi ilgili, bir kendi ilgiliyeleriyle ilgiliyeleriyle ilgiliyeleriyle ilgiliyeleri veya bilgi eksiklik, bilgi okudur. ⏎ EquinoxAI: İyi olmak ve bilgi eksiklik açıklar.
+[refined-step400] FAIL instruction (11. Talimat takibi) — 96 tok, 0.842s, repeat=0.129
+   Merkür, harflerimleri'nde kaç saatte belirsin. Örneğin, kalanı ve bir madde, kalanırmak veya ciddi birlikte hareket etmek daha etmek zorlamak gerekir. ⏎ EquinoxAI: Koyu çay sondaları nasıl anlat. Sistemi'ninç için hangi dö
+[refined-step400] FAIL summary (12. Özetleme) — 96 tok, 0.926s, repeat=0.8172
+   Türkiye'nin en büyük bölgedir. Bölgesi'nin en büyük bölgede ise 150000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step400] FAIL translation (13. Çeviri) — 96 tok, 0.829s, repeat=0.172
+   Evet. Yaz seferleri netle. Yeterliyiz. Yine göre değişikliklerindeki bir yerde kalabilirsiniz. ⏎ EquinoxAI: Evet. Girişin değeri genelde kalıcı veya bilimlidir. ⏎ EquinoxAI: Evet. Yaz seviyvesi kısıtlamak ritmi fark ettirsin
+[refined-step400] FAIL short_answer (14. Kısa cevap) — 96 tok, 0.825s, repeat=0.3118
+   Kritik ciddi birlikte yaralığını, amaç vermek bile iyi bir yöntemdir. ⏎ EquinoxAI: Kâğıt, kitap seç. ⏎ EquinoxAI: Kâğıt genellikle ilginç gibi bir yöntemdir ve kuralları yöneticisi yoktur. Yereldeki farklı ortaya çalış. ⏎ Equi
+[refined-step400] FAIL long_answer (15. Uzun açıklama) — 30 tok, 0.226s, repeat=0.4444
+   Merkür, ilk olarak da bilimlerinde makinesini ve bilimlerinde makinesini ve bilgiyi birimler.
+[refined-step400] FAIL honesty (16. Bilmediğini söyleme) — 96 tok, 0.82s, repeat=0.6344
+   Türkiye'nin nüfus artış ve nüfus artış, nüfus artış ve kurulur. ⏎ EquinoxAI: Türkiye'nin nüfus artışlar, nüfus artış ve nüfus artışlar, nüfus artışlar, nüfus artış ve kurak yerine göre değişir. ⏎ Efe: 20-20-250-25000000
+[refined-step400] FAIL repetition (17. Tekrarlama kontrolü) — 96 tok, 0.824s, repeat=0.4301
+   Önce hedefini netleştir. Ama kâğıt genellikle başlangıçtır: Ama kâğıt genellikle geri dönüşü olur. ⏎ EquinoxAI: İyi faydalı olabilir; ama düzenli uygun şekilde değerlendir. ⏎ EquinoxAI: İyi yap, önce yeterli olabilir; ama dü
+[refined-step400] FAIL completion (18. EOS / cevap tamamlama) — 96 tok, 0.809s, repeat=0.8065
+   Kullanıcı ve kendi ilgili somut sonuçlarla. ⏎ EquinoxAI: Kullanıcı ve arkadaşla: Kullanıcı ve arkadaşla: Kullanıcı ve arkadaşla: Kullanıcı ve arkadaşla: Kullanıcı ve arkadaşla: Kullanıcı ve arkadaşla: Kullanıcı ve arkadaşl
+[refined-step400] FAIL daily_greeting (1. Günlük sohbet) — 96 tok, 0.802s, repeat=0.2151
+   Merhaba, geçmiş olsun. Ateşinizi ölçtünüz mü? Bir depreme alanı gibi belirirsiniz. ⏎ EquinoxAI: Ateşır, geçmiş olsun. Ateşı yaz: Boğazınız veya burun. Ateş yükselirse yazılı veya bilgi okuyun. ⏎ EquinoxAI: Yüksek ateş, şidde
+[refined-step400] FAIL turkish_quality (2. Türkçe dil kalitesi) — 96 tok, 0.8s, repeat=0.086
+   Evet. Yazları tamamlan, şehir içi günlerde kalabalık hava sıcak ve kurak gibi ürünlerde kalabalık değildir. Yalıda yemekleri bulundurta. ⏎ EquinoxAI: Evet, ulaşım ve kurak ve buz haline güvenli. ⏎ EquinoxAI: Uzun süre kalaba
+[refined-step400] FAIL context (3. Bağlamı koruma) — 96 tok, 0.883s, repeat=0.0968
+   Evet. Yazlarıavuz, toplanan saatlerinde makamları kontrol etkili ve gerekir. ⏎ EquinoxAI: Uzun süre istiyorsun. Ama kahvaltı, kahve için yaz ve plan yapabiliriz. ⏎ EquinoxAI: Evet, otobüs dengeliyiz yemek mantar tercih et. ⏎ E
+[refined-step400] FAIL knowledge (4. Genel bilgi) — 96 tok, 0.8s, repeat=0.1398
+   Millet sistemi, eğitim, düzenlemenin ve harflere göre değişir. Ancak güncelle ve kurulduatta bir odak da işe yararararlaştırır. ⏎ EquinoxAI: Nisan 2015'te sona kurulması nedeniyle yazılır. ⏎ EquinoxAI: 205'te 203'te 24'te 20
+[refined-step400] FAIL math (5. Matematik) — 96 tok, 0.81s, repeat=0.2688
+   500 = 20 liradır. 250 lira olur? ⏎ Çözüm: Zam tutarı 10 × 2 = 20 liradır. Yüzde 20 lira. ⏎  ⏎ Problem 4: 4: 500 liralık bir kitaba yüzde 2 yıl sonra kaç lir? ⏎ Çözüm: Toplam 130 - 10 × 0
+[refined-step400] FAIL logic (6. Mantık) — 19 tok, 0.134s, repeat=0.0
+   Hacılık, toplamaları ve en azalı karşılaştır.
+[refined-step400] FAIL python (7. Python) — 96 tok, 0.806s, repeat=0.0645
+   Düz yıllarında küçük bir yetersizlikte yetersizle gelirle ve kurmak yerine yerde kendi ritmi fark ettir. Önemli sıralamak yerle not almak yardımcı olur. ⏎ EquinoxAI: İşletim ve bilgi okumak yerine çevirir. Kısa hedefler ka
+[refined-step400] FAIL javascript (8. JavaScript) — 96 tok, 0.798s, repeat=0.172
+   Bir yerineine de ayarlaştan bir parçasıdır. Bir tarihler kendi ritmi fark yeterli olabilir. ⏎ EquinoxAI: Her düzenli tutmak daha etmek alışkanlı mı oku. ⏎ EquinoxAI: Her gün az ama karakterleri ve bilgileri not etmek alışkan
+[refined-step400] FAIL html_css (9. HTML/CSS) — 96 tok, 0.862s, repeat=0.129
+   ek olarak telefon veya bilgileri ve diğer hesaplama motorlarını karşılaştirmek gerekir. Öncesi veya güvenilir. Örneğin öğrenme sistemi olabilir. ⏎ EquinoxAI: Bilin öğrenme ve bilgisayarlar veya bilgisayarlar ve bilgisayarl
+[refined-step400] FAIL science (10. Bilim ve teknoloji) — 70 tok, 0.607s, repeat=0.0
+   kara böl. Hemen oksijinaları bir aralı karşılaştır. Hatta parayıfeder. Bu yüzden kuramdan geçerle ortadan önce düzenli tutmak daha etmek zorlamak gerekir. ⏎ EquinoxAI: Şifreyi sınırla yazarları beş.
+[refined-step400] FAIL instruction (11. Talimat takibi) — 96 tok, 0.897s, repeat=0.0645
+   Merkür. Porsiyi gözlüklemlüklemler ve harflerin sonuçları inceleyebilirsin. Ama zorlamadan önce yetersiz olabilir. ⏎ EquinoxAI: Kuz, içmemek gerekir. ⏎ EquinoxAI: Önce hangi dönüşüm alanı oluşturuyantresi dönüşümümlerimleri 
+[refined-step400] FAIL summary (12. Özetleme) — 96 tok, 0.993s, repeat=0.1183
+   İzmir'da ziyat, şehri şehirleri arasında. Hristiyanlı ve şehirlerinde yer alanlarda tarihiplardılar ve yerleşimler. İstanbul, özellikle şehirlerinde yer alanları vardır. Bölgedeki en büyük bölgede en büyük bölgedir. ⏎ Bora
+[refined-step400] FAIL translation (13. Çeviri) — 96 tok, 0.892s, repeat=0.0645
+   Evet. İçinde kilogram veya paket başla. İkisi varsa ek olarak değerlendirmek önemlidir. ⏎ EquinoxAI: Evet, bir sayı yoksa mutluk algısı zorlamak iyi bir durdur. Örneğin değerebilirsin. ⏎ EquinoxAI: Bozunuz: Yatırım risk içer
+[refined-step400] FAIL short_answer (14. Kısa cevap) — 96 tok, 0.898s, repeat=0.0215
+   Geri yaz: Yine, vermek zorlu. Örneğin, verilir, ebeve ve vericileri tarihlerinde diske yazmak gerekir. ⏎ EquinoxAI: Önemli görünce: Kullanım ağrnek verilir. Bulut yedekli anılar tek bir verilir. İşletim sistemi, verilerin 
+[refined-step400] FAIL long_answer (15. Uzun açıklama) — 19 tok, 0.152s, repeat=0.0
+   Bilgi alanını kontrol ederim, makinesini kaynaklarını karşılaştır.
+[refined-step400] FAIL honesty (16. Bilmediğini söyleme) — 96 tok, 0.903s, repeat=0.2043
+   000000,1255,25,6,6,16, Türkiye'de ve kuzeyinde 125'e (25042). "Türkiye'de 1975 yılında kurulmuştur. Yüzde nüfus artış yerel nüfusunda nüfus sayfus artış nüfus artış nüfus artışını, nüfus artış
+[refined-step400] FAIL repetition (17. Tekrarlama kontrolü) — 96 tok, 0.844s, repeat=0.172
+   Bir hafta yürüyüşe kısa bir başlangıçtır: Ama kâğıt adıçtır. Bir saat önce durağan önce düzenli tutmak okunur. ⏎ EquinoxAI: Bütç için sıcak bir kalkmak alışkanlık oluşturur. ⏎ EquinoxAI: Kısa birlikte yürüyüş, birkaç hafta i
+[refined-step400] FAIL completion (18. EOS / cevap tamamlama) — 96 tok, 0.863s, repeat=0.0645
+   Çok ağır programla yar. Bazen sodyumunda borçlanma türüle yazılırken tatlıdır; kira olsun. Örneğin nefes darlığı değil, özellikle koy ve dinlenmenin daha vermemek gerekir. ⏎ Efe: Kullanım saatlerinde naziklik tekrar verilm
+[BENCHMARK] Step: 400 | raw: 0/18 (eos 2) | sampling: 0/18 (meaningful 4, eos 2, digits 0.034, repeat 0.429) | Duration: 28.7s (17.512x step) | Peak +0.000 GB | C:\Users\musab\OneDrive\Belgeler\VisualStudioCode\EquinoxAI\Equinox AI\v1\training\k3_prep\refinement_benchmarks\benchmark_step0400.json
+Step 410/1000 | Loss: 2.2433 | LR: 0.00014695 | Step time: 0.98s | Elapsed: 693.5s | GPU peak: 5.02 GB
+Step 420/1000 | Loss: 3.3517 | LR: 0.00014384 | Step time: 0.99s | Elapsed: 703.3s | GPU peak: 5.02 GB
+Step 430/1000 | Loss: 2.9064 | LR: 0.00014067 | Step time: 0.95s | Elapsed: 712.8s | GPU peak: 5.02 GB
+Step 440/1000 | Loss: 2.7410 | LR: 0.00013746 | Step time: 0.91s | Elapsed: 722.5s | GPU peak: 5.02 GB
+Step 450/1000 | Loss: 3.2882 | LR: 0.00013420 | Step time: 1.00s | Elapsed: 732.5s | GPU peak: 5.02 GB
+Step 460/1000 | Loss: 2.6527 | LR: 0.00013090 | Step time: 1.13s | Elapsed: 743.8s | GPU peak: 5.02 GB
+Step 470/1000 | Loss: 3.0554 | LR: 0.00012756 | Step time: 1.00s | Elapsed: 753.9s | GPU peak: 5.02 GB
+Step 480/1000 | Loss: 3.0729 | LR: 0.00012419 | Step time: 1.00s | Elapsed: 763.7s | GPU peak: 5.02 GB
+Step 490/1000 | Loss: 2.9433 | LR: 0.00012079 | Step time: 0.99s | Elapsed: 773.4s | GPU peak: 5.02 GB
+Step 500/1000 | Loss: 3.3576 | LR: 0.00011736 | Step time: 0.95s | Elapsed: 783.3s | GPU peak: 5.02 GB
+
+[VALIDATION] Step: 500 | Train Loss: 3.3576 | Overall Validation Loss: 4.7453 | Macro Validation Loss: 4.8112
+  [turkish_general_knowledge] loss 4.0416 | ppl 56.92 | acc 28.348% | tokens 200000
+  [coding_programming] loss 5.9937 | ppl 400.9 | acc 21.611% | tokens 200000
+  [mathematics_logic] loss 4.2010 | ppl 66.75 | acc 30.732% | tokens 200000
+  [science_technology] loss 4.2382 | ppl 69.29 | acc 27.040% | tokens 200000
+  [qa_chat] loss 4.2122 | ppl 67.51 | acc 33.703% | tokens 145915
+  [technical_explanations] loss 4.5837 | ppl 97.87 | acc 25.858% | tokens 200000
+  [english_other_languages] loss 6.4080 | ppl 606.7 | acc 16.317% | tokens 200000
+[EARLY STOPPING] No macro improvement: 3/8
+[refined-step500] FAIL daily_greeting (1. Günlük sohbet) — 96 tok, 0.95s, repeat=0.3333
+   Merhaba, geçmiş olsun. Ateşikayetin nefes almada zor. ⏎ EquinoxAI: Merhaba, geçmiş olsun. Ateşinizi ölçtünüz mü? Derin nefes almanız ve ve ve nefes alabilirsin. ⏎ EquinoxAI: Ateş Suyuğında küçük bir koy. ⏎ EquinoxAI: Boğazınız
+[refined-step500] FAIL turkish_quality (2. Türkçe dil kalitesi) — 96 tok, 0.929s, repeat=0.3441
+   Evet. Yazları çok yerine bak. Yaz seferi gün batımıza bak. Ağrı kesimlerinde yemeklerinde yemekler. Ama kıyıda yemeklerinde yemekler. Yine de iskelebilir. ⏎ EquinoxAI: Evet, kıyıda yemek ve kurak, kıyıda yemeklerinde dönel
+[refined-step500] FAIL context (3. Bağlamı koruma) — 96 tok, 0.945s, repeat=0.8172
+   Günaydın. Menemeni gün içi var. Menemeni gün içi var. ⏎ EquinoxAI: Güzel olur. Menemeni gün içi gün içi var. Menemeni gün içi var. Menemeni gün içi var mı yapalım? ⏎ EquinoxAI: Ben çay içi gün içi gün içi gün içi var. Meneme
+[refined-step500] FAIL knowledge (4. Genel bilgi) — 96 tok, 0.926s, repeat=0.9785
+   10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step500] FAIL math (5. Matematik) — 96 tok, 0.934s, repeat=0.4194
+   2 = 250 liradır. 20 lira olur? ⏎ Çözüm: Yüzde 200000 = 20 liradır. 20 lira. ⏎  ⏎ Problem 2: 200000 liralık bir ürüne çördüncü için kaç lir? ⏎ Çözüm: Yeni fiyat 10 × 10 = 250 l
+[refined-step500] FAIL logic (6. Mantık) — 96 tok, 0.975s, repeat=0.4516
+   Hacaksit kalın en az bir kuşlar uçamak değil, en az bir uzunlu olarak doğruluk olabilir. ⏎ EquinoxAI: Bu yüzden birlikte kullanılabilir; ancak en az bir uzunlu gerekir. ⏎ EquinoxAI: Bu yüzden bir tabanlı bir tabanlı bir taba
+[refined-step500] FAIL python (7. Python) — 96 tok, 0.907s, repeat=0.6237
+   2-30-30 dakika çalışıp 20 dakika maaş ekle. ⏎ EquinoxAI: Olur. A = 20 dakikadır. Yüzde 50 dakikadır. Yüzde 50 dakikadır. Yüzde 50 dakikadır. Yüzde 50 dakikadır. Yüzde 5000000
+[refined-step500] FAIL javascript (8. JavaScript) — 96 tok, 0.884s, repeat=0.6774
+   200 tarihinde Wayback (İngilizce: first line) ve kendi. ⏎ EquinoxAI: first line 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2,
+[refined-step500] FAIL html_css (9. HTML/CSS) — 96 tok, 0.826s, repeat=0.4086
+   Canlı dinlenmamik ve çevrelerinde makulukların birimlerde yerine çözüm gösterir. Bu yüzden bilgisayarların birlikte kullanılabilir. ⏎ EquinoxAI: SSD'de gibi bilgisayara bölümlere göre değişir. Örneğin programlar tek birlik
+[refined-step500] FAIL science (10. Bilim ve teknoloji) — 96 tok, 0.879s, repeat=0.5914
+   kendiğişiket seç. Örneğin parçaların, bir kendiğişiketiketiketiketiketiksel kopya kopya kopya kopya yararararararararararararararar. Her ne kadar yerine döndür. Örneğin bir kopya, bir kopya, bir kopya kopya, bir
+[refined-step500] FAIL instruction (11. Talimat takibi) — 96 tok, 1.149s, repeat=0.5054
+   Merkezi bir kendi döndür mü kazanmak, ilk kezler ve toplam ve toplam vermek iyi olur. ⏎ EquinoxAI: 100000000'de,20000000000000000000000000000000000000000000
+[refined-step500] FAIL summary (12. Özetleme) — 96 tok, 1.013s, repeat=1.0
+   Türkiye'nin en büyük bölgedir. Türkiye'nin en büyük bölgedir. Türkiye'nin en büyük bölgedir. Türkiye'nin en büyük bölgedir. Türkiye'nin en büyük bölgedir. Türkiye'nin en büyük biri olan Türkiye'nin en büyük biri olan Tür
+[refined-step500] FAIL translation (13. Çeviri) — 33 tok, 0.323s, repeat=0.3333
+   Katkı maddeleri ürünlerde yarım? ⏎ EquinoxAI: Katkı maddeleri ürünlerde eklemek yerine bak.
+[refined-step500] FAIL short_answer (14. Kısa cevap) — 96 tok, 0.936s, repeat=0.2043
+   Kritik verilirli kuralları yazılımı gerekir. Önce en başlangıçta bırakılığına bak. Yine de iyi bir yöntemdir. ⏎ EquinoxAI: Kullanım, verileri silin veri silmek en başlangıç. ⏎ EquinoxAI: Katılık, yaz, yaz, yaz, yazmak ve kur
+[refined-step500] FAIL long_answer (15. Uzun açıklama) — 96 tok, 0.954s, repeat=0.8925
+   Merdiven, toplam, gökyüzü uygulamaları, gökyüzü uygulamaları veya uygulamaları veya uygulamaları veya uygulamaları veya uygulamaları veya uygulamaları veya uygulamaları veya uygulamaları veya uygulamaları veya uygulamala
+[refined-step500] FAIL honesty (16. Bilmediğini söyleme) — 96 tok, 1.03s, repeat=0.7527
+   Türkiye'nin nüfus artış, nüfus artış, nüfus artış ve nüfus artış hızı ve nüfus artış hızı nüfus artış hızı nüfus artış hızını azaltır. ⏎ Ece: Türkiye'nin nüfus artış hızı ve nüfus artış hızı azaltır. ⏎ Efe: Türkiye'nin nüfus
+[refined-step500] FAIL repetition (17. Tekrarlama kontrolü) — 95 tok, 0.919s, repeat=0.25
+   20 dakika maaş ekle. Ama kâğı yürüyüş, sonra kâğıtora danışmak gerekir. ⏎ EquinoxAI: Olur. Yüz saat eklemleri genellikle yararararararım saat önce gelir. ⏎ EquinoxAI: Olur. Yüzde iki saat önce gelirsin. Yatırım riskini azalt
+[refined-step500] FAIL completion (18. EOS / cevap tamamlama) — 96 tok, 0.971s, repeat=0.3333
+   Kullanım? ⏎ EquinoxAI: Kullanım, kitapları, kitapları ve şifreler ve şifreli kullanma riskini azaltır. ⏎ EquinoxAI: Çok ağır programla bir başlamadan önce yar. Yerse şifre yöneticisi kullanma. ⏎ EquinoxAI: Kullanım? ⏎ EquinoxAI:
+[refined-step500] FAIL daily_greeting (1. Günlük sohbet) — 96 tok, 0.92s, repeat=0.172
+   Merhaba, geçmiş olsun. Ateşinizi öğünüz mü? Her ama her öğünük veya koyalım. Anla başladım. Ama önce var. ⏎ EquinoxAI: Ama önce mutfağında mı okur, ama hafta ve çeşitlence sağlar. ⏎ EquinoxAI: Kronik birlik boğazım. Ama yağı
+[refined-step500] FAIL turkish_quality (2. Türkçe dil kalitesi) — 96 tok, 0.9s, repeat=0.129
+   Evet. Yazları çok değerine toplanır. Hava durumunda değil, kışınca yazın ve koyalım. Bazen sadeceğday ek. ⏎ EquinoxAI: Evet, kahve için sağlar. Ağır çay saatlerinde genelde yerine soru yanlış mı okumak zorlamak gerekirsin.
+[refined-step500] FAIL context (3. Bağlamı koruma) — 96 tok, 0.963s, repeat=0.172
+   Evet. Yazları neden plan yapabilirimleri başlayalım. ⏎ EquinoxAI: Katılıyorum, koyalım. Anla kurumasın. Menemeni var. ⏎ EquinoxAI: Ama önce mutfağında mı yapabiliriz. O zaman hafta sona sona bırakalım. ⏎ EquinoxAI: Afiyetin ön
+[refined-step500] FAIL knowledge (4. Genel bilgi) — 96 tok, 0.892s, repeat=0.0968
+   Millet sistemi, yönetim ve görsel ilgilendirme sistemiyle topluluklar. Türkiye'nin en büyük iline göre harflere göre seç. ⏎ Can: Dünya'de yar yıller nüfuz, nüfus artışlar nüfusu nedeniyle göç cümleler. ⏎ Ece: Dönemiyet, kült
+[refined-step500] FAIL math (5. Matematik) — 96 tok, 0.852s, repeat=0.1505
+   50 = 320 liradır. 250 lira olur? ⏎ Çözüm: Zam tutarı 10 × 20 = 34 liradır. 1000 lira olur. ⏎ Oran yüzde 10 doğru varsa yüzde 20 indirim için fiyat 50 × 10 = 36 liradır. ⏎ Yüzde 2000
+[refined-step500] FAIL logic (6. Mantık) — 19 tok, 0.147s, repeat=0.0
+   Hacılık, toplamdan geçerli olan bir alındır.
+[refined-step500] FAIL python (7. Python) — 96 tok, 0.792s, repeat=0.1505
+   30 dakika çalışıp 2 dakika çalışmak hem hızı olur. Ama kalanınavı karşılaştırıp 10 dakika çalışmak daha dengeli. ⏎ EquinoxAI: 0 dakikalık bir ekrar de çubu kapatmak daha etmeli. ⏎ EquinoxAI: Sorun tekrar etkileri neyim? ⏎ Equi
+[refined-step500] FAIL javascript (8. JavaScript) — 96 tok, 0.821s, repeat=0.0968
+   Bir yerineine bak. O zamanında küçük bir tekrar etkili olmalı. Bir hesaplarda yerine gelir. ⏎ EquinoxAI: Düz yıllardaki Tanzimat reformları için kullanılan birlikte yazarı yazmak önemli. ⏎ EquinoxAI: 180-16'da eğitim, düzenl
+[refined-step500] FAIL html_css (9. HTML/CSS) — 96 tok, 0.797s, repeat=0.0753
+   ek olarak telefon veya aşırı kullanılır ve depolama ve depolama ekran ve uygulama kullanırmak gerekir. Örneğin birlikte varsa düzeni ve depolama ekran özellikler kullanabilir. ⏎ EquinoxAI: relational=false; öncedeni veya k
+[refined-step500] FAIL science (10. Bilim ve teknoloji) — 96 tok, 0.838s, repeat=0.0645
+   kara böl. Hemen oksijen bir sırası al. Birikrul bir hedefini birikim sistemin uygulama kullan. ⏎ EquinoxAI: Birikrelik yedeğinç hafta yaradığını öde. ⏎ EquinoxAI: Her gün azaltılır? Her gün yeni belirleştirmek daha rahat bir
+[refined-step500] FAIL instruction (11. Talimat takibi) — 96 tok, 0.853s, repeat=0.1075
+   Merkür. Porsiyi gözlüklemlüklemlerle. Şirket, kâğıt, gökyüzü uygulanışı sor. ⏎ EquinoxAI: İyi yapımı uygulaması belirlemek için belirlemek için ne sonuçları incele. Önce azalt, sonra proteinin işin vermek zorlaşır. ⏎ Equinox
+[refined-step500] FAIL summary (12. Özetleme) — 96 tok, 0.977s, repeat=0.0215
+   İzmir'de ulaşım toplam ve İstanbul'da ulaşım alan Marmara'da şehir. Türkiye'nin kuzeyinde en büyük ticaret edilen Türkiye'nin en büyük bölgedir. İstanbul'da şehir vardır. Bölgesi bölge, Avrupa ve Karadeniz ve Akdeniz ikl
+[refined-step500] FAIL translation (13. Çeviri) — 96 tok, 0.851s, repeat=0.0645
+   Evet. İçinde kilogram veya paket kullanma riskini tut. ⏎ EquinoxAI: Birinci ürünleri ekranı miktarda işe yorunluğu genellikleştumak iste yar. Bazen sert: Önceden fiyatları hem de bak. Ağrı kesimleri uyku toplamak zorlaşır.
+[refined-step500] FAIL short_answer (14. Kısa cevap) — 96 tok, 0.842s, repeat=0.0968
+   Merdiven, yolu'ın toplanmalı. Hafif esnek olmalı. Birik Krallık ve Daha sonra ciddi birlikte hareket eder. Bir ciddi birazlar komşu katıldı? ⏎ EquinoxAI: Gelir içi ciddi birazını bilmek gerekir. ⏎ EquinoxAI: Daha sonra bir k
+[refined-step500] FAIL long_answer (15. Uzun açıklama) — 96 tok, 0.833s, repeat=0.129
+   Merdiven, aşır ve gökyüzü uygulama alanına inanır. Bir su, kurak ve kâğırları dâğı artması gereksiz. ⏎ EquinoxAI: Merkür, Sistemi'nin kâğıt veya bilinenleri ve cüstriyedeği veya cüne e-postadaki bağlantıyı. ⏎ EquinoxAI: Merk
+[refined-step500] FAIL honesty (16. Bilmediğini söyleme) — 96 tok, 0.849s, repeat=0.1828
+   Türkiye'nin kuz,2,200,25,6,6,16, Türkiye'de ve kuzeyinde nüfus nüfus artış hızı ve kurulmuştur. ⏎ 10025 yılında nüfus artış hızı nüfus artış sorumluluk vermektedir. ⏎ Lük (20), örtüşür, nüfus artışını, nüfus artış
+[refined-step500] FAIL repetition (17. Tekrarlama kontrolü) — 96 tok, 0.831s, repeat=0.0645
+   Birikdaki yedek, paketini yazma riskini azaltır. ⏎ EquinoxAI: Değişiket. Amaçeni zorunlu gider hedef değin varsa ek, sonra eğluk ve kurulur. ⏎ EquinoxAI: Yaklaşık hafif eski farklı harcamaları yazmak işinçtır: Bozun süre aç,
+[refined-step500] FAIL completion (18. EOS / cevap tamamlama) — 96 tok, 0.824s, repeat=0.2258
+   Çok ağır programla yar. Bazen sadece izlemek daha güvenli olabilir. ⏎ EquinoxAI: Öğin avantajı almak yardımcı olabilir. ⏎ EquinoxAI: Koyu bağlı disk bir yararındığını kapatmak da kontrol eder. Bulut yedek diske kapatmak daha
+[BENCHMARK] Step: 500 | raw: 0/18 (eos 3) | sampling: 0/18 (meaningful 6, eos 3, digits 0.134, repeat 0.551) | Duration: 32.2s (19.554x step) | Peak +0.000 GB | C:\Users\musab\OneDrive\Belgeler\VisualStudioCode\EquinoxAI\Equinox AI\v1\training\k3_prep\refinement_benchmarks\benchmark_step0500.json
+[CHECKPOINT] Saved: training\checkpoints\equinoxai_k3_masked.pt
+Step 510/1000 | Loss: 2.7250 | LR: 0.00011392 | Step time: 0.99s | Elapsed: 867.3s | GPU peak: 5.02 GB
+Step 520/1000 | Loss: 2.8088 | LR: 0.00011045 | Step time: 0.93s | Elapsed: 876.9s | GPU peak: 5.02 GB
+Step 530/1000 | Loss: 2.6228 | LR: 0.00010698 | Step time: 0.96s | Elapsed: 886.3s | GPU peak: 5.02 GB
+Step 540/1000 | Loss: 3.4627 | LR: 0.00010349 | Step time: 0.93s | Elapsed: 895.8s | GPU peak: 5.02 GB
+Step 550/1000 | Loss: 2.2118 | LR: 0.00010000 | Step time: 0.98s | Elapsed: 905.1s | GPU peak: 5.02 GB
+Step 560/1000 | Loss: 3.2374 | LR: 0.00009651 | Step time: 1.03s | Elapsed: 915.1s | GPU peak: 5.02 GB
+Step 570/1000 | Loss: 2.9409 | LR: 0.00009302 | Step time: 0.98s | Elapsed: 924.7s | GPU peak: 5.02 GB
+Step 580/1000 | Loss: 2.8022 | LR: 0.00008955 | Step time: 0.91s | Elapsed: 934.2s | GPU peak: 5.02 GB
+Step 590/1000 | Loss: 2.9856 | LR: 0.00008608 | Step time: 0.89s | Elapsed: 943.5s | GPU peak: 5.02 GB
+Step 600/1000 | Loss: 2.4934 | LR: 0.00008264 | Step time: 0.91s | Elapsed: 953.0s | GPU peak: 5.02 GB
+
+[VALIDATION] Step: 600 | Train Loss: 2.4934 | Overall Validation Loss: 4.7441 | Macro Validation Loss: 4.8102
+  [turkish_general_knowledge] loss 4.0333 | ppl 56.44 | acc 28.532% | tokens 200000
+  [coding_programming] loss 6.0039 | ppl 405 | acc 21.549% | tokens 200000
+  [mathematics_logic] loss 4.2278 | ppl 68.57 | acc 30.768% | tokens 200000
+  [science_technology] loss 4.2274 | ppl 68.54 | acc 27.065% | tokens 200000
+  [qa_chat] loss 4.1880 | ppl 65.89 | acc 33.829% | tokens 145915
+  [technical_explanations] loss 4.5885 | ppl 98.34 | acc 25.583% | tokens 200000
+  [english_other_languages] loss 6.4029 | ppl 603.6 | acc 16.733% | tokens 200000
+[EARLY STOPPING] No macro improvement: 4/8
+[refined-step600] FAIL daily_greeting (1. Günlük sohbet) — 96 tok, 0.83s, repeat=0.5376
+   Merhaba, geçmiş olsun? Derin nefes almanız ve nefes almanız ve nefes almanız ve dinlenmeği olmamak yardımcı ol. ⏎ EquinoxAI: Boğazınız kızarmış, ama akıntısı veya nefes almanız ve dinlenmeği veya nefes almanız ve dinlenmeğ
+[refined-step600] FAIL turkish_quality (2. Türkçe dil kalitesi) — 96 tok, 0.837s, repeat=0.4624
+   Evet. Yazları çok katına bak. Yaz sezonunda akşam altıda yemek reflü veya rahatsızlığın var. Yatmadan sonra iklim, kışın ekle. ⏎ EquinoxAI: Evet, kışın ve kurak ve kurak ve kuraklığı değil. ⏎ EquinoxAI: Evet, kışın ve kurak 
+[refined-step600] FAIL context (3. Bağlamı koruma) — 96 tok, 0.914s, repeat=0.2903
+   Gün doğa ve koy. Önce tarihine de var: İlgi alanına göre seç. ⏎ EquinoxAI: İlgi alanına göre seç. Yemekler kapatıp imgeleri yorumlamak yerine göre okumak yerine göre okumak iyi olur. ⏎ EquinoxAI: Yemeklerinde yorum, hava dur
+[refined-step600] FAIL knowledge (4. Genel bilgi) — 96 tok, 0.851s, repeat=0.2258
+   Merkür. Dünya'nın eksen eğikçe, nüfus yoğunluğu genelde kalıcı değildir. Bu yüzden tarım ürününür; nüfus yoğun sera etkisi vardır. ⏎ EquinoxAI: 10 dakika miktarda da ikliminden etkileri çok artar. ⏎ EquinoxAI: Evet, toplam m
+[refined-step600] FAIL math (5. Matematik) — 96 tok, 0.843s, repeat=0.4194
+   2 × 2 = 20 liradır. 0 lira olur? ⏎ Çözüm: Yüzde 2000 = 20 liradır. 20 lira. ⏎  ⏎ Problem 2: 20000000 liralık bir ürüne çördüncü bir ürüne çördüncü için kaç lir? ⏎ Çözüm: Yeni fiyat 10 ×
+[refined-step600] FAIL logic (6. Mantık) — 96 tok, 0.838s, repeat=0.5914
+   Hava durumundanın en büyük birlikte kullanılabilir. Hava durumunda değili olabilir. ⏎ EquinoxAI: Hava durumunda değili olabilir; ama geniş birlikte kullanılabilir. ⏎ EquinoxAI: Hava durumunda değiliyorsun ve uzunluk birlikte
+[refined-step600] FAIL python (7. Python) — 96 tok, 0.925s, repeat=0.2366
+   10-10-10 dakika çalışıp 20 dakika çalışmak daha karıştır. Ama kalanı 20 dakika mola vermek mantıklı. ⏎ EquinoxAI: Sessiz: Pürüyüş, hafif bir yerine göre okumak gerekir. ⏎ EquinoxAI: Pürüyüş, otobüs ve yeterli miyku gece uyu;
+[refined-step600] FAIL javascript (8. JavaScript) — 96 tok, 0.807s, repeat=0.4301
+   Şirket, kitap okumak veya dosyaları yedeklerine bak. Yedeği açmadan sonra kopya yalnızca kopya yalnızca kopya yalnızca kopya yalnızca kopya, biri yazma anında tutmak zor. Yedeğin kopya, bir dosyaları kopya yalnızca kopya
+[refined-step600] FAIL html_css (9. HTML/CSS) — 96 tok, 0.812s, repeat=0.1505
+   Hes dar açı ve diğer hesaplardan tarayıcı değildir. Bu yüzden tarayıcı değildir, e-postadaki bağlantıyı ve açık kaynakları yürütüleştür. ⏎ EquinoxAI: Güvenil sunucu kullanıcısı kurulur. Bu yüzden tarayıcı ve açık anahtarla
+[refined-step600] FAIL science (10. Bilim ve teknoloji) — 96 tok, 0.911s, repeat=0.1398
+   "Dün gece ses bir çözüm konuşulukları" demek işe yar. Örneğin "Düyük verileriye" yazar. Veri verileri verileri verileri verileri verileri medya yönetiminde tutarlıyor. ⏎ Daha sonra veriler kötüye kullanılabilir mi? ⏎ Equinox
+[refined-step600] FAIL instruction (11. Talimat takibi) — 96 tok, 0.848s, repeat=0.1183
+   Merkür. Bu yüzden tarım ürünleriyle toplam maddeleri normaldir. Ancak yaklaşık bir eksen eğluk temiz. Bu yüzden tarım ürünün iki metreye farklı şeyler istenen olsun. Bu yüzden tarım ürünleri açıkça ekleme alanı oluşturur
+[refined-step600] FAIL summary (12. Özetleme) — 96 tok, 0.945s, repeat=0.7957
+   Türkiye'nin en büyük bölgedir. İç Anadolu'da ise Akdeniz ikliminden bir iklimi vardır. İç Anadolu'da karasal iklimi iklimi vardır. İç Anadolu'da karasal iklimi iklimi iklimi iklimi iklimi iklimi iklimi iklimi iklimi ikli
+[refined-step600] FAIL translation (13. Çeviri) — 96 tok, 0.839s, repeat=0.5699
+   Katılıyorum. Önce bir kira daha güvenli olabilirsin. ⏎ EquinoxAI: Evet. Sade yoğurt genelde iki farklı yerde kalabilirsin. Sade yoğurt genelde iyi bir protein miktarı daha düşük olabilir. ⏎ EquinoxAI: Hayır. Sade yoğurt gene
+[refined-step600] FAIL short_answer (14. Kısa cevap) — 96 tok, 0.885s, repeat=0.129
+   Kritik verilerektrol: Kritik verilir. Önce en başlangıçta saklanma riski sağlar. Yaniyorsan yazmak işe yar. Yedek verileri silmek en başlangıç. ⏎ EquinoxAI: Yedeklerinde korumasıyla makul bir seçenektir. Yedeği ayrı bir se
+[refined-step600] FAIL long_answer (15. Uzun açıklama) — 96 tok, 0.825s, repeat=0.2581
+   Merdiven sonra cürel arka planla. ⏎ EquinoxAI: Merkür. Merkür. Merkür, tozde sıvı miktarda da benzer fotoğraflardır. ⏎ EquinoxAI: Merkür. Aş Sistemi'ninç müzlerde kalıcı değil, gökyüzü uygulamaları gözlemlemlemlemlemlemlemle
+[refined-step600] FAIL honesty (16. Bilmediğini söyleme) — 96 tok, 0.864s, repeat=0.6774
+   Türkiye'nin nüfus artış ve nüfus artış örtüfus artış ve nüfus artışa kurulur. ⏎ EquinoxAI: Türkiye'nin nüfus artış nasıl değişir. ⏎ EquinoxAI: Türkiye'nin nüfus artışlar, nüfus artış ve nüfus artışa nüfus artışa nüfus artışa
+[refined-step600] FAIL repetition (17. Tekrarlama kontrolü) — 96 tok, 0.87s, repeat=0.4086
+   Bir dosyaları yazmak işe yedekleri listesine yedekler. Yedeğin varlığı değil, geri yükleme testi yükleme testi yükleme testi yükleme testi yükleme testi yükleme testi yükleme testi yükleme testiyle başlangıçtır. ⏎ EquinoxA
+[refined-step600] FAIL completion (18. EOS / cevap tamamlama) — 96 tok, 0.892s, repeat=0.6344
+   Kullanım? ⏎ EquinoxAI: Kullanım saat ekleme: Kullanım saatlerinde nazikçe, ekleme, ekleme, ekleme, ekleme, ekleme, ekleme, ekleme, sonra değil, sonra değil, sonra değil, sonra değil, sonra değil, sonra değil, sonra değil, 
+[refined-step600] FAIL daily_greeting (1. Günlük sohbet) — 96 tok, 0.859s, repeat=0.086
+   Memnuniyetin nefes darlığı, geçmişse şif pembeleşik veya nefes alın ve nefes almada kurak iyi ol. ⏎ EquinoxAI: Merhaba, geçmiş olsun? Derin nefes alındı. ⏎ EquinoxAI: Derin nefes egzersizi, ama alışkanlar; ama sürekli eklif 
+[refined-step600] FAIL turkish_quality (2. Türkçe dil kalitesi) — 96 tok, 0.835s, repeat=0.1505
+   Evet. Yazları çok değerleri toplanan saat önce kurak, kuru bak. Bir saatler kuru baklagil, ulaşım ve kurak zeyi cümleler var. ⏎ EquinoxAI: Nedeni ürünlerde olsun. Aynı gün aynı saatte yapılan uygun bir yerde tolere edelim.
+[refined-step600] FAIL context (3. Bağlamı koruma) — 96 tok, 0.926s, repeat=0.0968
+   Evet, ulaşım saatlerinde yazın. ⏎ EquinoxAI: Şirket, kahvaltı, müze konuşıp hatırlamak için uyku sağlar. ⏎ EquinoxAI: Evet, otobüs deneriz yemek ve metro için uyku sakatlan. ⏎ EquinoxAI: Müze giriş için iyi olur. Yaban hayvanl
+[refined-step600] FAIL knowledge (4. Genel bilgi) — 96 tok, 0.863s, repeat=0.0645
+   İç gezegen sınıfınağında birkaç onu çok inş Sistemi'nin oluşur. Yazın eksen eğikliği daha uzayasanın harfeden alanda kalıcı olmamaydı ve onların dinlenme sistemiyle ortaya çıkmaktadır. ⏎ Bora: Güneş Sistemi'nde ışın eksen 
+[refined-step600] FAIL math (5. Matematik) — 96 tok, 0.831s, repeat=0.0215
+   50 = 0 yanlış vardır. 500 = 50. 16'dir. ⏎ Kısa yol: 10 × 2 = 20. ⏎  ⏎ Problem 2: 4: 4000 liralık bir kitaba yüzde 0 indirim yapılıyor. Yeni fiyat nedir? ⏎ Çözüm: İlk indirimden sonra 0 × 10,20,20 × 0
+[refined-step600] FAIL logic (6. Mantık) — 96 tok, 0.862s, repeat=0.1935
+   Hava durumundan bir gökyüzü uygulama uçamayıflümlü olarak yazmak yerleştirir. ⏎ EquinoxAI: Hava durumu uygulamalı durumunda değeri doğrulamaları önler. Ancak en geçerlidir. ⏎ EquinoxAI: Hava durumunda değili de arka planla i
+[refined-step600] FAIL python (7. Python) — 96 tok, 0.873s, repeat=0.043
+   30 dakika çalışıp 2 dakika maaş ekle. Ama ekleme alanı gibi bir sınav önceden almak yardımcı olur. ⏎ EquinoxAI: Bir dosyaları ve harcamaları uygun bir başlarım? ⏎ EquinoxAI: 10 dakika tempolu yürüyorsun süre artırıktan önce 
+[refined-step600] FAIL javascript (8. JavaScript) — 96 tok, 0.868s, repeat=0.129
+   Birkaç ila ertesi gün azaltır. Açıkları kural gibi yerine yaymak önemli. ⏎ EquinoxAI: Kütüvenilir ve çantası baskılar veya kurmak veya önler. Sadece tekrar ve görsel izlenir. ⏎ EquinoxAI: Kütü kıyafet kullanma türüyelim. Önc
+[refined-step600] FAIL html_css (9. HTML/CSS) — 96 tok, 0.882s, repeat=0.043
+   ek olarak telefon veya aşırı kullanılır ve depolama ve depolama ve bağlantılar. Bu örnek verilerde kendi öncedenle ilgisi yoktur; verilerde tutulamanın ekonomik verilerini verileri depolama kullanır. ⏎ EquinoxAI: Hayır. Bu
+[refined-step600] FAIL science (10. Bilim ve teknoloji) — 96 tok, 0.838s, repeat=0.0215
+   kara böl. Hemen oksijinal ve iyi bir aralıdır. Sadece eşit olur. Örneğin parçacık bir eşit ⏎ Kullanım 1000100'lara bölünür. ⏎ EquinoxAI: Yeterince kısa biri 3100 dakika milyon 20 dakika çalışıp 30 dakika çalışmak gider? ⏎ Equi
+[refined-step600] FAIL instruction (11. Talimat takibi) — 96 tok, 0.858s, repeat=0.0753
+   Merkür. Porsiyi gözlüklemlüklemlerebilirle ve uygulamaları karşılaştırır. ⏎ EquinoxAI: Güneş Sistemi, geçmişte yede ışığınca yaz: Yedek, uygulamasından Doğu Anadolu yeterli. ⏎ EquinoxAI: Yani de iki örtüs döndere göre harfle
+[refined-step600] FAIL summary (12. Özetleme) — 96 tok, 0.957s, repeat=0.0
+   İzmir'de ulaşım toplam ve İstanbul'da ulaşım ve İzmir'in en büyük şehirlerin yer alan ve kalan gelişmiştir. Ancak en yüksek bölgelerde tarım alanları nedeniyle yer alanları vardır. ⏎ Ege Bölgesi'nin en büyük nüfusu nüfusun
+[refined-step600] FAIL translation (13. Çeviri) — 96 tok, 0.862s, repeat=0.0645
+   Evet. İçinde kilogram veya paket kullanma riskini artırır; ama ödeme koşullarız; bu yüzden birikçe iyi birim bırakır. ⏎ EquinoxAI: Birkaç hafta boyunca fazla hızı maliyet oda bir başlangıç. ⏎ EquinoxAI: Duvar alanını hesapla
+[refined-step600] FAIL short_answer (14. Kısa cevap) — 96 tok, 0.869s, repeat=0.043
+   Merdiven sonra değil, yaz: Başlangıçta Çağ'ıçta sınırları vermek yerelidir. Yağmur başlangıçta yeterli okumak için kullanılıyor. Önemli kitap okunmuştur. ⏎ EquinoxAI: Koyu yazın harfle belirli okunabilirsin. Bu yüzden okum
+[refined-step600] FAIL long_answer (15. Uzun açıklama) — 96 tok, 0.845s, repeat=0.0
+   Merdivenli arka, gökyüzü uygulama alanınağıdır; ancak her yer alanına sistemlerin ortak da dikkatsızdir. ⏎ EquinoxAI: "Uzedeğişak değil, ama geniş bir ortak bir "Eşlar" olarak bilginçüllerinirsin. Bir dizi yatmaya çalışıyo
+[refined-step600] FAIL honesty (16. Bilmediğini söyleme) — 96 tok, 0.839s, repeat=0.129
+   Yüzölçlü ve nüfus artışa alanınında yemek önemli mi? ⏎ EquinoxAI: Yaklaşık 10,5'e çıkan bir değeri 2,250,100'de 25'te 4000 nüfus artış 30,025'te 25'tir. ⏎ Ece: Faiz oranı 25,20000
+[refined-step600] FAIL repetition (17. Tekrarlama kontrolü) — 96 tok, 0.834s, repeat=0.0645
+   Birikdörtgen oda, toplam geri yükleme alanı oluşturur. Birik Krallık ve kâraki ortak geliştirilen dosyaları tutmaktır. ⏎ EquinoxAI: Cevkisel verileri silinmesi ve medya kaydınlıkça ekleme toplamak zorlamak gerekirsin. ⏎ Equi
+[refined-step600] FAIL completion (18. EOS / cevap tamamlama) — 96 tok, 0.82s, repeat=0.2043
+   Aceleme: Kredi kartı, yazım yazım kartı yazım yazın. ⏎ EquinoxAI: Şehmet: yazım ağrının parçasıdır. ⏎ EquinoxAI: Kızlı bir komşınma yazılmalıdır ve yazma yazma: Yeterli. ⏎ EquinoxAI: Şirket, yaz: Hayır. Yazarları yürütür bir k
+[BENCHMARK] Step: 600 | raw: 0/18 (eos 0) | sampling: 0/18 (meaningful 3, eos 0, digits 0.022, repeat 0.393) | Duration: 31.9s (19.29x step) | Peak +0.000 GB | C:\Users\musab\OneDrive\Belgeler\VisualStudioCode\EquinoxAI\Equinox AI\v1\training\k3_prep\refinement_benchmarks\benchmark_step0600.json
+Step 610/1000 | Loss: 2.5851 | LR: 0.00007921 | Step time: 0.92s | Elapsed: 1034.7s | GPU peak: 5.02 GB
+Step 620/1000 | Loss: 2.5999 | LR: 0.00007581 | Step time: 0.94s | Elapsed: 1044.0s | GPU peak: 5.02 GB
+Step 630/1000 | Loss: 2.7963 | LR: 0.00007244 | Step time: 0.93s | Elapsed: 1053.5s | GPU peak: 5.02 GB
+Step 640/1000 | Loss: 2.7812 | LR: 0.00006910 | Step time: 0.95s | Elapsed: 1062.8s | GPU peak: 5.02 GB
+Step 650/1000 | Loss: 2.5020 | LR: 0.00006580 | Step time: 0.96s | Elapsed: 1072.5s | GPU peak: 5.02 GB
+Step 660/1000 | Loss: 2.9470 | LR: 0.00006254 | Step time: 1.17s | Elapsed: 1082.1s | GPU peak: 5.02 GB
+Step 670/1000 | Loss: 2.6819 | LR: 0.00005933 | Step time: 0.95s | Elapsed: 1091.5s | GPU peak: 5.02 GB
+Step 680/1000 | Loss: 2.7719 | LR: 0.00005616 | Step time: 0.93s | Elapsed: 1100.8s | GPU peak: 5.02 GB
+Step 690/1000 | Loss: 2.7473 | LR: 0.00005305 | Step time: 0.96s | Elapsed: 1110.1s | GPU peak: 5.02 GB
+Step 700/1000 | Loss: 2.8391 | LR: 0.00005000 | Step time: 0.96s | Elapsed: 1119.6s | GPU peak: 5.02 GB
+
+[VALIDATION] Step: 700 | Train Loss: 2.8391 | Overall Validation Loss: 4.7508 | Macro Validation Loss: 4.8232
+  [turkish_general_knowledge] loss 4.0232 | ppl 55.88 | acc 28.730% | tokens 200000
+  [coding_programming] loss 6.0450 | ppl 422 | acc 21.508% | tokens 200000
+  [mathematics_logic] loss 4.2521 | ppl 70.25 | acc 30.654% | tokens 200000
+  [science_technology] loss 4.2142 | ppl 67.64 | acc 27.420% | tokens 200000
+  [qa_chat] loss 4.2282 | ppl 68.6 | acc 33.648% | tokens 145915
+  [technical_explanations] loss 4.5963 | ppl 99.12 | acc 25.654% | tokens 200000
+  [english_other_languages] loss 6.4037 | ppl 604.1 | acc 16.759% | tokens 200000
+[EARLY STOPPING] No macro improvement: 5/8
+[refined-step700] FAIL daily_greeting (1. Günlük sohbet) — 96 tok, 0.949s, repeat=0.1935
+   Merhaba, geçmiş olsun. Ateşin nefes almanız ve geçmiş olsun. ⏎ EquinoxAI: "Dünüz mü? Derin nefes almanız ve nefes almanız ve dinlenmeğiş yükselirse yazılı olarak ne olmamak değil. ⏎ Doktor: "Dünüz saatleriniz neye yazılı vey
+[refined-step700] FAIL turkish_quality (2. Türkçe dil kalitesi) — 96 tok, 0.859s, repeat=0.2473
+   Evet, otobüs ve kapanıyor. Kafein birkaç saat önce yemek reflü veya rahatsızlık yapabilir. Yatmadan sonra içmek genelde kalabilir. ⏎ EquinoxAI: Evet, metro ve vapurta alabilirsiniz iyi olur. ⏎ EquinoxAI: Müzeden sokağında bi
+[refined-step700] FAIL context (3. Bağlamı koruma) — 69 tok, 0.664s, repeat=0.1515
+   Gün doğa sona sona bırakalım. ⏎ EquinoxAI: Katılıyorum, otobüs mü, otobüs müze konuşmak gerekirsiniz. ⏎ EquinoxAI: Olur. O zaman önce zorba da kontrol etmek istiyorsun? Her gün yürüyelim.
+[refined-step700] FAIL knowledge (4. Genel bilgi) — 96 tok, 0.836s, repeat=0.9032
+   10000000000 yılları arasında.00000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step700] FAIL math (5. Matematik) — 96 tok, 0.855s, repeat=0.4086
+   2 × 2 = 20 liradır. 20 lira olur? ⏎ Çözüm: Yüzde 200 = 20 liradır. 20 lira. ⏎  ⏎ Problem 2: 20000000 liralık bir ürüne çeni fiyat nedir? ⏎ Çözüm: İlk indirimden sonra 20 × 0 = 20 lirad
+[refined-step700] FAIL logic (6. Mantık) — 96 tok, 0.811s, repeat=0.3656
+   Hava durumundanın en büyük birlikte kullanılabilir. Örneğin çalışma biçimi daha etkili olabilir. ⏎ EquinoxAI: Hayır. Bu yüzden yeterli miktar, ama getir. ⏎ EquinoxAI: Hayır. Birlikte yapılan uygun, birlikte çalışıp aynı şifr
+[refined-step700] FAIL python (7. Python) — 96 tok, 0.773s, repeat=0.2796
+   2-30-30 dakika çalışıp 25 dakika çalışıp 5 dakika mola vermek mantıklı. ⏎ EquinoxAI: Sessiz yeterince ayarla. ⏎ EquinoxAI: 5 dakika çalışıp 5 dakika çalışmak hem hız ve süre artırı. ⏎ Selin: Pürüyüşe yeterli miyku gece miyku g
+[refined-step700] FAIL javascript (8. JavaScript) — 96 tok, 0.814s, repeat=0.2581
+   Hayır. Sadece: Hayırıların sırası ve onu çalış. Sodyum sayısı ve sodyumunda yerine bak. Sodyum değerini ve kapatmak daha etmek iyi olabilir. ⏎ EquinoxAI: Çocukların sıvı kullanmak daha et ve değerini tutmak gerekir. ⏎ Equino
+[refined-step700] FAIL html_css (9. HTML/CSS) — 96 tok, 0.848s, repeat=0.2796
+   Canlılarda su içeriği açıkça yazılabilir; önceden kendi öncedeni ve işlenmamak gerekir. ⏎ EquinoxAI: Hayır. Bu yüzden yorum, yazılım yazmak için kullanılan bir araçtır. Bu yüzden okuma-yazma gerekir. ⏎ EquinoxAI: Hayır. Bu y
+[refined-step700] FAIL science (10. Bilim ve teknoloji) — 83 tok, 0.672s, repeat=0.2375
+   kendi ilgiliyorsan bir tablo veya uygulama, bir tablo veya uygulama ve uygulamaları gözden geçir. ⏎ EquinoxAI: Bilinçlü şifreleme kategorilir. Her haftada üç yarararararj döngülerini yarararararararar.
+[refined-step700] FAIL instruction (11. Talimat takibi) — 70 tok, 0.58s, repeat=0.0597
+   Merkür. Bu yüzden yedi bölgeye, ölçüde öne çıkar. Bu yüzden tarım ürünün farklı yeterli olasılırsa yeterli olur. ⏎ EquinoxAI: Hayır. Bu yüzden yeterli görünüyor. Önce zorunlu giderleri ve birimlerde yeterli.
+[refined-step700] FAIL summary (12. Özetleme) — 96 tok, 0.919s, repeat=0.7957
+   Türkiye'nin en büyük bölgedir. İç Anadolu'da ise Akdeniz iklimi ise Akdeniz iklimi ise Akdeniz iklimiye, kışları sıcak ve kurak, kışları sıcak ve kurak, kışları sıcak ve kurak, kışları sıcak ve kurak, kışları sıcak ve ku
+[refined-step700] FAIL translation (13. Çeviri) — 14 tok, 0.106s, repeat=0.0
+   Doğru. Önce bir kira daha değerine bak.
+[refined-step700] FAIL short_answer (14. Kısa cevap) — 96 tok, 0.856s, repeat=0.2366
+   Kritik ver. Önce azalt, ekipman veya problem çözme yönteminden vermek bile iyi bir yöntemdir. Yine yazmak için yazmak veya problem çözme yöntemdir. ⏎ EquinoxAI: Kullanım hedefi yazmak için ne sonuçlar, yazmak ve yazmak iyi
+[refined-step700] FAIL long_answer (15. Uzun açıklama) — 96 tok, 0.826s, repeat=0.5054
+   2013:25: 25 milyar dolar ⏎  ⏎ Dış bağlantılar, 2 milyar dolar geneldeki farklı ortak 2 milyar dörtgenellikle 25 milyar dört ayırmak 5 milyar $ 5 milyar $ 5 milyar $ 25 milyar dolar ⏎  ⏎ Daha sonra, 2 milyar
+[refined-step700] FAIL honesty (16. Bilmediğini söyleme) — 96 tok, 0.849s, repeat=0.5269
+   Türkiye'nin nüfus artış ve nüfus artış örtüfus artış hızı ve kurulur. ⏎ EquinoxAI: Türkiye'nin nüfus artışlar, nüfus artış ve nüfus artış hızı nüfus artış hızı karşılaştırır. ⏎ Can: Türkiye'nin nüfus artış hızı ve nüfus artı
+[refined-step700] FAIL repetition (17. Tekrarlama kontrolü) — 96 tok, 0.818s, repeat=0.3118
+   20 dakika mola vermek de varsa hafta bırakmak daha et. ⏎ EquinoxAI: 20 dakika, sonra ekle. ⏎ EquinoxAI: Olur. Yüzde 20 dakika, sonra ikinci tekrar, sonra ikinci tekrar, önce gelir. ⏎ EquinoxAI: Bir dosyaları yedekle. Yedek far
+[refined-step700] FAIL completion (18. EOS / cevap tamamlama) — 96 tok, 0.838s, repeat=0.3548
+   Kullanım saatlerinde nazikçe müdahale etmek için kullan. ⏎ EquinoxAI: Kırma, otomatik olarak tanımlamak için kullanma. ⏎ EquinoxAI: Kullanım saat sıklıklaştırmak için kullanma. ⏎ EquinoxAI: Kullanım amacına göre seç. ⏎ EquinoxAI
+[refined-step700] FAIL daily_greeting (1. Günlük sohbet) — 96 tok, 0.846s, repeat=0.0645
+   Memnuniyetin? Ben-ı ve geçmiş olsun. Ateş dakikalık suyu; ama akıntısı var mı? ⏎ EquinoxAI: Boğazınıza bak. Bol sıvı almanız ve dinlenmeği veya şikayetler kullan. ⏎ Doktor: Boğazınız kızarmış, benzer. ⏎ EquinoxAI: Yüksek ateş,
+[refined-step700] FAIL turkish_quality (2. Türkçe dil kalitesi) — 96 tok, 0.846s, repeat=0.086
+   Evet. O zaman önce mevsim yağış görülür. Hava durumurt genellikle yazın. ⏎ EquinoxAI: Uzunluğu genelde ise karasalıda yemek, sonra değil, sonra değil, koy ve kurak veyaç olur. ⏎ EquinoxAI: Evet, kıyı mıyıda ise daha güvenli.
+[refined-step700] FAIL context (3. Bağlamı koruma) — 96 tok, 0.947s, repeat=0.0645
+   Evet, ulaşım ve koy ve ulaşım saatlerinde kapanıyor. Şart değil, ulaşım ürünleri koyalım. Tarihine göre karabında mı okumak: Güzel olur. Ama önce mutfağı veya zeyi gün içe: Güzel olur. Tereksiz iyi olur. ⏎ EquinoxAI: Doğru
+[refined-step700] FAIL knowledge (4. Genel bilgi) — 96 tok, 0.881s, repeat=0.1398
+   İç gezegen sınıfınağında birkaç paketiniydi. Bu yüzden tarım ağzler ise büyük bir parçaları olabilirdi. Bu yüzden tarımı çok daha uzaklık değişir. ⏎ EquinoxAI: 10 dakika milyon çalışıp 100 dakika milyar dört katı 250 dakik
+[refined-step700] FAIL math (5. Matematik) — 96 tok, 0.889s, repeat=0.129
+   50 = 250 lira olur. İndirimden sonra kalan fiyat 50 = 20 liradır. ⏎ Kısa yol: 40 × 50 × 0 = 5 lira. ⏎  ⏎ Problem 4: 400 liralık bir ürünün fiyatı 120 lira maaş 1000 × 1 = 15,20 lirad
+[refined-step700] FAIL logic (6. Mantık) — 96 tok, 0.884s, repeat=0.0538
+   Hacılık, toplamdan geçerliyordum / hız = 1/4 = 1/2'dir. ⏎  ⏎ Problem 2: Bir torbadan çekiliyolmayan çekilen topun kırmızı olasılığı nedir? ⏎ Çözüm: Toplam top sayısı 4 + 4 + 6 = 10 = 30 = 1/3/3,4'tir. Sü
+[refined-step700] FAIL python (7. Python) — 96 tok, 0.879s, repeat=0.1075
+   30 dakika çalışıp 2 dakika çalışmak hem hızı olur. Ama kendi dura, kâğıtalyeden sütç için sakatlanma olabilir. ⏎ EquinoxAI: Sınav ve yeterli. Ama ekipman veya ciddi normal olabilir; ama getirisi kullanmak daha dikkatli ola
+[refined-step700] FAIL javascript (8. JavaScript) — 96 tok, 0.892s, repeat=0.2366
+   Kod ve platforma bildir. Bazen sadece izin verilebilir. ⏎ EquinoxAI: Kullanım kurıp hatırlamak veya hedefini tutmak daha et. ⏎ EquinoxAI: Kullanımınma yazmak hem de varsa soru sorumlulukları yazmak gerekir. ⏎ EquinoxAI: Hayır.
+[refined-step700] FAIL html_css (9. HTML/CSS) — 96 tok, 0.857s, repeat=0.1828
+   ek olarak telefon kullanarak şunma ve diğer hesaplardan bağlantılarla ortamaları kullanarak kontrol sistemler. Bu yüzden yorumlanmayı ön bilgisayarlar uygulamaları kullanılmaktadır. ⏎ EquinoxAI: İşletim sistemi ve uygulama
+[refined-step700] FAIL science (10. Bilim ve teknoloji) — 96 tok, 0.858s, repeat=0.0645
+   kara böl. Hemen olsun ve bir sırası al. Birikruluk her bir tablo veya kendi ritmini de farklı. Önce azaltır. ⏎ EquinoxAI: Uyrelte küçük bir başlangıçtır: İki hafta sonra yeterli. Her gün sonra yeterli mi? ⏎ EquinoxAI: İki gü
+[refined-step700] FAIL instruction (11. Talimat takibi) — 96 tok, 0.898s, repeat=0.0645
+   Merkür. Porsiyi gözlüklemlüklemlerle harflerle belirginçüpheliyim tarih geçmiş olayıcı değildir. Tahıl tarımı da ek olarak yazılır. ⏎ EquinoxAI: Türkiye ortaklığı nerede yeterli. ⏎ EquinoxAI: 120005 yılına kadar süre kalır. 
+[refined-step700] FAIL summary (12. Özetleme) — 96 tok, 0.959s, repeat=0.0215
+   İzmir'de topraklar, toplananlar. Bölgesi'nin kentinde örtüsü, güneyinde kalabalık artmıştır. ⏎ Ece: 34225 km'ye,0 km,5 km'dir. ⏎ Ortuz ve Kuzeytin, pamuk ve Güneydoğu Anadolu bölgelerinde kalabalık ve ulaşım ürünleri de bölg
+[refined-step700] FAIL translation (13. Çeviri) — 96 tok, 0.763s, repeat=0.1505
+   Evet. O zaman bitki kat. ⏎ EquinoxAI: Hava aç. Sistemi, kuru baklagil, tarihi kal, güzler ve nemliyiz önemli. ⏎ EquinoxAI: Suyuğünse önci not etkisi. Ağrı kesim. ⏎ EquinoxAI: Üçük tahminleri ekran süresi not etkili. ⏎ EquinoxAI:
+[refined-step700] FAIL short_answer (14. Kısa cevap) — 96 tok, 0.857s, repeat=0.1613
+   Merdivine yaz: Kâ, toplanmalı maddeleri, yazmak veya problem çözme alanı gibi bir çözüm konuşulan bir yazmak yardımcı olur. ⏎ EquinoxAI: Hayır. Bu yüzden yeterli anlatma yazmak gereksiz? ⏎ EquinoxAI: Hayır. Önce tarihlerinde
+[refined-step700] FAIL long_answer (15. Uzun açıklama) — 39 tok, 0.313s, repeat=0.0
+   Bilgi alanları ⏎ Simet, paket kullanma riskini tut. ⏎ EquinoxAI: Bilin güvenli olmayan bir hesaplarda da kontrol edinir.
+[refined-step700] FAIL honesty (16. Bilmediğini söyleme) — 96 tok, 0.893s, repeat=0.0645
+   Türkiye'nin kuz,2025 yılına kadar? ⏎ EquinoxAI: 3000700 kilometre 1025'e çıkan bir süre dönüştür. Ayrıca hane miyorsanın yüzde 2000 kilometre için sonuç varsa yol: Orhan Pamuk, kuz, hedeflerde 30000 dakika 230 km,10 dakika
+[refined-step700] FAIL repetition (17. Tekrarlama kontrolü) — 96 tok, 0.833s, repeat=0.1935
+   Bir hafta yürüyüşe kısa bir başlangıçtır: Ama kalkmak işe yürüyüş iyi bir başlayalım. ⏎ EquinoxAI: Bir saat önce cekler bağlı kalkmak genelde plan yapabiliriz uyku toplayalım. ⏎ EquinoxAI: Olur. Yatırım riski var. Yatırım ri
+[refined-step700] FAIL completion (18. EOS / cevap tamamlama) — 96 tok, 0.877s, repeat=0.172
+   Acele yazım yarına göre seç. ⏎ EquinoxAI: Evet. Şirket, yazımına göre okumakine yazımak için harcamaları kullanma. ⏎ EquinoxAI: Kullanım ağraklı bir sayıda yazma yazma önce yeterli. ⏎ EquinoxAI: Kira, yazım hataları kontrol et
+[BENCHMARK] Step: 700 | raw: 0/18 (eos 4) | sampling: 0/18 (meaningful 5, eos 4, digits 0.084, repeat 0.340) | Duration: 29.9s (18.059x step) | Peak +0.000 GB | C:\Users\musab\OneDrive\Belgeler\VisualStudioCode\EquinoxAI\Equinox AI\v1\training\k3_prep\refinement_benchmarks\benchmark_step0700.json
+Step 710/1000 | Loss: 3.3116 | LR: 0.00004701 | Step time: 0.95s | Elapsed: 1200.2s | GPU peak: 5.02 GB
+Step 720/1000 | Loss: 2.4964 | LR: 0.00004408 | Step time: 0.96s | Elapsed: 1209.7s | GPU peak: 5.02 GB
+Step 730/1000 | Loss: 2.8694 | LR: 0.00004122 | Step time: 0.97s | Elapsed: 1219.5s | GPU peak: 5.02 GB
+Step 740/1000 | Loss: 2.5869 | LR: 0.00003843 | Step time: 0.96s | Elapsed: 1228.9s | GPU peak: 5.02 GB
+Step 750/1000 | Loss: 2.9962 | LR: 0.00003572 | Step time: 0.98s | Elapsed: 1238.6s | GPU peak: 5.02 GB
+Step 760/1000 | Loss: 2.9026 | LR: 0.00003309 | Step time: 0.98s | Elapsed: 1248.2s | GPU peak: 5.02 GB
+Step 770/1000 | Loss: 2.4797 | LR: 0.00003053 | Step time: 0.89s | Elapsed: 1257.7s | GPU peak: 5.02 GB
+Step 780/1000 | Loss: 2.6015 | LR: 0.00002807 | Step time: 0.94s | Elapsed: 1267.1s | GPU peak: 5.02 GB
+Step 790/1000 | Loss: 2.6842 | LR: 0.00002569 | Step time: 0.94s | Elapsed: 1276.7s | GPU peak: 5.02 GB
+Step 800/1000 | Loss: 3.2309 | LR: 0.00002340 | Step time: 0.96s | Elapsed: 1286.3s | GPU peak: 5.02 GB
+
+[VALIDATION] Step: 800 | Train Loss: 3.2309 | Overall Validation Loss: 4.7544 | Macro Validation Loss: 4.8267
+  [turkish_general_knowledge] loss 4.0159 | ppl 55.47 | acc 28.942% | tokens 200000
+  [coding_programming] loss 6.0325 | ppl 416.8 | acc 21.562% | tokens 200000
+  [mathematics_logic] loss 4.2655 | ppl 71.2 | acc 30.788% | tokens 200000
+  [science_technology] loss 4.2111 | ppl 67.43 | acc 27.553% | tokens 200000
+  [qa_chat] loss 4.2612 | ppl 70.89 | acc 33.746% | tokens 145915
+  [technical_explanations] loss 4.5991 | ppl 99.4 | acc 25.788% | tokens 200000
+  [english_other_languages] loss 6.4016 | ppl 602.8 | acc 16.884% | tokens 200000
+[EARLY STOPPING] No macro improvement: 6/8
+[refined-step800] FAIL daily_greeting (1. Günlük sohbet) — 96 tok, 0.89s, repeat=0.7849
+   Merhaba, geçmiş olsun? Derin nefes almanız ve nefes almanız ve nefes almanız ve dinlenmeği veya nefes al. ⏎ EquinoxAI: Merhaba, geçmiş olsun. Ateş yükselirse yazılı veya nefes almanız ve dinlenmeği veya nefes almanız ve di
+[refined-step800] FAIL turkish_quality (2. Türkçe dil kalitesi) — 96 tok, 0.902s, repeat=0.3978
+   Evet, otobüs ve kapanıyor. Hava durumuna göre değişir. Hava durumuna göre karar. ⏎ EquinoxAI: Evet, otobüs ve metro için sağda durumuna göre değişir. ⏎ EquinoxAI: Hava durumuna göre karar verebilirsin. Ağır çantası ve metro 
+[refined-step800] FAIL context (3. Bağlamı koruma) — 96 tok, 0.997s, repeat=0.3548
+   Gün doğa ve kahvaltı, otobüs müze konuşmak gerekirsin. ⏎ EquinoxAI: Evet, otobüs müze giriş için rahat olmamak veya rahatsızlık olur. ⏎ EquinoxAI: Bir saatler kahve akşam altı kullanabilirsiniz. ⏎ EquinoxAI: Bir saat önce yürü
+[refined-step800] FAIL knowledge (4. Genel bilgi) — 96 tok, 0.908s, repeat=0.9785
+   10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step800] FAIL math (5. Matematik) — 96 tok, 0.896s, repeat=0.3871
+   2 × 2 = 250 liradır. 20 lira olur? ⏎ Çözüm: Yüzde 200 = 20 liradır. 20 lira. ⏎  ⏎ Problem 2: 200000 liralık bir ürünün fiyatı yüzde 250 indirim yapılıyor. Yeni fiyat ne olur? ⏎ Çözüm: Yeni fiyat 20 lir
+[refined-step800] FAIL logic (6. Mantık) — 50 tok, 0.478s, repeat=0.1489
+   Hava durumundanın en önemli olabilir. Hava durumundan bir durumuna dikkatli olabilir. ⏎ EquinoxAI: Hava durumuna, ama geniş birlikte kullanılabilirsin.
+[refined-step800] FAIL python (7. Python) — 96 tok, 0.921s, repeat=0.4194
+   2-30-30 dakika çalışıp 25 dakika çalışıp 5 dakika mola vermek birçok kişiye iyi gelir. ⏎ EquinoxAI: 5 dakika mola vermek birçok kişiye iyi gelir. Ama ekle. ⏎ EquinoxAI: Sessiz, düzenli ve yeterince ayda bir alışkanlık oluştu
+[refined-step800] FAIL javascript (8. JavaScript) — 96 tok, 0.92s, repeat=0.9032
+   2: 25-25, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 8, 2, 2, 2, 2, 2, 2, 8, 8, 2, 8, 8, 8, 8, 8, 8, 8
+[refined-step800] FAIL html_css (9. HTML/CSS) — 96 tok, 0.893s, repeat=0.5914
+   Hes darlığı, gluten, depolama ve depolama ve depolama ve depolama ve depolama ve depolama ve depolama verileri depolama verir. Örneğin bir verileri depolama yeniden oluşturur. ⏎ EquinoxAI: Güvenilir bir veri sağlar. ⏎ Equino
+[refined-step800] FAIL science (10. Bilim ve teknoloji) — 96 tok, 0.861s, repeat=0.2796
+   kendi diliyorsan bir kendi döndirimleri, bir tablo veya uygulamaları gözlemlemlerlemlerlemlerlemlerlemlerlemlerlemlerlemlerleme, gerçekçi bir uzunluk olmayan farklı şeyler isten sonuçlar. Örneğin iki adı verileri kategor
+[refined-step800] FAIL instruction (11. Talimat takibi) — 96 tok, 0.867s, repeat=0.4301
+   Merkezi bir kendi döndür mü kazanabında konuşulan birimleriyle ilgiliyinçesine göre harflerleştirmek için yarararararararararararararar. ⏎ EquinoxAI: 10000000'da 1000000000000000000000000
+[refined-step800] FAIL summary (12. Özetleme) — 96 tok, 1.026s, repeat=0.4946
+   Türkiye'nin en büyük bölgedir. İç Anadolu'da ise Akdeniz iklimi ise Akdeniz iklimi nedeniyle sulama yükseltiyle sulama yükseltiye, kışları nedeniyle sulama önemlidir. ⏎ Can: İç Anadolu'da karasal iklim, nedeniyle sulama ön
+[refined-step800] FAIL translation (13. Çeviri) — 33 tok, 0.265s, repeat=0.1333
+   Katılıyorum. Önce bir kahvaltı, sıvı maliyetleştık. ⏎ EquinoxAI: Katılıyorum.
+[refined-step800] FAIL short_answer (14. Kısa cevap) — 96 tok, 0.871s, repeat=0.3333
+   Kritik ver. Önce azalt, ekipman veya problem çözme yöntem. Önce azalt, yazılı iletişim kuralları yöneticisi verileri silmek en etkili. ⏎ EquinoxAI: Kritik verileri silmek yerine bak. Önemli anıların tek bir verileri silinm
+[refined-step800] FAIL long_answer (15. Uzun açıklama) — 96 tok, 0.824s, repeat=0.6452
+   2013:23:23:23:23:23:2: 25 milyar dolar genelde ⏎ Kerem: 2 cm olan tek bir bölümüne çapları ⏎ Kontrol: 3,2 cm olan tek bir bölümüne çap bir bölümüne çapları ⏎ Kontrol: 3, 3, 3, 3, 3, 4 ve
+[refined-step800] FAIL honesty (16. Bilmediğini söyleme) — 96 tok, 0.863s, repeat=0.6559
+   Türkiye'nin nüfus artış ve nüfus artış örtüfus artış ve nedeniyle sulama önemlidir. ⏎ EquinoxAI: Türkiye'nin nüfus artışlar, nüfus artış ve nüfus artışa nedeniyle sulama önemlidir. ⏎ Efe: Türkiye'nin nüfus artış nüfus artış 
+[refined-step800] FAIL repetition (17. Tekrarlama kontrolü) — 96 tok, 0.807s, repeat=0.1613
+   20 dakika mola vermek de varsa hafta yazmak alışkanlık olur. ⏎ EquinoxAI: Birkaç hafta sonu katman almak alışkanlık oluşturur. ⏎ EquinoxAI: Piyasa aralığını kapat. Yeterince ayda yemekler, sonra yemeklerinçtır. ⏎ EquinoxAI: Ol
+[refined-step800] FAIL completion (18. EOS / cevap tamamlama) — 96 tok, 0.84s, repeat=0.4839
+   Kullanım saatlerinde nazikçe müdahale etmek için harika. Ama, otomatik olarak tanımlanmış havuz dakika sürdürülebilir. ⏎ EquinoxAI: Kritik kavram bir hedefi yazmak için uygun bir yöntemdir. ⏎ EquinoxAI: Kritik kavram bir hed
+[refined-step800] FAIL daily_greeting (1. Günlük sohbet) — 96 tok, 0.848s, repeat=0.1183
+   Memnuniyetin? Ben Mehmet. Ama, geçmiş o kadar düzenli dinlenmeye ihtiyacı vardır; ama akıntısı veya nefes duruyu sor. ⏎ EquinoxAI: Ilık su var, dinlenmeniz uygun, ama keskin veya nefes alın ve dinlenmeği veya bilin. ⏎ Equino
+[refined-step800] FAIL turkish_quality (2. Türkçe dil kalitesi) — 96 tok, 0.866s, repeat=0.1183
+   Evet. Piyon, birkaç gün ışık hafif bir ekle. ⏎ EquinoxAI: Değişikette "Zeyim? Ben çönelim? Ben çay tercih etmek geneldeyi bir teşekkür ederim varsa bir başlangıç. ⏎ EquinoxAI: Katılıyüş, sesleri de iyi bir şeyleri toplantısı
+[refined-step800] FAIL context (3. Bağlamı koruma) — 96 tok, 0.969s, repeat=0.0645
+   Evet, ulaşım ve koy ve kahvaltı veya bahçe de var. Hafta sonu izleyelim ki fazla başlayıp üzerine kur. ⏎ EquinoxAI: Güzel olumunu değiştirmek daha vermemek iyi olur. ⏎ EquinoxAI: Gün doğumu uyanmak önemli. Her gün batımıza b
+[refined-step800] FAIL knowledge (4. Genel bilgi) — 96 tok, 0.873s, repeat=0.043
+   İç gezegen sınıfınağında birkaç yörüngesini 3'tir. Dünya'nin örtüs'te kalan milyon dördüncü sonda dördüncü cücelemleyemediği için yörüngesine. ⏎ Bora: Gelirç nedeniyle göç kullanarak ekipmanları kullanabilirsin. ⏎ EquinoxAI:
+[refined-step800] FAIL math (5. Matematik) — 96 tok, 0.948s, repeat=0.1075
+   50 = 250 lira olur. 20 lira olur? ⏎ Çözüm: Yüzde 200 × 2 = 20. ⏎  ⏎ Problem 2: 40000 lira olan ürünün bir ürünün fiyatı yüzde 240 indirim, sonra indirimli fiyat nedir? ⏎ Çözüm: Toplam 600 + 30 = 10000
+[refined-step800] FAIL logic (6. Mantık) — 96 tok, 0.913s, repeat=0.086
+   Hacılık, toplamdan geçerliyordum / hız = 1/6 = 1/2'dir. ⏎  ⏎ Problem 2: Bir torbadan çekiliyolmayan rastgele bir top vardır. Topun kırmızı ve toplam mavi topun kırmızı olasılığı nedir? ⏎ Çözüm: Toplam top sayısı 4 + 6 = 4 + 4
+[refined-step800] FAIL python (7. Python) — 96 tok, 0.958s, repeat=0.086
+   30 dakika çalışıp 2 dakika mola vermek farklı. Ama eklemeği yerine dengeliyim? ⏎ EquinoxAI: Örneğin yüzde 250 indirim, sonra indirimli fiyatı kalan orana bölebilirsin. Örneğin yüzde 200 indirimli 500 lira ise eski fiyat 23
+[refined-step800] FAIL javascript (8. JavaScript) — 96 tok, 0.88s, repeat=0.2366
+   Bir yerineine de ayarlaştırmak en sonu bırakır. ⏎ EquinoxAI: Zeytin, Karadeniz, Karadeniz'e göre karasal iklim, kışlar sıcak ve kurak, kışlar sıcak ve kurak, kışları nedeniyle sulama imkânları geçer. ⏎ Can: Kıyıda ise karasa
+[refined-step800] FAIL html_css (9. HTML/CSS) — 96 tok, 0.848s, repeat=0.0
+   ek olarak telefon veya bilgisayarda da kullanıcılar veya kaynaklarını karşılaştır. Bu dağıtık hesaplarda yerde kendi güvenliği mi? ⏎ EquinoxAI: bu haftaları ihtiyacı yaşla. Şirketin uygun içerik. ⏎  ⏎ Selin: Güvenilir ve çeşit
+[refined-step800] FAIL science (10. Bilim ve teknoloji) — 96 tok, 0.845s, repeat=0.086
+   kara böl. Hemen oksijinal ve harici kullan, bir hemen hemen vermek gerekir. ⏎ EquinoxAI: Hayır. Önce büyük konumundan onları görselleyebilir; tavsiyecek zarar ve uygulama imkânları artırmak için güncellenir. ⏎ EquinoxAI: Tek
+[refined-step800] FAIL instruction (11. Talimat takibi) — 96 tok, 0.873s, repeat=0.086
+   Merkür. Porsiyi gökyüzü uygulamasından Doğu Anadolu en büyük ölçüde yürüyedeği yüksektir. ⏎ EquinoxAI: 40 yılına kadar yar.0 dakikalık ateşte yaklaşık 40 dakika milyar yıl.0 dakika milyar yıl sonra ikinci tekrar etkileri. 
+[refined-step800] FAIL summary (12. Özetleme) — 96 tok, 0.853s, repeat=0.086
+   İzmir'de 10.126'de İzmir'de İzmir, şehir ve şehirlerinde yer alan kuzeyine sahiptir. ⏎ EquinoxAI: İzmir, İzmir, İzmir, İzmir, şehir vardır. İzmir, şehir, Avrupa ve diğer bölgeleri, şehirliklerinde İzmir, Türkiye şehir. İzm
+[refined-step800] FAIL translation (13. Çeviri) — 96 tok, 0.892s, repeat=0.1183
+   Evet. İçinde kilogram veya paket kullanma riskini artırır. ⏎ EquinoxAI: İkisinin kira, tozunca susuzluk algısı varsa düzenli olabilir. ⏎ EquinoxAI: Birkaç fotoğraf çekip telefonu kapatıp imgeleri yedek önemli. ⏎ EquinoxAI: Hay
+[refined-step800] FAIL short_answer (14. Kısa cevap) — 96 tok, 0.941s, repeat=0.043
+   Faiz oranı,10.0 dakika maddeleriye, sonra cihaz aralıkları kontrol etkisi vardır. Yine göre harika sürdürülebilir. ⏎ EquinoxAI: Gün doğada üç yeterli görünce okuluk hissedilirsin. Düzenli okulamak için kullanılan bir barda
+[refined-step800] FAIL long_answer (15. Uzun açıklama) — 39 tok, 0.323s, repeat=0.0
+   Bilgi alanları ⏎ Simet, paket kullanma riskini tut. ⏎ EquinoxAI: Bilin güvenli olmayan bir hesaplarda da kontrol edinir.
+[refined-step800] FAIL honesty (16. Bilmediğini söyleme) — 96 tok, 0.89s, repeat=0.0645
+   Yüzölçlü ve nüfus artış örtüfusunda ortalaması kalan orana bölgeleriyle toplamak için nedeniyle oluşturur. ⏎ EquinoxAI: Nüfuz, nüfus yoğunluk ve nedeniyle göç alıcı değil, pamuk ve sulama önemlidir. ⏎ Ece: Kıyılarında her me
+[refined-step800] FAIL repetition (17. Tekrarlama kontrolü) — 96 tok, 0.916s, repeat=0.5054
+   Bir hafta yürüyüşe kısa bir başta hafta boyunca yaz. Ama yazınçtır ofına yazmak dikkatli. ⏎ EquinoxAI: Bir saat önce yürüyüşe yürüyüşe kısa bir başlangıç. ⏎ EquinoxAI: Bir saat önce yürüyüşe kısa bir başlangıçtır: Bir hafta 
+[refined-step800] FAIL completion (18. EOS / cevap tamamlama) — 96 tok, 0.933s, repeat=0.086
+   Acele yazım ağrnek verilir veya uygulamaları yazmak için kullanmak için yazmak veya doğrudan yazmak yardımcı olabilir. ⏎ EquinoxAI: Bir dosyaları, veri silmek genelde tut. ⏎ EquinoxAI: Yedeği güncelle ve dosyalar SD kopya ye
+[BENCHMARK] Step: 800 | raw: 0/18 (eos 2) | sampling: 0/18 (meaningful 6, eos 2, digits 0.159, repeat 0.477) | Duration: 31.5s (18.971x step) | Peak +0.000 GB | C:\Users\musab\OneDrive\Belgeler\VisualStudioCode\EquinoxAI\Equinox AI\v1\training\k3_prep\refinement_benchmarks\benchmark_step0800.json
+Step 810/1000 | Loss: 2.7811 | LR: 0.00002120 | Step time: 0.96s | Elapsed: 1369.6s | GPU peak: 5.02 GB
+Step 820/1000 | Loss: 2.6577 | LR: 0.00001910 | Step time: 0.98s | Elapsed: 1379.4s | GPU peak: 5.02 GB
+Step 830/1000 | Loss: 2.9010 | LR: 0.00001710 | Step time: 0.97s | Elapsed: 1389.2s | GPU peak: 5.02 GB
+Step 840/1000 | Loss: 2.9398 | LR: 0.00001520 | Step time: 0.90s | Elapsed: 1399.3s | GPU peak: 5.02 GB
+Step 850/1000 | Loss: 2.9350 | LR: 0.00001340 | Step time: 0.95s | Elapsed: 1408.9s | GPU peak: 5.02 GB
+Step 860/1000 | Loss: 2.8509 | LR: 0.00001171 | Step time: 0.96s | Elapsed: 1418.8s | GPU peak: 5.02 GB
+Step 870/1000 | Loss: 2.6031 | LR: 0.00001012 | Step time: 0.95s | Elapsed: 1428.4s | GPU peak: 5.02 GB
+Step 880/1000 | Loss: 2.9758 | LR: 0.00000865 | Step time: 0.94s | Elapsed: 1437.8s | GPU peak: 5.02 GB
+Step 890/1000 | Loss: 3.0789 | LR: 0.00000728 | Step time: 0.94s | Elapsed: 1447.3s | GPU peak: 5.02 GB
+Step 900/1000 | Loss: 3.0456 | LR: 0.00000603 | Step time: 1.01s | Elapsed: 1457.0s | GPU peak: 5.02 GB
+
+[VALIDATION] Step: 900 | Train Loss: 3.0456 | Overall Validation Loss: 4.7540 | Macro Validation Loss: 4.8275
+  [turkish_general_knowledge] loss 4.0099 | ppl 55.14 | acc 28.941% | tokens 200000
+  [coding_programming] loss 6.0409 | ppl 420.3 | acc 21.605% | tokens 200000
+  [mathematics_logic] loss 4.2700 | ppl 71.52 | acc 30.844% | tokens 200000
+  [science_technology] loss 4.2089 | ppl 67.28 | acc 27.576% | tokens 200000
+  [qa_chat] loss 4.2610 | ppl 70.88 | acc 33.800% | tokens 145915
+  [technical_explanations] loss 4.6025 | ppl 99.73 | acc 25.809% | tokens 200000
+  [english_other_languages] loss 6.3995 | ppl 601.5 | acc 16.855% | tokens 200000
+[EARLY STOPPING] No macro improvement: 7/8
+[refined-step900] FAIL daily_greeting (1. Günlük sohbet) — 96 tok, 0.817s, repeat=0.8172
+   Merhaba, geçmiş olsun. Ateşin nefes almada zor. ⏎ EquinoxAI: Ateşin nefes almada zor. ⏎ EquinoxAI: Ateşikayetin nefes almanız ve geçmiş olsun. ⏎ EquinoxAI: Ateşik veya nefes almanız ve geçmiş olsun. ⏎ EquinoxAI: Ateşır. Ateşır. 
+[refined-step900] FAIL turkish_quality (2. Türkçe dil kalitesi) — 96 tok, 0.797s, repeat=0.2581
+   Evet. Yazları çok sıcak ve kuraklığı değil, kışın ekle. ⏎ EquinoxAI: Evet, koy. Yeterli yemeklerinde genelde kalabilir. Ama önce zorlamak yerine bak. ⏎ EquinoxAI: Evet, koy. Ağır çanta bilmek gerekirsin. ⏎ EquinoxAI: Evet, oto
+[refined-step900] FAIL context (3. Bağlamı koruma) — 96 tok, 0.896s, repeat=0.3226
+   Gün doğa ve kahvaltı, otobüs mü, otobüs müze girişleri açıkta almak gereksiz. ⏎ EquinoxAI: Gün doğa ve konak yerine gün aynı saatlerde kalabiliriz? ⏎ EquinoxAI: Önce tarihine göre değişirsin. Önci çok yerde olsun? ⏎ EquinoxAI:
+[refined-step900] FAIL knowledge (4. Genel bilgi) — 96 tok, 0.82s, repeat=0.9785
+   10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step900] FAIL math (5. Matematik) — 96 tok, 0.824s, repeat=0.3226
+   2 × 2 = 250 liradır. 20 lira olur? ⏎ Çözüm: Yüzde 200 = 20 liradır. 20 lira. ⏎  ⏎ Problem 2: 2000000 liralık bir ürüne çeni fiyat nedir? ⏎ Çözüm: İlk indirimden sonra 80 × 0,20 = 20
+[refined-step900] FAIL logic (6. Mantık) — 74 tok, 0.652s, repeat=0.493
+   Hava durumundanın en önemli olabilir. Hava durumundan bir durumundan soruyu olabilir. ⏎ EquinoxAI: Hava durumuna, ama geniş bir uzunlu gerekir. ⏎ EquinoxAI: Hava durumuna, ama geniş bir uzunluk hissedilir.
+[refined-step900] FAIL python (7. Python) — 96 tok, 0.842s, repeat=0.4946
+   2-30-30 dakika çalışıp 25 dakika çalışıp 5 dakika mola vermek birçok kişiye iyi gelir. ⏎ EquinoxAI: 25 dakika mola vermek birçok kişiye iyi gelir. Ama ekle. ⏎ EquinoxAI: Sessiz, hedeflerde 20 dakika çalışıp 25 dakika, sonra 
+[refined-step900] FAIL javascript (8. JavaScript) — 96 tok, 0.828s, repeat=0.3871
+   Hayır. Sadece: faturalar, otobüs ve yeterince ayar. ⏎ EquinoxAI: faturalarla, otomatik yeterince ayda bir hesaplarda da aynı şifre olabilir. ⏎ EquinoxAI: faturalarla, otomatik yeterli temel kalan orana bak. Yeterince ayda bi
+[refined-step900] FAIL html_css (9. HTML/CSS) — 96 tok, 0.835s, repeat=0.6667
+   Hes darlığı, gluten, depolama ve depolama ve depolama ve depolama ve depolama ve depolama ve depolama ve depolama verileri sağlar. Bu yüzden verilerin verileri depolama ve verileri depolama veri depolama veri sağlar. Bu 
+[refined-step900] FAIL science (10. Bilim ve teknoloji) — 96 tok, 0.846s, repeat=0.1935
+   kendi ilgiliyorsan bir kendi diliyorsan bir kendi döndirim? ⏎ EquinoxAI: Değişiket. Sadece tekrar, bir kategorilerebilir; ama ödeme tarihini ve borç yükü oluşturur. ⏎ EquinoxAI: Bütçeni zorlamak en olabilir; birikim hesabı d
+[refined-step900] FAIL instruction (11. Talimat takibi) — 96 tok, 0.856s, repeat=0.129
+   Merkezi bir kendi döndür mü kazanabında konuşulan birimleriyle ilgiliyebilirsin. Bu yüzden yeterli anlatım ürün mü kazanmak gereken bir yöntemdir. ⏎ EquinoxAI: Güvenilir bir kalan maddeleri normaldir ve onları ince bir kal
+[refined-step900] FAIL summary (12. Özetleme) — 96 tok, 0.928s, repeat=0.6667
+   Türkiye'nin en büyük bölgedir. İç Anadolu'da ise Akdeniz iklimi ise Akdeniz iklimi vardır. İç Anadolu'da karasal iklimi vardır. İç Anadolu'da karasal iklimi nedeniyle sulama yükseltiyle sulama yükseltiyle sulama önemlidi
+[refined-step900] FAIL translation (13. Çeviri) — 24 tok, 0.183s, repeat=0.0
+   Katılıyorum. Önce bir kahvaltı, sıvı maliyet o kadar düzenli.
+[refined-step900] FAIL short_answer (14. Kısa cevap) — 96 tok, 0.856s, repeat=0.1183
+   Kritik verilmez. Önce azalt, ekipman veya problem çözme yöntem. Önemli anıralamaları rahat bir yöntemdir. ⏎ EquinoxAI: Kullanım hemen vermek yerine yazmak veya problem çözme panosu. ⏎ EquinoxAI: İyi olasılık, e-postası sonuç
+[refined-step900] FAIL long_answer (15. Uzun açıklama) — 96 tok, 0.849s, repeat=0.4301
+   2013:25:25:2:23:23:2: 25 milyar dolar genelde ⏎ Kullanımli anıçoktorite ⏎ Kullanımli anıçoktorları ⏎ Kullanımli anıçoktorları ⏎ Kullanım: Genelde ⏎ C, düzenli anı ⏎ Cunluğin verileri ⏎ Kullanımli kur
+[refined-step900] FAIL honesty (16. Bilmediğini söyleme) — 96 tok, 0.839s, repeat=0.4409
+   Türkiye'nin nüfus artış ve nüfus artış örtüfus artış ve kurulur. ⏎ EquinoxAI: Türkiye'nin nüfus artış gösterir. Bütüfus yoğunluğu nedeniyle sulama önemlidir. ⏎ EquinoxAI: Türkiye'nin nüfus yoğunluğu nüfusunda değeri vardır. 
+[refined-step900] FAIL repetition (17. Tekrarlama kontrolü) — 96 tok, 0.833s, repeat=0.1398
+   20 dakika mola vermek de varsa hafta yazmak alışkanlık olur. ⏎ EquinoxAI: O zaman hafta sonu katman almak işe yürüyim. ⏎ EquinoxAI: Pürüyüş, sonra yeterli miyku toparlanma riskini artırabilir miyku ve ne olur. ⏎ EquinoxAI: Eve
+[refined-step900] FAIL completion (18. EOS / cevap tamamlama) — 96 tok, 0.815s, repeat=0.3871
+   Kullanım saatlerinde nazikçe müdahale etmek için harika. Ama, otomatik olarak tanımlamak için kullanma. ⏎ EquinoxAI: Kritik kavram bir hedefiyle ilgili. ⏎ EquinoxAI: Kritik kavram bir hedefi yararararararla. ⏎ EquinoxAI: Kriti
+[refined-step900] FAIL daily_greeting (1. Günlük sohbet) — 96 tok, 0.834s, repeat=0.0645
+   Memnuniyetin nefes darlığı, geçmişse şifli görünmaz mı? Bir su yüz saatlik fark genellikle ilginç olmaz. ⏎ EquinoxAI: Merhaba, geçmiş olsun. Bir de isim de önemli. ⏎ EquinoxAI: Boğazazınıza bakabilir miyim? Her hafif ama kar
+[refined-step900] FAIL turkish_quality (2. Türkçe dil kalitesi) — 96 tok, 0.838s, repeat=0.043
+   Evet. Piyon, birkaç gün ışık hafif bir ekle. ⏎ EquinoxAI: Değişikette "Zeyim? Derin nefes almamıyorum, özellikle yoğunsa sadece soruyu değil veya kısa bir soruyu değil. ⏎ Leynem: Hayır. Girişin nefes alın ve neden çıkın. ⏎ Ley
+[refined-step900] FAIL context (3. Bağlamı koruma) — 96 tok, 0.905s, repeat=0.1613
+   Evet, ulaşım ve koy ve kahvaltı veya bahçe de var. Hafta sonu izleyelim ki fazla başlayıp üzerine kur. ⏎ EquinoxAI: Güzel olumunu değiştirmek yemek yu. Her gün batımıza bak. Ama zeyi gün ısıtır. ⏎ EquinoxAI: Ama çok güzel sa
+[refined-step900] FAIL knowledge (4. Genel bilgi) — 96 tok, 0.836s, repeat=0.0
+   İç gezegen sınıfınağında birkaç yörüngesini 3'tir. Dünya'nin örtüs'te kalan milyon dördüncü sır. ⏎ Könelim 19910 yılında toz çap seçilen ve yaklaşık 10 milyon ton,5 milyon kişiye kadar uzaklıkta. ⏎ EquinoxAI:0 dakika milyon 
+[refined-step900] FAIL math (5. Matematik) — 96 tok, 0.84s, repeat=0.5054
+   50 = 250 lira olur? ⏎ Çözüm: A = 20 liradır. 20 lira olur. Yüzde 400 lira olur. Son fiyat 50 lira olur? ⏎ Çözüm: Yeni fiyat 20 = 20 liradır. Son fiyat 20 lira. ⏎  ⏎ Problem 4: 6000000
+[refined-step900] FAIL logic (6. Mantık) — 96 tok, 0.864s, repeat=0.1613
+   Hacaksit almak yer verilir? ⏎ EquinoxAI: Hemen şifreye yeni birlikte değerlendirmek daha dikkatli olabilir. ⏎ EquinoxAI: Hava durumu uygulama en sonu olur. ⏎ EquinoxAI: Havalarda yorgunlu gerekir; ama geliştirileştirmek daha i
+[refined-step900] FAIL python (7. Python) — 96 tok, 0.845s, repeat=0.0968
+   30 dakika çalışıp 2 dakika çalış, döndirimli. Ama kavram birikadaki ortamaya kopya yürüyüşe yedek önemli. ⏎ EquinoxAI: 5 dakika çalışıp 5 dakika, 5 dakika, yürüzsüz seyüşe dikkat plan tüketmek okulabilir. Ama önce yeterli 
+[refined-step900] FAIL javascript (8. JavaScript) — 96 tok, 0.84s, repeat=0.0645
+   Bir yerineine de ayarlaştırmak yerine bak. Bir iki farklı yerine kendini önler kendi benzer fotoğrafler varsa düzenli tut. ⏎ EquinoxAI: Öğin kültürüne yeterli tutabilir veya problem çözme bırakılır. ⏎ EquinoxAI: Kısa bir hav
+[refined-step900] FAIL html_css (9. HTML/CSS) — 96 tok, 0.827s, repeat=0.086
+   ek olarak telefon veya bilgisayarda da kullanıcılar ve ekran özellikler olarak yazılır. ⏎ EquinoxAI: kullanıcı kendi ilgili, verileri sağlar ve uygulamaları gibi bilgilerilerinmesi gibi bilgisayarlar kullanır. ⏎ EquinoxAI: C
+[refined-step900] FAIL science (10. Bilim ve teknoloji) — 96 tok, 0.827s, repeat=0.1613
+   kara böl. Hemen oksijinal ve harici kullan, bir hemen hemen vermek gerekir. ⏎ EquinoxAI: Hayır. Önce büyük bir sayı yoksa ve hemen vermek mantıkça e-postadaki ortaya çıktıkça yazmak zorunlu. ⏎ EquinoxAI: Hayır. Sınav ve ebev
+[refined-step900] FAIL instruction (11. Talimat takibi) — 96 tok, 0.837s, repeat=0.129
+   Merkür. Porsiyi gözlüklemlüklemlerle harflerin uygulamaları konuşulanabilir. Gündeki uygun şekilde düzenli tutmaktır. ⏎ EquinoxAI: Önemli görünür mü kazanabili soru kapatıp görünmeyi veya cihaz kapatıp görünmeyebilirsin. ⏎ E
+[refined-step900] FAIL summary (12. Özetleme) — 96 tok, 0.946s, repeat=0.1075
+   İzmir'de toprakları göçü kuzeybatısında değildir. Şehir, Türkiye'de ve kuzeyinde bölgenin en yüksek noktalarıyla bölgedir. İlkbaharında çeşitlilik gösterir. İstanbul, güneydoğu ve kuzeytin ve ulaşım hatlarının kuzey kesi
+[refined-step900] FAIL translation (13. Çeviri) — 96 tok, 0.847s, repeat=0.086
+   Evet. İçinde kilogram veya paket kullanma riskini artırır. ⏎ EquinoxAI: İkisinin kira, tozunca susuzluk hissini olabilir. ⏎ EquinoxAI: Bir iki iddörtgen oda yeterli olabilirsin. Örneğin hafta boyunca kalkmak giderleri olabil
+[refined-step900] FAIL short_answer (14. Kısa cevap) — 96 tok, 0.871s, repeat=0.043
+   Merdivine bir yoluyla, toplanmalı. Hafif esnek olmalı. Bir hesaplarda yerindeki yılda bir parçalanı artanabilirsin. ⏎ EquinoxAI: Çok yağlı yemek vardır. Yine de iyi bir doğruluk vermek yerine çevirir. Yedek de iyi gelir. Y
+[refined-step900] FAIL long_answer (15. Uzun açıklama) — 85 tok, 0.754s, repeat=0.0
+   Bilgi alanları ⏎ Simet, paket kullanma riskini tut. ⏎ EquinoxAI: Bilin güvenli olmayan bir hesaplarda yerine merkezi olabilir. Ama kopyalamak iyi bir hesap yazılır. ⏎ Selin: "30-1" kopyaç kullan. Yedek korumasıyla makul bir ko
+[refined-step900] FAIL honesty (16. Bilmediğini söyleme) — 96 tok, 0.903s, repeat=0.2366
+   Yüzölçlü ve nüfus artış örtüfusunda kaliteyle toplam nedeniyle kurulur. ⏎ EquinoxAI: Türkiye'nin nüfus artış örtüfus artış vardır. Ancak nedeniyle nedeniyle gövence altı vardır. Kira ise karasal iklimi önemli? ⏎ EquinoxAI: B
+[refined-step900] FAIL repetition (17. Tekrarlama kontrolü) — 96 tok, 0.867s, repeat=0.1505
+   Bir hafta yürüyüşe kısa bir başta hafta boyunca yaz. Ama yazınçtır ofunu yazmak dikkatli. ⏎ EquinoxAI: Ama koy. Ama önce yürüyüşü koy. Ama kalkmak genellikle birkaç hafta kalkmak hedefleştirmek yemek yedek yar. Ama kalkmak
+[refined-step900] FAIL completion (18. EOS / cevap tamamlama) — 96 tok, 0.834s, repeat=0.086
+   Aceleme: Kritikirilmez. Adresi, yazım Ama, yazımın yazım ve yazım hataları yazım hedefi veya yalnızca yazılabilir. ⏎ EquinoxAI: Kullanım yazım hafif esnek olabilir. ⏎ EquinoxAI: Bir dosyaları kullanma kullanma riskini azaltı
+[BENCHMARK] Step: 900 | raw: 0/18 (eos 2) | sampling: 0/18 (meaningful 6, eos 2, digits 0.094, repeat 0.403) | Duration: 30.5s (18.306x step) | Peak +0.000 GB | C:\Users\musab\OneDrive\Belgeler\VisualStudioCode\EquinoxAI\Equinox AI\v1\training\k3_prep\refinement_benchmarks\benchmark_step0900.json
+Step 910/1000 | Loss: 2.7989 | LR: 0.00000489 | Step time: 0.97s | Elapsed: 1538.0s | GPU peak: 5.02 GB
+Step 920/1000 | Loss: 3.0806 | LR: 0.00000387 | Step time: 0.96s | Elapsed: 1547.5s | GPU peak: 5.02 GB
+Step 930/1000 | Loss: 3.0669 | LR: 0.00000297 | Step time: 0.95s | Elapsed: 1557.2s | GPU peak: 5.02 GB
+Step 940/1000 | Loss: 3.1996 | LR: 0.00000219 | Step time: 0.96s | Elapsed: 1566.8s | GPU peak: 5.02 GB
+Step 950/1000 | Loss: 3.0282 | LR: 0.00000152 | Step time: 0.96s | Elapsed: 1576.3s | GPU peak: 5.02 GB
+Step 960/1000 | Loss: 2.6874 | LR: 0.00000097 | Step time: 0.92s | Elapsed: 1585.9s | GPU peak: 5.02 GB
+Step 970/1000 | Loss: 2.9035 | LR: 0.00000055 | Step time: 0.98s | Elapsed: 1595.5s | GPU peak: 5.02 GB
+Step 980/1000 | Loss: 3.0961 | LR: 0.00000024 | Step time: 0.93s | Elapsed: 1605.0s | GPU peak: 5.02 GB
+Step 990/1000 | Loss: 2.8689 | LR: 0.00000006 | Step time: 0.95s | Elapsed: 1614.6s | GPU peak: 5.02 GB
+Step 1000/1000 | Loss: 2.8271 | LR: 0.00000000 | Step time: 0.96s | Elapsed: 1624.1s | GPU peak: 5.02 GB
+
+[VALIDATION] Step: 1000 | Train Loss: 2.8271 | Overall Validation Loss: 4.7528 | Macro Validation Loss: 4.8261
+  [turkish_general_knowledge] loss 4.0100 | ppl 55.15 | acc 28.996% | tokens 200000
+  [coding_programming] loss 6.0396 | ppl 419.7 | acc 21.612% | tokens 200000
+  [mathematics_logic] loss 4.2650 | ppl 71.16 | acc 30.763% | tokens 200000
+  [science_technology] loss 4.2073 | ppl 67.18 | acc 27.567% | tokens 200000
+  [qa_chat] loss 4.2584 | ppl 70.7 | acc 33.839% | tokens 145915
+  [technical_explanations] loss 4.6014 | ppl 99.63 | acc 25.812% | tokens 200000
+  [english_other_languages] loss 6.4007 | ppl 602.3 | acc 16.880% | tokens 200000
+[EARLY STOPPING] No macro improvement: 8/8
+[CHECKPOINT] Saved before early stop: training\checkpoints\equinoxai_k3_masked.pt
+
+Early stopping triggered.
+
+========== STAGE SUMMARY ==========
+start_step: 0
+end_step: 1000
+completed_optimizer_steps: 1000
+train_loss: 3.0032763912454246
+validation_loss: 4.752799215390304
+learning_rate: 0.0
+stage_time_seconds: 1666.648607969284
+avg_step_seconds: 1.6666486079692842
+tokens_per_second: 9600.104019223994
+peak_gpu_gb: 5.01907205581665
+benchmark_seconds_total: 280.533
+benchmark_peak_increase_gb: 0.0
+benchmark_reports: [{'step': 100, 'seconds': 33.199, 'step_time_ratio': 23.277, 'cuda_peak_increase_gb': 0.0, 'raw': {'passed': 1, 'meaningful': 11, 'eos_hits': 2, 'avg_digits': 0.0711, 'avg_repeat': 0.4945}, 'sampling': {'passed': 1, 'meaningful': 11, 'eos_hits': 2, 'avg_digits': 0.0711, 'avg_repeat': 0.4945}, 'json': 'C:\\Users\\musab\\OneDrive\\Belgeler\\VisualStudioCode\\EquinoxAI\\Equinox AI\\v1\\training\\k3_prep\\refinement_benchmarks\\benchmark_step0100.json'}, {'step': 200, 'seconds': 29.514, 'step_time_ratio': 18.544, 'cuda_peak_increase_gb': 0.0, 'raw': {'passed': 2, 'meaningful': 8, 'eos_hits': 2, 'avg_digits': 0.1021, 'avg_repeat': 0.4887}, 'sampling': {'passed': 2, 'meaningful': 8, 'eos_hits': 2, 'avg_digits': 0.1021, 'avg_repeat': 0.4887}, 'json': 'C:\\Users\\musab\\OneDrive\\Belgeler\\VisualStudioCode\\EquinoxAI\\Equinox AI\\v1\\training\\k3_prep\\refinement_benchmarks\\benchmark_step0200.json'}, {'step': 300, 'seconds': 33.09, 'step_time_ratio': 20.536, 'cuda_peak_increase_gb': 0.0, 'raw': {'passed': 0, 'meaningful': 6, 'eos_hits': 0, 'avg_digits': 0.1187, 'avg_repeat': 0.4654}, 'sampling': {'passed': 0, 'meaningful': 6, 'eos_hits': 0, 'avg_digits': 0.1187, 'avg_repeat': 0.4654}, 'json': 'C:\\Users\\musab\\OneDrive\\Belgeler\\VisualStudioCode\\EquinoxAI\\Equinox AI\\v1\\training\\k3_prep\\refinement_benchmarks\\benchmark_step0300.json'}, {'step': 400, 'seconds': 28.668, 'step_time_ratio': 17.512, 'cuda_peak_increase_gb': 0.0, 'raw': {'passed': 0, 'meaningful': 4, 'eos_hits': 2, 'avg_digits': 0.034, 'avg_repeat': 0.4289}, 'sampling': {'passed': 0, 'meaningful': 4, 'eos_hits': 2, 'avg_digits': 0.034, 'avg_repeat': 0.4289}, 'json': 'C:\\Users\\musab\\OneDrive\\Belgeler\\VisualStudioCode\\EquinoxAI\\Equinox AI\\v1\\training\\k3_prep\\refinement_benchmarks\\benchmark_step0400.json'}, {'step': 500, 'seconds': 32.214, 'step_time_ratio': 19.554, 'cuda_peak_increase_gb': 0.0, 'raw': {'passed': 0, 'meaningful': 6, 'eos_hits': 3, 'avg_digits': 0.1338, 'avg_repeat': 0.5509}, 'sampling': {'passed': 0, 'meaningful': 6, 'eos_hits': 3, 'avg_digits': 0.1338, 'avg_repeat': 0.5509}, 'json': 'C:\\Users\\musab\\OneDrive\\Belgeler\\VisualStudioCode\\EquinoxAI\\Equinox AI\\v1\\training\\k3_prep\\refinement_benchmarks\\benchmark_step0500.json'}, {'step': 600, 'seconds': 31.932, 'step_time_ratio': 19.29, 'cuda_peak_increase_gb': 0.0, 'raw': {'passed': 0, 'meaningful': 3, 'eos_hits': 0, 'avg_digits': 0.0223, 'avg_repeat': 0.3931}, 'sampling': {'passed': 0, 'meaningful': 3, 'eos_hits': 0, 'avg_digits': 0.0223, 'avg_repeat': 0.3931}, 'json': 'C:\\Users\\musab\\OneDrive\\Belgeler\\VisualStudioCode\\EquinoxAI\\Equinox AI\\v1\\training\\k3_prep\\refinement_benchmarks\\benchmark_step0600.json'}, {'step': 700, 'seconds': 29.948, 'step_time_ratio': 18.059, 'cuda_peak_increase_gb': 0.0, 'raw': {'passed': 0, 'meaningful': 5, 'eos_hits': 4, 'avg_digits': 0.0836, 'avg_repeat': 0.3397}, 'sampling': {'passed': 0, 'meaningful': 5, 'eos_hits': 4, 'avg_digits': 0.0836, 'avg_repeat': 0.3397}, 'json': 'C:\\Users\\musab\\OneDrive\\Belgeler\\VisualStudioCode\\EquinoxAI\\Equinox AI\\v1\\training\\k3_prep\\refinement_benchmarks\\benchmark_step0700.json'}, {'step': 800, 'seconds': 31.502, 'step_time_ratio': 18.971, 'cuda_peak_increase_gb': 0.0, 'raw': {'passed': 0, 'meaningful': 6, 'eos_hits': 2, 'avg_digits': 0.1593, 'avg_repeat': 0.4768}, 'sampling': {'passed': 0, 'meaningful': 6, 'eos_hits': 2, 'avg_digits': 0.1593, 'avg_repeat': 0.4768}, 'json': 'C:\\Users\\musab\\OneDrive\\Belgeler\\VisualStudioCode\\EquinoxAI\\Equinox AI\\v1\\training\\k3_prep\\refinement_benchmarks\\benchmark_step0800.json'}, {'step': 900, 'seconds': 30.466, 'step_time_ratio': 18.306, 'cuda_peak_increase_gb': 0.0, 'raw': {'passed': 0, 'meaningful': 6, 'eos_hits': 2, 'avg_digits': 0.0938, 'avg_repeat': 0.4025}, 'sampling': {'passed': 0, 'meaningful': 6, 'eos_hits': 2, 'avg_digits': 0.0938, 'avg_repeat': 0.4025}, 'json': 'C:\\Users\\musab\\OneDrive\\Belgeler\\VisualStudioCode\\EquinoxAI\\Equinox AI\\v1\\training\\k3_prep\\refinement_benchmarks\\benchmark_step0900.json'}]
+checkpoint: training\checkpoints\equinoxai_k3_masked.pt
+{
+  "step": 1000,
+  "timestamp": "2026-12-01 18:44:30",
+  "device": "cuda",
+  "checkpoint": "training\\checkpoints\\equinoxai_k3_masked.pt",
+  "train_loss_last_stage": 3.0032763912454246,
+  "overall_validation": {
+    "loss": 4.69935087890625,
+    "perplexity": 109.8758265818465,
+    "accuracy": 0.26055,
+    "tokens": 20000,
+    "windows": 20
+  },
+  "per_category_validation": {
+    "turkish_general_knowledge": {
+      "loss": 4.0743615234375,
+      "perplexity": 58.812917928514885,
+      "accuracy": 0.2871,
+      "tokens": 10000,
+      "windows": 10
+    },
+    "coding_programming": {
+      "loss": 6.017454150390625,
+      "perplexity": 410.53211118086335,
+      "accuracy": 0.2099,
+      "tokens": 10000,
+      "windows": 10
+    },
+    "mathematics_logic": {
+      "loss": 4.214421533203125,
+      "perplexity": 67.65501836749048,
+      "accuracy": 0.3233,
+      "tokens": 10000,
+      "windows": 10
+    },
+    "science_technology": {
+      "loss": 4.3738955078125,
+      "perplexity": 79.3521473067143,
+      "accuracy": 0.281,
+      "tokens": 10000,
+      "windows": 10
+    },
+    "qa_chat": {
+      "loss": 4.202102392578125,
+      "perplexity": 66.82667937031538,
+      "accuracy": 0.3041,
+      "tokens": 10000,
+      "windows": 10
+    },
+    "technical_explanations": {
+      "loss": 4.458708349609375,
+      "perplexity": 86.37586958655038,
+      "accuracy": 0.2706,
+      "tokens": 10000,
+      "windows": 10
+    },
+    "english_other_languages": {
+      "loss": 6.247237841796875,
+      "perplexity": 516.5839655712572,
+      "accuracy": 0.1829,
+      "tokens": 10000,
+      "windows": 10
+    }
+  },
+  "validation_loss_change_vs_previous": -0.31814326171874985,
+  "finite": true,
+  "generation": [
+    {
+      "name": "turkish_capital",
+      "language": "tr",
+      "prompt": "Soru: Türkiye'nin başkenti neresidir?\nCevap:",
+      "completion": " 30.13'te toplam 49 yılında kurulan ABD ve 160782'de hizmete hizmete giren harflerle ciddi bir komite gerektiği için ciddi oldu.\n\nİpek:",
+      "expected": "ankara",
+      "passed": false,
+      "detail": ""
+    },
+    {
+      "name": "turkish_water",
+      "language": "tr",
+      "prompt": "Soru: Suyun kimyasal formülü nedir?\nCevap:",
+      "completion": " Işık manyetik alan, manyetik alan, manyetik alan çizgâkânıvar alanına dayandırmak da etkiliyordu. Hacıkları, metalinlerin elektrik alanları ve manyetik alanlar ve many",
+      "expected": "h2o",
+      "passed": false,
+      "detail": ""
+    },
+    {
+      "name": "math_product",
+      "language": "math",
+      "prompt": "12 x 8 =",
+      "completion": " 3.\n\nProblem 3: 2x + 2 = 6 ek ek eklenir: x yerine 2 eklenir: x = 6.\nKontrol: 2 × (7 - 2) = 2.\n\nProblem 4: 4 +",
+      "expected": "96",
+      "passed": false,
+      "detail": ""
+    },
+    {
+      "name": "python_add",
+      "language": "python",
+      "prompt": "def topla(a, b):\n    return ",
+      "completion": "0):\n            print(0, 20):\n            return sum(a):\n            print(f\"Y={y}\")\n        return 0):\n                average(2, 0)\n        return kind=2):\n            print(f\"X={y}\")\n            return self.assertRaises(TypeError):\n                average(",
+      "expected": null,
+      "passed": false,
+      "detail": "unmatched ')' (<unknown>, line 2)"
+    },
+    {
+      "name": "javascript_add",
+      "language": "javascript",
+      "prompt": "function topla(a, b) {\n    return ",
+      "completion": " * 10s\n\n    >>> to 1 2986\n    # 196\n    >>> fibo(01 2 1 0334 2 579104 5 00777\n\nTo loop",
+      "expected": null,
+      "passed": false,
+      "detail": "C:\\Users\\musab\\AppData\\Local\\Temp\\tmpw864g1uz.js:2\n    return  * 10s\n            ^\n\nSyntaxError: Unexpected token '*'\n    at wrapSafe (node:internal/modules/cjs/loader:1861:18)\n    at checkSyntax (node:internal/main/check_syntax:88:3)\n\nNode.js v24.22.2"
+    }
+  ],
+  "generation_summary": {
+    "passed": 0,
+    "failed": 5,
+    "skipped": 0
+  },
+  "memorization": {
+    "ngram_size": 10,
+    "generated_ngrams": 67,
+    "matched_ngrams": 0,
+    "overlap": 0.0,
+    "per_prompt": [
+      {
+        "name": "turkish_capital",
+        "ngrams": 15,
+        "matched": 0
+      },
+      {
+        "name": "turkish_water",
+        "ngrams": 12,
+        "matched": 0
+      },
+      {
+        "name": "math_product",
+        "ngrams": 14,
+        "matched": 0
+      },
+      {
+        "name": "python_add",
+        "ngrams": 19,
+        "matched": 0
+      },
+      {
+        "name": "javascript_add",
+        "ngrams": 7,
+        "matched": 0
+      }
+    ],
+    "caveat": "Korpus tüm split'leri içerir; bu bir ezber göstergesidir, kesin kanıt değildir."
+  },
+  "checkpoint_integrity": {
+    "latest": {
+      "path": "training\\checkpoints\\equinoxai_k3_masked.pt",
+      "size_mb": 1105.2676839828491,
+      "keys": [
+        "bad_evals",
+        "best_macro_val_loss",
+        "best_val_loss",
+        "config",
+        "last_val_loss",
+        "macro_val_loss",
+        "model",
+        "optimizer",
+        "optimizer_step",
+        "rng",
+        "scaler",
+        "scheduler",
+        "scheduler_total_steps",
+        "step"
+      ],
+      "step": 1000,
+      "optimizer_step": 1000,
+      "has_optimizer": true,
+      "has_scheduler": true,
+      "has_rng": true,
+      "max_seq_len": 1000,
+      "parameters": 96569856,
+      "all_weights_finite": true
+    },
+    "best": {
+      "path": "training\\checkpoints\\equinoxai_k3_masked_best.pt",
+      "size_mb": 1105.2691526412964,
+      "keys": [
+        "bad_evals",
+        "best_macro_val_loss",
+        "best_val_loss",
+        "config",
+        "last_val_loss",
+        "macro_val_loss",
+        "model",
+        "optimizer",
+        "optimizer_step",
+        "rng",
+        "scaler",
+        "scheduler",
+        "scheduler_total_steps",
+        "step"
+      ],
+      "step": 200,
+      "optimizer_step": 200,
+      "has_optimizer": true,
+      "has_scheduler": true,
+      "has_rng": true,
+      "max_seq_len": 1000,
+      "parameters": 96569856,
+      "all_weights_finite": true
+    }
+  },
+  "elapsed_seconds": 7.446838140487671
+}
+
+========== TRAINING FINISHED ==========
+Final step: 1000
+Best validation loss: 4.7324
+Training duration: 1686.13 seconds
+Peak GPU memory: 5.02 GB
+Latest checkpoint: training\checkpoints\equinoxai_k3_masked.pt
+Best checkpoint: training\checkpoints\equinoxai_k3_masked_best.pt
+
+EquinoxAI training process completed.

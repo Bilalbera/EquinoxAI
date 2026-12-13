@@ -1,0 +1,129 @@
+{
+  "report_version": "5.0",
+  "dataset_version": "5.0",
+  "tokenizer": {
+    "vocab_size": 248077,
+    "pad_id": 248044,
+    "bos_id": 248045,
+    "eos_id": 248046
+  },
+  "total_tokens": 9031924,
+  "target_tokens": 10000000,
+  "target_range": {
+    "min": 9000000,
+    "max": 11000000
+  },
+  "status": "within_range",
+  "train_tokens": 8128027,
+  "validation_tokens": 903897,
+  "train_fraction": 0.9,
+  "validation_fraction": 0.1,
+  "total_documents": 253002,
+  "train_documents": 227698,
+  "validation_documents": 25304,
+  "categories": {
+    "qa_chat": {
+      "target_tokens": 2000000,
+      "actual_tokens": 1859966,
+      "ratio": 0.93,
+      "target_achieved": true,
+      "train_documents": 33520,
+      "validation_documents": 3725,
+      "source_type": "generated",
+      "license": "generated"
+    },
+    "general_knowledge": {
+      "target_tokens": 1500000,
+      "actual_tokens": 1395000,
+      "ratio": 0.93,
+      "target_achieved": true,
+      "train_documents": 38927,
+      "validation_documents": 4326,
+      "source_type": "generated",
+      "license": "generated"
+    },
+    "mathematics_logic": {
+      "target_tokens": 1000000,
+      "actual_tokens": 929996,
+      "ratio": 0.93,
+      "target_achieved": true,
+      "train_documents": 25741,
+      "validation_documents": 2861,
+      "source_type": "generated",
+      "license": "generated"
+    },
+    "coding_programming": {
+      "target_tokens": 1500000,
+      "actual_tokens": 1394994,
+      "ratio": 0.93,
+      "target_achieved": true,
+      "train_documents": 31065,
+      "validation_documents": 3452,
+      "source_type": "generated",
+      "license": "generated"
+    },
+    "science_technology": {
+      "target_tokens": 1000000,
+      "actual_tokens": 929977,
+      "ratio": 0.93,
+      "target_achieved": true,
+      "train_documents": 20924,
+      "validation_documents": 2325,
+      "source_type": "generated",
+      "license": "generated"
+    },
+    "instruction_following": {
+      "target_tokens": 1000000,
+      "actual_tokens": 929994,
+      "ratio": 0.93,
+      "target_achieved": true,
+      "train_documents": 25375,
+      "validation_documents": 2820,
+      "source_type": "generated",
+      "license": "generated"
+    },
+    "english_translation": {
+      "target_tokens": 500000,
+      "actual_tokens": 450012,
+      "ratio": 0.9,
+      "target_achieved": true,
+      "train_documents": 18837,
+      "validation_documents": 2093,
+      "source_type": "generated",
+      "license": "generated"
+    },
+    "technical_explanations": {
+      "target_tokens": 1500000,
+      "actual_tokens": 1394987,
+      "ratio": 0.93,
+      "target_achieved": true,
+      "train_documents": 33309,
+      "validation_documents": 3702,
+      "source_type": "generated",
+      "license": "generated"
+    }
+  },
+  "split_verification": {
+    "group_id_overlap": 0,
+    "normalized_question_overlap": 0,
+    "normalized_answer_overlap": 0,
+    "source_article_overlap": 0,
+    "document_hash_overlap": 0,
+    "template_family_overlap": 0,
+    "leakage_status": "none"
+  },
+  "data_quality": {
+    "duplicate_rate": 0.0,
+    "unique_answers": 253002,
+    "avg_document_length_tokens": 35.7,
+    "median_document_length_tokens": 35,
+    "source_types": {
+      "generated": 253002
+    }
+  },
+  "manifest_consistency": {
+    "manifest_tokens": 9031924,
+    "recomputed_tokens": 9031924,
+    "match": true
+  }
+}

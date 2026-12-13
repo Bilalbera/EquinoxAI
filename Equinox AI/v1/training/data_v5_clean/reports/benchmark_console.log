@@ -1,0 +1,32 @@
+
+=== Eski 1000 Step (training\checkpoints\equinoxai_v5.pt) ===
+[Eski 1000 Step/greedy] 0/21 pass, 4 partial, 17 fail, EOS 21/21
+[Eski 1000 Step/sampling] 0/21 pass, 4 partial, 17 fail, EOS 21/21
+
+=== Yeni 100 Step (training\checkpoints\equinoxai_v5_clean_100.pt) ===
+[Yeni 100 Step/greedy] 0/21 pass, 0 partial, 21 fail, EOS 19/21
+[Yeni 100 Step/sampling] 0/21 pass, 0 partial, 21 fail, EOS 21/21
+
+=== Yeni 200 Step (training\checkpoints\equinoxai_v5_clean_200.pt) ===
+[Yeni 200 Step/greedy] 0/21 pass, 1 partial, 20 fail, EOS 0/21
+[Yeni 200 Step/sampling] 0/21 pass, 0 partial, 21 fail, EOS 21/21
+
+=== Yeni 300 Step (training\checkpoints\equinoxai_v5_clean_300.pt) ===
+[Yeni 300 Step/greedy] 0/21 pass, 4 partial, 17 fail, EOS 9/21
+[Yeni 300 Step/sampling] 0/21 pass, 0 partial, 21 fail, EOS 21/21
+
+=== Yeni Best (training\checkpoints\equinoxai_v5_clean_300_best.pt) ===
+[Yeni Best/greedy] 0/21 pass, 4 partial, 17 fail, EOS 9/21
+[Yeni Best/sampling] 0/21 pass, 0 partial, 21 fail, EOS 21/21
+
+JSON: C:\Users\musab\OneDrive\Belgeler\VisualStudioCode\EquinoxAI\Equinox AI\v1\training\data_v5_clean\reports\V5_GENERATION_RESULTS.json
+Eski 1000 Step | greedy: 0/21 | unique 7 | EOS 21
+Eski 1000 Step | sampling: 0/21 | unique 8 | EOS 21
+Yeni 100 Step | greedy: 0/21 | unique 4 | EOS 19
+Yeni 100 Step | sampling: 0/21 | unique 1 | EOS 21
+Yeni 200 Step | greedy: 0/21 | unique 3 | EOS 0
+Yeni 200 Step | sampling: 0/21 | unique 7 | EOS 21
+Yeni 300 Step | greedy: 0/21 | unique 14 | EOS 9
+Yeni 300 Step | sampling: 0/21 | unique 6 | EOS 21
+Yeni Best | greedy: 0/21 | unique 14 | EOS 9
+Yeni Best | sampling: 0/21 | unique 6 | EOS 21

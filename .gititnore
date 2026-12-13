@@ -1,0 +1,13 @@
+@"
+.venv/
+venv/
+__pycache__/
+.env
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.gguf
+*.jsonl
+*.zip
+"@ | Out-File -FilePath .gitignore -Encoding utf8

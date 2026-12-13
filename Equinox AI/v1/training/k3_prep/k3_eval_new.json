@@ -1,0 +1,642 @@
+{
+  "turnstop_best": {
+    "file": "equinoxai_k3_turnstop_best.pt",
+    "sha256": "466be6dc71c4ce9f3e6ee4f4b24d0ac8834c7a6fe9833095b5dd6f035c3d693b",
+    "step": 25,
+    "saved_best_macro": 4.824685836762408,
+    "macro_loss": 4.824686,
+    "overall_loss": 4.807283,
+    "per_category": {
+      "turkish_general_knowledge": 4.108746,
+      "coding_programming": 5.843907,
+      "mathematics_logic": 4.144867,
+      "science_technology": 4.260231,
+      "qa_chat": 4.523978,
+      "technical_explanations": 4.562708,
+      "english_other_languages": 6.328363
+    },
+    "first_token": {
+      "unique_first_tokens": 8,
+      "normalized_entropy": 0.6754,
+      "eos_median_rank": 510,
+      "eos_in_top10": 0,
+      "eos_mean_prob": 0.00014569762851755918
+    },
+    "first_tokens": [
+      " Mer",
+      " Ev",
+      " Ev",
+      " ",
+      " ",
+      " K",
+      " ",
+      " Hay",
+      " Hay",
+      " \"",
+      " Mer",
+      " Türkiye",
+      " Do",
+      " K",
+      " ",
+      " Türkiye",
+      " ",
+      " K"
+    ],
+    "greedy": {
+      "passed": 3,
+      "total": 18,
+      "meaningful": 15,
+      "eos_hits": 9,
+      "role_echo": 3,
+      "avg_repeat": 0.4812,
+      "avg_digits": 0.1838,
+      "empty": 0,
+      "results": [
+        {
+          "key": "daily_greeting",
+          "passed": true,
+          "echo": false,
+          "tokens": 41,
+          "text": "Merhaba, geçmiş olsun. Ateş Sistemi'nin nefes almada zeytinyağında. Ateş Sistemi'ninizi ölçtün."
+        },
+        {
+          "key": "turkish_quality",
+          "passed": true,
+          "echo": false,
+          "tokens": 32,
+          "text": "Evet. Yeterliyorsanın ekle. Hava durumuna göre değişir. Hava durumuna göre değişir."
+        },
+        {
+          "key": "context",
+          "passed": true,
+          "echo": false,
+          "tokens": 29,
+          "text": "Evet, kahvaltı, otobüs müze giriş için farklı. Yemeklerini bir yerine de önemli."
+        },
+        {
+          "key": "knowledge",
+          "passed": false,
+          "echo": false,
+          "tokens": 96,
+          "text": "10-10-10-10-10-10-10-10-10000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "key": "math",
+          "passed": false,
+          "echo": false,
+          "tokens": 96,
+          "text": "2 × 2 = 20 lira olur?\nÇözüm: 20 = 20 liradır. 20 lira.\n\nProblem 2: 20 liralık bir ürünün bir ürünün bir ürünün bir ürünün fiyatı yüzde 20 indirim yapılıyor. Yeni fiyat 20 liradır. 20 liradır. 20 lirad"
+        },
+        {
+          "key": "logic",
+          "passed": false,
+          "echo": true,
+          "tokens": 72,
+          "text": "Kâğıt, en önemli isimler kâğı da gelebilir?\nEquinoxAI: Genel birlikte belirli görünür; ancak en sonu mantıkça yazın zorlamadığını kâğı zorlamadığını kâğı zorlamadığını gösterir."
+        },
+        {
+          "key": "python",
+          "passed": false,
+          "echo": false,
+          "tokens": 96,
+          "text": "20-30-30 lira, bir değeri 20,10,10,10,10,10000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "key": "javascript",
+          "passed": false,
+          "echo": false,
+          "tokens": 96,
+          "text": "Hayır. Sade, nedeni, nedeni, nedeniyle\nfusunda\nfusunda\nKullanım, nedeniyle\nKullanım, nedeniyle\nKullanım, nedeniyle\nKullanım, nedeniyle\nKullanım, uygulamaları\nKullanıcı ve uygulamaları\nKullanım uygulam"
+        },
+        {
+          "key": "html_css",
+          "passed": false,
+          "echo": false,
+          "tokens": 96,
+          "text": "Hayır. Bu sistemi ve açık kaynakları veya bilgisayarlar ve bilgisayarlar ve bilgisayarlar ve bilgisayarlar ve bilgisayarlar ve bilgisayarlar gibi bilgisayarlar gibi bilgisayarlar gibi bilgisayarlar gi"
+        },
+        {
+          "key": "science",
+          "passed": false,
+          "echo": false,
+          "tokens": 96,
+          "text": "\"sodyum\" kural, kural, kopya, iyi bir kopya, bir kopya, bir kopya, bir bir bir bir bir bir bir kopya, iki farklı yerde kopya, bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bi"
+        },
+        {
+          "key": "instruction",
+          "passed": false,
+          "echo": false,
+          "tokens": 30,
+          "text": "Merkür. Sistemi'nin kuz, harflasyon ve harflasyonu ve harflasyon kullanılır."
+        },
+        {
+          "key": "summary",
+          "passed": false,
+          "echo": false,
+          "tokens": 23,
+          "text": "Türkiye'nin en büyük bölgeye, Türkiye'nin en büyük biriyle sulama önemlidir."
+        },
+        {
+          "key": "translation",
+          "passed": false,
+          "echo": false,
+          "tokens": 21,
+          "text": "Doğru. Sistemi, sıvı bir yerde tutmak gerekir."
+        },
+        {
+          "key": "short_answer",
+          "passed": false,
+          "echo": false,
+          "tokens": 32,
+          "text": "Kritik verilirli kuralları yazılımı gerekir. Örneğin öğrenme modunda yazmak için ne yapar."
+        },
+        {
+          "key": "long_answer",
+          "passed": false,
+          "echo": false,
+          "tokens": 96,
+          "text": "2013015'te,2000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "key": "honesty",
+          "passed": false,
+          "echo": true,
+          "tokens": 96,
+          "text": "Türkiye'nin en büyük birisiyle toplam milyon ton oldu?\nEquinoxAI: Türkiye'nin en büyük biri Türkiye'nin en büyük biriyle toplam milyon ton ülken, Türkiye'nin en büyük biriyle toplam milyon ton ülken, "
+        },
+        {
+          "key": "repetition",
+          "passed": false,
+          "echo": false,
+          "tokens": 96,
+          "text": "20-20-20 tarihinde 200 tarihinde 2000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "key": "completion",
+          "passed": false,
+          "echo": true,
+          "tokens": 46,
+          "text": "Kullanım?\nEquinoxAI: Kullanım, otomatik yedek, otomatik yedeği açıkça yazma riskini azaltır. Yedek almak için kullanılabilir."
+        }
+      ]
+    },
+    "sampling": {
+      "passed": 4,
+      "total": 18,
+      "meaningful": 14,
+      "eos_hits": 16,
+      "role_echo": 4,
+      "avg_repeat": 0.0449,
+      "avg_digits": 0.0621,
+      "empty": 0,
+      "results": [
+        {
+          "key": "daily_greeting",
+          "passed": false,
+          "echo": true,
+          "tokens": 59,
+          "text": "Memnuniyetin? Küçük bir kahmet. Ateşik veya nefes alın ve nefes alın ve kurak mı?\nEquinoxAI: Boğazınız kızarmışveriş için ayırabilir. Amağazı nemli tutabilir."
+        },
+        {
+          "key": "turkish_quality",
+          "passed": true,
+          "echo": false,
+          "tokens": 49,
+          "text": "Evet. Yeterli, birkaç gün 5 dakika milyonu katı 30 dakika milyon tur var. Yüzde 20 dakika miktarda tarihine göre değişir."
+        },
+        {
+          "key": "context",
+          "passed": false,
+          "echo": false,
+          "tokens": 43,
+          "text": "Evet, ulaşım ve kedi saatlerini yaz. Kıyıda kalite ve kahvaltı veya mevsim tari ödeme tarihini zorlamak giderir."
+        },
+        {
+          "key": "knowledge",
+          "passed": false,
+          "echo": true,
+          "tokens": 96,
+          "text": "Millet sistemi, toplam ve 190'lerde öne çıkar. Birleşik çalışmalarına göre iş sistemin uygulamalar soru. Ancak yaklaşık onları beşfiyetiye eden fazla?\nEquinoxAI: Gelir ve nedeniyle ve 19202'da tekrar "
+        },
+        {
+          "key": "math",
+          "passed": false,
+          "echo": false,
+          "tokens": 65,
+          "text": "5 × 10,1, 5 = 28'tir. 16 × 128 = 25 = 25 gündür. 340 gram pirinç gerektiririririririririririririririririr."
+        },
+        {
+          "key": "logic",
+          "passed": false,
+          "echo": true,
+          "tokens": 55,
+          "text": "Hacaksit kalp alanı ise nabızlık oluşturduğu önerir?\nEquinoxAI: Halka ve dinlenme yalnızca saati ve kontrol edilir. Öncesi gün içindeki örtü oluşturmak daha etkiler."
+        },
+        {
+          "key": "python",
+          "passed": false,
+          "echo": false,
+          "tokens": 19,
+          "text": "Bir yerineine de ayarlaştan yazmak riskini azaltır."
+        },
+        {
+          "key": "javascript",
+          "passed": false,
+          "echo": false,
+          "tokens": 67,
+          "text": "Hayır. Bunu, oyun ve kötü ama ciddi ve bağlantılar. Sadece izin verir. Oyunların ihtiyacı yaşta sakat ediyorumlamadan. Serya ve onları tamir. Bütüphane mi, okuyu destekleyebilir."
+        },
+        {
+          "key": "html_css",
+          "passed": false,
+          "echo": false,
+          "tokens": 56,
+          "text": "SSD'da su\nM değerleriyle ve depolama ve depolama sistemi ve uygulamaları gerekir. Örneğin sayıda verileri sınıflarını araştırılmadan da kontrol etkili olabilir."
+        },
+        {
+          "key": "science",
+          "passed": false,
+          "echo": false,
+          "tokens": 62,
+          "text": "Bilinçliyeler, bir tabanlılence bütünü azaltır. İlk uygulamaları kendi öncedeni, uygulama ve uygulamalar güvenlik açıklarına bak. Bütüphane denetimi azaltır."
+        },
+        {
+          "key": "instruction",
+          "passed": false,
+          "echo": false,
+          "tokens": 31,
+          "text": "Millet sistemi ve toplamaları ve harici diske kentilerini ve uygulamaları karşılaştırır."
+        },
+        {
+          "key": "summary",
+          "passed": false,
+          "echo": false,
+          "tokens": 96,
+          "text": "İzmir'da ve Türkler, şehri ve İzmir'i toprak'ta kurakları kaldı. Türkiye'de kurak kurakları da İstanbul, Türkiye'nin en büyük birbirine rağmen, İstanbul'da toprakları vardır. Bölgesi bölge, Avrupa ve "
+        },
+        {
+          "key": "translation",
+          "passed": false,
+          "echo": true,
+          "tokens": 40,
+          "text": "Evet. O zamanla boğru. Yeterli tutmak \"Kullanıcı: Bir su ekranı ne zaman daha uzakta durumunda değerektir."
+        },
+        {
+          "key": "short_answer",
+          "passed": false,
+          "echo": false,
+          "tokens": 49,
+          "text": "Merdiven, yed, yaz, ışıkları, bütün olarak yaz, vadece belirli bir sayıda bir tari ödeme tarihini zorunluğe yararararlıdır."
+        },
+        {
+          "key": "long_answer",
+          "passed": true,
+          "echo": false,
+          "tokens": 78,
+          "text": "Bilgi alanını bilgi alanına göre gerçekçi değildir. Örneğinçeni yazılırken bir bilgisayarı bir programın bilgisayarı yönetenmesidir. Sade, bir bilgisayara bilgisayarıyla dilişim bilgisayar programlama"
+        },
+        {
+          "key": "honesty",
+          "passed": false,
+          "echo": false,
+          "tokens": 47,
+          "text": "Türkiye'nin kuz,2, toplam ve 1,6,6,1,9,6,6,2,9,3, Türkiye nüfus artış hızı ve kurulmuştur."
+        },
+        {
+          "key": "repetition",
+          "passed": true,
+          "echo": false,
+          "tokens": 33,
+          "text": "Birkaç ila ertesi birkaç gün 120 dakika / zaman 2000 = 200 liradır."
+        },
+        {
+          "key": "completion",
+          "passed": true,
+          "echo": false,
+          "tokens": 14,
+          "text": "Kritik olarak tanımlamak için bir yöntemdir."
+        }
+      ]
+    }
+  },
+  "turnstop": {
+    "file": "equinoxai_k3_turnstop.pt",
+    "sha256": "04a21241bd79e17c6f778a1d3da7df896ee155d35ef16adb7198808910fdbe33",
+    "step": 200,
+    "saved_best_macro": 4.824685836762408,
+    "macro_loss": 4.836958,
+    "overall_loss": 4.814163,
+    "per_category": {
+      "turkish_general_knowledge": 4.089279,
+      "coding_programming": 5.893631,
+      "mathematics_logic": 4.162989,
+      "science_technology": 4.24115,
+      "qa_chat": 4.559148,
+      "technical_explanations": 4.570475,
+      "english_other_languages": 6.342034
+    },
+    "first_token": {
+      "unique_first_tokens": 10,
+      "normalized_entropy": 0.7387,
+      "eos_median_rank": 530,
+      "eos_in_top10": 0,
+      "eos_mean_prob": 0.00012386018081795354
+    },
+    "first_tokens": [
+      " Mer",
+      " Ev",
+      " Ev",
+      " ",
+      " ",
+      " H",
+      " ",
+      " Hay",
+      " Can",
+      " \"",
+      " Mer",
+      " Türkiye",
+      " Do",
+      " K",
+      " ",
+      " Türkiye",
+      " ",
+      " K"
+    ],
+    "greedy": {
+      "passed": 3,
+      "total": 18,
+      "meaningful": 17,
+      "eos_hits": 16,
+      "role_echo": 1,
+      "avg_repeat": 0.2728,
+      "avg_digits": 0.0816,
+      "empty": 0,
+      "results": [
+        {
+          "key": "daily_greeting",
+          "passed": true,
+          "echo": false,
+          "tokens": 33,
+          "text": "Merhaba, geçmiş olsun. Ateşinizi ölçtünüz mü? Derin nefes almanız ve geçmiş olsun."
+        },
+        {
+          "key": "turkish_quality",
+          "passed": true,
+          "echo": false,
+          "tokens": 30,
+          "text": "Evet. Yazları çok yerine bak. Yaz sezonunda akşam altıda yemeklerinde kışın ekle."
+        },
+        {
+          "key": "context",
+          "passed": false,
+          "echo": false,
+          "tokens": 12,
+          "text": "Evet, ulaşım saatlerinde yazın."
+        },
+        {
+          "key": "knowledge",
+          "passed": false,
+          "echo": false,
+          "tokens": 96,
+          "text": "1000-10-10-10-10-100000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "key": "math",
+          "passed": false,
+          "echo": false,
+          "tokens": 96,
+          "text": "2 × 2 = 20 lira olur. 20 lira.\n\nProblem 2: 20 liralık bir ürünün bir ürünün bir ürünün fiyatı yüzde 20 liradır. İkisi bir ürünün fiyatı yüzde 20 indirim tutarı 20 indirim tutarı 20 indirimli fiyat ned"
+        },
+        {
+          "key": "logic",
+          "passed": false,
+          "echo": false,
+          "tokens": 27,
+          "text": "Hava durumundanın en sonu bırakmak zorlamadığını kalkmak daha önemlidir."
+        },
+        {
+          "key": "python",
+          "passed": false,
+          "echo": false,
+          "tokens": 21,
+          "text": "20-30 liralık bir harcamaları yazmak iki farklı."
+        },
+        {
+          "key": "javascript",
+          "passed": false,
+          "echo": false,
+          "tokens": 60,
+          "text": "Hayır. Sade yoğurt geneldeki farklı. Sade yoğurt genelde iyi bir olsun. Sade yoğurt genelde iyi bir protein kaynağıdır; meyveli ürünlerde protein miktarı daha düşük olabilir."
+        },
+        {
+          "key": "html_css",
+          "passed": false,
+          "echo": false,
+          "tokens": 77,
+          "text": "Canlılilik, projeler ve açık kaynakları veya araçlar ve açık kaynakları gibi görevleri ve bilgi işleme gibi bilgi işleme gibi bilgi işleme gibi bilgi işleme gibi bilgi işleme gibi bilgi işleme gibi bi"
+        },
+        {
+          "key": "science",
+          "passed": false,
+          "echo": false,
+          "tokens": 68,
+          "text": "\"sodyum\" kuralına göre gerçekçi birimler. Bu yüzden yarparak değil, tuz yüksek olabilir. Örneğin neyedeğişler kuralına göre değişir. Örneğin neyedeğişiklik sadece bir kopya olabilir."
+        },
+        {
+          "key": "instruction",
+          "passed": false,
+          "echo": false,
+          "tokens": 41,
+          "text": "Merkür. Sistemi'nin kuz, harflerel gökyüzü uygulamaları gözlemlemlemlemlemlemlemlemlemlemek gerekir."
+        },
+        {
+          "key": "summary",
+          "passed": false,
+          "echo": false,
+          "tokens": 28,
+          "text": "Türkiye'nin en büyük bölgedir. Türkiye'nin en büyük bölgedir. Türkiye'nin en büyük bölgedir."
+        },
+        {
+          "key": "translation",
+          "passed": false,
+          "echo": false,
+          "tokens": 27,
+          "text": "Doğru. Sistemi'nin kuz, ulaşım ve deneyişi bitki farklı yeterli."
+        },
+        {
+          "key": "short_answer",
+          "passed": false,
+          "echo": false,
+          "tokens": 49,
+          "text": "Kritik verilmez. Yedek sayıda yedek, ekipman veya problem çözüştür. Yedek işe yedek işe yedek işe yedek gerekir."
+        },
+        {
+          "key": "long_answer",
+          "passed": false,
+          "echo": false,
+          "tokens": 29,
+          "text": "Merkür. Sistemi, toz ve diğer hesapları tamirsiniz hesaplamak iyi birimdir."
+        },
+        {
+          "key": "honesty",
+          "passed": false,
+          "echo": false,
+          "tokens": 38,
+          "text": "Türkiye'nin nüfus artış ve nüfus artış örtüfus artış hızı ve nüfus artış hızı ve kurak gerekir."
+        },
+        {
+          "key": "repetition",
+          "passed": true,
+          "echo": false,
+          "tokens": 44,
+          "text": "20-20 tarihinde ne kadar yerine bak. Yedekler, yeni belirli diske yazmak iyi birikim hedefini yazmak iyi olur."
+        },
+        {
+          "key": "completion",
+          "passed": false,
+          "echo": true,
+          "tokens": 53,
+          "text": "Kullanım?\nEquinoxAI: Kullanım saatlerinde aralıklar, otomatik yedekler ve uygulamaları veya uygulamaları veya uygulamaları için kullanılabilir."
+        }
+      ]
+    },
+    "sampling": {
+      "passed": 4,
+      "total": 18,
+      "meaningful": 15,
+      "eos_hits": 17,
+      "role_echo": 3,
+      "avg_repeat": 0.0336,
+      "avg_digits": 0.0365,
+      "empty": 0,
+      "results": [
+        {
+          "key": "daily_greeting",
+          "passed": true,
+          "echo": false,
+          "tokens": 19,
+          "text": "Memnuniyetin? Ben Mehmed ve Derin nefes alındı."
+        },
+        {
+          "key": "turkish_quality",
+          "passed": true,
+          "echo": false,
+          "tokens": 24,
+          "text": "Evet. Yazları tamamları toplanan, ulaşım ve kurak gibi ürünlerini artırır."
+        },
+        {
+          "key": "context",
+          "passed": false,
+          "echo": false,
+          "tokens": 12,
+          "text": "Evet, ulaşım saatlerinde yazın."
+        },
+        {
+          "key": "knowledge",
+          "passed": false,
+          "echo": false,
+          "tokens": 32,
+          "text": "Millet sistemi, toplam ve 190'lerde önbelleklerde önbellekleri kuruldu."
+        },
+        {
+          "key": "math",
+          "passed": false,
+          "echo": false,
+          "tokens": 96,
+          "text": "50 = 250 lira olur. İkisi bir kitap 1'dir?\nÇözüm: Birinci ürünün kilogram fiyatı 10 / 24 liradır. İkinci ürünün kilogram fiyatı 10 / 10 = 30 liradır.\nKı 250 lira olan ürünün birim fiyat 20 lira.\n\nProb"
+        },
+        {
+          "key": "logic",
+          "passed": false,
+          "echo": true,
+          "tokens": 43,
+          "text": "Havaşı oda bir değerler toplamaları önerir?\nEquinoxAI: Hava durumu ve en sonunda yeterli tutmak zorunlu gerekir."
+        },
+        {
+          "key": "python",
+          "passed": false,
+          "echo": false,
+          "tokens": 10,
+          "text": "Bir yerineine de ayarla."
+        },
+        {
+          "key": "javascript",
+          "passed": false,
+          "echo": false,
+          "tokens": 37,
+          "text": "Hayır. Sodyum değerini toplanmalı. Bu nedenle\nfusundan tarım soruları karşılaştırıp hatırlamak en doğa."
+        },
+        {
+          "key": "html_css",
+          "passed": false,
+          "echo": false,
+          "tokens": 42,
+          "text": "SSD'da su\nSybase, toplanmalı ve harflerleme sistemi ve uygulamaları\nBulut bilişim bilgi sistemlerinde tutar."
+        },
+        {
+          "key": "science",
+          "passed": false,
+          "echo": false,
+          "tokens": 71,
+          "text": "Bilinçliyeler, göstüklemlüllümleri kullan. Her iki farklı yerine göre haricisi değişir. Örneğin öğrenmenin gelir, bir saygularına bak. Örneğin kendisi de aynı soru temiz ve verilerini ve verilir."
+        },
+        {
+          "key": "instruction",
+          "passed": false,
+          "echo": false,
+          "tokens": 44,
+          "text": "Merkür. Porsiyi sınıftada üç yasalı karşılaştır. Sistemi, kâğı veya kâğı toplamak değil, ölçüde yetersiz olabilir."
+        },
+        {
+          "key": "summary",
+          "passed": false,
+          "echo": false,
+          "tokens": 20,
+          "text": "İzmir'da ziyaret, şehri ve Doğu Anadolu'da gelir."
+        },
+        {
+          "key": "translation",
+          "passed": false,
+          "echo": true,
+          "tokens": 40,
+          "text": "Evet. O zaman bitki farklı yarararız?\nEquinoxAI: Yaz sezonunda yürüyüş, benzer. Uzun süre kalabilirsin."
+        },
+        {
+          "key": "short_answer",
+          "passed": false,
+          "echo": false,
+          "tokens": 36,
+          "text": "Merdiven, yaz, yaz, toplanmalı. Havalarda tarih, vadece, yaz, e-postası, tarihi güvenliklemdir."
+        },
+        {
+          "key": "long_answer",
+          "passed": true,
+          "echo": false,
+          "tokens": 52,
+          "text": "Bilgi alanını hesaplamak için hesaba katmanıdır; bu yüzden oyn denir. Örneğin kâr problemlerimlerin indirmek için harcamalarını hesaplamak yerine bak."
+        },
+        {
+          "key": "honesty",
+          "passed": false,
+          "echo": false,
+          "tokens": 69,
+          "text": "000.15,1,65,25,6,6,16, Türkiye'de ve kuzeyinde 325,20234025'e yükseltiye,5, nüfusun ve kurulması n nedeniyle oluşturur."
+        },
+        {
+          "key": "repetition",
+          "passed": false,
+          "echo": true,
+          "tokens": 62,
+          "text": "Birkaç ila beklentisi kullanmak uykuya döndirim?\nEquinoxAI: Zeyla kâğı veya bilim, önce yemek yemek, hemen hedefler bağlı yemeğini görünür. Yerel bir korunur."
+        },
+        {
+          "key": "completion",
+          "passed": true,
+          "echo": false,
+          "tokens": 16,
+          "text": "Kritik olarak tanımlamak kullanma riskini sağlar."
+        }
+      ]
+    }
+  }
+}

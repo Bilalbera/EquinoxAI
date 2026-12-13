@@ -1,0 +1,12 @@
+C:\Users\musab\OneDrive\Belgeler\VisualStudioCode\EquinoxAI\Equinox AI\.venv\Lib\site-packages\torch\_subclasses\functional_tensor.py:307: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:84.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+
+===== re-evaluating step 1000 from training/checkpoints/equinoxai_k1_best.pt =====
+deltas: {"windows": 20, "tokens": 20000, "baseline_loss": 4.7350436889648435, "shuffled_input_loss": 10.42115654296875, "shuffle_delta": 5.686112854003907, "zero_embedding_loss": 9.7874234375, "zero_embedding_delta": 5.052379748535156, "note": "shuffle-delta: giri\u015f s\u0131ras\u0131 bozulunca loss art\u0131\u015f\u0131; zero-embedding-delta: token embedding s\u0131f\u0131rlan\u0131nca loss art\u0131\u015f\u0131. Her ikisi de ayn\u0131 20 validation penceresinde \u00f6l\u00e7\u00fcl\u00fcr."}
+written: training\stage_reports\stage_k1_1000.json training\stage_reports\stage_k1_1000.md
+
+===== re-evaluating step 2000 from training/checkpoints/equinoxai_k1_2000.pt =====
+deltas: {"windows": 20, "tokens": 20000, "baseline_loss": 5.017494140625, "shuffled_input_loss": 11.653265234375, "shuffle_delta": 6.635771093750001, "zero_embedding_loss": 10.302521435546875, "zero_embedding_delta": 5.285027294921876, "note": "shuffle-delta: giri\u015f s\u0131ras\u0131 bozulunca loss art\u0131\u015f\u0131; zero-embedding-delta: token embedding s\u0131f\u0131rlan\u0131nca loss art\u0131\u015f\u0131. Her ikisi de ayn\u0131 20 validation penceresinde \u00f6l\u00e7\u00fcl\u00fcr."}
+written: training\stage_reports\stage_k1_2000.json training\stage_reports\stage_k1_2000.md
+
+DONE

@@ -1,0 +1,47 @@
+{
+  "source": "Tatoeba — Türkçe/İngilizce cümle çiftleri",
+  "downloads": [
+    {
+      "url": "https://downloads.tatoeba.org/exports/per_language/tur/tur_sentences.tsv.bz2",
+      "file": "tur_sentences.tsv.bz2",
+      "bytes": 8598019,
+      "sha256": "c904729b5313c12a726b1245590c5cecc3c8d7eb0af98efd3ae39218c6dee9c4"
+    },
+    {
+      "url": "https://downloads.tatoeba.org/exports/per_language/tur/tur-eng_links.tsv.bz2",
+      "file": "tur-eng_links.tsv.bz2",
+      "bytes": 4226714,
+      "sha256": "af9e07dddaf8308adc294deba68c0301937c837185bd7a2419a4d73912f290ce"
+    },
+    {
+      "url": "https://downloads.tatoeba.org/exports/per_language/eng/eng_sentences.tsv.bz2",
+      "file": "eng_sentences.tsv.bz2",
+      "bytes": 24978545,
+      "sha256": "95f3a21d112ecd4a90f5169120054607165fc3c8444f3247a92e6e4a3eb67272"
+    }
+  ],
+  "license": "CC BY 2.0 FR",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+  "terms_url": "https://tatoeba.org/en/terms_of_use",
+  "license_basis": "Site varsayılanı. Toplu dışa aktarımda cümle bazlı lisans alanı yok.",
+  "commercial_use": true,
+  "derivatives": true,
+  "attribution_required": true,
+  "attribution": "Tatoeba contributors, https://tatoeba.org (CC BY 2.0 FR)",
+  "records": 78820,
+  "tokens": 3050016,
+  "filters": {
+    "word_range": [
+      3,
+      22
+    ],
+    "min_letter_ratio": 0.55,
+    "unique_text_both_sides": true
+  },
+  "skipped": {
+    "sentence_filtered": 5025,
+    "duplicate_text": 4467
+  },
+  "license_notes": {},
+  "output": "external\\tatoeba_pairs.jsonl"
+}

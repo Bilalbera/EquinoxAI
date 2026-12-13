@@ -1,0 +1,314 @@
+{
+  "tokenizer": {
+    "sha256": "2495c99f8cb85c286c11867e4dc49852dfa02c7efa696a3dcafc1a216b498f8e",
+    "vocab_size": 248077,
+    "pad_id": 248044,
+    "bos_id": 248045,
+    "eos_id": 248046,
+    "config_vocab_size": 248077,
+    "max_seq_len": 1000
+  },
+  "staging_schema": {
+    "documents": 160,
+    "schema_errors": [],
+    "split_values": [
+      "train"
+    ],
+    "dataset_category_values": [
+      "qa_chat"
+    ],
+    "source_categories": {
+      "bilgi_sorulari": {
+        "documents": 25,
+        "assistant_tokens": 3081,
+        "user_tokens": 274,
+        "tokens": 3631,
+        "assistant_turns": 25,
+        "multi_turn_documents": 0
+      },
+      "cok_turlu_konusma": {
+        "documents": 20,
+        "assistant_tokens": 3077,
+        "user_tokens": 690,
+        "tokens": 4221,
+        "assistant_turns": 40,
+        "multi_turn_documents": 20
+      },
+      "genel_turkce_sohbet": {
+        "documents": 30,
+        "assistant_tokens": 1571,
+        "user_tokens": 436,
+        "tokens": 2314,
+        "assistant_turns": 30,
+        "multi_turn_documents": 0
+      },
+      "ingilizce_ceviri": {
+        "documents": 15,
+        "assistant_tokens": 1566,
+        "user_tokens": 300,
+        "tokens": 2029,
+        "assistant_turns": 15,
+        "multi_turn_documents": 0
+      },
+      "javascript_programlama": {
+        "documents": 20,
+        "assistant_tokens": 1325,
+        "user_tokens": 340,
+        "tokens": 2023,
+        "assistant_turns": 20,
+        "multi_turn_documents": 0
+      },
+      "mantik_akil_yurutme": {
+        "documents": 15,
+        "assistant_tokens": 2030,
+        "user_tokens": 564,
+        "tokens": 2773,
+        "assistant_turns": 15,
+        "multi_turn_documents": 0
+      },
+      "matematik": {
+        "documents": 15,
+        "assistant_tokens": 2392,
+        "user_tokens": 392,
+        "tokens": 2952,
+        "assistant_turns": 15,
+        "multi_turn_documents": 0
+      },
+      "python_programlama": {
+        "documents": 20,
+        "assistant_tokens": 1194,
+        "user_tokens": 330,
+        "tokens": 1907,
+        "assistant_turns": 20,
+        "multi_turn_documents": 0
+      }
+    },
+    "assistant_tokens": 16236,
+    "user_tokens": 3326,
+    "total_tokens": 21850,
+    "supervised_tokens": 16959,
+    "eos_supervised": 180
+  },
+  "split_simulation": {
+    "seed": 42,
+    "method": "document-level, category-stratified, deterministic",
+    "documents": 160,
+    "train": 144,
+    "validation": 16,
+    "per_category": [
+      {
+        "category": "bilgi_sorulari",
+        "documents": 25,
+        "validation": 3,
+        "train": 22
+      },
+      {
+        "category": "cok_turlu_konusma",
+        "documents": 20,
+        "validation": 2,
+        "train": 18
+      },
+      {
+        "category": "genel_turkce_sohbet",
+        "documents": 30,
+        "validation": 3,
+        "train": 27
+      },
+      {
+        "category": "ingilizce_ceviri",
+        "documents": 15,
+        "validation": 1,
+        "train": 14
+      },
+      {
+        "category": "javascript_programlama",
+        "documents": 20,
+        "validation": 2,
+        "train": 18
+      },
+      {
+        "category": "mantik_akil_yurutme",
+        "documents": 15,
+        "validation": 1,
+        "train": 14
+      },
+      {
+        "category": "matematik",
+        "documents": 15,
+        "validation": 2,
+        "train": 13
+      },
+      {
+        "category": "python_programlama",
+        "documents": 20,
+        "validation": 2,
+        "train": 18
+      }
+    ],
+    "multi_turn_kept_intact": true
+  },
+  "cache": {
+    "existing_cache_id": "ce9e20d4a7547238",
+    "combined_cache_id": "57794b875e0423ef",
+    "ids_differ": true,
+    "in_place_content_change_changes_id": false,
+    "probe_id_before": "be5ed7966b40faf2",
+    "probe_id_after": "be5ed7966b40faf2",
+    "existing_cache_metadata_status": "missing",
+    "combined_cache_metadata_status": "missing",
+    "token_range_valid": true
+  },
+  "batch": {
+    "x_shape": [
+      2,
+      1000
+    ],
+    "y_shape": [
+      2,
+      1000
+    ],
+    "mask_shape": [
+      2,
+      1000
+    ],
+    "x_dtype": "torch.int64",
+    "y_dtype": "torch.int64",
+    "mask_dtype": "torch.bool",
+    "mask_true": 1584,
+    "mask_false": 416,
+    "pad_tokens_in_x": 0,
+    "id_range_ok": true
+  },
+  "causal_and_multiturn": {
+    "document": "k3gen_cok_turlu_konusma_001",
+    "assistant_turns": 2,
+    "sequence_len": 261,
+    "causal_shift_ok": true,
+    "supervised_targets": 208,
+    "eos_targets": 2,
+    "eos_per_assistant_turn_ok": true,
+    "user_targets_masked": true
+  },
+  "forward": {
+    "device": "cuda",
+    "use_bf16": true,
+    "checkpoint": "training\\checkpoints\\equinoxai_k2_v2_best.pt",
+    "logits_shape": [
+      1,
+      1000,
+      248077
+    ],
+    "logits_dtype": "torch.bfloat16",
+    "loss": 5.06471586227417,
+    "finite": true,
+    "supervised_targets": 584,
+    "params_sum_before": 4233.679069318249,
+    "params_sum_after": 4233.679069318249,
+    "weights_identical": true,
+    "gradients_present": 0,
+    "cuda_peak_gb": 2.866
+  },
+  "combined": {
+    "existing_documents": 934,
+    "new_documents": 160,
+    "documents": 1094,
+    "existing_supervised": 1478622,
+    "new_supervised": 16959,
+    "supervised_tokens": 1495581,
+    "existing_total_tokens": 1488926,
+    "new_total_tokens": 21850,
+    "total_tokens": 1510776,
+    "existing_assistant": 14543,
+    "new_assistant": 16236,
+    "assistant_tokens": 30779,
+    "assistant_ratio_percent": 2.058,
+    "eos_supervised": 1451,
+    "new_user_tokens": 3326,
+    "new_assistant_tokens": 16236,
+    "existing_split": {
+      "train": 834,
+      "validation": 100
+    },
+    "combined_split": {
+      "train": 994,
+      "validation": 100
+    },
+    "expected": {
+      "documents": 1094,
+      "assistant": 30779,
+      "supervised": 1495581
+    },
+    "deltas": {
+      "documents": 0,
+      "assistant": 0,
+      "supervised": 0
+    },
+    "multiturn_new_turns": 40,
+    "source_categories_merged_into": [
+      "qa_chat"
+    ],
+    "per_dataset_category": {
+      "turkish_general_knowledge": {
+        "train": 182,
+        "validation": 20,
+        "tokens": 420167,
+        "supervised": 420167,
+        "eos": 202
+      },
+      "coding_programming": {
+        "train": 34,
+        "validation": 5,
+        "tokens": 97390,
+        "supervised": 97390,
+        "eos": 39
+      },
+      "mathematics_logic": {
+        "train": 18,
+        "validation": 2,
+        "tokens": 14451,
+        "supervised": 14451,
+        "eos": 20
+      },
+      "science_technology": {
+        "train": 162,
+        "validation": 22,
+        "tokens": 364909,
+        "supervised": 364909,
+        "eos": 184
+      },
+      "qa_chat": {
+        "train": 288,
+        "validation": 11,
+        "tokens": 47844,
+        "supervised": 32649,
+        "eos": 656
+      },
+      "technical_explanations": {
+        "train": 77,
+        "validation": 15,
+        "tokens": 164201,
+        "supervised": 164201,
+        "eos": 92
+      },
+      "english_other_languages": {
+        "train": 233,
+        "validation": 25,
+        "tokens": 401814,
+        "supervised": 401814,
+        "eos": 258
+      }
+    }
+  },
+  "integrity": {
+    "protected_files": 64,
+    "changed": [],
+    "missing": [],
+    "k2_best_sha_before": "6255c79aefd684d345d25df4025899a0afef0a3731e444f1f23fb2078f505bb0",
+    "k2_best_sha_after": "6255c79aefd684d345d25df4025899a0afef0a3731e444f1f23fb2078f505bb0",
+    "cache_files": 9173,
+    "cache_changed": [],
+    "cache_removed": [],
+    "cache_added": []
+  },
+  "elapsed_seconds": 83.7
+}

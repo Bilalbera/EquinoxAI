@@ -1,0 +1,257 @@
+{
+  "total_docs": 5583,
+  "train_docs": 4947,
+  "val_docs": 636,
+  "total_tokens_stored": 298136,
+  "total_tokens_recomputed": 298136,
+  "token_mismatches": 0,
+  "mean_len": 53.4,
+  "median_len": 52,
+  "min_len": 22,
+  "max_len": 117,
+  "per_category": {
+    "coding_programming": {
+      "docs": 371,
+      "tokens": 25724,
+      "mean": 69.34,
+      "median": 69,
+      "families": 39,
+      "train": 333,
+      "val": 38,
+      "target_range": [
+        600,
+        900
+      ]
+    },
+    "general_knowledge": {
+      "docs": 319,
+      "tokens": 11193,
+      "mean": 35.09,
+      "median": 35,
+      "families": 12,
+      "train": 285,
+      "val": 34,
+      "target_range": [
+        800,
+        1200
+      ]
+    },
+    "instruction_following": {
+      "docs": 1110,
+      "tokens": 58051,
+      "mean": 52.3,
+      "median": 52.0,
+      "families": 25,
+      "train": 977,
+      "val": 133,
+      "target_range": [
+        800,
+        1200
+      ]
+    },
+    "mathematics_logic": {
+      "docs": 2892,
+      "tokens": 160312,
+      "mean": 55.43,
+      "median": 53.0,
+      "families": 43,
+      "train": 2584,
+      "val": 308,
+      "target_range": [
+        1500,
+        2500
+      ]
+    },
+    "qa_chat": {
+      "docs": 335,
+      "tokens": 17837,
+      "mean": 53.24,
+      "median": 52,
+      "families": 13,
+      "train": 292,
+      "val": 43,
+      "target_range": [
+        700,
+        1000
+      ]
+    },
+    "science_technology": {
+      "docs": 366,
+      "tokens": 16893,
+      "mean": 46.16,
+      "median": 44.0,
+      "families": 15,
+      "train": 316,
+      "val": 50,
+      "target_range": [
+        600,
+        900
+      ]
+    },
+    "technical_explanations": {
+      "docs": 190,
+      "tokens": 8126,
+      "mean": 42.77,
+      "median": 40.0,
+      "families": 7,
+      "train": 160,
+      "val": 30,
+      "target_range": [
+        600,
+        900
+      ]
+    }
+  },
+  "math_token_share": 53.77,
+  "top20_tokens": [
+    [
+      "Ġ",
+      23027
+    ],
+    [
+      ":",
+      14211
+    ],
+    [
+      "1",
+      9736
+    ],
+    [
+      ".",
+      9330
+    ],
+    [
+      ",",
+      9035
+    ],
+    [
+      "Ġ=",
+      6889
+    ],
+    [
+      "2",
+      6481
+    ],
+    [
+      "Ċ",
+      6419
+    ],
+    [
+      "0",
+      6269
+    ],
+    [
+      "Ä±cÄ±",
+      5612
+    ],
+    [
+      "K",
+      5602
+    ],
+    [
+      "I",
+      5587
+    ],
+    [
+      "ullan",
+      5583
+    ],
+    [
+      "Equ",
+      5583
+    ],
+    [
+      "ino",
+      5583
+    ],
+    [
+      "xA",
+      5583
+    ],
+    [
+      "5",
+      4616
+    ],
+    [
+      "3",
+      4545
+    ],
+    [
+      "4",
+      4482
+    ],
+    [
+      "?",
+      3849
+    ]
+  ],
+  "fingerprint": {
+    "fingerprint_version": "tokenizer-fingerprint-v1",
+    "tokenizer_sha256": "2495c99f8cb85c286c11867e4dc49852dfa02c7efa696a3dcafc1a216b498f8e",
+    "vocab_size": 248077,
+    "pad_id": 248044,
+    "eos_id": 248046,
+    "bos_id": 248045
+  },
+  "unk_id": null,
+  "docs_with_unk": 0,
+  "docs_with_special_token_in_text": 0,
+  "quality": {
+    "empty": 0,
+    "short_answer_lt5": 8,
+    "missing_meta": 0,
+    "dup_exact": 0,
+    "dup_norm": 0,
+    "code_docs": 0,
+    "code_check_pass": 254,
+    "code_check_fail": 0,
+    "math_docs": 2892
+  },
+  "leakage_train_val": {
+    "exact_text": 0,
+    "normalized_text": 0,
+    "question": 0,
+    "family_split_group": 0,
+    "digits_masked_template": 0,
+    "answer": 0
+  },
+  "near_duplicate_val_ge_0.85_jaccard_question": 0,
+  "near_examples": [],
+  "overlap_vs_clean": {
+    "exact_vs_clean": 0,
+    "normalized_vs_clean": 0,
+    "question_vs_clean": 0,
+    "masked_template_vs_clean": 2
+  },
+  "manifest": {
+    "declared_docs": 5583,
+    "declared_train": 4947,
+    "declared_val": 636,
+    "declared_tokens": 298136,
+    "catfile_docs": {
+      "qa_chat": 335,
+      "general_knowledge": 319,
+      "mathematics_logic": 2892,
+      "coding_programming": 371,
+      "science_technology": 366,
+      "instruction_following": 1110,
+      "english_translation": 0,
+      "technical_explanations": 190
+    }
+  },
+  "sources": {
+    "EquinoxAI V5 expansion (proje içi özgün içerik)": 5583
+  },
+  "licenses": {
+    "project-authored": 5583
+  },
+  "origins": {
+    "authored_expansion": 2265,
+    "generated_expansion": 3318
+  },
+  "verifications": {
+    "authored": 2265,
+    "computed": 3318
+  },
+  "math_token_check_note": "mathematics generated answers were computed by construction (Fraction/arithmetic in generator); digit-answer spot re-verification performed in generator, not re-parsed here"
+}

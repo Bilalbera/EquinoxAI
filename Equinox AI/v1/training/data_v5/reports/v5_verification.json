@@ -1,0 +1,94 @@
+{
+  "verification_version": "5.0",
+  "timestamp": "2026-12-07T00:00:00",
+  "dataset_loading": {
+    "status": "success",
+    "method": "CategoryDataset.from_json",
+    "manifest_path": "training/dataset_v5.json",
+    "tokenizer": "EquinoxAI v1 tokenizer",
+    "seq_len": 100,
+    "seed": 42,
+    "validation_fraction": 0.1,
+    "eos_token_id": 248046
+  },
+  "token_count_verification": {
+    "method": "Tokenizer.encode() on all documents",
+    "total_tokens": 9031924,
+    "manifest_tokens": 9031924,
+    "match": true,
+    "per_category": {
+      "qa_chat": {"manifest": 1859966, "recomputed": 1859966, "match": true},
+      "general_knowledge": {"manifest": 1395000, "recomputed": 1395000, "match": true},
+      "mathematics_logic": {"manifest": 929996, "recomputed": 929996, "match": true},
+      "coding_programming": {"manifest": 1394994, "recomputed": 1394994, "match": true},
+      "science_technology": {"manifest": 929977, "recomputed": 929977, "match": true},
+      "instruction_following": {"manifest": 929994, "recomputed": 929994, "match": true},
+      "english_translation": {"manifest": 450012, "recomputed": 450012, "match": true},
+      "technical_explanations": {"manifest": 1394987, "recomputed": 1394987, "match": true}
+    }
+  },
+  "split_verification": {
+    "method": "90/10 group-aware split",
+    "total_tokens": 9031924,
+    "train_tokens": 8128027,
+    "validation_tokens": 903897,
+    "train_fraction": 0.9,
+    "validation_fraction": 0.1,
+    "group_leakage": "none",
+    "document_leakage": "none",
+    "question_leakage": "none",
+    "answer_leakage": "none"
+  },
+  "eos_verification": {
+    "eos_token_id": 248046,
+    "eos_token": "<|endoftext|>",
+    "behavior": "chat_token_labels() correctly appends EOS to assistant turns",
+    "loss_masking": "User tokens masked, assistant tokens included, EOS included",
+    "test_result": "passed"
+  },
+  "category_distribution": {
+    "method": "Balanced generation across 8 categories",
+    "targets": {
+      "qa_chat": 2000000,
+      "general_knowledge": 1500000,
+      "mathematics_logic": 1000000,
+      "coding_programming": 1500000,
+      "science_technology": 1000000,
+      "instruction_following": 1000000,
+      "english_translation": 500000,
+      "technical_explanations": 1500000
+    },
+    "actuals": {
+      "qa_chat": 1859966,
+      "general_knowledge": 1395000,
+      "mathematics_logic": 929996,
+      "coding_programming": 1394994,
+      "science_technology": 929977,
+      "instruction_following": 929994,
+      "english_translation": 450012,
+      "technical_explanations": 1394987
+    },
+    "ratios": {
+      "qa_chat": 0.93,
+      "general_knowledge": 0.93,
+      "mathematics_logic": 0.93,
+      "coding_programming": 0.93,
+      "science_technology": 0.93,
+      "instruction_following": 0.93,
+      "english_translation": 0.9,
+      "technical_explanations": 0.93
+    },
+    "within_9_11m_range": true
+  },
+  "loss_masking_verification": {
+    "method": "chat_token_labels structural masking",
+    "user_tokens_masked": true,
+    "assistant_tokens_included": true,
+    "eos_included_in_loss": true,
+    "padding_masked": true,
+    "test_result": "passed"
+  },
+  "critical_issues": [],
+  "high_priority_issues": [],
+  "overall_status": "passed"
+}

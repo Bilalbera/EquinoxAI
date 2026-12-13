@@ -1,0 +1,13 @@
+Step 1/100 | Loss: 12.3828 | LR: 0.00008000 | Grad: 2.5917 | GPU: 2.21 GB
+Step 10/100 | Loss: 11.9609 | LR: 0.00007998 | Grad: 2.4265 | GPU: 2.26 GB
+Step 20/100 | Loss: 11.1328 | LR: 0.00007992 | Grad: 2.0019 | GPU: 2.21 GB
+Step 30/100 | Loss: 11.0391 | LR: 0.00007982 | Grad: 2.0565 | GPU: 2.20 GB
+Step 40/100 | Loss: 10.3828 | LR: 0.00007968 | Grad: 1.9729 | GPU: 2.25 GB
+Step 50/100 | Loss: 9.4922 | LR: 0.00007951 | Grad: 1.9368 | GPU: 2.28 GB
+Step 60/100 | Loss: 9.6484 | LR: 0.00007929 | Grad: 2.0247 | GPU: 2.22 GB
+Step 70/100 | Loss: 10.8594 | LR: 0.00007904 | Grad: 2.1497 | GPU: 2.24 GB
+Step 80/100 | Loss: 8.8828 | LR: 0.00007874 | Grad: 1.9848 | GPU: 2.24 GB
+Step 90/100 | Loss: 9.5703 | LR: 0.00007841 | Grad: 1.7192 | GPU: 2.21 GB
+Step 100/100 | Loss: 7.3047 | LR: 0.00007804 | Grad: 1.7309 | GPU: 2.19 GB
+Step 100 | Val Loss: 9.1849
+Saved checkpoint: C:\Users\musab\OneDrive\Belgeler\VisualStudioCode\EquinoxAI\Equinox AI\v1\training\checkpoints\equinoxai_v2_step100.pt

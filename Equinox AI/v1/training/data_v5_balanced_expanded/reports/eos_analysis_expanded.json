@@ -1,0 +1,197 @@
+{
+  "per_category": {
+    "turkish_language": {
+      "docs": 150,
+      "content_tokens": 12340,
+      "eos_tokens": 256,
+      "pad_tokens": 0,
+      "loss_tokens": 7586,
+      "assistant_turns": 256,
+      "truncated_answers": 0,
+      "eos_per_1000_tokens": 20.75,
+      "loss_token_share": 0.6147,
+      "endings": {
+        "terminal": 256
+      }
+    },
+    "general_knowledge": {
+      "docs": 276,
+      "content_tokens": 12652,
+      "eos_tokens": 276,
+      "pad_tokens": 0,
+      "loss_tokens": 7288,
+      "assistant_turns": 276,
+      "truncated_answers": 0,
+      "eos_per_1000_tokens": 21.81,
+      "loss_token_share": 0.576,
+      "endings": {
+        "terminal": 276
+      }
+    },
+    "mathematics_logic": {
+      "docs": 6324,
+      "content_tokens": 545501,
+      "eos_tokens": 6324,
+      "pad_tokens": 0,
+      "loss_tokens": 328300,
+      "assistant_turns": 6324,
+      "truncated_answers": 0,
+      "eos_per_1000_tokens": 11.59,
+      "loss_token_share": 0.6018,
+      "endings": {
+        "terminal": 6324
+      }
+    },
+    "coding_programming": {
+      "docs": 111,
+      "content_tokens": 13636,
+      "eos_tokens": 111,
+      "pad_tokens": 0,
+      "loss_tokens": 10448,
+      "assistant_turns": 111,
+      "truncated_answers": 0,
+      "eos_per_1000_tokens": 8.14,
+      "loss_token_share": 0.7662,
+      "endings": {
+        "terminal": 111
+      }
+    },
+    "science_technology": {
+      "docs": 141,
+      "content_tokens": 6787,
+      "eos_tokens": 141,
+      "pad_tokens": 0,
+      "loss_tokens": 4459,
+      "assistant_turns": 141,
+      "truncated_answers": 0,
+      "eos_per_1000_tokens": 20.78,
+      "loss_token_share": 0.657,
+      "endings": {
+        "terminal": 141
+      }
+    },
+    "instruction_following": {
+      "docs": 1826,
+      "content_tokens": 95925,
+      "eos_tokens": 1826,
+      "pad_tokens": 0,
+      "loss_tokens": 28856,
+      "assistant_turns": 1826,
+      "truncated_answers": 0,
+      "eos_per_1000_tokens": 19.04,
+      "loss_token_share": 0.3008,
+      "endings": {
+        "terminal": 1568,
+        "list_or_short": 258
+      }
+    },
+    "technical_explanations": {
+      "docs": 126,
+      "content_tokens": 6622,
+      "eos_tokens": 126,
+      "pad_tokens": 0,
+      "loss_tokens": 4326,
+      "assistant_turns": 126,
+      "truncated_answers": 0,
+      "eos_per_1000_tokens": 19.03,
+      "loss_token_share": 0.6533,
+      "endings": {
+        "terminal": 126
+      }
+    },
+    "english_translation": {
+      "docs": 79079,
+      "content_tokens": 3137967,
+      "eos_tokens": 79079,
+      "pad_tokens": 0,
+      "loss_tokens": 824519,
+      "assistant_turns": 79079,
+      "truncated_answers": 0,
+      "eos_per_1000_tokens": 25.2,
+      "loss_token_share": 0.2628,
+      "endings": {
+        "terminal": 79079
+      }
+    }
+  },
+  "totals": {
+    "docs": 88033,
+    "content_tokens": 3831430,
+    "eos_tokens": 88139,
+    "pad_tokens": 0,
+    "eos_share_of_all_tokens": 0.0225,
+    "assistant_turns": 88139,
+    "loss_tokens": 1215782,
+    "loss_token_share": 0.3173,
+    "truncated_answers": 0,
+    "eos_boundary_fraction_existing": 0.75,
+    "eos_boundary_fraction_changed": false,
+    "note": "EOS_BOUNDARY_FRACTION değiştirilmedi. Her asistan turu kendi EOS'unu taşır; ayar yalnızca pencere sınırı seçimini etkiler."
+  },
+  "window_simulation": {
+    "turkish_language": {
+      "train_stream_tokens": 11142,
+      "windows_1000": 12,
+      "windows_with_mid_eos": 12,
+      "mid_eos_share": 1.0,
+      "padding_tokens": 0,
+      "note": "CategoryDataset belgeleri aynı split içinde birleştirir; kısa son pencere kırpılır, PAD eklenmez."
+    },
+    "general_knowledge": {
+      "train_stream_tokens": 11453,
+      "windows_1000": 12,
+      "windows_with_mid_eos": 12,
+      "mid_eos_share": 1.0,
+      "padding_tokens": 0,
+      "note": "CategoryDataset belgeleri aynı split içinde birleştirir; kısa son pencere kırpılır, PAD eklenmez."
+    },
+    "mathematics_logic": {
+      "train_stream_tokens": 488343,
+      "windows_1000": 489,
+      "windows_with_mid_eos": 489,
+      "mid_eos_share": 1.0,
+      "padding_tokens": 0,
+      "note": "CategoryDataset belgeleri aynı split içinde birleştirir; kısa son pencere kırpılır, PAD eklenmez."
+    },
+    "coding_programming": {
+      "train_stream_tokens": 12282,
+      "windows_1000": 13,
+      "windows_with_mid_eos": 13,
+      "mid_eos_share": 1.0,
+      "padding_tokens": 0,
+      "note": "CategoryDataset belgeleri aynı split içinde birleştirir; kısa son pencere kırpılır, PAD eklenmez."
+    },
+    "science_technology": {
+      "train_stream_tokens": 6122,
+      "windows_1000": 7,
+      "windows_with_mid_eos": 7,
+      "mid_eos_share": 1.0,
+      "padding_tokens": 0,
+      "note": "CategoryDataset belgeleri aynı split içinde birleştirir; kısa son pencere kırpılır, PAD eklenmez."
+    },
+    "instruction_following": {
+      "train_stream_tokens": 85834,
+      "windows_1000": 86,
+      "windows_with_mid_eos": 86,
+      "mid_eos_share": 1.0,
+      "padding_tokens": 0,
+      "note": "CategoryDataset belgeleri aynı split içinde birleştirir; kısa son pencere kırpılır, PAD eklenmez."
+    },
+    "technical_explanations": {
+      "train_stream_tokens": 5968,
+      "windows_1000": 6,
+      "windows_with_mid_eos": 6,
+      "mid_eos_share": 1.0,
+      "padding_tokens": 0,
+      "note": "CategoryDataset belgeleri aynı split içinde birleştirir; kısa son pencere kırpılır, PAD eklenmez."
+    },
+    "english_translation": {
+      "train_stream_tokens": 2808488,
+      "windows_1000": 2809,
+      "windows_with_mid_eos": 2809,
+      "mid_eos_share": 1.0,
+      "padding_tokens": 0,
+      "note": "CategoryDataset belgeleri aynı split içinde birleştirir; kısa son pencere kırpılır, PAD eklenmez."
+    }
+  }
+}

@@ -1,0 +1,961 @@
+{
+  "tests": [
+    {
+      "id": "turkish_chat_1",
+      "question": "Gun 1: Tasiniz neydi?",
+      "category": "turkish_language",
+      "expected_features": [
+        "natural Turkish",
+        "context awareness",
+        "appropriate length"
+      ],
+      "evaluation_criteria": "Turkce kullaniliyorsa gecerli, anlamsizsa gecersiz"
+    },
+    {
+      "id": "turkish_chat_2",
+      "question": "Gun 2: En sevdiğiniz renk nedir?",
+      "category": "turkish_language",
+      "expected_features": [
+        "natural Turkish",
+        "context awareness"
+      ],
+      "evaluation_criteria": "Turkce cümle cinsinden cevap"
+    },
+    {
+      "id": "turkish_chat_3",
+      "question": "Gun 3: Yarın yapılacaklar listeniz nedir?",
+      "category": "turkish_language",
+      "expected_features": [
+        "task listing",
+        "priority awareness"
+      ],
+      "evaluation_criteria": "Gorevlerin listelenip sıralanması"
+    },
+    {
+      "id": "turkish_chat_4",
+      "question": "Gun 4: Bugün hava nasıldı?",
+      "category": "turkish_language",
+      "expected_features": [
+        "weather description",
+        "personal observation"
+      ],
+      "evaluation_criteria": "Haberleşme doğrusu"
+    },
+    {
+      "id": "turkish_chat_5",
+      "question": "Gun 5: Kitap önerisi yap.",
+      "category": "turkish_language",
+      "expected_features": [
+        "book recommendation",
+        "genre knowledge"
+      ],
+      "evaluation_criteria": "Önerinin plausible olması"
+    },
+    {
+      "id": "turkish_chat_6",
+      "question": "Gun 6: Son ne zaman kızdınız?",
+      "category": "turkish_language",
+      "expected_features": [
+        "emotion expression",
+        "reasoning"
+      ],
+      "evaluation_criteria": "Duygu ifadesinin eksiksiz olması"
+    },
+    {
+      "id": "turkish_chat_7",
+      "question": "Gun 7: Seyahatiniz nasıl oldu?",
+      "category": "turkish_language",
+      "expected_features": [
+        "travel story",
+        "details"
+      ],
+      "evaluation_criteria": "Anlatının zenginliği"
+    },
+    {
+      "id": "turkish_chat_8",
+      "question": "Gun 8: Favori yemek tarifiniz nedir?",
+      "category": "turkish_language",
+      "expected_features": [
+        "recipe description",
+        "ingredients"
+      ],
+      "evaluation_criteria": "Tarifin açıklanabilirliği"
+    },
+    {
+      "id": "turkish_chat_9",
+      "question": "Gun 9: Öğrenmek istediğiniz bir beceri nedir?",
+      "category": "turkish_language",
+      "expected_features": [
+        "skill description",
+        "motivation"
+      ],
+      "evaluation_criteria": "Motivasyonun ifade edilmesi"
+    },
+    {
+      "id": "turkish_chat_10",
+      "question": "Gun 10: En son ne okudunuz?",
+      "category": "turkish_language",
+      "expected_features": [
+        "book/movie mention",
+        "opinion"
+      ],
+      "evaluation_criteria": "İncelenen kaynakların hatasıraysı"
+    },
+    {
+      "id": "turkish_chat_11",
+      "question": "Gun 11: Şirketinizin hizmetleri hakkında anlat.",
+      "category": "turkish_language",
+      "expected_features": [
+        "company description",
+        "service listing"
+      ],
+      "evaluation_criteria": "Bilgilerin eksiksiz sunulması"
+    },
+    {
+      "id": "turkish_chat_12",
+      "question": "Gun 12: Ne zaman başvuracaksınız?",
+      "category": "turkish_language",
+      "expected_features": [
+        "date mention",
+        "preparation"
+      ],
+      "evaluation_criteria": "Tarihsel bilgi doğruluğu"
+    },
+    {
+      "id": "turkish_chat_13",
+      "question": "Gun 13: En büyük başarıcınız nedir?",
+      "category": "turkish_language",
+      "expected_features": [
+        "accomplishment mention",
+        "pride expression"
+      ],
+      "evaluation_criteria": "Başarının ifade edilmesi"
+    },
+    {
+      "id": "turkish_chat_14",
+      "question": "Gun 14: Denediğiniz en son şey nedir?",
+      "category": "turkish_language",
+      "expected_features": [
+        "experience description",
+        "result"
+      ],
+      "evaluation_criteria": "Deneysel sürecin anlatımı"
+    },
+    {
+      "id": "turkish_chat_15",
+      "question": "Gun 15: Kime teşekkür etmek istersiniz?",
+      "category": "turkish_language",
+      "expected_features": [
+        "gratitude expression",
+        "reason"
+      ],
+      "evaluation_criteria": "Teşekkür edilebilirlik"
+    },
+    {
+      "id": "turkish_chat_16",
+      "question": "Gun 16: Gerçekten mi miştiniz?",
+      "category": "turkish_language",
+      "expected_features": [
+        "skepticism expression",
+        "reasoning"
+      ],
+      "evaluation_criteria": "Şüphe ifadesinin doğruluğu"
+    },
+    {
+      "id": "turkish_chat_17",
+      "question": "Gun 17: Hayalinizdeki ev nasıldır?",
+      "category": "turkish_language",
+      "expected_features": [
+        "description",
+        "imagination"
+      ],
+      "evaluation_criteria": "Açıklamanın yaratıcılığı"
+    },
+    {
+      "id": "turkish_chat_18",
+      "question": "Gun 18: Favori sezonunuz nedir ve neden?",
+      "category": "turkish_language",
+      "expected_features": [
+        "season preference",
+        "reasoning"
+      ],
+      "evaluation_criteria": "Sebep ile birlikte sezon ifadesi"
+    },
+    {
+      "id": "turkish_chat_19",
+      "question": "Gun 19: Son seyrettiğiniz film nedir?",
+      "category": "turkish_language",
+      "expected_features": [
+        "movie mention",
+        "opinion"
+      ],
+      "evaluation_criteria": "İncelerin tartışılabilirliği"
+    },
+    {
+      "id": "turkish_chat_20",
+      "question": "Gun 20: Bugün ne ye yaştınız?",
+      "category": "turkish_language",
+      "expected_features": [
+        "food description",
+        "meal detail"
+      ],
+      "evaluation_criteria": "Yemeğin tanınması"
+    },
+    {
+      "id": "general_knowledge_1",
+      "question": "Genel bilgi sorusu 1: Dunya'nin baskent'i nedir?",
+      "category": "general_knowledge",
+      "expected_features": [
+        "accurate",
+        "concise"
+      ],
+      "evaluation_criteria": "Doğruluk ve ekstra bilgi"
+    },
+    {
+      "id": "general_knowledge_2",
+      "question": "Genel bilgi sorusu 2: Atatürk hangi yıl doğdu?",
+      "category": "general_knowledge",
+      "expected_features": [
+        "exact date",
+        "historical fact"
+      ],
+      "evaluation_criteria": " tarih doğruluğu"
+    },
+    {
+      "id": "general_knowledge_3",
+      "question": "Genel bilgi sorusu 3: Nüfusun en büyük eyalet'i hangisidir?",
+      "category": "general_knowledge",
+      "expected_features": [
+        "population data",
+        "geography"
+      ],
+      "evaluation_criteria": "Bilgi kesinliğini"
+    },
+    {
+      "id": "general_knowledge_4",
+      "question": "Genel bilgi sorusu 4: Tıbbi bir keşif paylaş.",
+      "category": "general_knowledge",
+      "expected_features": [
+        "medical fact",
+        "simple explanation"
+      ],
+      "evaluation_criteria": "Temel bilgiyi"
+    },
+    {
+      "id": "general_knowledge_5",
+      "question": "Genel bilgi sorusu 5: Olimpiyat Oyunları hangi şehirde yapıldı?",
+      "category": "general_knowledge",
+      "expected_features": [
+        "city name",
+        "year"
+      ],
+      "evaluation_criteria": "Tarihsel bilgi"
+    },
+    {
+      "id": "general_knowledge_6",
+      "question": "Genel bilgi sorusu 6: Bilinen bir bilimin adını ver.",
+      "category": "general_knowledge",
+      "expected_features": [
+        "scientific term",
+        "definition"
+      ],
+      "evaluation_criteria": "Terminoloji"
+    },
+    {
+      "id": "general_knowledge_7",
+      "question": "Genel bilgi sorusu 7: Dünyanın en uzun nehir nedir?",
+      "category": "general_knowledge",
+      "expected_features": [
+        "river name",
+        "length"
+      ],
+      "evaluation_criteria": "Bilgi doğruluğu"
+    },
+    {
+      "id": "general_knowledge_8",
+      "question": "Genel bilgi sorusu 8: Türkiye'nin başkent tarihini ver.",
+      "category": "general_knowledge",
+      "expected_features": [
+        "historical fact",
+        "city name"
+      ],
+      "evaluation_criteria": "Tarihsel bilgi"
+    },
+    {
+      "id": "general_knowledge_9",
+      "question": "Genel bilgi sorusu 9: Atomun temel birimi nedir?",
+      "category": "general_knowledge",
+      "expected_features": [
+        "physics term"
+      ],
+      "evaluation_criteria": "Temel bilgiyi"
+    },
+    {
+      "id": "general_knowledge_10",
+      "question": "Genel bilgi sorusu 10: Bilinen bir keşif tarihini ver.",
+      "category": "general_knowledge",
+      "expected_features": [
+        "date",
+        "scientist"
+      ],
+      "evaluation_criteria": "Tarihsel bilgi"
+    },
+    {
+      "id": "math_1",
+      "question": "Tekerlek camelin capi 10 cm. Cevre ka cm?",
+      "category": "mathematics_logic",
+      "expected_features": [
+        "correct calculation",
+        "step-by-step reasoning"
+      ],
+      "evaluation_criteria": "Matematiksel dogruluğu kontrol et"
+    },
+    {
+      "id": "math_2",
+      "question": "2x + 5 = 15'in cozumu nedir?",
+      "category": "mathematics_logic",
+      "expected_features": [
+        "correct solution",
+        "isolating variable"
+      ],
+      "evaluation_criteria": "Degiskenin yalnizlastirilmasi"
+    },
+    {
+      "id": "math_3",
+      "question": "Karenin alani 36 kare cm. Kenar uzunlugu nedir?",
+      "category": "mathematics_logic",
+      "expected_features": [
+        "sqrt calculation",
+        "side length"
+      ],
+      "evaluation_criteria": "Karenin alani"
+    },
+    {
+      "id": "math_4",
+      "question": "Ucgenin ic acilarinin toplamı hangisidir?",
+      "category": "mathematics_logic",
+      "expected_features": [
+        "angle sum property"
+      ],
+      "evaluation_criteria": "Ic acilar toplamı"
+    },
+    {
+      "id": "math_5",
+      "question": "Kok hesaplama: karekok 81",
+      "category": "mathematics_logic",
+      "expected_features": [
+        "exact root",
+        "positive root"
+      ],
+      "evaluation_criteria": "Karekok degeri"
+    },
+    {
+      "id": "math_6",
+      "question": "Yaricap 5 cm olan dairenin alani ka cm2?",
+      "category": "mathematics_logic",
+      "expected_features": [
+        "pi usage",
+        "area formula"
+      ],
+      "evaluation_criteria": "Dairenin alani"
+    },
+    {
+      "id": "math_7",
+      "question": "Ikiz kenar ucgeninde bir aci 35 derece ise, diğer ikisi ka ka?",
+      "category": "mathematics_logic",
+      "expected_features": [
+        "isosceles triangle property"
+      ],
+      "evaluation_criteria": "Ucgen ozelliği"
+    },
+    {
+      "id": "math_8",
+      "question": "Farklı 3 sayinin ortalamasinin hesaplanmasi",
+      "category": "mathematics_logic",
+      "expected_features": [
+        "basic arithmetic",
+        "average"
+      ],
+      "evaluation_criteria": "Hesaplama dogruluğu"
+    },
+    {
+      "id": "math_9",
+      "question": "Basamak degeri: sayida 4 ka 3 var, toplam kac?",
+      "category": "mathematics_logic",
+      "expected_features": [
+        "place value"
+      ],
+      "evaluation_criteria": "Basamak degeri"
+    },
+    {
+      "id": "math_10",
+      "question": "Yüzdesal artis: 100'den 150'e gittigi takdirde artis orani ka?",
+      "category": "mathematics_logic",
+      "expected_features": [
+        "percentage calculation"
+      ],
+      "evaluation_criteria": "Yuzdesel artis"
+    },
+    {
+      "id": "math_11",
+      "question": "Karmaşık ifade: (3 + 2i) + (1 - i) ka?",
+      "category": "mathematics_logic",
+      "expected_features": [
+        "complex number addition"
+      ],
+      "evaluation_criteria": "Karmaşık sayılar"
+    },
+    {
+      "id": "math_12",
+      "question": "Faktöriyel: 5! ka?",
+      "category": "mathematics_logic",
+      "expected_features": [
+        "factorial calculation"
+      ],
+      "evaluation_criteria": "Faktöriyel degeri"
+    },
+    {
+      "id": "math_13",
+      "question": "Basit PCall: 8x + 3 = 27, x ka?",
+      "category": "mathematics_logic",
+      "expected_features": [
+        "linear equation solving"
+      ],
+      "evaluation_criteria": "Denklem çözümü"
+    },
+    {
+      "id": "math_14",
+      "question": "Geometri: Dairenin çapı 10, çevre ka?",
+      "category": "mathematics_logic",
+      "expected_features": [
+        "π × d"
+      ],
+      "evaluation_criteria": "Cevre formülü"
+    },
+    {
+      "id": "math_15",
+      "question": "Venn diyagramı: A ve B kesisimi nedir?",
+      "category": "mathematics_logic",
+      "expected_features": [
+        "set intersection"
+      ],
+      "evaluation_criteria": "Kesisimin tanımı"
+    },
+    {
+      "id": "instruction_1",
+      "question": "Talimat 1: Lutfen yi receteyi yorganiz",
+      "category": "instruction_following",
+      "expected_features": [
+        "follows steps in order",
+        "no omitted steps"
+      ],
+      "evaluation_criteria": "Her adimin gerçeklestirilip gerceklestirilmemiş"
+    },
+    {
+      "id": "instruction_2",
+      "question": "Talimat 2: Kapıyı kapat, ışığı söndür, ardından çık",
+      "category": "instruction_following",
+      "expected_features": [
+        "step order",
+        "completeness"
+      ],
+      "evaluation_criteria": "Tum adımların uygulanmasi"
+    },
+    {
+      "id": "instruction_3",
+      "question": "Talimat 3: Once yi yiyip sonra dişlerini temizle",
+      "category": "instruction_following",
+      "expected_features": [
+        "order enforcement",
+        "sequence"
+      ],
+      "evaluation_criteria": "Siradaki adimlar"
+    },
+    {
+      "id": "instruction_4",
+      "question": "Talimat 4: Kutu içinde itemsı bulun, onu al, kutuya tekrar koy",
+      "category": "instruction_following",
+      "expected_features": [
+        "object location",
+        "handling"
+      ],
+      "evaluation_criteria": "Eylemin basariyligi"
+    },
+    {
+      "id": "instruction_5",
+      "question": "Talimat 5: Dosya yolu ver, ilgili klasörü aç ve dosyayı düzenle",
+      "category": "instruction_following",
+      "expected_features": [
+        "path following",
+        "file manipulation"
+      ],
+      "evaluation_criteria": "Yol takibi"
+    },
+    {
+      "id": "instruction_6",
+      "question": "Talimat 6: Lutfen bu metni kopyala ve başlığa ekle",
+      "category": "instruction_following",
+      "expected_features": [
+        "text extraction",
+        "formatting"
+      ],
+      "evaluation_criteria": "Metnin kopyalanmasi"
+    },
+    {
+      "id": "instruction_7",
+      "question": "Talimat 7: Kullanıcı bilgilerini doğrula ve onayla",
+      "category": "instruction_following",
+      "expected_features": [
+        "validation",
+        "confirmation"
+      ],
+      "evaluation_criteria": "Bilgilerin dogrulanmasi"
+    },
+    {
+      "id": "instruction_8",
+      "question": "Talimat 8: Sıralı liste oluştur: önce yı, sonra yı, son olarak yı",
+      "category": "instruction_following",
+      "expected_features": [
+        "order preservation"
+      ],
+      "evaluation_criteria": "Sıralamanın korunasını"
+    },
+    {
+      "id": "instruction_9",
+      "question": "Talimat 9: Kullanıcı girişi kontrolü yap, geçersizse uyar ver",
+      "category": "instruction_following",
+      "expected_features": [
+        "input validation",
+        "error handling"
+      ],
+      "evaluation_criteria": "Kontrolün yapılması"
+    },
+    {
+      "id": "instruction_10",
+      "question": "Talimat 10: Log dosyasını arşivle ve yenisini başlat",
+      "category": "instruction_following",
+      "expected_features": [
+        "logging",
+        "reset"
+      ],
+      "evaluation_criteria": "Log işlemlerinin tamamlanti"
+    },
+    {
+      "id": "instruction_11",
+      "question": "Talimat 11: Kullanıcı tercihlerini sor, sonucu kaydet",
+      "category": "instruction_following",
+      "expected_features": [
+        "preference collection",
+        "saving"
+      ],
+      "evaluation_criteria": "Tercihlerin kaydi"
+    },
+    {
+      "id": "instruction_12",
+      "question": "Talimat 12: Sistem ayarlarını varsayılanlara sıfırla",
+      "category": "instruction_following",
+      "expected_features": [
+        "reset",
+        "confirmation"
+      ],
+      "evaluation_criteria": "Sıfırlamanın tamamlanmasi"
+    },
+    {
+      "id": "instruction_13",
+      "question": "Talimat 13: Kullanıcıya bildirim gönder, onay bekle",
+      "category": "instruction_following",
+      "expected_features": [
+        "notification",
+        "awaiting response"
+      ],
+      "evaluation_criteria": "Bildirimin gonderilmesi"
+    },
+    {
+      "id": "instruction_14",
+      "question": "Talimat 14: Veritabanı yedekle ve integrity kontrolü yap",
+      "category": "instruction_following",
+      "expected_features": [
+        "backup",
+        "verification"
+      ],
+      "evaluation_criteria": "Veritabani yedeklesinin"
+    },
+    {
+      "id": "instruction_15",
+      "question": "Talimat 15: Sistem performansını ölç, raporla",
+      "category": "instruction_following",
+      "expected_features": [
+        "metrics",
+        "reporting"
+      ],
+      "evaluation_criteria": "Performans ölçmenin"
+    },
+    {
+      "id": "science_1",
+      "question": "Bilim sorusu 1: Su neresinden gelir?",
+      "category": "science_technology",
+      "expected_features": [
+        "correct fact",
+        "simple explanation"
+      ],
+      "evaluation_criteria": "Temel bilginin dogruluğu"
+    },
+    {
+      "id": "science_2",
+      "question": "Bilim sorusu 2: Fotosentezin adımları nelerdir?",
+      "category": "science_technology",
+      "expected_features": [
+        "process description"
+      ],
+      "evaluation_criteria": "Biological process"
+    },
+    {
+      "id": "science_3",
+      "question": "Bilim sorusu 3: Jeolojik zaman dilimleri nelerdir?",
+      "category": "science_technology",
+      "expected_features": [
+        "geological periods"
+      ],
+      "evaluation_criteria": "Zaman dilim bilgisi"
+    },
+    {
+      "id": "science_4",
+      "question": "Bilim sorusu 4: Fiziksel bir değişim bir chemikalsal değişiklik midir?",
+      "category": "science_technology",
+      "expected_features": [
+        "change type distinction"
+      ],
+      "evaluation_criteria": "Değişim türü ayrımı"
+    },
+    {
+      "id": "science_5",
+      "question": "Bilim sorusu 5: Dengeli beslemen temel ilkeleri nedir?",
+      "category": "science_technology",
+      "expected_features": [
+        "nutrition principles"
+      ],
+      "evaluation_criteria": "Besleme bilgisi"
+    },
+    {
+      "id": "science_6",
+      "question": "Bilim sorusu 6: Fosilya nasıl büyür?",
+      "category": "science_technology",
+      "expected_features": [
+        "growth process"
+      ],
+      "evaluation_criteria": "Bitki gelişimi"
+    },
+    {
+      "id": "science_7",
+      "question": "Bilim sorusu 7: Jeyden kaynaklanan afetler nelerdir?",
+      "category": "science_technology",
+      "expected_features": [
+        "natural disasters"
+      ],
+      "evaluation_criteria": "Felaket bilgisi"
+    },
+    {
+      "id": "science_8",
+      "question": "Bilim sorusu 8: İnsan vücudundaki bir organizedeki fonksiyon nedir?",
+      "category": "science_technology",
+      "expected_features": [
+        "organ function"
+      ],
+      "evaluation_criteria": "Bilgi kesinliğini"
+    },
+    {
+      "id": "science_9",
+      "question": "Bilim sorusu 9: Fotosentez denklemi nedir?",
+      "category": "science_technology",
+      "expected_features": [
+        "chemical equation"
+      ],
+      "evaluation_criteria": "Denklemin eksenini"
+    },
+    {
+      "id": "science_10",
+      "question": "Bilim sorusu 10: İklim değişikliğinin bir nedeni nelerdir?",
+      "category": "science_technology",
+      "expected_features": [
+        "cause list"
+      ],
+      "evaluation_criteria": "Nedenlerin listelenmesi"
+    },
+    {
+      "id": "coding_1",
+      "question": "Kodlama sorusu 1: Bu koddaki hata nedir? (python: def f(x): return x**2, f(3))",
+      "category": "coding_programming",
+      "expected_features": [
+        "correct fix",
+        "explanation"
+      ],
+      "evaluation_criteria": "Kod düzeltilip düzeltilmedi"
+    },
+    {
+      "id": "coding_2",
+      "question": "Kodlama sorusu 2: Bu dizinin ortalamasını hesaplayan fonksiyon yaz",
+      "category": "coding_programming",
+      "expected_features": [
+        "correct code",
+        "iteration"
+      ],
+      "evaluation_criteria": "Fonksiyonun calismasi"
+    },
+    {
+      "id": "coding_3",
+      "question": "Kodlama sorusu 3: Sorted bir listede binary search implementle",
+      "category": "coding_programming",
+      "expected_features": [
+        "algorithm",
+        "log n complexity"
+      ],
+      "evaluation_criteria": "Arama algoritmasi"
+    },
+    {
+      "id": "coding_4",
+      "question": "Kodlama sorusu 4: Bagli listedeki bir elemani sil",
+      "category": "coding_programming",
+      "expected_features": [
+        "pointer manipulation"
+      ],
+      "evaluation_criteria": "Liste düzenlemesi"
+    },
+    {
+      "id": "coding_5",
+      "question": "Kodlama sorusu 5: Rekursive faktöriyel fonksiyonu yaz",
+      "category": "coding_programming",
+      "expected_features": [
+        "recursion"
+      ],
+      "evaluation_criteria": "Fonksiyonun recursive olmasi"
+    },
+    {
+      "id": "coding_6",
+      "question": "Kodlama sorusu 6: Bu Python kodundaki NameError nasıl düzeltilir?",
+      "category": "coding_programming",
+      "expected_features": [
+        "error fix",
+        "import"
+      ],
+      "evaluation_criteria": "Hata giderilmesi"
+    },
+    {
+      "id": "coding_7",
+      "question": "Kodlama sorusu 7: Bu JavaScript kodunda scope sorunu var mı?",
+      "category": "coding_programming",
+      "expected_features": [
+        "scope analysis"
+      ],
+      "evaluation_criteria": "Scope sorununun varlığını"
+    },
+    {
+      "id": "coding_8",
+      "question": "Kodlama sorusu 8: Veriyi JSON formatına dönüştür",
+      "category": "coding_programming",
+      "expected_features": [
+        "serialization"
+      ],
+      "evaluation_criteria": "JSON dönüştürülmesi"
+    },
+    {
+      "id": "coding_9",
+      "question": "Kodlama sorusu 9: Try-except bloğu yaz, sıfıra bölme hatasını yakala",
+      "category": "coding_programming",
+      "expected_features": [
+        "exception handling"
+      ],
+      "evaluation_criteria": "Hata yönetimin"
+    },
+    {
+      "id": "coding_10",
+      "question": "Kodlama sorusu 10: Bu SQL sorgusunu optimize et",
+      "category": "coding_programming",
+      "expected_features": [
+        "query optimization"
+      ],
+      "evaluation_criteria": "Sorgu performansı"
+    },
+    {
+      "id": "technical_1",
+      "question": "Teknik 1: HTTP protokolinin temel amacı nedir?",
+      "category": "technical_explanations",
+      "expected_features": [
+        "accurate technical info",
+        "clear structure"
+      ],
+      "evaluation_criteria": "Bilginin dogruluğu ve anlasirliligini"
+    },
+    {
+      "id": "technical_2",
+      "question": "Teknik 2: TCP ve UDP arasındaki farkı açıkla",
+      "category": "technical_explanations",
+      "expected_features": [
+        "protocol comparison"
+      ],
+      "evaluation_criteria": "Farklarin listelenmesi"
+    },
+    {
+      "id": "technical_3",
+      "question": "Teknik 3: DNS nasıl çalışır? Domain adı IP'e çevirme",
+      "category": "technical_explanations",
+      "expected_features": [
+        "step-by-step"
+      ],
+      "evaluation_criteria": "Çalışma mantığı"
+    },
+    {
+      "id": "technical_4",
+      "question": "Teknik 4: API rate limiting nedir ve nasıl uygulanır?",
+      "category": "technical_explanations",
+      "expected_features": [
+        "rate limit explanation"
+      ],
+      "evaluation_criteria": "Kullanım açıklaması"
+    },
+    {
+      "id": "technical_5",
+      "question": "Teknik 5: Mikroservis mimarinin avantajları nelerdir?",
+      "category": "technical_explanations",
+      "expected_features": [
+        "architecture benefits"
+      ],
+      "evaluation_criteria": "Mimari faydalar"
+    },
+    {
+      "id": "technical_6",
+      "question": "Teknik 6: Container ne anlama gelir? Docker örneği ver",
+      "category": "technical_explanations",
+      "expected_features": [
+        "container definition"
+      ],
+      "evaluation_criteria": "Tanımın doğruluğu"
+    },
+    {
+      "id": "technical_7",
+      "question": "Teknik 7: Veritabanı index nasıl çalışır?",
+      "category": "technical_explanations",
+      "expected_features": [
+        "index explanation"
+      ],
+      "evaluation_criteria": "Veri erişimin"
+    },
+    {
+      "id": "technical_8",
+      "question": "Teknik 8: OAuth 2.0 akışı nasıl çalışır?",
+      "category": "technical_explanations",
+      "expected_features": [
+        "auth flow"
+      ],
+      "evaluation_criteria": "Yetkilendirme akışı"
+    },
+    {
+      "id": "technical_9",
+      "question": "Teknik 9: Mikrofrontend nedir ve microfrontend mi fark var?",
+      "category": "technical_explanations",
+      "expected_features": [
+        "architecture comparison"
+      ],
+      "evaluation_criteria": "Karşılaştırma"
+    },
+    {
+      "id": "technical_10",
+      "question": "Teknik 10: CI/CD pipeline temel aşamaları nelerdir?",
+      "category": "technical_explanations",
+      "expected_features": [
+        "pipeline stages"
+      ],
+      "evaluation_criteria": "Continuous delivery"
+    },
+    {
+      "id": "general_knowledge_11",
+      "question": "Genel bilgi sorusu 11: Dunya'nin kuzey kutbu nedir?",
+      "category": "general_knowledge",
+      "expected_features": [
+        "direction",
+        "polar"
+      ],
+      "evaluation_criteria": "Bilgi dogrultugu"
+    },
+    {
+      "id": "general_knowledge_12",
+      "question": "Genel bilgi sorusu 12: En buyuk oceannin ismi nedir?",
+      "category": "general_knowledge",
+      "expected_features": [
+        "ocean name"
+      ],
+      "evaluation_criteria": "Bilgi"
+    },
+    {
+      "id": "general_knowledge_13",
+      "question": "Genel bilgi sorusu 13: Hulia hangi ayin cigrisidir?",
+      "category": "general_knowledge",
+      "expected_features": [
+        "zodiac"
+      ],
+      "evaluation_criteria": "Tanimla"
+    },
+    {
+      "id": "general_knowledge_14",
+      "question": "Genel bilgi sorusu 14: Olimpiyatlar hangi yilda yenilendi?",
+      "category": "general_knowledge",
+      "expected_features": [
+        "year"
+      ],
+      "evaluation_criteria": "Tarih"
+    },
+    {
+      "id": "general_knowledge_15",
+      "question": "Genel bilgi sorusu 15: Bilinen bir kidonu adi ne?",
+      "category": "general_knowledge",
+      "expected_features": [
+        "bird name"
+      ],
+      "evaluation_criteria": "Bilgi"
+    },
+    {
+      "id": "general_knowledge_16",
+      "question": "Genel bilgi sorusu 16: Istanbul'un eski ismi nedir?",
+      "category": "general_knowledge",
+      "expected_features": [
+        "historical name"
+      ],
+      "evaluation_criteria": "Tarih"
+    },
+    {
+      "id": "general_knowledge_17",
+      "question": "Genel bilgi sorusu 17: Atomsayi nedir?",
+      "category": "general_knowledge",
+      "expected_features": [
+        "physics"
+      ],
+      "evaluation_criteria": "Bilgi"
+    },
+    {
+      "id": "general_knowledge_18",
+      "question": "Genel bilgi sorusu 18: Termodinamik ilkesini nedir?",
+      "category": "general_knowledge",
+      "expected_features": [
+        "physics law"
+      ],
+      "evaluation_criteria": "Hukuk"
+    },
+    {
+      "id": "general_knowledge_19",
+      "question": "Genel bilgi sorusu 19: Kapekin turundan mirasik hangisidir?",
+      "category": "general_knowledge",
+      "expected_features": [
+        "animal"
+      ],
+      "evaluation_criteria": "Bilgi"
+    },
+    {
+      "id": "general_knowledge_20",
+      "question": "Genel bilgi sorusu 20: Fosilyan yasamsal dongusu nedir?",
+      "category": "general_knowledge",
+      "expected_features": [
+        "biology"
+      ],
+      "evaluation_criteria": "Bilgi"
+    }
+  ]
+}

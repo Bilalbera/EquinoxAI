@@ -1,0 +1,14 @@
+{
+  "equinoxai_v5.pt": {
+    "path": "C:\\Users\\musab\\OneDrive\\Belgeler\\VisualStudioCode\\EquinoxAI\\Equinox AI\\v1\\training\\checkpoints\\equinoxai_v5.pt",
+    "sha256": "b951375029003a3171882e2f5e26fe720e8d428cdb9e38cca33b427e6b5fd4d6",
+    "size_bytes": 1751285635,
+    "mtime": "2026-12-08T21:26:06.403405+00:00"
+  },
+  "equinoxai_v5_best.pt": {
+    "path": "C:\\Users\\musab\\OneDrive\\Belgeler\\VisualStudioCode\\EquinoxAI\\Equinox AI\\v1\\training\\checkpoints\\equinoxai_v5_best.pt",
+    "sha256": "ccbdc70b465608ed3ddcabd46b0dbcabbca4dde13d43f8f4df6018e8035849d3",
+    "size_bytes": 1751287175,
+    "mtime": "2026-12-08T21:25:57.946327+00:00"
+  }
+}

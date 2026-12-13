@@ -1,0 +1,951 @@
+{
+  "schema": "equinox_v2_analysis_v1",
+  "source_dir": "training/data_v2",
+  "categories": {
+    "qa_chat": {
+      "file": "chat.jsonl",
+      "documents": 20909,
+      "parsed_documents": 20909,
+      "assistant_answers": 62727,
+      "documents_exact_unique_answers": 20909,
+      "documents_normalized_unique_answers": 20909,
+      "documents_near_unique_skeletons": 4077,
+      "exact_duplicate_documents": 0,
+      "near_duplicate_documents": 16832,
+      "multi_turn_documents": 20909,
+      "turn_histogram": {
+        "6": 20909
+      },
+      "split": {
+        "train": 19236,
+        "validation": 1673
+      },
+      "mean_chars": 254.68,
+      "median_chars": 252
+    },
+    "general_knowledge": {
+      "file": "general_knowledge.jsonl",
+      "documents": 15851,
+      "parsed_documents": 15851,
+      "assistant_answers": 46465,
+      "documents_exact_unique_answers": 15851,
+      "documents_normalized_unique_answers": 15851,
+      "documents_near_unique_skeletons": 13884,
+      "exact_duplicate_documents": 0,
+      "near_duplicate_documents": 1967,
+      "multi_turn_documents": 15307,
+      "turn_histogram": {
+        "2": 544,
+        "6": 15307
+      },
+      "split": {
+        "train": 14583,
+        "validation": 1268
+      },
+      "mean_chars": 227.19,
+      "median_chars": 230
+    },
+    "mathematics_logic": {
+      "file": "math_logic.jsonl",
+      "documents": 30396,
+      "parsed_documents": 30396,
+      "assistant_answers": 30396,
+      "documents_exact_unique_answers": 30396,
+      "documents_normalized_unique_answers": 30396,
+      "documents_near_unique_skeletons": 32,
+      "exact_duplicate_documents": 0,
+      "near_duplicate_documents": 30364,
+      "multi_turn_documents": 0,
+      "turn_histogram": {
+        "2": 30396
+      },
+      "split": {
+        "train": 27964,
+        "validation": 2432
+      },
+      "mean_chars": 72.39,
+      "median_chars": 58.0
+    },
+    "coding_programming": {
+      "file": "programming.jsonl",
+      "documents": 15734,
+      "parsed_documents": 15734,
+      "assistant_answers": 46860,
+      "documents_exact_unique_answers": 15734,
+      "documents_normalized_unique_answers": 15734,
+      "documents_near_unique_skeletons": 208,
+      "exact_duplicate_documents": 0,
+      "near_duplicate_documents": 15526,
+      "multi_turn_documents": 15563,
+      "turn_histogram": {
+        "2": 171,
+        "6": 15563
+      },
+      "split": {
+        "train": 14475,
+        "validation": 1259
+      },
+      "mean_chars": 345.81,
+      "median_chars": 340.0
+    },
+    "science_technology": {
+      "file": "science_technology.jsonl",
+      "documents": 19223,
+      "parsed_documents": 19223,
+      "assistant_answers": 36119,
+      "documents_exact_unique_answers": 19223,
+      "documents_normalized_unique_answers": 19223,
+      "documents_near_unique_skeletons": 682,
+      "exact_duplicate_documents": 0,
+      "near_duplicate_documents": 18541,
+      "multi_turn_documents": 16896,
+      "turn_histogram": {
+        "2": 2327,
+        "4": 16896
+      },
+      "split": {
+        "train": 17685,
+        "validation": 1538
+      },
+      "mean_chars": 196.23,
+      "median_chars": 209
+    },
+    "instruction_following": {
+      "file": "instruction_following.jsonl",
+      "documents": 13353,
+      "parsed_documents": 13353,
+      "assistant_answers": 27251,
+      "documents_exact_unique_answers": 13353,
+      "documents_normalized_unique_answers": 13353,
+      "documents_near_unique_skeletons": 13325,
+      "exact_duplicate_documents": 0,
+      "near_duplicate_documents": 28,
+      "multi_turn_documents": 6949,
+      "turn_histogram": {
+        "2": 6404,
+        "6": 6949
+      },
+      "split": {
+        "train": 12285,
+        "validation": 1068
+      },
+      "mean_chars": 280.18,
+      "median_chars": 304
+    },
+    "english_translation": {
+      "file": "english_translation.jsonl",
+      "documents": 11049,
+      "parsed_documents": 11049,
+      "assistant_answers": 32901,
+      "documents_exact_unique_answers": 11049,
+      "documents_normalized_unique_answers": 11049,
+      "documents_near_unique_skeletons": 4593,
+      "exact_duplicate_documents": 0,
+      "near_duplicate_documents": 6456,
+      "multi_turn_documents": 10926,
+      "turn_histogram": {
+        "2": 123,
+        "6": 10926
+      },
+      "split": {
+        "train": 10165,
+        "validation": 884
+      },
+      "mean_chars": 94.45,
+      "median_chars": 95
+    },
+    "technical_explanations": {
+      "file": "technical_explanations.jsonl",
+      "documents": 11145,
+      "parsed_documents": 11145,
+      "assistant_answers": 32475,
+      "documents_exact_unique_answers": 11145,
+      "documents_normalized_unique_answers": 11145,
+      "documents_near_unique_skeletons": 3021,
+      "exact_duplicate_documents": 0,
+      "near_duplicate_documents": 8124,
+      "multi_turn_documents": 10665,
+      "turn_histogram": {
+        "2": 480,
+        "6": 10665
+      },
+      "split": {
+        "train": 10253,
+        "validation": 892
+      },
+      "mean_chars": 413.76,
+      "median_chars": 419
+    }
+  },
+  "totals": {
+    "documents": 137660,
+    "parsed_documents": 137660,
+    "parse_errors": 0,
+    "assistant_answers": 315194,
+    "exact_unique_answers": 132880,
+    "normalized_unique_answers": 132880,
+    "near_unique_skeletons": 21731,
+    "exact_duplicate_rate": 0.578418,
+    "normalized_duplicate_rate": 0.578418,
+    "near_duplicate_rate": 0.931055,
+    "documents_joined_unique": 137660
+  },
+  "duplicate_analysis": {
+    "top_repeated_answers": [
+      {
+        "answer_preview": "resmi ve gayri resmi ortamlarda uygundur.",
+        "chars": 41,
+        "count": 3704,
+        "categories": {
+          "english_translation": 3704
+        }
+      },
+      {
+        "answer_preview": "kısa ve doğal bir ifadedir.",
+        "chars": 27,
+        "count": 3654,
+        "categories": {
+          "english_translation": 3654
+        }
+      },
+      {
+        "answer_preview": "günlük selamlaşma veya nezaket ifadesi olarak kullanılır.",
+        "chars": 57,
+        "count": 3564,
+        "categories": {
+          "english_translation": 3564
+        }
+      },
+      {
+        "answer_preview": "yarın da benzer koşullar bekleniyor; şemsiye veya güneş gözlüğü almanı öneririm.",
+        "chars": 80,
+        "count": 3364,
+        "categories": {
+          "qa_chat": 3364
+        }
+      },
+      {
+        "answer_preview": "tahminlere göre yarın daha iyi olacak; keyifli bir gün geçirebilirsin.",
+        "chars": 70,
+        "count": 3294,
+        "categories": {
+          "qa_chat": 3294
+        }
+      },
+      {
+        "answer_preview": "hava biraz değişebilir; hafif bir ceket almak iyi olur.",
+        "chars": 55,
+        "count": 3230,
+        "categories": {
+          "qa_chat": 3230
+        }
+      },
+      {
+        "answer_preview": "mevsim salatası ve turşu ile servis edebilirsin.",
+        "chars": 48,
+        "count": 2308,
+        "categories": {
+          "qa_chat": 2308
+        }
+      },
+      {
+        "answer_preview": "sıcak ekmek ve ayran güzel bir tamamlayıcı olur.",
+        "chars": 48,
+        "count": 2241,
+        "categories": {
+          "qa_chat": 2241
+        }
+      },
+      {
+        "answer_preview": "yanında taze salata ve yoğurt iyi gider.",
+        "chars": 40,
+        "count": 2219,
+        "categories": {
+          "qa_chat": 2219
+        }
+      },
+      {
+        "answer_preview": "merhaba zeynep! tabii, sormak istediğin her şeyi sorabilirsin. nasıl yardımcı olabilirim?",
+        "chars": 89,
+        "count": 2140,
+        "categories": {
+          "qa_chat": 2140
+        }
+      },
+      {
+        "answer_preview": "merhaba deniz! tabii, sormak istediğin her şeyi sorabilirsin. nasıl yardımcı olabilirim?",
+        "chars": 88,
+        "count": 2137,
+        "categories": {
+          "qa_chat": 2137
+        }
+      },
+      {
+        "answer_preview": "merhaba mehmet! tabii, sormak istediğin her şeyi sorabilirsin. nasıl yardımcı olabilirim?",
+        "chars": 89,
+        "count": 2111,
+        "categories": {
+          "qa_chat": 2111
+        }
+      },
+      {
+        "answer_preview": "merhaba ahmet! tabii, sormak istediğin her şeyi sorabilirsin. nasıl yardımcı olabilirim?",
+        "chars": 88,
+        "count": 2104,
+        "categories": {
+          "qa_chat": 2104
+        }
+      },
+      {
+        "answer_preview": "merhaba can! tabii, sormak istediğin her şeyi sorabilirsin. nasıl yardımcı olabilirim?",
+        "chars": 86,
+        "count": 2098,
+        "categories": {
+          "qa_chat": 2098
+        }
+      },
+      {
+        "answer_preview": "merhaba burak! tabii, sormak istediğin her şeyi sorabilirsin. nasıl yardımcı olabilirim?",
+        "chars": 88,
+        "count": 2083,
+        "categories": {
+          "qa_chat": 2083
+        }
+      },
+      {
+        "answer_preview": "merhaba ayşe! tabii, sormak istediğin her şeyi sorabilirsin. nasıl yardımcı olabilirim?",
+        "chars": 87,
+        "count": 2071,
+        "categories": {
+          "qa_chat": 2071
+        }
+      },
+      {
+        "answer_preview": "merhaba elif! tabii, sormak istediğin her şeyi sorabilirsin. nasıl yardımcı olabilirim?",
+        "chars": 87,
+        "count": 2067,
+        "categories": {
+          "qa_chat": 2067
+        }
+      },
+      {
+        "answer_preview": "merhaba selin! tabii, sormak istediğin her şeyi sorabilirsin. nasıl yardımcı olabilirim?",
+        "chars": 88,
+        "count": 2055,
+        "categories": {
+          "qa_chat": 2055
+        }
+      },
+      {
+        "answer_preview": "merhaba ali! tabii, sormak istediğin her şeyi sorabilirsin. nasıl yardımcı olabilirim?",
+        "chars": 86,
+        "count": 2043,
+        "categories": {
+          "qa_chat": 2043
+        }
+      },
+      {
+        "answer_preview": "günlük harcama limiti belirle; toplu taşıma kullan.",
+        "chars": 51,
+        "count": 598,
+        "categories": {
+          "qa_chat": 598
+        }
+      },
+      {
+        "answer_preview": "konaklama merkeze yakın olursa ulaşım maliyeti düşer.",
+        "chars": 53,
+        "count": 598,
+        "categories": {
+          "qa_chat": 598
+        }
+      },
+      {
+        "answer_preview": "yemekleri yerel lokantalardan seç; müze kartı indirim sağlar.",
+        "chars": 61,
+        "count": 597,
+        "categories": {
+          "qa_chat": 597
+        }
+      },
+      {
+        "answer_preview": "```python def ortalama(sayilar): if not sayilar: return 0 return sum(sayilar) / len(sayilar) ``` liste bossa sifir dondurur; aksi halde toplami uzunluga boler. ",
+        "chars": 181,
+        "count": 461,
+        "categories": {
+          "coding_programming": 461
+        }
+      },
+      {
+        "answer_preview": "örnek test: girdi [1, 2, 3] için çıktı 2.0 beklenir. assert ortalama([1, 2, 3]) == 2.0",
+        "chars": 86,
+        "count": 461,
+        "categories": {
+          "coding_programming": 461
+        }
+      },
+      {
+        "answer_preview": "```python def mutlak(x): return abs(x) ``` abs mutlak deger dondurur.",
+        "chars": 69,
+        "count": 456,
+        "categories": {
+          "coding_programming": 456
+        }
+      },
+      {
+        "answer_preview": "örnek test: girdi -5 için çıktı 5 beklenir. assert mutlak(-5) == 5",
+        "chars": 66,
+        "count": 456,
+        "categories": {
+          "coding_programming": 456
+        }
+      },
+      {
+        "answer_preview": "```python def to_int(metin): try: return int(metin) except valueerror: return none ``` int ile string'i sayiya cevirir; hata durumunda none.",
+        "chars": 140,
+        "count": 455,
+        "categories": {
+          "coding_programming": 455
+        }
+      },
+      {
+        "answer_preview": "örnek test: girdi '42' için çıktı 42 beklenir. assert to_int('42') == 42",
+        "chars": 72,
+        "count": 455,
+        "categories": {
+          "coding_programming": 455
+        }
+      },
+      {
+        "answer_preview": "```python import random def rastgele_liste(n, tohum=1): rng = random.random(tohum) return [rng.randint(1, 100) for _ in range(n)] ``` random.random ile determin",
+        "chars": 188,
+        "count": 451,
+        "categories": {
+          "coding_programming": 451
+        }
+      },
+      {
+        "answer_preview": "örnek test: girdi 3 için çıktı [18, 73, 98] beklenir. assert rastgele_liste(3) == [18, 73, 98]",
+        "chars": 94,
+        "count": 451,
+        "categories": {
+          "coding_programming": 451
+        }
+      },
+      {
+        "answer_preview": "```python def bubble_sort(dizi): a = list(dizi) n = len(a) for i in range(n): for j in range(0, n - i - 1): if a[j] > a[j + 1]: a[j], a[j + 1] = a[j + 1], a[j] ",
+        "chars": 232,
+        "count": 451,
+        "categories": {
+          "coding_programming": 451
+        }
+      },
+      {
+        "answer_preview": "örnek test: girdi [3, 1, 2] için çıktı [1, 2, 3] beklenir. assert bubble_sort([3, 1, 2]) == [1, 2, 3]",
+        "chars": 101,
+        "count": 451,
+        "categories": {
+          "coding_programming": 451
+        }
+      },
+      {
+        "answer_preview": "```python def us_al(taban, us): return taban ** us ``` ** operatoru us alma yapar.",
+        "chars": 82,
+        "count": 447,
+        "categories": {
+          "coding_programming": 447
+        }
+      },
+      {
+        "answer_preview": "örnek test: girdi 2, 3 için çıktı 8 beklenir. assert us_al(2, 3) == 8",
+        "chars": 69,
+        "count": 447,
+        "categories": {
+          "coding_programming": 447
+        }
+      },
+      {
+        "answer_preview": "```python def palindrom_mu(metin): temiz = metin.lower().replace(' ', '') return temiz == temiz[::-1] ``` kucuk harfe cevirir, bosluklari kaldirir, tersiyle kar",
+        "chars": 171,
+        "count": 444,
+        "categories": {
+          "coding_programming": 444
+        }
+      },
+      {
+        "answer_preview": "örnek test: girdi 'kayak' için çıktı true beklenir. assert palindrom_mu('kayak') == true",
+        "chars": 88,
+        "count": 444,
+        "categories": {
+          "coding_programming": 444
+        }
+      },
+      {
+        "answer_preview": "```python def birlestir(a, b): return a + b ``` + operatoru listeleri birlestirir (concatenation).",
+        "chars": 98,
+        "count": 434,
+        "categories": {
+          "coding_programming": 434
+        }
+      },
+      {
+        "answer_preview": "örnek test: girdi [1, 2], [3, 4] için çıktı [1, 2, 3, 4] beklenir. assert birlestir([1, 2], [3, 4]) == [1, 2, 3, 4]",
+        "chars": 115,
+        "count": 434,
+        "categories": {
+          "coding_programming": 434
+        }
+      },
+      {
+        "answer_preview": "```python def deger_al(d, anahtar): return d.get(anahtar, 'yok') ``` get metodu anahtar yoksa varsayilan deger dondurur.",
+        "chars": 120,
+        "count": 433,
+        "categories": {
+          "coding_programming": 433
+        }
+      },
+      {
+        "answer_preview": "örnek test: girdi {'a': 1}, 'a' için çıktı 1 beklenir. assert deger_al({'a': 1}, 'a') == 1",
+        "chars": 90,
+        "count": 433,
+        "categories": {
+          "coding_programming": 433
+        }
+      }
+    ],
+    "bare_code_fence_answers": 0,
+    "answers_starting_with_fence": 15566,
+    "answers_starting_with_fence_ratio": 0.049385,
+    "questions_per_normalized_answer": {
+      "1": 137660
+    }
+  },
+  "length_analysis": {
+    "chars_mean": 93.78,
+    "chars_median": 88.0,
+    "chars_percentiles": {
+      "p10": 41,
+      "p25": 62,
+      "p50": 88,
+      "p75": 110,
+      "p90": 148,
+      "p99": 258
+    },
+    "words_mean": 13.57,
+    "words_median": 12.0,
+    "words_percentiles": {
+      "p10": 7,
+      "p25": 10,
+      "p50": 12,
+      "p75": 16,
+      "p90": 22,
+      "p99": 37
+    },
+    "single_word_ratio": 0.001767,
+    "under_20_chars_ratio": 0.018979,
+    "under_40_chars_ratio": 0.081417
+  },
+  "template_analysis": {
+    "boilerplate_sentences": [
+      {
+        "sentence": "geçersiz girdi için fonksiyon ya hata fırlatır ya da none döndürür; testlerle doğrulanmalıdır.",
+        "distinct_answers": 15563
+      },
+      {
+        "sentence": "bu ilke, birçok cihazın ve sürecin çalışmasını açıklar.",
+        "distinct_answers": 5649
+      },
+      {
+        "sentence": "günlük yaşamda karşımıza çıkan olayları anlamamıza yardımcı olur.",
+        "distinct_answers": 5605
+      },
+      {
+        "sentence": "tarihsel ve coğrafi bağlamda ilişkilendirilebilirler.",
+        "distinct_answers": 5153
+      },
+      {
+        "sentence": "birlikte öğrenildiğinde daha kalıcı olurlar.",
+        "distinct_answers": 5082
+      },
+      {
+        "sentence": "her ikisi de genel kültürün önemli parçalarıdır.",
+        "distinct_answers": 5072
+      },
+      {
+        "sentence": "dokümantasyon takip edilmelidir.",
+        "distinct_answers": 3593
+      },
+      {
+        "sentence": "test ve izleme ile doğrulanmalıdır.",
+        "distinct_answers": 3493
+      },
+      {
+        "sentence": "adım adım ilerlemek önemlidir.",
+        "distinct_answers": 3476
+      },
+      {
+        "sentence": "dışarı çıkacaksan ona göre giyinmeyi unutma.",
+        "distinct_answers": 2423
+      },
+      {
+        "sentence": "baharatları son eklemek lezzeti artırır.",
+        "distinct_answers": 368
+      },
+      {
+        "sentence": "what is the password?",
+        "distinct_answers": 305
+      },
+      {
+        "sentence": "i didn't understand.",
+        "distinct_answers": 299
+      },
+      {
+        "sentence": "do i need to sign?",
+        "distinct_answers": 294
+      },
+      {
+        "sentence": "the check, please.",
+        "distinct_answers": 292
+      },
+      {
+        "sentence": "good evening.",
+        "distinct_answers": 291
+      },
+      {
+        "sentence": "what is your name?",
+        "distinct_answers": 288
+      },
+      {
+        "sentence": "can you speak english?",
+        "distinct_answers": 287
+      },
+      {
+        "sentence": "x = 2’dir.",
+        "distinct_answers": 284
+      },
+      {
+        "sentence": "x = -1’dir.",
+        "distinct_answers": 283
+      },
+      {
+        "sentence": "the weather is very nice today.",
+        "distinct_answers": 283
+      },
+      {
+        "sentence": "thank you.",
+        "distinct_answers": 280
+      },
+      {
+        "sentence": "no problem.",
+        "distinct_answers": 280
+      },
+      {
+        "sentence": "where is the bus stop?",
+        "distinct_answers": 280
+      },
+      {
+        "sentence": "how much is this?",
+        "distinct_answers": 279
+      },
+      {
+        "sentence": "i would like to make a reservation.",
+        "distinct_answers": 279
+      },
+      {
+        "sentence": "x = 7’dir.",
+        "distinct_answers": 277
+      },
+      {
+        "sentence": "x = 1’dir.",
+        "distinct_answers": 277
+      },
+      {
+        "sentence": "do you have the time?",
+        "distinct_answers": 275
+      },
+      {
+        "sentence": "is there internet connection?",
+        "distinct_answers": 274
+      }
+    ],
+    "top_answer_openings": [
+      {
+        "opening": "örnek test girdi",
+        "count": 15563,
+        "ratio": 0.049376
+      },
+      {
+        "opening": "geçersiz girdi için",
+        "count": 15563,
+        "ratio": 0.049376
+      },
+      {
+        "opening": "bu ilke birçok",
+        "count": 5649,
+        "ratio": 0.017922
+      },
+      {
+        "opening": "günlük yaşamda karşımıza",
+        "count": 5605,
+        "ratio": 0.017783
+      },
+      {
+        "opening": "tarihsel ve coğrafi",
+        "count": 5153,
+        "ratio": 0.016349
+      },
+      {
+        "opening": "birlikte öğrenildiğinde daha",
+        "count": 5082,
+        "ratio": 0.016123
+      },
+      {
+        "opening": "her ikisi de",
+        "count": 5072,
+        "ratio": 0.016092
+      },
+      {
+        "opening": "resmi ve gayri",
+        "count": 3704,
+        "ratio": 0.011751
+      },
+      {
+        "opening": "kısa ve doğal",
+        "count": 3654,
+        "ratio": 0.011593
+      },
+      {
+        "opening": "küçük sistemlerde basit",
+        "count": 3590,
+        "ratio": 0.01139
+      },
+      {
+        "opening": "günlük selamlaşma veya",
+        "count": 3564,
+        "ratio": 0.011307
+      },
+      {
+        "opening": "avantajları verimlilik ölçeklenebilirlik",
+        "count": 3562,
+        "ratio": 0.011301
+      },
+      {
+        "opening": "doğru uygulandığında büyük",
+        "count": 3513,
+        "ratio": 0.011146
+      },
+      {
+        "opening": "yarın da benzer",
+        "count": 3364,
+        "ratio": 0.010673
+      },
+      {
+        "opening": "tahminlere göre yarın",
+        "count": 3294,
+        "ratio": 0.010451
+      },
+      {
+        "opening": "hava biraz değişebilir",
+        "count": 3230,
+        "ratio": 0.010248
+      },
+      {
+        "opening": "mevsim salatası ve",
+        "count": 2308,
+        "ratio": 0.007322
+      },
+      {
+        "opening": "sıcak ekmek ve",
+        "count": 2241,
+        "ratio": 0.00711
+      },
+      {
+        "opening": "yanında taze salata",
+        "count": 2219,
+        "ratio": 0.00704
+      },
+      {
+        "opening": "merhaba zeynep tabii",
+        "count": 2140,
+        "ratio": 0.006789
+      }
+    ],
+    "top_question_openings": [
+      {
+        "opening": "bu bilgiyi günlük",
+        "count": 16896
+      },
+      {
+        "opening": "bu fonksiyonu nasıl",
+        "count": 15563
+      },
+      {
+        "opening": "hata durumunda ne",
+        "count": 15563
+      },
+      {
+        "opening": "bu iki konu",
+        "count": 15307
+      },
+      {
+        "opening": "bu cümleyi günlük",
+        "count": 10922
+      },
+      {
+        "opening": "benzer bir cümle",
+        "count": 10922
+      },
+      {
+        "opening": "bunun avantajları ve",
+        "count": 10665
+      },
+      {
+        "opening": "pratikte nasıl uygulanır",
+        "count": 10665
+      },
+      {
+        "opening": "peki yarın için",
+        "count": 9888
+      },
+      {
+        "opening": "şu metni özetle",
+        "count": 6949
+      },
+      {
+        "opening": "maddeler halinde de",
+        "count": 6949
+      },
+      {
+        "opening": "daha kısa bir",
+        "count": 6949
+      },
+      {
+        "opening": "yanında ne servis",
+        "count": 6768
+      },
+      {
+        "opening": "merhaba ben zeynep",
+        "count": 2140
+      },
+      {
+        "opening": "merhaba ben deniz",
+        "count": 2137
+      },
+      {
+        "opening": "merhaba ben mehmet",
+        "count": 2111
+      },
+      {
+        "opening": "merhaba ben ahmet",
+        "count": 2104
+      },
+      {
+        "opening": "merhaba ben can",
+        "count": 2098
+      },
+      {
+        "opening": "merhaba ben burak",
+        "count": 2083
+      },
+      {
+        "opening": "merhaba ben ayşe",
+        "count": 2071
+      }
+    ],
+    "top_question_endings": [
+      {
+        "ending": "soru sormak istiyorum",
+        "count": 20909
+      },
+      {
+        "ending": "daha açar mısın",
+        "count": 16896
+      },
+      {
+        "ending": "hayatta nerede kullanabiliriz",
+        "count": 16896
+      },
+      {
+        "ending": "fonksiyonunu açıklar mısın",
+        "count": 15563
+      },
+      {
+        "ending": "nasıl test ederim",
+        "count": 15563
+      },
+      {
+        "ending": "durumunda ne olur",
+        "count": 15563
+      },
+      {
+        "ending": "ilgili ne söylersin",
+        "count": 15307
+      },
+      {
+        "ending": "bağlantı var mı",
+        "count": 15307
+      },
+      {
+        "ending": "konuşmada nasıl kullanırım",
+        "count": 10922
+      },
+      {
+        "ending": "daha verir misin",
+        "count": 10922
+      },
+      {
+        "ending": "ayrıntılı açıklar mısın",
+        "count": 10665
+      },
+      {
+        "ending": "ve dezavantajları nelerdir",
+        "count": 10665
+      },
+      {
+        "ending": "pratikte nasıl uygulanır",
+        "count": 10665
+      },
+      {
+        "ending": "da hava nasıl",
+        "count": 9888
+      },
+      {
+        "ending": "için ne önerirsin",
+        "count": 9888
+      },
+      {
+        "ending": "işleminin sonucu kaçtır",
+        "count": 9113
+      },
+      {
+        "ending": "de verir misin",
+        "count": 6949
+      },
+      {
+        "ending": "versiyonu var mı",
+        "count": 6949
+      },
+      {
+        "ending": "istiyorum ne önerirsin",
+        "count": 6768
+      },
+      {
+        "ending": "ne servis edebilirim",
+        "count": 6768
+      }
+    ]
+  },
+  "split_analysis": {
+    "documents": {
+      "train": 126646,
+      "validation": 11014
+    },
+    "groups": {
+      "train": 126646,
+      "validation": 11014
+    },
+    "group_overlap": 0,
+    "validation_ratio": 0.080009
+  },
+  "parse_error_samples": []
+}

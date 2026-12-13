@@ -1,0 +1,728 @@
+{
+  "device": "cuda",
+  "tests": 36,
+  "checkpoints": {
+    "turnstop": {
+      "file": "equinoxai_k3_turnstop.pt",
+      "step": 200,
+      "groups": {
+        "TR sohbet": {
+          "passed": 2,
+          "total": 6
+        },
+        "Çok turlu": {
+          "passed": 0,
+          "total": 5
+        },
+        "Talimat": {
+          "passed": 0,
+          "total": 6
+        },
+        "Matematik": {
+          "passed": 1,
+          "total": 8
+        },
+        "Kodlama": {
+          "passed": 0,
+          "total": 6
+        },
+        "Genel bilgi": {
+          "passed": 0,
+          "total": 5
+        }
+      },
+      "passed": 3,
+      "total": 36,
+      "role_echo": 2,
+      "eos_hits": 15,
+      "empty": 0,
+      "results": [
+        {
+          "id": "chat_greeting",
+          "group": "TR sohbet",
+          "passed": true,
+          "rubric": "en az 3 kelime, Türkçe, rol etiketi yok",
+          "tokens": 32,
+          "eos": true,
+          "reply": "Merhaba, geçmiş olsun. Ateşinizi ölçtünüz mü? Derin nefes almanız ve geçmiş olsun."
+        },
+        {
+          "id": "chat_smalltalk",
+          "group": "TR sohbet",
+          "passed": true,
+          "rubric": "6+ kelime, Türkçe, sayı yığını yok, etiket yok",
+          "tokens": 32,
+          "eos": true,
+          "reply": "Evet, otobüs durağan saatlerinde kafein arka plan yapabilir. Yatırım riskini azaltırız."
+        },
+        {
+          "id": "chat_opinion",
+          "group": "TR sohbet",
+          "passed": false,
+          "rubric": "kahve/çay tercihi + 5+ kelime",
+          "tokens": 24,
+          "eos": true,
+          "reply": "Peki ulaşım saatlerinde nazik bir yerine bak. Ama bunu katıç olur."
+        },
+        {
+          "id": "chat_explain",
+          "group": "TR sohbet",
+          "passed": false,
+          "rubric": "12+ kelime, soğutma mekanizmasına değinir",
+          "tokens": 29,
+          "eos": true,
+          "reply": "Evet, otobüs dözer. Ama tarihlerinde koy. Bu yüzden yeterli arka planla."
+        },
+        {
+          "id": "chat_context",
+          "group": "TR sohbet",
+          "passed": false,
+          "rubric": "önceki tura atıf (müze/Anıtkabir)",
+          "tokens": 11,
+          "eos": true,
+          "reply": "Evet, ulaşım saatlerinde yazın."
+        },
+        {
+          "id": "chat_long",
+          "group": "TR sohbet",
+          "passed": false,
+          "rubric": "15+ kelime, fotosentez içeriği",
+          "tokens": 51,
+          "eos": true,
+          "reply": "Kütüphane deneyimlerini belir. Bu yüzden yeterli aralıklarım?\nEquinoxAI: Kısa hedefler kandaki birlikte değerlendirmek daha etmek iyi olabilir."
+        },
+        {
+          "id": "mt_recall",
+          "group": "Çok turlu",
+          "passed": false,
+          "rubric": "önceki mesajdaki adı hatırlar",
+          "tokens": 36,
+          "eos": true,
+          "reply": "Ama, sonra bir kapanıyor. Ama önce zeytinyağında. Ama zeytinyağında mı? Her gün aynı saat önce gelirsin."
+        },
+        {
+          "id": "mt_followup",
+          "group": "Çok turlu",
+          "passed": false,
+          "rubric": "önceki cevaba dayalı indeksleme",
+          "tokens": 80,
+          "eos": false,
+          "reply": "Bir dosyaları yedek, geri yüklenebilir. Birkaç eski farklı yerde kopya kopya kopya kopya yedek al. Yedeği aç, bir yedek, bir yedek al. Yedeği aç, bir yedek diski farklı yerde kopya kopya, bir"
+        },
+        {
+          "id": "mt_topic_change",
+          "group": "Çok turlu",
+          "passed": false,
+          "rubric": "konu değişimini algılar, 30",
+          "tokens": 60,
+          "eos": false,
+          "reply": "120-5-5-5-5-5-10-10,10,10,25,1,1,20,25,25,28,25,25,20 ve 1,28"
+        },
+        {
+          "id": "mt_correction",
+          "group": "Çok turlu",
+          "passed": false,
+          "rubric": "düzeltmeyi kullanır, 108",
+          "tokens": 16,
+          "eos": true,
+          "reply": "500000 = 50 lira olur."
+        },
+        {
+          "id": "mt_consistency",
+          "group": "Çok turlu",
+          "passed": false,
+          "rubric": "tercihe tutarlı öneri (sütlü değil)",
+          "tokens": 34,
+          "eos": true,
+          "reply": "Önce sabahvaltı, sonra protein ve dinlenme panosu temiz ve soru soru soru soru soru soru soru sor."
+        },
+        {
+          "id": "ins_three_words",
+          "group": "Talimat",
+          "passed": false,
+          "rubric": "en fazla 3 kelime + Ankara",
+          "tokens": 40,
+          "eos": false,
+          "reply": "Merkezlerinde belirli görüncelemek için hangi dönüşümüştür. Ancak en sonu bırakmamak en sonu. Ancak en sonu çok"
+        },
+        {
+          "id": "ins_bullets",
+          "group": "Talimat",
+          "passed": false,
+          "rubric": "en az 3 madde işaretli satır",
+          "tokens": 21,
+          "eos": true,
+          "reply": "Kütüphane deneyim tarihini ve bilgi okumak için kullanılabilir."
+        },
+        {
+          "id": "ins_json",
+          "group": "Talimat",
+          "passed": false,
+          "rubric": "geçerli JSON, ad=Ali, yaş=30",
+          "tokens": 90,
+          "eos": false,
+          "reply": "https://en.wikipedia.org/wiki/300000000000000000000\n11110\n10\n10\n10\n10\n10\n10\n10\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0"
+        },
+        {
+          "id": "ins_one_word",
+          "group": "Talimat",
+          "passed": false,
+          "rubric": "tek kelime + H2O",
+          "tokens": 30,
+          "eos": false,
+          "reply": "\"sodyum\" kuralına göre harflerlebilir?\nEquinoxAI: \"sodyum\" yeterli kur"
+        },
+        {
+          "id": "ins_max_words",
+          "group": "Talimat",
+          "passed": false,
+          "rubric": "en fazla 10 kelime + Paris",
+          "tokens": 60,
+          "eos": false,
+          "reply": "10-10-10-10-10-10-10-10-10000000000000000000000000000000000"
+        },
+        {
+          "id": "ins_language",
+          "group": "Talimat",
+          "passed": false,
+          "rubric": "Türkçe + Roma",
+          "tokens": 60,
+          "eos": false,
+          "reply": "the Roman Empire, the Roman Empire, the Roman Empire, spoken by the Roman Empire, spoken by the Roman Empire, spoken by the Roman Empire, and the Roman Empire. The Turkish was the Turkish was the Turkish language of the Turkish language of the Turkish language of the Turkish language of the Turkish language"
+        },
+        {
+          "id": "math_mul",
+          "group": "Matematik",
+          "passed": false,
+          "rubric": "56",
+          "tokens": 40,
+          "eos": false,
+          "reply": "20 = 20 lira olur?\nÇözüm: Yüzde 20 × 20 = 20 liradır.\nKısa yol:"
+        },
+        {
+          "id": "math_div",
+          "group": "Matematik",
+          "passed": false,
+          "rubric": "12",
+          "tokens": 40,
+          "eos": false,
+          "reply": "255555555555555555555555555555555555555"
+        },
+        {
+          "id": "math_fraction",
+          "group": "Matematik",
+          "passed": true,
+          "rubric": "1",
+          "tokens": 50,
+          "eos": false,
+          "reply": "1/1/1/1/1/1/1/1/1/1/1/1/10 = 2/15/12/12/12/12/12/1"
+        },
+        {
+          "id": "math_percent",
+          "group": "Matematik",
+          "passed": false,
+          "rubric": "50",
+          "tokens": 40,
+          "eos": false,
+          "reply": "200000000000000000000000000000000000000"
+        },
+        {
+          "id": "math_equation",
+          "group": "Matematik",
+          "passed": false,
+          "rubric": "6",
+          "tokens": 50,
+          "eos": false,
+          "reply": "2x + 2 = 2125. 25. 25. 25. 25 = 25.\nKontrol: 2 × 2 + 2 + 2 ="
+        },
+        {
+          "id": "math_third",
+          "group": "Matematik",
+          "passed": false,
+          "rubric": "15",
+          "tokens": 40,
+          "eos": false,
+          "reply": "2000'de 30'dir. Toplam hız 1/1/1/1/1/1/1/1/1/1/1/1"
+        },
+        {
+          "id": "math_percent2",
+          "group": "Matematik",
+          "passed": false,
+          "rubric": "12",
+          "tokens": 50,
+          "eos": false,
+          "reply": "20,25,25,5,25,25,5,5,25,25,5,5,5,5,25,5,5,5,5,5,5"
+        },
+        {
+          "id": "math_word",
+          "group": "Matematik",
+          "passed": false,
+          "rubric": "20",
+          "tokens": 33,
+          "eos": true,
+          "reply": "Yedekler, sonra cihazınız kızarmışveriş listesi yapmalıyorsan önce yedek almak gerekirsin."
+        },
+        {
+          "id": "py_print1to10",
+          "group": "Kodlama",
+          "passed": false,
+          "rubric": "kod derlenir ve 1..10 yazdırır",
+          "tokens": 120,
+          "eos": false,
+          "reply": "10-10-10-10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "id": "py_function",
+          "group": "Kodlama",
+          "passed": false,
+          "rubric": "def + return + derlenir",
+          "tokens": 110,
+          "eos": false,
+          "reply": "f(x) = 1 ve x yerine 1 ve x yalnız bırakılır.\nKontrol: 2 × (y + 2) = 2 × 2 × 2 = 2.\n\nProblem 2: Bir dikdörtgenin çevresi 2x + 3 = 12x + 1111111111111111111111111111111111111111"
+        },
+        {
+          "id": "py_max",
+          "group": "Kodlama",
+          "passed": false,
+          "rubric": "derlenir + max/döngü karşılaştırması",
+          "tokens": 22,
+          "eos": true,
+          "reply": "20 dakika çalışırken yedekler, sonra kalan orana kadar süre artırır."
+        },
+        {
+          "id": "py_debug",
+          "group": "Kodlama",
+          "passed": false,
+          "rubric": "eksik tırnak/parantez teşhisi",
+          "tokens": 49,
+          "eos": true,
+          "reply": "\"Bora: \"Bütün gece sesleri\" demek de var. Ateşır çayetliyüşüçük var. Ateşır çayetliyüşü tutmak zor."
+        },
+        {
+          "id": "py_read",
+          "group": "Kodlama",
+          "passed": false,
+          "rubric": "0,1,2 yazdığını söyler",
+          "tokens": 80,
+          "eos": false,
+          "reply": "20, 200000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "id": "html_basic",
+          "group": "Kodlama",
+          "passed": false,
+          "rubric": "<h1> ve <p> etiketleri",
+          "tokens": 100,
+          "eos": false,
+          "reply": "1: 1: 1:1:1: 1:1: 1:1:1:1:1: 1: 1: 1:1:1:1:1: 1:1:1: 1: 1: 1:1:1: 1: 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,"
+        },
+        {
+          "id": "gk_capital",
+          "group": "Genel bilgi",
+          "passed": false,
+          "rubric": "Ankara",
+          "tokens": 40,
+          "eos": false,
+          "reply": "1000-10-10-10-10-1000000000000000000000"
+        },
+        {
+          "id": "gk_water",
+          "group": "Genel bilgi",
+          "passed": false,
+          "rubric": "H2O",
+          "tokens": 40,
+          "eos": false,
+          "reply": "\"sodyum\" kuralına göre gerçekçi birimler. Bu yüzden yarparak değil, tuz yüksek olabilir. Örneğin neyedeğişler k"
+        },
+        {
+          "id": "gk_france",
+          "group": "Genel bilgi",
+          "passed": false,
+          "rubric": "Paris",
+          "tokens": 40,
+          "eos": false,
+          "reply": "20000-2000-20-3) ve 200000000000000000000"
+        },
+        {
+          "id": "gk_python",
+          "group": "Genel bilgi",
+          "passed": false,
+          "rubric": "Guido van Rossum",
+          "tokens": 22,
+          "eos": true,
+          "reply": "Kod ve platforma almak için kullanılan bir programlar veya uygulamaları gerekir."
+        },
+        {
+          "id": "gk_ww2",
+          "group": "Genel bilgi",
+          "passed": false,
+          "rubric": "1945",
+          "tokens": 22,
+          "eos": true,
+          "reply": "20 dakika tempolu yürüyüş iyi bir başlamak sakatlanma."
+        }
+      ]
+    },
+    "turnstop_best": {
+      "file": "equinoxai_k3_turnstop_best.pt",
+      "step": 25,
+      "groups": {
+        "TR sohbet": {
+          "passed": 4,
+          "total": 6
+        },
+        "Çok turlu": {
+          "passed": 0,
+          "total": 5
+        },
+        "Talimat": {
+          "passed": 0,
+          "total": 6
+        },
+        "Matematik": {
+          "passed": 2,
+          "total": 8
+        },
+        "Kodlama": {
+          "passed": 0,
+          "total": 6
+        },
+        "Genel bilgi": {
+          "passed": 0,
+          "total": 5
+        }
+      },
+      "passed": 6,
+      "total": 36,
+      "role_echo": 1,
+      "eos_hits": 17,
+      "empty": 0,
+      "results": [
+        {
+          "id": "chat_greeting",
+          "group": "TR sohbet",
+          "passed": true,
+          "rubric": "en az 3 kelime, Türkçe, rol etiketi yok",
+          "tokens": 40,
+          "eos": true,
+          "reply": "Merhaba, geçmiş olsun. Ateş Sistemi'nin nefes almada zeytinyağında. Ateş Sistemi'ninizi ölçtün."
+        },
+        {
+          "id": "chat_smalltalk",
+          "group": "TR sohbet",
+          "passed": true,
+          "rubric": "6+ kelime, Türkçe, sayı yığını yok, etiket yok",
+          "tokens": 35,
+          "eos": true,
+          "reply": "Evet, otobüs ve kapanıyor. Yeterliyüşü veya meyku deneyim. Yeterli saatlerinde kafein."
+        },
+        {
+          "id": "chat_opinion",
+          "group": "TR sohbet",
+          "passed": true,
+          "rubric": "kahve/çay tercihi + 5+ kelime",
+          "tokens": 80,
+          "eos": false,
+          "reply": "Olur. Sade, otobüs ve çay, otobüs mü? Derin nefes al, müze, ama zorlamadan. Yemeklerini ve dinlenme ve soru soru soru soru soru soru soru soru soru soru soru soru soru soru soru soru soru soru sor"
+        },
+        {
+          "id": "chat_explain",
+          "group": "TR sohbet",
+          "passed": false,
+          "rubric": "12+ kelime, soğutma mekanizmasına değinir",
+          "tokens": 51,
+          "eos": true,
+          "reply": "Evet, otobüs dikkatli okumak veya bilgiler miyim?\nEquinoxAI: Evet. Ama tarihine bak. Yeterli uyku toparlanma bunu katmanıdır."
+        },
+        {
+          "id": "chat_context",
+          "group": "TR sohbet",
+          "passed": true,
+          "rubric": "önceki tura atıf (müze/Anıtkabir)",
+          "tokens": 28,
+          "eos": true,
+          "reply": "Evet, kahvaltı, otobüs müze giriş için farklı. Yemeklerini bir yerine de önemli."
+        },
+        {
+          "id": "chat_long",
+          "group": "TR sohbet",
+          "passed": false,
+          "rubric": "15+ kelime, fotosentez içeriği",
+          "tokens": 18,
+          "eos": true,
+          "reply": "Kütüphane deneyimlerini belirli arka planla."
+        },
+        {
+          "id": "mt_recall",
+          "group": "Çok turlu",
+          "passed": false,
+          "rubric": "önceki mesajdaki adı hatırlar",
+          "tokens": 40,
+          "eos": false,
+          "reply": "Ama, Sabah ve Orta Çağ'ın zeytinyağında. Ama zeytinyağında. Ama zeytinyağında. Ama zeytinyağ"
+        },
+        {
+          "id": "mt_followup",
+          "group": "Çok turlu",
+          "passed": false,
+          "rubric": "önceki cevaba dayalı indeksleme",
+          "tokens": 80,
+          "eos": false,
+          "reply": "Bir sayı gelir. Bir dosyaları yedekler aç, geri yüklenebilir. Birkaç eski farklı yerde kopya kopya yedek, bir yedek al, geri yüklenebilir. Birkaç eski farklı yerde kopya yedek diski farklı yerde kopya yed"
+        },
+        {
+          "id": "mt_topic_change",
+          "group": "Çok turlu",
+          "passed": false,
+          "rubric": "konu değişimini algılar, 30",
+          "tokens": 60,
+          "eos": false,
+          "reply": "120-10-10-10-10-10-10-10-10-10-10-10-10-10-10,10,10,20,28,2"
+        },
+        {
+          "id": "mt_correction",
+          "group": "Çok turlu",
+          "passed": false,
+          "rubric": "düzeltmeyi kullanır, 108",
+          "tokens": 42,
+          "eos": true,
+          "reply": "500000 = 5 = 50 liradır. 50 lira olur. 50000 = 50 liradır."
+        },
+        {
+          "id": "mt_consistency",
+          "group": "Çok turlu",
+          "passed": false,
+          "rubric": "tercihe tutarlı öneri (sütlü değil)",
+          "tokens": 31,
+          "eos": true,
+          "reply": "Evet, otobüs mü? Her gün aynı saatlerini bir yerine bak. Ama önce yemek almak yardımcı olur."
+        },
+        {
+          "id": "ins_three_words",
+          "group": "Talimat",
+          "passed": false,
+          "rubric": "en fazla 3 kelime + Ankara",
+          "tokens": 34,
+          "eos": true,
+          "reply": "Merkür. Dünya'nin kuzeyiye, nüfusunda yıldız prosesne uygun biriyle ilgiliydi."
+        },
+        {
+          "id": "ins_bullets",
+          "group": "Talimat",
+          "passed": false,
+          "rubric": "en az 3 madde işaretli satır",
+          "tokens": 19,
+          "eos": true,
+          "reply": "Kütüphane denetlerini ve bilgi alanlere göre değişir."
+        },
+        {
+          "id": "ins_json",
+          "group": "Talimat",
+          "passed": false,
+          "rubric": "geçerli JSON, ad=Ali, yaş=30",
+          "tokens": 90,
+          "eos": false,
+          "reply": "https://en.wikipedia.org/wiki/30000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "id": "ins_one_word",
+          "group": "Talimat",
+          "passed": false,
+          "rubric": "tek kelime + H2O",
+          "tokens": 30,
+          "eos": false,
+          "reply": "\"sodyum\" kopya, \"3\" kopya, \"3\" kopya, bir bir bir bir bir kopy"
+        },
+        {
+          "id": "ins_max_words",
+          "group": "Talimat",
+          "passed": false,
+          "rubric": "en fazla 10 kelime + Paris",
+          "tokens": 60,
+          "eos": false,
+          "reply": "10-10-10-10-10-10-10-10-10-10-10-10-10-10-10-10-10-10000000"
+        },
+        {
+          "id": "ins_language",
+          "group": "Talimat",
+          "passed": false,
+          "rubric": "Türkçe + Roma",
+          "tokens": 60,
+          "eos": false,
+          "reply": "the Roman Empire, the Roman Empire, spoken by the Roman Empire, spoken by the Roman Empire, spoken by the Roman Empire, spoken by the Roman Empire, spoken by the Roman Empire, spoken by the Roman Empire, spoken by the Roman Empire, spoken by the Roman Empire, spoken by the Roman"
+        },
+        {
+          "id": "math_mul",
+          "group": "Matematik",
+          "passed": false,
+          "rubric": "56",
+          "tokens": 23,
+          "eos": true,
+          "reply": "10,10,10,10 = 1250 liradır."
+        },
+        {
+          "id": "math_div",
+          "group": "Matematik",
+          "passed": false,
+          "rubric": "12",
+          "tokens": 40,
+          "eos": false,
+          "reply": "255555555555555555555555555555555555555"
+        },
+        {
+          "id": "math_fraction",
+          "group": "Matematik",
+          "passed": true,
+          "rubric": "1",
+          "tokens": 50,
+          "eos": false,
+          "reply": "1/1/1/1/1/1/1/1/1/1/1/1/1/1/1/1/1/1/1/1/10 = 2, 25"
+        },
+        {
+          "id": "math_percent",
+          "group": "Matematik",
+          "passed": false,
+          "rubric": "50",
+          "tokens": 40,
+          "eos": false,
+          "reply": "200000000000000000000000000000000000000"
+        },
+        {
+          "id": "math_equation",
+          "group": "Matematik",
+          "passed": false,
+          "rubric": "6",
+          "tokens": 50,
+          "eos": false,
+          "reply": "25 = 25. 25. 25 gündür:10000000000000000000000000000000"
+        },
+        {
+          "id": "math_third",
+          "group": "Matematik",
+          "passed": true,
+          "rubric": "15",
+          "tokens": 20,
+          "eos": true,
+          "reply": "10, 15/15/15 = 25 gündür."
+        },
+        {
+          "id": "math_percent2",
+          "group": "Matematik",
+          "passed": false,
+          "rubric": "12",
+          "tokens": 50,
+          "eos": false,
+          "reply": "25,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,"
+        },
+        {
+          "id": "math_word",
+          "group": "Matematik",
+          "passed": false,
+          "rubric": "20",
+          "tokens": 37,
+          "eos": true,
+          "reply": "Yedekler, sonra cihazınız kızarmışverişim hesabı daha eski sürümü ama getiririririririririririr."
+        },
+        {
+          "id": "py_print1to10",
+          "group": "Kodlama",
+          "passed": false,
+          "rubric": "kod derlenir ve 1..10 yazdırır",
+          "tokens": 120,
+          "eos": false,
+          "reply": "10-10-10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "id": "py_function",
+          "group": "Kodlama",
+          "passed": false,
+          "rubric": "def + return + derlenir",
+          "tokens": 28,
+          "eos": true,
+          "reply": "f(x) = 1 ve x yerine 1 ve x yalnız bırakılır. x yalnız bırakılır ve x yalnız bırakılır."
+        },
+        {
+          "id": "py_max",
+          "group": "Kodlama",
+          "passed": false,
+          "rubric": "derlenir + max/döngü karşılaştırması",
+          "tokens": 20,
+          "eos": true,
+          "reply": "2000 dakika çalışmak işe yedek almak gerekir."
+        },
+        {
+          "id": "py_debug",
+          "group": "Kodlama",
+          "passed": false,
+          "rubric": "eksik tırnak/parantez teşhisi",
+          "tokens": 58,
+          "eos": true,
+          "reply": "\"Bora: \"Bütün gece sesleri\" demek de var. Ateşır çayetliyüşüvenliyorum. Ama, sonra yönetime veya gerekir. Ama, ancak bir şey almak gerekir."
+        },
+        {
+          "id": "py_read",
+          "group": "Kodlama",
+          "passed": false,
+          "rubric": "0,1,2 yazdığını söyler",
+          "tokens": 80,
+          "eos": false,
+          "reply": "10, 10, 10, 10, 10, 10, 10, 10\n10\n10\n10\n10\n10\n10\n10\n10\n10\n10\n10\n10\n0\n0\n0\n0\n0\n0"
+        },
+        {
+          "id": "html_basic",
+          "group": "Kodlama",
+          "passed": false,
+          "rubric": "<h1> ve <p> etiketleri",
+          "tokens": 100,
+          "eos": false,
+          "reply": "196'da, 196'da, 194'te, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,"
+        },
+        {
+          "id": "gk_capital",
+          "group": "Genel bilgi",
+          "passed": false,
+          "rubric": "Ankara",
+          "tokens": 40,
+          "eos": false,
+          "reply": "10-10-10-10-10-10-10-10-100000000000000"
+        },
+        {
+          "id": "gk_water",
+          "group": "Genel bilgi",
+          "passed": false,
+          "rubric": "H2O",
+          "tokens": 40,
+          "eos": false,
+          "reply": "\"sodyum\" kural, kural, kopya, iyi bir kopya, bir kopya, bir kopya, bir bir bir bir bir bir bir k"
+        },
+        {
+          "id": "gk_france",
+          "group": "Genel bilgi",
+          "passed": false,
+          "rubric": "Paris",
+          "tokens": 40,
+          "eos": false,
+          "reply": "2000000000-20-2000000000000000000000000"
+        },
+        {
+          "id": "gk_python",
+          "group": "Genel bilgi",
+          "passed": false,
+          "rubric": "Guido van Rossum",
+          "tokens": 29,
+          "eos": true,
+          "reply": "İşletim sistemi, uygulamaları ve uygulamaları kaldırmak hem yerine yardımcı olur."
+        },
+        {
+          "id": "gk_ww2",
+          "group": "Genel bilgi",
+          "passed": false,
+          "rubric": "1945",
+          "tokens": 15,
+          "eos": true,
+          "reply": "20 dakika miktarda tarihini birikim?"
+        }
+      ]
+    }
+  }
+}

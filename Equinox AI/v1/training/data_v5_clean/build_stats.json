@@ -1,0 +1,211 @@
+{
+  "old": {
+    "qa_chat": {
+      "rows": 37245,
+      "empty": 0,
+      "bad_json": 0,
+      "bad_utf8": 0,
+      "template": 37245,
+      "duplicate": 0,
+      "verified": 0,
+      "rejected_math": 0
+    },
+    "general_knowledge": {
+      "rows": 43253,
+      "empty": 0,
+      "bad_json": 0,
+      "bad_utf8": 0,
+      "template": 43253,
+      "duplicate": 0,
+      "verified": 0,
+      "rejected_math": 0
+    },
+    "mathematics_logic": {
+      "rows": 28602,
+      "empty": 0,
+      "bad_json": 0,
+      "bad_utf8": 0,
+      "template": 0,
+      "duplicate": 17785,
+      "verified": 23902,
+      "rejected_math": 4700
+    },
+    "coding_programming": {
+      "rows": 34517,
+      "empty": 0,
+      "bad_json": 0,
+      "bad_utf8": 0,
+      "template": 34517,
+      "duplicate": 0,
+      "verified": 0,
+      "rejected_math": 0
+    },
+    "science_technology": {
+      "rows": 23249,
+      "empty": 0,
+      "bad_json": 0,
+      "bad_utf8": 0,
+      "template": 23249,
+      "duplicate": 0,
+      "verified": 0,
+      "rejected_math": 0
+    },
+    "instruction_following": {
+      "rows": 28195,
+      "empty": 0,
+      "bad_json": 0,
+      "bad_utf8": 0,
+      "template": 28195,
+      "duplicate": 0,
+      "verified": 0,
+      "rejected_math": 0
+    },
+    "english_translation": {
+      "rows": 20930,
+      "empty": 0,
+      "bad_json": 0,
+      "bad_utf8": 0,
+      "template": 20930,
+      "duplicate": 0,
+      "verified": 0,
+      "rejected_math": 0
+    },
+    "technical_explanations": {
+      "rows": 37011,
+      "empty": 0,
+      "bad_json": 0,
+      "bad_utf8": 0,
+      "template": 37011,
+      "duplicate": 0,
+      "verified": 0,
+      "rejected_math": 0
+    }
+  },
+  "new": {
+    "qa_chat": {
+      "rows": 96,
+      "unique_texts": 96,
+      "unique_answers": 96,
+      "top_answer_count": 1,
+      "top_answer_share": 0.0104,
+      "train": 87,
+      "validation": 9,
+      "tokens": 4500,
+      "origins": {
+        "curated": 96
+      }
+    },
+    "general_knowledge": {
+      "rows": 249,
+      "unique_texts": 249,
+      "unique_answers": 249,
+      "top_answer_count": 1,
+      "top_answer_share": 0.004,
+      "train": 225,
+      "validation": 24,
+      "tokens": 9113,
+      "origins": {
+        "curated": 249
+      }
+    },
+    "mathematics_logic": {
+      "rows": 8234,
+      "unique_texts": 8234,
+      "unique_answers": 8224,
+      "top_answer_count": 2,
+      "top_answer_share": 0.0002,
+      "train": 7411,
+      "validation": 823,
+      "tokens": 284710,
+      "origins": {
+        "v5-verified-arithmetic": 6117,
+        "generated": 2117
+      }
+    },
+    "coding_programming": {
+      "rows": 264,
+      "unique_texts": 264,
+      "unique_answers": 264,
+      "top_answer_count": 1,
+      "top_answer_share": 0.0038,
+      "train": 238,
+      "validation": 26,
+      "tokens": 14179,
+      "origins": {
+        "generated": 160,
+        "curated": 104
+      }
+    },
+    "science_technology": {
+      "rows": 130,
+      "unique_texts": 130,
+      "unique_answers": 130,
+      "top_answer_count": 1,
+      "top_answer_share": 0.0077,
+      "train": 117,
+      "validation": 13,
+      "tokens": 5311,
+      "origins": {
+        "curated": 130
+      }
+    },
+    "instruction_following": {
+      "rows": 401,
+      "unique_texts": 401,
+      "unique_answers": 283,
+      "top_answer_count": 31,
+      "top_answer_share": 0.0773,
+      "train": 361,
+      "validation": 40,
+      "tokens": 19454,
+      "origins": {
+        "generated": 401
+      }
+    },
+    "english_translation": {
+      "rows": 256,
+      "unique_texts": 256,
+      "unique_answers": 256,
+      "top_answer_count": 1,
+      "top_answer_share": 0.0039,
+      "train": 231,
+      "validation": 25,
+      "tokens": 9722,
+      "origins": {
+        "curated": 256
+      }
+    },
+    "technical_explanations": {
+      "rows": 108,
+      "unique_texts": 108,
+      "unique_answers": 108,
+      "top_answer_count": 1,
+      "top_answer_share": 0.0093,
+      "train": 98,
+      "validation": 10,
+      "tokens": 4303,
+      "origins": {
+        "curated": 108
+      }
+    }
+  },
+  "totals": {
+    "records": 9738,
+    "unique_texts": 9738,
+    "duplicates_removed": 0,
+    "question_answer_conflicts_skipped": 3,
+    "conflict_examples": [
+      "kullanıcı: kalıtım nedir?",
+      "kullanıcı: veritabanı nedir?",
+      "kullanıcı: yapay zekâ nedir?"
+    ],
+    "train": 8768,
+    "validation": 970,
+    "tokens": 351292,
+    "origins": {
+      "v5-verified-arithmetic": 6117,
+      "curated": 943,
+      "generated": 2678
+    }
+  }
+}

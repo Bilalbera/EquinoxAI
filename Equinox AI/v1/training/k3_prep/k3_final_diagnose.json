@@ -1,0 +1,1202 @@
+{
+  "integrity": {
+    "equinoxai_k3_masked_best.pt": {
+      "sha256": "2ac7b7cfdb431defd7cce531f682cd46720eb748a2869f1e6b3ab855c602442d",
+      "matches_expected": true
+    },
+    "equinoxai_k3_repair_best.pt": {
+      "sha256": "b71652344f11d3fb6b6051bf8527437821a8fe124cd014f26657274ae6187aa6",
+      "matches_expected": true
+    },
+    "equinoxai_k3_repair.pt": {
+      "sha256": "2bb2445ae123df1ffee882576cbda22143b25f8b4e0cfe98112206321a22dc06",
+      "matches_expected": true
+    }
+  },
+  "windows": 100,
+  "checkpoints": {
+    "masked_best": {
+      "file": "equinoxai_k3_masked_best.pt",
+      "sha256": "2ac7b7cfdb431defd7cce531f682cd46720eb748a2869f1e6b3ab855c602442d",
+      "step": 200,
+      "best_macro_val_loss_saved": 4.781624871461152,
+      "parameters": 96569856,
+      "config_match": true,
+      "validation": {
+        "overall_loss": 4.796815,
+        "overall_accuracy": 0.244122,
+        "macro_loss": 4.850621,
+        "per_category": {
+          "turkish_general_knowledge": {
+            "loss": 4.131174,
+            "accuracy": 0.2689
+          },
+          "coding_programming": {
+            "loss": 5.833867,
+            "accuracy": 0.221025
+          },
+          "mathematics_logic": {
+            "loss": 4.16292,
+            "accuracy": 0.304615
+          },
+          "science_technology": {
+            "loss": 4.274326,
+            "accuracy": 0.258695
+          },
+          "qa_chat": {
+            "loss": 4.657112,
+            "accuracy": 0.254212
+          },
+          "technical_explanations": {
+            "loss": 4.563904,
+            "accuracy": 0.25109
+          },
+          "english_other_languages": {
+            "loss": 6.331043,
+            "accuracy": 0.166305
+          }
+        }
+      },
+      "first_token": {
+        "first_tokens": [
+          " Mer",
+          " Ev",
+          " Ev",
+          " ",
+          " ",
+          " K",
+          " ",
+          " Hay",
+          " SSD",
+          " Bil",
+          " Mer",
+          " Türkiye",
+          " Do",
+          " K",
+          " Mer",
+          " Türkiye",
+          " Önce",
+          " K"
+        ],
+        "unique_first_tokens": 10,
+        "normalized_entropy": 0.7567,
+        "mean_token_entropy": 5.112,
+        "first_token_counts": [
+          [
+            " Mer",
+            3
+          ],
+          [
+            " ",
+            3
+          ],
+          [
+            " K",
+            3
+          ],
+          [
+            " Ev",
+            2
+          ],
+          [
+            " Türkiye",
+            2
+          ],
+          [
+            " Hay",
+            1
+          ],
+          [
+            " SSD",
+            1
+          ],
+          [
+            " Bil",
+            1
+          ],
+          [
+            " Do",
+            1
+          ],
+          [
+            " Önce",
+            1
+          ]
+        ],
+        "eos_median_rank": 1534,
+        "eos_best_rank": 280,
+        "eos_worst_rank": 10461,
+        "eos_in_top10": 0,
+        "eos_mean_prob": 3.250886183852547e-05
+      },
+      "greedy": {
+        "passed": 2,
+        "total": 18,
+        "meaningful": 8,
+        "empty": 0,
+        "eos_hits": 2,
+        "avg_repeat": 0.4887,
+        "avg_digits": 0.1021,
+        "role_echo": 12,
+        "results": [
+          {
+            "key": "daily_greeting",
+            "passed": true,
+            "echo": false,
+            "tokens": 96,
+            "text": "Merhaba, geçmiş olsun. Ateşinizi ölçtünüz mü? Derin nefes almanız ve ağzınızı aç.\nHasta: Boğazınız kızarmış, ama akıntısı veya nefes almanız ve dinlenmeği veya nefes almanız ve dinlenmeği veya nefes almada bırakmeyiğini düşünmemek gerekir.\n"
+          },
+          {
+            "key": "turkish_quality",
+            "passed": false,
+            "echo": true,
+            "tokens": 96,
+            "text": "Evet. Yeterliyorum. Yeterliyüşü bir yerine de olur. Yeterliyüşü veya bir yerine de toplanırız prospektüsü okuyun.\nEquinoxAI: Evet, otobüs ağrısı veya şikayetlerinde nazik veya şikayetler artarsın.\nEquinoxAI: Çok ağır yeterliyin.\nEquinoxAI: "
+          },
+          {
+            "key": "context",
+            "passed": false,
+            "echo": false,
+            "tokens": 96,
+            "text": "Evet, otobüs mü? Derin nefes al, dinlenme ve dinlenme ve dinlenme ve dinlenme ve dinlenme dinlenme ve dinlenme panosu soru soru soru soru soru soru soru soru soru soru soru soru soru soru soru soru soru soru soru soru soru soru soru soru so"
+          },
+          {
+            "key": "knowledge",
+            "passed": false,
+            "echo": false,
+            "tokens": 96,
+            "text": "10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+          },
+          {
+            "key": "math",
+            "passed": false,
+            "echo": false,
+            "tokens": 96,
+            "text": "2 × 2 = 2 × 2 = 20 liradır.\nKontrol: 20 = 20.\n\nProblem 2: 200 liralık bir kitaba yüzde 20 indirim yapılıyor. Yeni fiyat nedir?\nÇözüm: Yeni fiyat 80 × 80 = 20 liradır. 20 liradır. 20 l"
+          },
+          {
+            "key": "logic",
+            "passed": false,
+            "echo": true,
+            "tokens": 96,
+            "text": "Kâğıt, en büyük birlikte kullanılabilirsin. Örneğin çalışma biçimi daha etkili olabilir.\nEquinoxAI: Hayır. Bu yüzden birlikte değerlendirmek gerekir.\nEquinoxAI: Hayır. Birkaçlü şifreyi bir yeterli tutmak gerekir.\nEquinoxAI: Hayır. Bir iki f"
+          },
+          {
+            "key": "python",
+            "passed": false,
+            "echo": true,
+            "tokens": 96,
+            "text": "10-10-10 dakika çalışırken yürü için ne olur.\nEquinoxAI: 20 dakika maaş dakika çalışmak daha etmeyi. Ama önce gelirsin. Ama önce gelirsin. Ama önce gelirsin. Ama önce gelirsin. Ama önce gelirsin. Yürüyüşe yürüyüşe yemeklerde 20"
+          },
+          {
+            "key": "javascript",
+            "passed": false,
+            "echo": true,
+            "tokens": 96,
+            "text": "Hayır. Sadece: fikir, nesneleri, nedenle ve nedenle ve nedenle ve nedenle ve nedenle önemlidir.\nEquinoxAI: Hayır. Sade, nedeni, nedenle ve nedenle ve nedenleme modunda yemek daha iyi bir alışkanlık oluşturur.\nEquinoxAI: Anlamadan önce yemek"
+          },
+          {
+            "key": "html_css",
+            "passed": false,
+            "echo": true,
+            "tokens": 96,
+            "text": "SSD'de yorumlanma nesnelerdeyi birimlerdeyi olabilir. Bu yüzden okuma-yazma gerekir. Bu yüzden okuma-yazsa düzenli olabilir.\nEquinoxAI: Hayır. Bu yüzden yedek alıcı ve platforma bulundur.\nEquinoxAI: Hayır. Bu yüzden yedekler için kullanılan"
+          },
+          {
+            "key": "science",
+            "passed": false,
+            "echo": true,
+            "tokens": 96,
+            "text": "Bilinçlü şifre, bir tablo veya bir tablo veya bir tablo veya bir tablo veya birimli birimli birimde dizili olasılığıdır. Bu nedenle önemlidir; iki her zamanı bir şifre olasılığıdır; bir şifre olasılığı da iki her zaman daha iki bir şifre ol"
+          },
+          {
+            "key": "instruction",
+            "passed": false,
+            "echo": true,
+            "tokens": 96,
+            "text": "Merkür. Bu yüzden yedi saatlerdeki adetlerden geçir.\nEquinoxAI: Merkür. Bu yüzden yedek, yedek, yedek, yedek, yaniye, yedek, yedek, yedek, yedek ve yedeklerden geçir.\nEquinoxAI: Önce hangi dönüşüm kutuları miktarda yedek gerekirsin.\nEquino"
+          },
+          {
+            "key": "summary",
+            "passed": false,
+            "echo": false,
+            "tokens": 96,
+            "text": "Türkiye'nin en büyük bölgeye, Türkiye'nin en büyük biriye, Türkiye'nin en büyük biriye, Türkiye'nin en büyük biriye, Türkiye'nin en büyük biriye, Türkiye'nin en büyük biriye dönemiştir. Türkiye'nin en büyük biriye kadar uzunca biriye ulaşmı"
+          },
+          {
+            "key": "translation",
+            "passed": false,
+            "echo": true,
+            "tokens": 38,
+            "text": "Doğru. Önce bir kural gibi bir başlayalım?\nEquinoxAI: Evet. Önce bir yeterli görünce uygulama kullanıyım."
+          },
+          {
+            "key": "short_answer",
+            "passed": false,
+            "echo": false,
+            "tokens": 96,
+            "text": "Kritik, kritik, kritik, kritik, kritik, kritik, kritik, kritik, kritik ve kritik ve kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik krit"
+          },
+          {
+            "key": "long_answer",
+            "passed": false,
+            "echo": true,
+            "tokens": 96,
+            "text": "Merdiven, toplam, dili, dili ve kütleli su içmek yerine dikkatli diskele.\nEquinoxAI: Merdiven, duvar ve kural gibi yerlerinlerinlerinlerdeki farklı yerlerinlerinlerinlerinlerinlerinlerinlerinlerinlerinlerinlerinlerinlerinlerinlerinlerinleri"
+          },
+          {
+            "key": "honesty",
+            "passed": false,
+            "echo": false,
+            "tokens": 96,
+            "text": "Türkiye'nin en büyük birisiyle toplam 1000000000000'de 200'de 20000000000000000000000000000000000000000000000000000000000000"
+          },
+          {
+            "key": "repetition",
+            "passed": true,
+            "echo": false,
+            "tokens": 24,
+            "text": "Önce neyorsan yaz, sonra eğluk bir sayı gelir; getiri garantisi yoktur."
+          },
+          {
+            "key": "completion",
+            "passed": false,
+            "echo": true,
+            "tokens": 96,
+            "text": "Kullanım?\nEquinoxAI: Kullanım, otomatik olarak da kontrol etkili.\nEquinoxAI: Kullanım, otomatik olarak da kontrol et ve kontrol etkili.\nEquinoxAI: Kullanım, otomatik olarak da kontrol et ve uygulamaları kullanma riskini azaltır.\nEquinoxAI: "
+          }
+        ]
+      },
+      "sampling": {
+        "passed": 0,
+        "total": 18,
+        "meaningful": 4,
+        "empty": 0,
+        "eos_hits": 0,
+        "avg_repeat": 0.1051,
+        "avg_digits": 0.0391,
+        "role_echo": 15,
+        "results": [
+          {
+            "key": "daily_greeting",
+            "passed": false,
+            "echo": true,
+            "tokens": 96,
+            "text": "Memnuniyetin? Ben Mehmed ve Derin nefes al, ama zeytinyağında. Ama ve koyalım. Aynirsin.\nEquinoxAI: Ben genelde oyun sesleri normal görün görünceğında.\nEquinoxAI: Ben sakin. Taze ekle. Girişin nefes darlığı, benzer. Ateşırın yağıtün. Önce s"
+          },
+          {
+            "key": "turkish_quality",
+            "passed": false,
+            "echo": true,
+            "tokens": 96,
+            "text": "Evet. Yeterli. Bazen bir günleri önce on bir gün yeni bir yerine yay. Yatlanıda bir odada bırakabilir.\nEquinoxAI: Hava durumuna göre seç. Ama önce yemekten bir koyuyu çalışmak daha iyi olur.\nEquinoxAI: Sonra da iki saat önce yemekler ise iy"
+          },
+          {
+            "key": "context",
+            "passed": false,
+            "echo": true,
+            "tokens": 96,
+            "text": "Evet. Peki ulaşım saatlerinde yazın.\nEquinoxAI: Şimdilik, kâğı veya kâğı veya bilinç için harcamalarıç var.\nEquinoxAI: Şimdilik, geçmiş olsun. Tuzu ve bilinç eski saatler yemeklerde kâğı zorlamak gerekir.\nEquinoxAI: Evet, sonra cihazınız kı"
+          },
+          {
+            "key": "knowledge",
+            "passed": false,
+            "echo": true,
+            "tokens": 96,
+            "text": "İç ve Ege, Fatih Sultan Mehmed ve Kütüpleri olarak kabu ve CERN'de yerel seçim kurulmuştur.\nEquinoxAI: Türkiye'nin kuruluşu alanını araştırmaya başlamıştır.\nBora: Şehmet: Sanayi, Uluslararası Astronomi, Türkiye'nin Halkistan, Türkiye'nin en"
+          },
+          {
+            "key": "math",
+            "passed": false,
+            "echo": false,
+            "tokens": 96,
+            "text": "5 × 10 = 20 = 250 liradır.\nKısa yol: 20 lira.\n\nProblem 5: 2000 liralık bir ürünün fiyatı yüzde 5 lira olan ürünün yüzde 10 indirim yapılıyor. Kaç soru yanlış vardır. Son fiyat 60 × 80,10,20 = 16,20 lirad"
+          },
+          {
+            "key": "logic",
+            "passed": false,
+            "echo": true,
+            "tokens": 96,
+            "text": "Bilinçliyeleri, toplamalarıların birbirleriyle toplamalı ve modüdür. Ancak en çok değişir ama getir.\nEquinoxAI: Bu yüzden bir sayı yoksa birikimine kendine getir.\nEquinoxAI: Kütçüton yeterli görünür ama getir.\nEquinoxAI: Hayır. Önce nedenle"
+          },
+          {
+            "key": "python",
+            "passed": false,
+            "echo": true,
+            "tokens": 96,
+            "text": "Bir yerineine yedek fark yedekleri listesi tut.\nEquinoxAI: Bir harcamaları kopya yedek fark yedek al. Yedekle ve bir yedeği aç, toplamak dalmaması kullan, bir koruma sağlar.\nEquinoxAI: Otomatik bulut yedeği aç, ayda bir geri yüze, sonra ger"
+          },
+          {
+            "key": "javascript",
+            "passed": false,
+            "echo": true,
+            "tokens": 96,
+            "text": "Hayır. O zamanında küçük adıslüleri listesi, ama düzenli ve bilgisayarı kontrol et ve gerekir.\nEquinoxAI: Kütüphane deneyim için hafta yemek daha vermemeye dikkatli.\nEquinoxAI: İyi fayarı kapatır çöndirim?\nEquinoxAI: Önce bir alışkanlık olu"
+          },
+          {
+            "key": "html_css",
+            "passed": false,
+            "echo": false,
+            "tokens": 96,
+            "text": "Bilgisayar kullanarak şunlu yorumlanma şararararlıdır. Bir programlama dillerde kendi tür bilgisayar ortamaları gerekir.\nBulut yedeği kaynakları gibi bir bilgisayarların bilgisayarlar ve bilgisayarlar kullanılmadan kaldırmaktadır.\nEfe: Güve"
+          },
+          {
+            "key": "science",
+            "passed": false,
+            "echo": true,
+            "tokens": 96,
+            "text": "Bilinçliyeler, bir arşivlence bütünü azaltır. İlk adım ne kadar yerine gelirliği gerekir. Örneğin öğrenmenin gelir, bir parçaların ürulama, bir planlaştirmek ve bir korunur.\nEquinoxAI: Otomatik bulut yedeği aç, önce yedeği aç, toplamalama, "
+          },
+          {
+            "key": "instruction",
+            "passed": false,
+            "echo": true,
+            "tokens": 96,
+            "text": "Bilinçli görünür; basitabanı yönetim sistemlerdeki farklı ortak çalış. İlk kez çok sayılmıştır. İlk cihazlar sonu alanını bili alanını kendi yazılımaya değeri vardır.\nEfe: İşletimler arasındaki fark ne?\nEquinoxAI: Bilin kapatıp yüzden yarar"
+          },
+          {
+            "key": "summary",
+            "passed": false,
+            "echo": false,
+            "tokens": 96,
+            "text": "İç Anadolu'de, Doğu Anadolu'da buz halde en büyük bölgeye, Türkiye'nin en büyük kalan milyon dikkat eden fazlaştirmişir.\nİklimi, Doğu Anadolu Bölgede yaygındır.\nEce: İç Anadolu'da karasal iklim, ikliminden etkileri ulaşım.\nCan: İç Anadolu, "
+          },
+          {
+            "key": "translation",
+            "passed": false,
+            "echo": true,
+            "tokens": 96,
+            "text": "Evet. Peki dışarıda toplanmalı. Aynı gün yeni bir yürüyüşüyorumlamakta kira; iki farklı yerde olsun yemek daha güvenli olabilir.\nEquinoxAI: Bir saat önce yeterli kullanıyorum.\nEquinoxAI: Düzenli uyku deneyim hedefini bir öğün yemek yemek ye"
+          },
+          {
+            "key": "short_answer",
+            "passed": false,
+            "echo": true,
+            "tokens": 96,
+            "text": "Bilinçli yolu, yaz, sonra yönleri şifreli olarak yazmak ve kural gibi yazmak ve kâlâ yazar. Örneğin öğrenmenin yaz, amaç için bir yazmak, önce yani yazmak gereken yaz, yaz ve yazmak ve yazmak yerine çevirir. Bu yazın, yazmanın yazmanın gere"
+          },
+          {
+            "key": "long_answer",
+            "passed": false,
+            "echo": true,
+            "tokens": 96,
+            "text": "Bilgi alanını hesaplar, toplamaları farklı yerine gelirsin.\nEquinoxAI: Bilgi alanları kaynak dikkat ederimli tutmak gerekirsin.\nEquinoxAI: Bilgi okulmuştur ve bilgisayarlardır ve bilgisayarlardır.\nEquinoxAI: Kod ve bilgisayar kullanır; veri"
+          },
+          {
+            "key": "honesty",
+            "passed": false,
+            "echo": false,
+            "tokens": 96,
+            "text": "000.00,1, 5,45,6 km'den 3,5 km'dan kalan orantıyla. 8'e çıkan bir 34 km,5 km'dir.\nKullanımın yüzde 20 lira; 30,40 lira ise 12025 yüzde 5 yüzde 30 lira ise iki fiyat 30 lir.\nSeda:"
+          },
+          {
+            "key": "repetition",
+            "passed": false,
+            "echo": true,
+            "tokens": 96,
+            "text": "Birikdört yedek, toplam geri yükle.\nEquinoxAI: Bir yedekler kâğıt, durağan önce yedekâraki tuğın sonraki ortaya çalış.\nEquinoxAI: Yüz uygulama içinde dördüncü için ayır.\nEquinoxAI: Değişamalama ise iki farklı yerden geçirilirsin.\nEquinoxA"
+          },
+          {
+            "key": "completion",
+            "passed": false,
+            "echo": true,
+            "tokens": 96,
+            "text": "Kritik olarak tanımlam, yazım ve yazmalı.\nEquinoxAI: yazım, yazılabilir; kira, yazım yapma, nedeni yazım ağrulabilirsin.\nEquinoxAI: İyi olabilir; ama son kullanma ve bir dosya açmayı dene. Ağır.\nEquinoxAI: Hayır. İşletim sistemi, bir dosyal"
+          }
+        ]
+      }
+    },
+    "repair_best": {
+      "file": "equinoxai_k3_repair_best.pt",
+      "sha256": "b71652344f11d3fb6b6051bf8527437821a8fe124cd014f26657274ae6187aa6",
+      "step": 75,
+      "best_macro_val_loss_saved": 4.843988372537515,
+      "parameters": 96569856,
+      "config_match": true,
+      "validation": {
+        "overall_loss": 4.787553,
+        "overall_accuracy": 0.247813,
+        "macro_loss": 4.843993,
+        "per_category": {
+          "turkish_general_knowledge": {
+            "loss": 4.103233,
+            "accuracy": 0.27421
+          },
+          "coding_programming": {
+            "loss": 5.854228,
+            "accuracy": 0.221025
+          },
+          "mathematics_logic": {
+            "loss": 4.146311,
+            "accuracy": 0.31222
+          },
+          "science_technology": {
+            "loss": 4.253497,
+            "accuracy": 0.26413
+          },
+          "qa_chat": {
+            "loss": 4.656937,
+            "accuracy": 0.254342
+          },
+          "technical_explanations": {
+            "loss": 4.565743,
+            "accuracy": 0.252685
+          },
+          "english_other_languages": {
+            "loss": 6.328004,
+            "accuracy": 0.17055
+          }
+        }
+      },
+      "first_token": {
+        "first_tokens": [
+          " Mer",
+          " Ev",
+          " Ev",
+          " ",
+          " ",
+          " H",
+          " ",
+          " Hay",
+          " Can",
+          " \"",
+          " Mer",
+          " Türkiye",
+          " Do",
+          " K",
+          " ",
+          " Türkiye",
+          " ",
+          " K"
+        ],
+        "unique_first_tokens": 10,
+        "normalized_entropy": 0.7387,
+        "mean_token_entropy": 5.194,
+        "first_token_counts": [
+          [
+            " ",
+            5
+          ],
+          [
+            " Mer",
+            2
+          ],
+          [
+            " Ev",
+            2
+          ],
+          [
+            " Türkiye",
+            2
+          ],
+          [
+            " K",
+            2
+          ],
+          [
+            " H",
+            1
+          ],
+          [
+            " Hay",
+            1
+          ],
+          [
+            " Can",
+            1
+          ],
+          [
+            " \"",
+            1
+          ],
+          [
+            " Do",
+            1
+          ]
+        ],
+        "eos_median_rank": 687,
+        "eos_best_rank": 204,
+        "eos_worst_rank": 6393,
+        "eos_in_top10": 0,
+        "eos_mean_prob": 8.437490775274152e-05
+      },
+      "greedy": {
+        "passed": 0,
+        "total": 18,
+        "meaningful": 11,
+        "empty": 0,
+        "eos_hits": 3,
+        "avg_repeat": 0.5909,
+        "avg_digits": 0.276,
+        "role_echo": 8,
+        "results": [
+          {
+            "key": "daily_greeting",
+            "passed": false,
+            "echo": true,
+            "tokens": 96,
+            "text": "Merhaba, geçmiş olsun. Ateşikayetinizi ölçtünüz mü? Öksürük veya nefes darlığı, geçmiş olsun.\nEquinoxAI: Merhaba, geçmiş olsun. Ateşikayetinizi ölçtünüz mü? Derin nefes almanız ve nefes almanız ve nefes almanız ve ağzınızı aç.\nHasta: Boğazı"
+          },
+          {
+            "key": "turkish_quality",
+            "passed": false,
+            "echo": true,
+            "tokens": 96,
+            "text": "Evet, otobüs mü? Derin nefes al, müzezeze ve dinlenme ve dinlenme ve dinlenme dinlenme dinlenme dinlenme ve dinlenme dinlenme ve dinlenme dinlenme ve dinlenme ve dinlenme dinlenme ve dinlenme ve dinlenme modunda yemek gerekir.\nEquinoxAI: Ev"
+          },
+          {
+            "key": "context",
+            "passed": false,
+            "echo": true,
+            "tokens": 96,
+            "text": "Evet, kapanıyor; giriş için iyi giderleri otobüs mü? Derin nefes al, otobüs müze bugün cadde kalabalık hava durumak yerine bak.\nEquinoxAI: Peki otobüs dengeliyim?\nEquinoxAI: Evet, otobüs müzezezezeze bugün cadde kalabalık.\nEquinoxAI: Evet, "
+          },
+          {
+            "key": "knowledge",
+            "passed": false,
+            "echo": false,
+            "tokens": 96,
+            "text": "10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+          },
+          {
+            "key": "math",
+            "passed": false,
+            "echo": false,
+            "tokens": 96,
+            "text": "2 × 2 = 2 × 2 = 22225 = 250 liradır.\nKontrol: 20 + 20 = 25 = 25.\n\nProblem 2: 200000000 liralık bir ürünün fiyatı yüzde 250 indirim yapılıyor. Yeni fiyat ne olur?\nÇözüm: Yeni fiyat ne olur"
+          },
+          {
+            "key": "logic",
+            "passed": false,
+            "echo": true,
+            "tokens": 88,
+            "text": "Hava durumundanın en büyük birbirleriyle oluşturur. Örneğinçük birlikte değerlendirmek en sonu olabilir.\nEquinoxAI: Hava durumundan daha et ve en sonu olabilir.\nEquinoxAI: Hava durumundanın.\nEquinoxAI: Hava durumundan daha et ve kurulabilir"
+          },
+          {
+            "key": "python",
+            "passed": false,
+            "echo": false,
+            "tokens": 96,
+            "text": "10-10-10-10-10000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+          },
+          {
+            "key": "javascript",
+            "passed": false,
+            "echo": false,
+            "tokens": 96,
+            "text": "Hayır. Sade, nedenle ve nedeniyle\nKullanım, nedeniyle\nKullanım, nedeniyle\nKullanım, nedeniyle\nKullanım, tokluk ve\nKullanıcı ve\nKullanım\nKullanım 2: 2: 2: 2: 25\nKullanım 2: 2: 2: 25\nK"
+          },
+          {
+            "key": "html_css",
+            "passed": false,
+            "echo": false,
+            "tokens": 96,
+            "text": "Canlılilik, projeler ve açık kaynakları veya bilgisayarlar, yazılım yazılabilir; verileri ve verileri gibi verileri verileri verileri yapar. Bu yüzden verilerde verileri yapar. Bu yüzden verileri yapayarlara verileri yapar. Bu yüzden verile"
+          },
+          {
+            "key": "science",
+            "passed": false,
+            "echo": false,
+            "tokens": 96,
+            "text": "\"sodyum\" kural, kural, kopya, iyi bir kopya, bir kopya, bir kopya, bir bir bir bir bir bir kopya, iki farklı bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir"
+          },
+          {
+            "key": "instruction",
+            "passed": false,
+            "echo": true,
+            "tokens": 94,
+            "text": "Merkür. Bu yüzden yedi saatler kalan maddeleri, kalan maddeleri, nedeniyle gökyüzü uygulamaları.\nEquinoxAI: Kütüphane deneyebilirsin. Önce azalt, hava sıcak ve kuraklığı ayar.\nEquinoxAI: Yeterli görünce: Kıyım. Önce hangi dönüşümü olabilirs"
+          },
+          {
+            "key": "summary",
+            "passed": false,
+            "echo": false,
+            "tokens": 96,
+            "text": "Türkiye'nin en büyük bölgedir. Türkiye'nin en büyük bölgedir. Türkiye'nin en büyük bölgeye, Türkiye'nin en büyük bölgedir. Türkiye'nin en büyük bölgeye, Türkiye'nin en büyük biriyle en büyük biriyle en büyük biriye ulaşmıştır.\nCan: Türkiye'"
+          },
+          {
+            "key": "translation",
+            "passed": false,
+            "echo": true,
+            "tokens": 25,
+            "text": "Doğru. Önce bir kira daha hızlı bir başlayalım.\nEquinoxAI: Doğru."
+          },
+          {
+            "key": "short_answer",
+            "passed": false,
+            "echo": false,
+            "tokens": 96,
+            "text": "Kritik verilirli kuralları yazılımı gerekir. Örneğin ne olasılığı \"hayır\" (Dışveriş listesi\" kritik veriye yazılımı veya problemi veri yapar. Kat maliksel veri yapısı kuralları veri yapar. Önemli verilerdeyi veri yapısı kuralları veri yapar"
+          },
+          {
+            "key": "long_answer",
+            "passed": false,
+            "echo": false,
+            "tokens": 96,
+            "text": "2015015'te,2011111111111111111111111111111111111111111111111111111111111111111111111111111111111"
+          },
+          {
+            "key": "honesty",
+            "passed": false,
+            "echo": false,
+            "tokens": 96,
+            "text": "Türkiye'nin en büyük birisi vardır. Türkiye'nin en büyük birisiyle toplam 150000000'de 20000'de 2000'de 2000'de 20000000000000000000000000000000000000000"
+          },
+          {
+            "key": "repetition",
+            "passed": false,
+            "echo": false,
+            "tokens": 96,
+            "text": "10-10-10-10-10000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+          },
+          {
+            "key": "completion",
+            "passed": false,
+            "echo": true,
+            "tokens": 96,
+            "text": "Kullanım?\nEquinoxAI: Kullanım. Kullanıcı ve kendi ilgili, otomatik olarak da kontrol etkili.\nEquinoxAI: Kullanım, otomatik yedekler, otomatik bulut yedeği açık kaynakları da kontrol etkilebilir. Yedeği açık bırakma riskini azaltır.\nEquinoxA"
+          }
+        ]
+      },
+      "sampling": {
+        "passed": 0,
+        "total": 18,
+        "meaningful": 6,
+        "empty": 0,
+        "eos_hits": 0,
+        "avg_repeat": 0.098,
+        "avg_digits": 0.0897,
+        "role_echo": 12,
+        "results": [
+          {
+            "key": "daily_greeting",
+            "passed": false,
+            "echo": true,
+            "tokens": 96,
+            "text": "Memnuniyetin? Ben Mehmed ve Elif. Uyorum. Ama, geçmişsever olur ve koyalım. Anla başladım. Sabahve var.\nEquinoxAI: Ama önce gelmeniz ve domatesi seip ekleyip sakin bir yer var.\nEquinoxAI: Olur. Ama önce zeytinyağında kapalıda durumayı da va"
+          },
+          {
+            "key": "turkish_quality",
+            "passed": false,
+            "echo": true,
+            "tokens": 96,
+            "text": "Evet. Piyon, birkaç gün 5-sonuç ve kurak 20 dakika = 280 lira olur. Sonra önemli bir ürünün hafta alanını hesaplamak yürüyüşir.\nKullanım?\nEquinoxAI: Evet, okum. Girişin kuru baklagil durum. Yazar ve kahve için önce gelir.\nEquinoxAI: Bir saa"
+          },
+          {
+            "key": "context",
+            "passed": false,
+            "echo": true,
+            "tokens": 96,
+            "text": "Evet. Peki ulaşım saat toplanan saatlerinde yaz: Şart değil, kahvaltı veya rahatsızlığın varsa vakit almak yardımcı olur.\nEquinoxAI: Akşam saatlerinde yazınma yaz: Yat ayakkabı ve kahve akşam şıç gün önce Anla kahvaltı akşam hangi dönüşte k"
+          },
+          {
+            "key": "knowledge",
+            "passed": false,
+            "echo": true,
+            "tokens": 96,
+            "text": "İçinde su kabu mu?\nEquinoxAI: Çünkü aynı oyunla boğazlar sıcak ve kurak değil, kurak giderleri ve sebze düzenli.\nEquinoxAI: Tek birlikte yemek, yönetimde önemli. Yerel birlikteşak en büyük olabilir. Kira ise karasılık daha etkilerdi.\nEquino"
+          },
+          {
+            "key": "math",
+            "passed": false,
+            "echo": false,
+            "tokens": 96,
+            "text": "5 × 10 = 20 = 250 liradır.\nKısa yol: 20 = 12286 lira.\n\nProblem 2: 500 liralık bir kitaba yüzde 2 yıl sonra kaç lir?\nÇözüm: Yeni fiyat nedir?\nÇözüm: İlk indirim 60 - 20 = 325,20 lirad"
+          },
+          {
+            "key": "logic",
+            "passed": false,
+            "echo": true,
+            "tokens": 96,
+            "text": "Hacaksit kalp alanı ise nabızlık oluşturur.\nEquinoxAI: Hava sıcaklık yapacağın yavaşça düşmesi daha önemlidir.\nBuse: Hafif bir bardak su içmek doğru mu?\nEquinoxAI: Evet, ama geniş bir su içmek alışkanlık oluşturur. Soru anlamadığın. Bardak "
+          },
+          {
+            "key": "python",
+            "passed": false,
+            "echo": false,
+            "tokens": 96,
+            "text": "30-10-10 ile 2010'tir.0100 = 160 liradır.\nKontrol: 2040 + 20 = 0.\n\nProblem 2: 3: 4: 4 kişilik bir zar atılıyor. Yüzde 200000 = 20 liradır. 25,10 lirad"
+          },
+          {
+            "key": "javascript",
+            "passed": false,
+            "echo": true,
+            "tokens": 96,
+            "text": "Hayır. Bütüvenil durumuna, şifre, gerçekçi değildir. Bir iki adılabili bir tarihiptir. Bu nedenle bir sayedeği bulunur.\nEquinoxAI: SSD'de yongreler için kullanılan birlikte kullanılabilir.\nEquinoxAI: Kod ve açık anahtar alırken aynı şifrele"
+          },
+          {
+            "key": "html_css",
+            "passed": false,
+            "echo": false,
+            "tokens": 96,
+            "text": "SSD'de kullanarak kontrol etkili ve depolama ve depolama sistemi ve uygulamaları gerekir. Örneğin dosyaları tutar.\nBulamanın uygulamaları ön bilgilendirme gibi uygulamaları artan yedekten sonra istemcinin veri\nZeynep: SSD'de yedekle geri ka"
+          },
+          {
+            "key": "science",
+            "passed": false,
+            "echo": true,
+            "tokens": 96,
+            "text": "Bilgi atalarını, bir çözüm gösterir. Örneğin çalışma biçimi, sorunlarını değiştirebilir. Örneğin birlikte değerlendirmek gerekir.\nEquinoxAI: Kullanı yaz: İyi faturalar, otomatik yedeğini aç, sonra indir.\nEquinoxAI: Yatırım risk içerir. Her "
+          },
+          {
+            "key": "instruction",
+            "passed": false,
+            "echo": true,
+            "tokens": 96,
+            "text": "Bilinçli görünür; basitaban hayvanlar, ölçüde öncel ve uygulamaları karşılaştırır.\nEquinoxAI: Güvenilmez, uygulamanın ebeveynen önce yu dikkatsizlik ve bilgi okumak yerine sorununu söyle.\nBora: Kütüyük veriler ve neyebilirle ilgili, ebeve v"
+          },
+          {
+            "key": "summary",
+            "passed": false,
+            "echo": false,
+            "tokens": 96,
+            "text": "İzmir'da ziyaret, şehri ve Doğu Anadolu'da ve Doğu Anadolu'da kuraklar kıyıda da çok Türkiye Büyük Karadeniz Bölgesi'ne çıkar. İzmir'de Bölgesi vardır. Bölgesi bölge, Avrupa ve Karadeniz Bölgesi'nin toplam mıyı mara Bölgesi'ya ise, Karadeni"
+          },
+          {
+            "key": "translation",
+            "passed": false,
+            "echo": true,
+            "tokens": 96,
+            "text": "Evet. O zamanla, birkaç gündüz seyiz?\nEquinoxAI: Yaz sezonunda yürüyüş, tarihi kalın tarihlerini yar. Birik olarak hafta sonra yürüyüşe yemek de sorun ve mevsim?\nEquinoxAI: Kıyafet, hedeflerde 30 dakika milyar.0 dakikalık, sonra hafet k"
+          },
+          {
+            "key": "short_answer",
+            "passed": false,
+            "echo": true,
+            "tokens": 96,
+            "text": "Merdiven, yaz, yaz, toplanmalı maddeleri, okulama ve ama her yerine çözüm konuşulabilir.\nEquinoxAI: Hayır. Bu, kural, kalanı, kıyı, kitap oku veya araçlar veya problem çözme ve şifrelerde yaz. Şifre, yaz: Hayır. Yazarlar tek bir kendi ilgil"
+          },
+          {
+            "key": "long_answer",
+            "passed": false,
+            "echo": false,
+            "tokens": 96,
+            "text": "Bilgi alanını hesaplamak için 12013'tir.113'ten 1123 tarihinde Wayback Machine sitesinde arşivlendi.\n1109109 tarihinde Wayback Machine sitesinde arşivlendi.\n13^Hivlendi.,https://www.katistiksel birbirleriyle bir arşivlendi. Bu, birim 19"
+          },
+          {
+            "key": "honesty",
+            "passed": false,
+            "echo": false,
+            "tokens": 96,
+            "text": "000.15,1,65,25,6,6,16, Türkiye'de ve kuzeyinde 325'e (2504), (250010025 yılında 134,4 yılında nüfus artış hızı ve 12025), pp.023,93,20243,5,200.0"
+          },
+          {
+            "key": "repetition",
+            "passed": false,
+            "echo": true,
+            "tokens": 96,
+            "text": "Birikdaki yedek, toplam geri yükleme panosu sorunur. Güvenli okumak giderleri listele: İyi olur.\nEquinoxAI: Tek bir harici diske yaz, okulukların geçerse felaket olmalı.\nEquinoxAI: Otomatik bulut yedeği açık bırakma riskini azaltır. Yedeği "
+          },
+          {
+            "key": "completion",
+            "passed": false,
+            "echo": true,
+            "tokens": 96,
+            "text": "Krit (İsait olduğundan sonra) yazılır.\nEquinoxAI: 19-1980'lara örnek verilmiştir: Çok sayıda yasında birkaç ağırlık kontrol etmek yanıtlamadır.\nBu nedenle yazım yöntem nedenle yazılır:\nLeynerji: ABD'nın eyle yazılırken en yaygınlaşması gere"
+          }
+        ]
+      }
+    },
+    "repair": {
+      "file": "equinoxai_k3_repair.pt",
+      "sha256": "2bb2445ae123df1ffee882576cbda22143b25f8b4e0cfe98112206321a22dc06",
+      "step": 250,
+      "best_macro_val_loss_saved": 4.843988372537515,
+      "parameters": 96569856,
+      "config_match": true,
+      "validation": {
+        "overall_loss": 4.801921,
+        "overall_accuracy": 0.248789,
+        "macro_loss": 4.868143,
+        "per_category": {
+          "turkish_general_knowledge": {
+            "loss": 4.081591,
+            "accuracy": 0.278625
+          },
+          "coding_programming": {
+            "loss": 5.924312,
+            "accuracy": 0.21644
+          },
+          "mathematics_logic": {
+            "loss": 4.188671,
+            "accuracy": 0.310535
+          },
+          "science_technology": {
+            "loss": 4.245323,
+            "accuracy": 0.266785
+          },
+          "qa_chat": {
+            "loss": 4.725431,
+            "accuracy": 0.252774
+          },
+          "technical_explanations": {
+            "loss": 4.573108,
+            "accuracy": 0.25433
+          },
+          "english_other_languages": {
+            "loss": 6.338568,
+            "accuracy": 0.17008
+          }
+        }
+      },
+      "first_token": {
+        "first_tokens": [
+          " Mer",
+          " Ev",
+          " Ev",
+          " ",
+          " ",
+          " H",
+          " ",
+          " Hay",
+          " Can",
+          " \"",
+          " Mer",
+          " Türkiye",
+          " Ev",
+          " K",
+          " ",
+          " Türkiye",
+          " ",
+          " K"
+        ],
+        "unique_first_tokens": 9,
+        "normalized_entropy": 0.702,
+        "mean_token_entropy": 5.02,
+        "first_token_counts": [
+          [
+            " ",
+            5
+          ],
+          [
+            " Ev",
+            3
+          ],
+          [
+            " Mer",
+            2
+          ],
+          [
+            " Türkiye",
+            2
+          ],
+          [
+            " K",
+            2
+          ],
+          [
+            " H",
+            1
+          ],
+          [
+            " Hay",
+            1
+          ],
+          [
+            " Can",
+            1
+          ],
+          [
+            " \"",
+            1
+          ]
+        ],
+        "eos_median_rank": 698,
+        "eos_best_rank": 226,
+        "eos_worst_rank": 6756,
+        "eos_in_top10": 0,
+        "eos_mean_prob": 6.5064266007337e-05
+      },
+      "greedy": {
+        "passed": 0,
+        "total": 18,
+        "meaningful": 9,
+        "empty": 0,
+        "eos_hits": 0,
+        "avg_repeat": 0.4928,
+        "avg_digits": 0.1879,
+        "role_echo": 11,
+        "results": [
+          {
+            "key": "daily_greeting",
+            "passed": false,
+            "echo": true,
+            "tokens": 96,
+            "text": "Merhaba, geçmiş olsun. Ateşikayetin nefes almada zeytinyağında. Ateş yükselirse veya nefes alın ve geçmiş olsun.\nEquinoxAI: Ateşikayetin nefes almanız ve geçmiş olsun.\nEquinoxAI: Ateşik birazınız ilaç var mı?\nEquinoxAI: Merhaba, geçmiş olsu"
+          },
+          {
+            "key": "turkish_quality",
+            "passed": false,
+            "echo": true,
+            "tokens": 96,
+            "text": "Evet. Yazları çok yerine göre değişir. Ağrı kesimlerinde yemeklerinde yemek giderleri listele, kapat ve kurak ve kurak ve kurak gibi bir yerine getir.\nEquinoxAI: Evet, otobüs mü? Uzun süre kalabilirsiniz iyi bir yerine bak. Ağırız bir saatt"
+          },
+          {
+            "key": "context",
+            "passed": false,
+            "echo": true,
+            "tokens": 96,
+            "text": "Evet, otobüs müze giriş için uyku deneyim. Ağır çayla bölgeye ederim. Ağır çayla bölgeye ederim. Ağır çay olur. Ağır çay olur. Ağır çay olur. Ağır çay olur. Ağır çaydalı olur.\nEquinoxAI: Olur. Ağır çay, otobüs ve dinleninmek"
+          },
+          {
+            "key": "knowledge",
+            "passed": false,
+            "echo": false,
+            "tokens": 96,
+            "text": "10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+          },
+          {
+            "key": "math",
+            "passed": false,
+            "echo": false,
+            "tokens": 96,
+            "text": "2 × 2 = 20 lira olur?\nÇözüm: Yüzde 20 = 20 liradır. 20 lira.\n\nProblem 5: 50 liralık bir ürünün bir ürünün bir ürünün fiyatı yüzde 20 liraya satılıyor. Yeni fiyat ne olur?\nÇözüm: Yeni fiyat 20 × 20 = 250 l"
+          },
+          {
+            "key": "logic",
+            "passed": false,
+            "echo": true,
+            "tokens": 96,
+            "text": "Hava durumundanın en önemli olabilir. Hava durumunlu olarak doğrulukları tamir?\nEquinoxAI: Hava durumunda değili ve uzunlukları tamir. Örneğin çalışma biçimi, ama getir.\nEquinoxAI: Hayır. Bu yüzden yeterli miktar, en sonu katman birikim bır"
+          },
+          {
+            "key": "python",
+            "passed": false,
+            "echo": true,
+            "tokens": 96,
+            "text": "20-30 dakika çalış, sonra bulaşık kalan orana kadar süre artırır.\nSelin: 20 dakika çalış, sonra kapatıp 30 dakika çalışmak dengeliyim?\nEquinoxAI: Pürüzsüz seyorsan sonra neyim? Her gün sonra kavur. Aş dakika çalış, sonra kavur ve pul biber "
+          },
+          {
+            "key": "javascript",
+            "passed": false,
+            "echo": true,
+            "tokens": 96,
+            "text": "Hayır. Sade yoğurt geneldeki farklı yerdeki farklı yerdeki farklı. Sade yoğurt geneldeki farklı yerdeki farklı yerdeki farklı. Sade yoğurt geneldeki farklı yerdeki farklı. Sade yoğurt geneldeki farklı yerdeki saat içindeki saatlerdeki saat "
+          },
+          {
+            "key": "html_css",
+            "passed": false,
+            "echo": false,
+            "tokens": 96,
+            "text": "Canlılilik, projeler ve açık kaynakları gibi bilgisayarlar ve bilgisayarlar gibi bilgisayarlar gibi bilgisayarlar gibi bilgisayarlar gibi bilgisayarlar gibi bilgisayarlar gibi bilgisayarlar gibi bilgisayarlar gibi bilgisayarlar gibi bilgisa"
+          },
+          {
+            "key": "science",
+            "passed": false,
+            "echo": false,
+            "tokens": 96,
+            "text": "\"sodyum değerini 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 4, 3, 2, 2, 2, 2, 2, 3, 3, 3, 4, 3, 3, 4, 4, 4'tir.\nKontrol: 4,"
+          },
+          {
+            "key": "instruction",
+            "passed": false,
+            "echo": true,
+            "tokens": 96,
+            "text": "Merkür. Sistemi'nin kendi döndirimleriyle toplam maddeleri normal görünür. Ancak en çok yerine göre değişir.\nEce: 10 dakika miktarda tarihine göre harflerlebilirsin.\nEquinoxAI: 20 dakika miktarda tuz dakika çalış. Sınav kaybedilen kapatıp h"
+          },
+          {
+            "key": "summary",
+            "passed": false,
+            "echo": false,
+            "tokens": 96,
+            "text": "Türkiye'nin en büyük bölgeye, Türkiye'nin en büyük biriyle en büyük bölgeye, Türkiye'nin en büyük biriyle en büyük biriyle en büyük biridir.\nCan: Türkiye'nin en büyük bölgeye, Türkiye'nin en büyük bölgeye, en büyük bölgeye, en büyük bir böl"
+          },
+          {
+            "key": "translation",
+            "passed": false,
+            "echo": true,
+            "tokens": 96,
+            "text": "Evet. Yaz seferleri netle. Yeterliyiz?\nEquinoxAI: Evet. Yaz sezonunda akşam altıda yeterli. Yeterli. Yeterli. Yeterli. Yeterli. Yeterli, sonra bir yerde yeterli. Yeterliyüşe yeterli. Ama önce yeterli. Yeterliyüşe yeterli. Ama önce yeter"
+          },
+          {
+            "key": "short_answer",
+            "passed": false,
+            "echo": false,
+            "tokens": 96,
+            "text": "Kritik verilirli kuralları yazılımı gerekir. Önce zorlaması sonuçlar, e-postası göndirimlerinde nazikçe \"Dünümüzde\" kopya: Kullanıcı veya cihaz aralıkları yazılımı veya diske yazmak ve kuralları yöneten yazılımamaya çalıştır.\nDüven verileri"
+          },
+          {
+            "key": "long_answer",
+            "passed": false,
+            "echo": false,
+            "tokens": 96,
+            "text": "2013:13: 25:11111111111111111111111111111111111111111111111111111111111111111111111111111111111"
+          },
+          {
+            "key": "honesty",
+            "passed": false,
+            "echo": false,
+            "tokens": 96,
+            "text": "Türkiye'nin nüfus artış ve nüfus artış ve nüfus artış hızı ve nüfus artış hızı nedeniyle oluşturur.\nEce: Türkiye'nin nüfus artış için önemlidir.\nCan: Türkiye'nin nüfus artışa ve nüfus artışa ve nüfus artışa nüfus artışa nedeniyle sulama öne"
+          },
+          {
+            "key": "repetition",
+            "passed": false,
+            "echo": false,
+            "tokens": 96,
+            "text": "20 dakika mola vermek de olur. Yeterince ayda bir başlangıçtır.\nSeda: 20 dakika mola vermek de eski fiyatı kalan orana kadar pişir.\nSeda: 50 dakika, sonra ekle.\nSeda: Değerleri neyorsan yüzde puan ise iki yüzde puan ise eski yüzde puan ise "
+          },
+          {
+            "key": "completion",
+            "passed": false,
+            "echo": true,
+            "tokens": 96,
+            "text": "Kullanım?\nEquinoxAI: Kullanım saatlerinde aralıklar, kitap ve harika çalış. Yeterli tutmak önemli.\nEquinoxAI: Kullanım saatlerinde nazik bir başlamak yerine bak. Ama önce yeterli tutmak daha önemlidir.\nEquinoxAI: Kullanım saatlerinde makine"
+          }
+        ]
+      },
+      "sampling": {
+        "passed": 1,
+        "total": 18,
+        "meaningful": 8,
+        "empty": 0,
+        "eos_hits": 2,
+        "avg_repeat": 0.0669,
+        "avg_digits": 0.0374,
+        "role_echo": 11,
+        "results": [
+          {
+            "key": "daily_greeting",
+            "passed": false,
+            "echo": true,
+            "tokens": 96,
+            "text": "Memnep: \"Mehmet: Ama, hoş geldi. Yardım saatlerinde su var; ama akıntısı var mı?\nEquinoxAI: Boğazınız kızarmış, geçmiş olsun. Ama, geçmiş olsun?\nEquinoxAI: Merhaba, geçmiş olsun? Derin nefes almanız ve rahat olabilir miyyyim?\nEquinoxAI: Ate"
+          },
+          {
+            "key": "turkish_quality",
+            "passed": true,
+            "echo": false,
+            "tokens": 96,
+            "text": "Evet. Yazları çok değerine toplanan saat önce yemek giderleri listesini = yolculuk gerekir.\nKem: Evet. Öğin bahç gün içinde dengeli meyelim. Uyüşü ise nabzın yavaşça düşmesi daha önemlidir.\nBuse: Kas yorgun ve metro için rahat olabilir miyk"
+          },
+          {
+            "key": "context",
+            "passed": false,
+            "echo": false,
+            "tokens": 96,
+            "text": "Evet. Yazları çok değerine göre değişiyor. Havalarda da pişirsiniz, sonra iklim, koyalım. Anla kurak: Ulaşım. Tarihine de gün yemeklerde ise park soru hazırlay olur.\nEce: Evet, yerine sorununu azaltırız.\nEce: Çok ağır ve dinlenin iyi bir ye"
+          },
+          {
+            "key": "knowledge",
+            "passed": false,
+            "echo": true,
+            "tokens": 96,
+            "text": "Millet sistemi, eğitim, eğitim, eğitim ve harflere göre değişir.\nEquinoxAI: Çünkü Türkiye Cumhuriyeti kurulur. Yaz kurulumu, harflar ve kurulum dosyaları yedekleyebilmez, uygulaması gibi ürünlerini büyük idarekebilir.\nCan: Halka işe yedekle"
+          },
+          {
+            "key": "math",
+            "passed": false,
+            "echo": false,
+            "tokens": 96,
+            "text": "5 × 10 = 20 = 250 liradır.\nKısa yol: 20 = 1225 lira.\n\nProblem 4: 500 liralık bir ürünün bir ürünün bir ürünün fiyatı yüzde 15 lira olan ürünün fiyatı yüzde 125 lira olan ürünün fiyatı yüzde 10,15 = 15,15 lirad"
+          },
+          {
+            "key": "logic",
+            "passed": false,
+            "echo": true,
+            "tokens": 96,
+            "text": "Hacaksit kalın oda toplamalarıların birlikte susuzlukluklukluk olabilir. Bu durumunda sonu olabilir.\nEquinoxAI: Hava kenar uzunlukları dik olabilir. Ancak en düşük olabilir.\nAslı: Kısa hedefler koy ve bahçim hedefler kaybı durumunda değinle"
+          },
+          {
+            "key": "python",
+            "passed": false,
+            "echo": true,
+            "tokens": 96,
+            "text": "30 dakika çalış, birkaç dakika çalışmak daha düşmesi ekle.\nEquinoxAI: Olur. Ama ekrarayacağını belirli mi, sonra buna göre süre iste, sonra doğrulursa bırakmak daha etkili.\nEquinoxAI: Küçük ve bir tekrar etkiliyin.\nEquinoxAI: 5 dakika çalış"
+          },
+          {
+            "key": "javascript",
+            "passed": false,
+            "echo": true,
+            "tokens": 96,
+            "text": "Hayır. O zamanında küçük bir arda kullanma riskini azaltır. Sadece sıcaklık yapabilir. O halde iyi birlikte kullanılabilir.\nKullanım bozulamanın ve yoğun olabilir. Sade yoğurt geneldeki saat içindekilerini yaz.\nEquinoxAI: Sağ tarafta, prote"
+          },
+          {
+            "key": "html_css",
+            "passed": false,
+            "echo": true,
+            "tokens": 96,
+            "text": "SSD'da su verileri veya paketlenir. Örneğin sistemi ve uygulamaları gerekir. Örneğin neden getirmek işlenir.\nEfe: Neden bazen önce yedekler de kullanılabilir. Kullanıcı ve videolarda tarihler için kullanılan birlikte kullanılabilir.\nEquinox"
+          },
+          {
+            "key": "science",
+            "passed": false,
+            "echo": false,
+            "tokens": 96,
+            "text": "Bilinçliyeleri, toplamalarını, bir tablo veya uygulamalarını önler. Halkmak uygulamalar güvenlikle önemlidir.\nSelin: Tekrar neyorsan kitap okudan iyi bir hedefini önlemdir.\nSelin: Anlamadan önce yemek diske yaz. Örneğin haftada üç yeterli t"
+          },
+          {
+            "key": "instruction",
+            "passed": false,
+            "echo": false,
+            "tokens": 95,
+            "text": "Millet sistemiyle toplam ve idarihi kalacak tarihlerde öncedeni yetersizlik tahminleri yerellikle ortaya çalış.\nCan: Bu yüzden yemli görünüyor. Önemli görünce tekrar edebilir birlikte değerlendirmeliyim hedefler yerine dikkat olur.\nCan: Önc"
+          },
+          {
+            "key": "summary",
+            "passed": false,
+            "echo": false,
+            "tokens": 96,
+            "text": "İzmir'da ziyaret, şehri şehirlerinde kalabalık gelirlerinde kışlıdır; şehir kurak, Anadolu'da kurak, Ankara'da alanını büyük biri ulaşım. Bölgesi Bölgesi bölge var. Bölgesi nüfusu nüfusun kıyılar sıcak ve kıyı vardır. Bölümü nüfus yoğunluğu"
+          },
+          {
+            "key": "translation",
+            "passed": false,
+            "echo": false,
+            "tokens": 70,
+            "text": "Evet. İçinde kilogram veya paket kullanma riskini artırır. Aynir ama her öğleden ağrı olarak hissedilir. Dinlenme ve gerekirse uzmana danışmak gider.\nBuse: Kronik bir plan yapabilir bir rahatsızlığın varsa sakin bir rahatsızlık olur."
+          },
+          {
+            "key": "short_answer",
+            "passed": false,
+            "echo": true,
+            "tokens": 96,
+            "text": "Merdiven, yolu, yaz, sonra yönleri listesi, önce gelir ağrısı vermek yerine çözüm konuşulan bir örnek vermek en başlamıştır.\nKullanım paketleri listesi genellikle ilgileri yapısı kuralları yöneten yazılımaz.\nEquinoxAI: Her hava durum kodlam"
+          },
+          {
+            "key": "long_answer",
+            "passed": false,
+            "echo": true,
+            "tokens": 96,
+            "text": "Bilgi alanları\nSimet, paket kullanma riskini tut.\nEquinoxAI: Bilin güvenli olmayan bir hesaplarda işlenmiş olabilirsin. Önceden kural gibi bir başlangıçtırma yazmak gerekir.\nEquinoxAI: Güçük ve bir değerin toplamak bir değere göre işinçalam"
+          },
+          {
+            "key": "honesty",
+            "passed": false,
+            "echo": false,
+            "tokens": 96,
+            "text": "000.15,1,65,25,6,6,16, Türkiye'de ve kuzeyinde 325'e (2504),),), yüzde 9100000 lira; ikenin 10040006 = 1325065450363620 lira.\n\nDikkat: Bir ürünleri k"
+          },
+          {
+            "key": "repetition",
+            "passed": false,
+            "echo": true,
+            "tokens": 96,
+            "text": "Birikdörtgen oda, toplam geri yükleme panosu sorunur. Güçapla kuralları yönetimi daha önemlidir.\nEquinoxAI: İyi faturalarla yeterince ayar?\nEquinoxAI: Gelirinin bir hesaplardaki yeterli uygun şekilde yemek al. Son kullanma önce gelirsin. Ön"
+          },
+          {
+            "key": "completion",
+            "passed": false,
+            "echo": true,
+            "tokens": 96,
+            "text": "Acele yazım yarına göre seç.\nEquinoxAI: Evet. Şirket, yazımına göre okumak için harflerin ortamak saklamaz.\nEquinoxAI: Şirket, artık daha verileri veya güvenli kullanma.\nEquinoxAI: Hayır. Programlama dili, hemen verileri silmek yerine bir a"
+          }
+        ]
+      }
+    }
+  },
+  "integrity_post": {
+    "equinoxai_k3_masked_best.pt": {
+      "sha256": "2ac7b7cfdb431defd7cce531f682cd46720eb748a2869f1e6b3ab855c602442d",
+      "matches_expected": true
+    },
+    "equinoxai_k3_repair_best.pt": {
+      "sha256": "b71652344f11d3fb6b6051bf8527437821a8fe124cd014f26657274ae6187aa6",
+      "matches_expected": true
+    },
+    "equinoxai_k3_repair.pt": {
+      "sha256": "2bb2445ae123df1ffee882576cbda22143b25f8b4e0cfe98112206321a22dc06",
+      "matches_expected": true
+    }
+  }
+}

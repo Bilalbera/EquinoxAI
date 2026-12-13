@@ -1,0 +1,51 @@
+[
+  {
+    "category": "turkish_general_knowledge",
+    "documents": [
+      "Anadolu'nun kuzeyinde yer alan Samsun, Karadeniz kıyısındaki en büyük liman kentlerinden biridir. Kentin ekonomisi fındık, tütün ve gemi taşımacılığına dayanır; son yıllarda lojistik ve gıda işleme yatırımları da artmıştır. 19. yüzyılda buharlı gemi hatlarının açılması, Samsun'u iç bölgelere bağlayan ticaret yolunun canlanmasına yol açtı. Kentte her yıl düzenlenen tarım fuarı, çevre illerden gelen üreticileri bir araya getirir. Sahil şeridi boyunca uzanan parklar, yaz aylarında yürüyüş ve bisiklet için sık kullanılan alanlardır.",
+      "Türk mutfağında zeytinyağlı yemekler, Ege ve Akdeniz kıyılarında yaygın biçimde pişirilir. Sebze yemekleri genellikle soğuk servis edilir ve üzerine limon ile maydanoz eklenir. Baklagiller, buğday ürünleri ve yoğurt, ülkenin pek çok bölgesinde günlük sofraların temelini oluşturur. Kahvaltı kültürü bölgeden bölgeye değişir; doğuda otlu peynir ve bal, batıda zeytin ve incir öne çıkar. Yemek tarifleri genellikle sözlü olarak aktarılır, bu nedenle aynı yemeğin ilçeler arasında farklı isimleri olabilir."
+    ]
+  },
+  {
+    "category": "coding_programming",
+    "documents": [
+      "Bir sözlüğü anahtarlarına göre sıralamak için Python'da sorted fonksiyonu items() çiftleriyle kullanılabilir. Aşağıdaki örnek, değerleri büyükten küçüğe sıralar ve ilk üç kaydı döndürür:\n\nscores = {\"ali\": 82, \"ayse\": 95, \"mehmet\": 71}\nranked = sorted(scores.items(), key=lambda item: item[1], reverse=True)\nprint(ranked[:3])\n\nsorted yeni bir liste üretir; sözlüğün kendisi değişmez. Anahtar ve değer ikilileri tuple olarak gelir, bu yüzden indeksle erişilir. Aynı değere sahip kayıtlar kararlı sıralama sayesinde önceki düzenlerini korur.",
+      "Dosya okuma işlemlerinde with ifadesi kullanmak, hata olsa bile dosyanın kapatılmasını garanti eder. Metin dosyalarını okurken kodlama belirtmek, farklı işletim sistemlerinde bozuk karakter oluşmasını engeller:\n\nwith open(\"notlar.txt\", encoding=\"utf-8\") as handle:\n    lines = [line.rstrip() for line in handle]\n\nSatır sonu karakterleri rstrip ile temizlenir. Büyük dosyalarda tüm içeriği belleğe almak yerine satır satır dolaşmak daha güvenlidir. Yazma modunda açılan dosya, aynı ada sahip önceki içeriği siler; ekleme yapmak için append modu kullanılmalıdır."
+    ]
+  },
+  {
+    "category": "mathematics_logic",
+    "documents": [
+      "Bir sayının 9'a bölünebilmesi için rakamları toplamının 9'un katı olması gerekir. Örneğin 4 581 sayısının rakamları toplamı 4 + 5 + 8 + 1 = 18 olduğundan bu sayı 9'a tam bölünür. Aynı kural 3 için de geçerlidir, ancak 3'e bölünen her sayı 9'a bölünmez. Kalan bulmak için yalnızca rakam toplamının 9'a bölümünden kalanı hesaplamak yeterlidir. Bu yöntem, büyük sayılarda uzun bölme yapmadan hızlı kontrol sağlar.",
+      "Bir torbada 4 kırmızı ve 6 mavi bilye varsa, rastgele çekilen bir bilyenin kırmızı olma olasılığı 4/10, yani 0,4'tür. Çekilen bilye geri konmadan ikinci bir çekiliş yapılırsa olasılıklar değişir: ilk bilye kırmızıysa ikinci çekilişte kırmızı gelme olasılığı 3/9 olur. Bu tür bağımlı olaylarda olasılıklar çarpılır. Geri koymalı çekilişlerde ise her deneme bağımsızdır ve olasılık aynı kalır."
+    ]
+  },
+  {
+    "category": "science_technology",
+    "documents": [
+      "Güneş panelleri, ışık enerjisini doğrudan elektriğe çeviren yarı iletken hücrelerden oluşur. Hücreye düşen fotonlar elektronları harekete geçirir ve oluşan potansiyel farkı bir doğru akım üretir. İnverter adı verilen cihaz bu akımı şebekede kullanılan alternatif akıma dönüştürür. Panel verimi sıcaklıkla azalır; bu yüzden havalandırma önemlidir. Gölgelenme, seri bağlı hücrelerde tüm dizinin üretimini düşürebildiği için kurulum sırasında çevre kontrol edilir.",
+      "Buzulların erimesi, deniz seviyesini iki yolla yükseltir: eriyen su okyanusa karışır ve karadaki buz kütlesi azaldıkça yer kabuğu üzerindeki yük değişir. Tatlı suyun okyanusa eklenmesi, tuzluluk ve yoğunluk dağılımını etkileyerek akıntıları yavaşlatabilir. Uydu ölçümleri, buz kalınlığındaki değişimi yıllar boyunca izler. Bu ölçümler, iklim modellerinin deniz seviyesi tahminlerinde kullanılan temel verilerden biridir."
+    ]
+  },
+  {
+    "category": "qa_chat",
+    "documents": [
+      "Kullanıcı: Bir listeyi tersine çevirmenin en kısa yolu nedir?\nEquinoxAI: Python'da dilimleme kullanabilirsin: ters = liste[::-1]. Bu yöntem yeni bir liste döndürür ve özgün listeyi değiştirmez. Yerinde değiştirmek istersen liste.reverse() çağrısı daha uygundur. Adım değeri -1 olduğu için öğeler sondan başa doğru kopyalanır.",
+      "Kullanıcı: Kahve içmek uykuyu gerçekten etkiler mi?\nEquinoxAI: Evet, kafein uyanıklığı artırır ve uykuya dalma süresini uzatabilir. Etkisi kişiye ve tüketilen miktara göre değişir; kafeinin vücuttan atılması saatler alır. Öğleden sonra içilen kahve, akşam uykusunu bozabilir. Duyarlılığı yüksek kişilerde daha küçük miktarlar bile fark yaratır. Uyku sorunu yaşıyorsan tüketim saatini öne almak mantıklı bir ilk adımdır."
+    ]
+  },
+  {
+    "category": "technical_explanations",
+    "documents": [
+      "Önbellek (cache), sık kullanılan verileri daha hızlı erişilen bir katmanda tutar. İşlemci önbelleği, ana bellekten gelen verileri küçük bloklar hâlinde saklar; böylece aynı adrese tekrar erişim gecikmesi azalır. Önbellek isabeti arttıkça ortalama erişim süresi düşer. Blok boyutu büyüdükçe mekânsal yerellikten yararlanılır, ancak çok büyük bloklar isabet oranını düşürebilir. Bu nedenle donanım tasarımında boyut ve ilişkilendirme düzeyi birlikte seçilir.",
+      "Veritabanı indeksi, bir sütundaki değerleri sıralı bir yapıda tutarak arama maliyetini azaltır. B-ağacı indeksleri aralık sorgularında etkilidir; karma indeksler yalnızca eşitlik karşılaştırmalarında hızlıdır. İndeks eklemek yazma işlemlerini yavaşlatır, çünkü her ekleme ve güncelleme indeksin de güncellenmesini gerektirir. Bu yüzden indeks seçimi, okuma ve yazma yükünün dengesine göre yapılır. Kullanılmayan indeksler disk alanı ve bakım maliyeti oluşturur."
+    ]
+  },
+  {
+    "category": "english_other_languages",
+    "documents": [
+      "Public libraries have changed considerably over the past two decades. Besides lending books, many now offer meeting rooms, internet access and quiet study areas. Some run language conversation groups and job-search workshops. Funding often comes from a mix of local taxes and donations, so opening hours can vary between branches. Staff usually help visitors use catalogues and printing equipment. For many residents, the library is one of the few places where a computer and a desk are available without cost.",
+      "Learning a second language as an adult requires regular practice rather than long study sessions. Short daily reviews tend to be more effective than a single weekly block, because memory improves when material is revisited at intervals. Listening to spoken language helps learners recognize rhythm and common phrases, even when they do not understand every word. Writing short summaries of what was read forces the learner to use new vocabulary actively. Mistakes are a normal part of this process and usually decrease with consistent exposure."
+    ]
+  }
+]

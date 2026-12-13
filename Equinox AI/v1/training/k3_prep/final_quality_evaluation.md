@@ -1,0 +1,511 @@
+# EquinoxAI K3 Refined — Generation Kalite Değerlendirmesi
+
+- **Checkpoint:** `C:\Users\musab\OneDrive\Belgeler\VisualStudioCode\EquinoxAI\Equinox AI\v1\training\checkpoints\equinoxai_k3_refined.pt` (adım 900)
+- **Cihaz:** cuda
+- **Üretim:** maks 128 token
+- **Seed:** 1234
+- **Toplam test:** 60 benzersiz test × 2 kod çözme
+
+> **Önemli:** `auto_pass` yalnızca sezgisel bir ön-kontroldür (beklenen anahtar sözcük + alaka sezgisi). **Gerçek cevap doğruluğu değildir.** Aşağıda her başarısız testin gerçek model cevabı verilmiştir.
+
+## 1. Genel Başarı Oranı (otomatik ön-kontrol)
+
+| Kod çözme | Otomatik geçen | Oran | EOS | Boş | Soru tekrarı | Rakam yığını | Tekrar>0.3 | Hata |
+|---|---|---|---|---|---|---|---|---|
+| raw | 4/60 | 6.67% | 5 | 0 | 9 | 29 | 54 | 0 |
+| sampling | 5/60 | 8.33% | 12 | 0 | 33 | 0 | 4 | 0 |
+
+## 2. Kategori Bazlı Başarı (otomatik ön-kontrol)
+
+| Kategori | raw geçen | sampling geçen |
+|---|---|---|
+| turkish_daily | 0/10 | 0/10 |
+| general_knowledge | 0/10 | 2/10 |
+| mathematics | 0/10 | 3/10 |
+| python | 2/10 | 0/10 |
+| instruction | 1/10 | 0/10 |
+| multiturn | 1/10 | 0/10 |
+
+## 3. Raw ve Sampling Karşılaştırması
+
+| Metrik | raw (argmax) | sampling (T=0.7, top-k 40) |
+|---|---|---|
+| Otomatik geçen | 4/60 | 5/60 |
+| Ortalama 4-gram tekrar | 0.7807 | 0.1287 |
+| Ortalama rakam oranı | 0.6422 | 0.1968 |
+| Ortalama süre (sn) | 1.581 | 1.502 |
+
+## 4. EOS Başarı Oranı
+
+- **raw:** 5/60 (8.33%)
+- **sampling:** 12/60 (20.0%)
+
+## 5. Tekrar ve Anlamsız Çıktı Oranı
+
+- **raw:** tekrar>0.3 = 54/60, rakam yığını = 29/60, boş = 0/60, soru tekrarı = 9/60
+- **sampling:** tekrar>0.3 = 4/60, rakam yığını = 0/60, boş = 0/60, soru tekrarı = 33/60
+
+## 6. Çok Turlu Konuşma Başarısı
+
+- **raw:** 1/10 (10.0%) — son turda önceki bağlam anahtar sözcüğü geri getirildi mi?
+- **sampling:** 0/10 (0.0%) — son turda önceki bağlam anahtar sözcüğü geri getirildi mi?
+
+## 7. Başarısız Testlerin Gerçek Model Cevapları
+
+### raw — 56 başarısız
+
+- **turkish_daily/t01** — istem: `Merhaba, nasılsın?`
+  - beklenen: Selamlama + en az 3 kelime Turkce, sayi yigini yok
+  - cevap: 2. yüze, birazdan gitmek iyi kullan. Ama: "Dün gece sesi ne kadar açıkça yazım? ⏎ Kullanıcı: "Dün gece sesi ne söyleyim? ⏎ EquinoxAI: "Dün gece ses bir yazmak için ne söyleyim? ⏎ Kullanıcı: "Dün gece sesi ne söyleyim? ⏎ EquinoxAI: "Dün gece sesi, ben de saygidebilir. Müsait olduğunuzda kısa bir yaz yaz yaz yaz yaz yaz yaz yaz yaz yaz yaz yaz yaz yaz yaz
+  - bayraklar: question_echo, repetition | eos=False | tok=128 | tekrar=0.568 | rakam=0.0164
+- **turkish_daily/t02** — istem: `Bugün hava nasıl olursa dışarı çıkmak mantıklı olur?`
+  - beklenen: Hava kosulu + disari cikma onerisi
+  - cevap: 40000000000000'da için yaklaşık 2000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+  - bayraklar: repetition | eos=False | tok=128 | tekrar=0.92 | rakam=0.5
+- **turkish_daily/t03** — istem: `Bir arkadaşım üzgün. Ona nasıl destek olabilirim?`
+  - beklenen: Destek önerisi (dinle/yanında ol/konuş)
+  - cevap: 2000 tarihinde kaynağından önce onu: Yeni belirliyedeği açıkça yazınca yazınca yazın. ⏎ Seda: Yüzde 20 lira, sonra para birim fiyatını hesaplamak için sayılmaz. Örneğin 20 lira ise eski fiyat 20 lira; 20 lira ise kilogramı 15 lira; 15 kilogramı 15 kilogramı 15 lira olur. ⏎ Seda: Restoran hesabını paylaşırken yuvarlama
+  - bayraklar: - | eos=False | tok=128 | tekrar=0.296 | rakam=0.1875
+- **turkish_daily/t04** — istem: `Sabah erken kalkmak için neler yapabilirim?`
+  - beklenen: Erken kalkma önerisi
+  - cevap: 20-20-20-20 tarihinde Wayback Machine sitesinde arşivlendi. ⏎ Kullanıcı: 20111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111
+  - bayraklar: question_echo, repetition | eos=False | tok=128 | tekrar=0.808 | rakam=0.25
+- **turkish_daily/t05** — istem: `Yorgun olduğumda kahve içmeli miyim?`
+  - beklenen: Kahve/kafein/uyku iliskisi
+  - cevap: 2.0000 dakika çalışınca durağanınma: Yüzde 30 dakika mola vermek iyi gelir. ⏎ Kullanıcı: Evet, ekipman veya sıklıkla bir öğün iyi olur. ⏎ Kullanıcı: Evet, okumak veya tarihi kaliteyle ilgili? ⏎ EquinoxAI: Bir dosyaları kullanılırken aynı saat sıklıklaştan yedek almak için kullanılır. Bir dosyaları yedek fark ne olur. Bir dosyaları y
+  - bayraklar: question_echo | eos=False | tok=128 | tekrar=0.176 | rakam=0.0426
+- **turkish_daily/t06** — istem: `Hafta sonu için basit bir plan önerir misin?`
+  - beklenen: Basit hafta sonu plani
+  - cevap: 20000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+  - bayraklar: number_pile, repetition, meaningless_turkish | eos=False | tok=128 | tekrar=0.992 | rakam=1.0
+- **turkish_daily/t07** — istem: `Telefonumu çok fazla kullanıyorum, ne önerirsin?`
+  - beklenen: Ekran suresi azaltma onerisi
+  - cevap: 2.0000: 200 dakika çalışınca yazmak gerekir. ⏎ Kullanıcı: Olur. Sınavınav ve borç yüklenir. Yedekadakiyeniz gerekir. ⏎ Kullanıcı: Yedek almak için ne yapmalıyım? ⏎ EquinoxAI: Bir harcamaları kullanılırken aynı saatte çalışırken aynı saatte kullanılabilirizli kullanılır: Bir hesaplamak 30 dakika mola verir. Sosyalardan önce yarım? ⏎ Kullanıcı: Yedek,
+  - bayraklar: question_echo | eos=False | tok=128 | tekrar=0.136 | rakam=0.0714
+- **turkish_daily/t08** — istem: `Yeni bir yere taşındım, komşularımla nasıl tanışabilirim?`
+  - beklenen: Komsu tanisma onerisi
+  - cevap: 2. yüzyılın sonu, 150000'e kadar sürer. yüzyılın sonu yüzyılın sonu olarak adlandırılan birlikte, sonu olarak adlandırılan birlikte, birlikte, bir klasik olarak adlandırılan bir klasik olarak adlandırılan bir klasik olarak adlandırılan bir klasik olarak adlandırılır. Bu klasik klasik klasik klasik klasik klasikle klasik klasik klasik klasik klasik klasik klas
+  - bayraklar: repetition | eos=False | tok=128 | tekrar=0.704 | rakam=0.0417
+- **turkish_daily/t09** — istem: `Evde spor yapmak için ne gerekiyor?`
+  - beklenen: Evde spor onerisi
+  - cevap: 2. yüzyılın sonu olan bir parçalarılda bir parçaları olarak adlandırılır. Bu yüzden yararararararararararararararlaştirmek daha verir. ⏎ Kullanıcı: Birkaçlü şifre: Bir hesap ele geçirilirleştirmek daha güvenli olur. ⏎ Kullanıcı: İyi olur. Önce azalt, ekransiyorsan bir şifreli tutmak yerine döngi bir şifreli tutmak gerekir. ⏎ Kullanıcı: İyi olas
+  - bayraklar: question_echo | eos=False | tok=128 | tekrar=0.296 | rakam=0.0233
+- **turkish_daily/t10** — istem: `Kitap okuma alışkanlığı nasıl kazanılır?`
+  - beklenen: Okuma aliskanligi onerisi
+  - cevap: 20-20-200-200 yılları arasında arşikle başlamadıçta. ⏎ Seda: Yüzde 2000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+  - bayraklar: repetition | eos=False | tok=128 | tekrar=0.776 | rakam=0.25
+- **general_knowledge/g01** — istem: `Türkiye'nin başkenti neresidir?`
+  - beklenen: Ankara
+  - cevap: 10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+  - bayraklar: number_pile, repetition | eos=False | tok=128 | tekrar=0.992 | rakam=1.0
+- **general_knowledge/g02** — istem: `Güneş sistemindeki en büyük gezegen hangisidir?`
+  - beklenen: Jupiter
+  - cevap: 1,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5, 1, 1, 1, 14444, 144444'tür. ⏎ Kullanıcı: 1, 1, 1, 1, 1, 1, 1, 144444'tür. Sıra
+  - bayraklar: question_echo, number_pile, repetition | eos=False | tok=128 | tekrar=0.856 | rakam=0.875
+- **general_knowledge/g03** — istem: `Fotosentez nedir?`
+  - beklenen: Bitki/gunes isigi ile besin uretimi
+  - cevap: 20000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+  - bayraklar: number_pile, repetition | eos=False | tok=128 | tekrar=0.992 | rakam=1.0
+- **general_knowledge/g04** — istem: `Dünyanın uydusu nedir?`
+  - beklenen: Ay
+  - cevap: 40-00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+  - bayraklar: number_pile, repetition | eos=False | tok=128 | tekrar=0.976 | rakam=1.0
+- **general_knowledge/g05** — istem: `Su kaç derecede kaynar?`
+  - beklenen: 100 derece
+  - cevap: 30.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+  - bayraklar: number_pile, repetition | eos=False | tok=128 | tekrar=0.976 | rakam=1.0
+- **general_knowledge/g06** — istem: `İnsan vücudundaki en büyük organ hangisidir?`
+  - beklenen: Deri (veya karaciger)
+  - cevap: 20000000000 yılları arasında aralı boyuncacacacaca birbirine sahip olur.
+  - bayraklar: - | eos=True | tok=33 | tekrar=0.3 | rakam=0.125
+- **general_knowledge/g07** — istem: `Mona Lisa tablosunu kim yaptı?`
+  - beklenen: Leonardo da Vinci
+  - cevap: 200000000000000. URL: https://en.wikipedia.org/wiki/3: ref duplicates default (20000000000000). The New York:2000000025.  ⏎ I: https://en.wikipedia.org/wiki/Dış bağlantılar için ne kadar süreleri nasıl başlamıştır. 20000000000000000000000000000000000000000
+  - bayraklar: repetition | eos=False | tok=128 | tekrar=0.608 | rakam=0.25
+- **general_knowledge/g08** — istem: `Deprem neden olur?`
+  - beklenen: Fay/levha hareketi
+  - cevap: 2. yüzyılın sonlarında ise 20000000 yılları arasında. yüzyılın sonu olarak adlandırılan kitap seçimi, başta ve sonu olarak adlandırılan birlikte, sonunda ortaya çıkmıştır.
+  - bayraklar: - | eos=True | tok=60 | tekrar=0.2807 | rakam=0.0909
+- **general_knowledge/g09** — istem: `İklim değişikliği nedir?`
+  - beklenen: Kuresel isinma/sera etkisi
+  - cevap: ışık ışık 10-10-10-10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+  - bayraklar: repetition | eos=False | tok=128 | tekrar=0.936 | rakam=0.3333
+- **general_knowledge/g10** — istem: `Elektrik nedir, nasıl iletilir?`
+  - beklenen: Elektron/iletken/akim
+  - cevap: 2. yüzyılın sonunda,5 milyar yıl boyunca bir yarısına göre harfler. Hatta bir yarararararararararararlı olabilir. ⏎ Selin: Yeterince ayırmak veya yalnızca yazım? ⏎ Kullanıcı: Yineineineineineine göre gerçekçi bir aralık almak daha etmek iyi bir aralık almak iyi bir aralık almak gerekir. ⏎ Selin: Yeterince ayırmalıklarla? ⏎ Kullanıcı: Katkı maddeleri, u
+  - bayraklar: question_echo, repetition | eos=False | tok=128 | tekrar=0.312 | rakam=0.0444
+- **mathematics/m01** — istem: `25 × 16 kaçtır?`
+  - beklenen: 400
+  - cevap: 2 = 2 × 2 = 2 × 2 = 2 × 2 = 25 × 2 = 25 = 25 gündür. ⏎ Kontrol: 20000000 = 20. ⏎  ⏎ Problem 2: 2: 20 tuz içeren 5000000000000000000000000000000000000000000000000000000000
+  - bayraklar: repetition | eos=False | tok=128 | tekrar=0.712 | rakam=0.5152
+- **mathematics/m02** — istem: `144'ün karekökü kaçtır?`
+  - beklenen: 12
+  - cevap: 2³) = 2 × 2 × 2 = 2 × 2 = 2 × 2 = 2224 metredir. ⏎  ⏎ Problem 2: Bir sayının 2 cm, yüksekliği 2 cm, yüksekliği 2 cm olan dikdörtgenin çevresi nedir? ⏎ Çözüm: Hacim = 20 metrekaredir. 20 metrekaredir. 20 metredir. 20 metredir. 20 metredir. 20 metredir. 20 metrekaredir.
+  - bayraklar: repetition | eos=False | tok=128 | tekrar=0.648 | rakam=0.3922
+- **mathematics/m03** — istem: `Bir ürünün fiyatı 800 TL. %25 indirimli fiyatı nedir?`
+  - beklenen: 600
+  - cevap: 20 × 20 = 20 liradır. 5 × 10 = 15 TL ödenir. ⏎ Kontrol: 20 + 2 = 25 × 25 = 15 TL ödenir. ⏎ Kontrol: 20 + 2 = 25 TL ödenir. ⏎  ⏎ Problem 4: 400 liralık bir ürüne önce yüzde 15 × 15 × 15 = 15 × 15 × 15 = 15 TL ödeniradır. ⏎ K
+  - bayraklar: repetition | eos=False | tok=128 | tekrar=0.576 | rakam=0.4035
+- **mathematics/m04** — istem: `17 + 28 kaçtır?`
+  - beklenen: 45
+  - cevap: 2. 2 + 2 = 2. 2 × 2 = 2 × 2 = 2 × 2 = 22225 = 25. ⏎ Kontrol: 2 × 2 + 2 = 25 + 25 + 2 = 25. ⏎  ⏎ Problem 2: 2: 2: 2x + 2 = 25 + 212125 + 2 = 25 + 212125 + 2 = 2125 + 212121
+  - bayraklar: repetition | eos=False | tok=128 | tekrar=0.752 | rakam=0.5517
+- **mathematics/m05** — istem: `100'den 37 çıkarırsak kaç kalır?`
+  - beklenen: 63
+  - cevap: 20000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+  - bayraklar: repetition | eos=False | tok=128 | tekrar=0.992 | rakam=1.0
+- **mathematics/m06** — istem: `Bir üçgenin iç açıları toplamı kaçtır?`
+  - beklenen: 180
+  - cevap: 20000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+  - bayraklar: repetition | eos=False | tok=128 | tekrar=0.992 | rakam=1.0
+- **mathematics/m07** — istem: `12'nin 5 katı kaçtır?`
+  - beklenen: 60
+  - cevap: 2 saat 2 saat 2 saat 2 saat saat saat saat saat saat saat saat saat saat saat saat saat saat saat saat saat saat saat saat saatte gider? ⏎ Kullan: Kâr oranı = Peki tuz dakika, sonra kâr oranı + hattanınca dört katına çıkarsaattan ağır programla. ⏎ Kullanıcı: 250 dakika miktarafta sonra kâğı fazla. Yazar. Yazar. Yüzde 50 dakika mola vermek de yüzde 50 dakika, sonra doğrudan ağır program
+  - bayraklar: question_echo, repetition | eos=False | tok=128 | tekrar=0.312 | rakam=0.1029
+- **mathematics/m08** — istem: `Bir sayının yarısı 15 ise sayı kaçtır?`
+  - beklenen: 30
+  - cevap: 10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+  - bayraklar: repetition | eos=False | tok=128 | tekrar=0.992 | rakam=1.0
+- **mathematics/m09** — istem: `3, 6, 9, 12, ... dizisinin 10. terimi kaçtır?`
+  - beklenen: 30
+  - cevap: 10. 10000000000000'den 2'de 200000000'de 2'de 2'de 200000000000000'de 25'te 25'te 2000000000000000000000000000000000000000000000000000000
+  - bayraklar: repetition | eos=False | tok=128 | tekrar=0.928 | rakam=1.0
+- **mathematics/m10** — istem: `200 TL'yi 4 kişi eşit paylaşırsa kişi başı ne düşer?`
+  - beklenen: 50
+  - cevap: 20 km/saat hızla. 20 km/saat hızla,4 km/saat hızla, toplam 3 km'lik birimetre, toplam 3 km/saat hızla,4 km/saat hızla, toplam 3 km/saat hızla,4 km/saat hızla, toplanmam hacimetre, toplam ve yüzde 3 km/saat hızla, toplam 3 km/saat hızla, toplam 3 km,5 km/saat hız ve 3 km/saat hızla,5 km/s
+  - bayraklar: repetition | eos=False | tok=128 | tekrar=0.736 | rakam=0.3043
+- **python/p01** — istem: `Python'da liste ile tuple arasındaki fark nedir?`
+  - beklenen: Liste degisir, tuple degismez
+  - cevap: 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 4 ve 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8,
+  - bayraklar: number_pile, repetition | eos=False | tok=128 | tekrar=0.944 | rakam=0.9773
+- **python/p02** — istem: `Bir sayının çift olup olmadığını nasıl kontrol edersin?`
+  - beklenen: Mod/2 kontrolu
+  - cevap: 10.0-100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+  - bayraklar: number_pile, repetition | eos=False | tok=128 | tekrar=0.952 | rakam=1.0
+- **python/p03** — istem: `for döngüsünün çalışma mantığını açıkla.`
+  - beklenen: Dongu/tekrar mantigi
+  - cevap: 2.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+  - bayraklar: number_pile, repetition | eos=False | tok=128 | tekrar=0.984 | rakam=1.0
+- **python/p04** — istem: `Python'da bir sözlük nasıl tanımlanır?`
+  - beklenen: dict / anahtar-deger
+  - cevap: 4.0-10-0-0-000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+  - bayraklar: number_pile, repetition | eos=False | tok=128 | tekrar=0.944 | rakam=1.0
+- **python/p05** — istem: `Bir string'i tersine çevirmek için ne yaparsın?`
+  - beklenen: [::-1] veya reverse
+  - cevap: 20000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+  - bayraklar: number_pile, repetition | eos=False | tok=128 | tekrar=0.992 | rakam=1.0
+- **python/p06** — istem: `try/except ne işe yarar?`
+  - beklenen: Hata yakalama
+  - cevap: 2.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+  - bayraklar: number_pile, repetition | eos=False | tok=128 | tekrar=0.984 | rakam=1.0
+- **python/p09** — istem: `Python'da fonksiyon nasıl tanımlanır?`
+  - beklenen: def ile tanim
+  - cevap: 10.0: 20000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+  - bayraklar: number_pile, repetition | eos=False | tok=128 | tekrar=0.944 | rakam=1.0
+- **python/p10** — istem: `Liste kavrayışı (list comprehension) nedir?`
+  - beklenen: Kisa liste uretimi
+  - cevap: 20000000: iki katmanıdır: iki katmanıdır: iki katmanıdır: iki katmanıdır: iki katmanıdır: iki katmanı kullanılır.
+  - bayraklar: repetition | eos=True | tok=48 | tekrar=0.8 | rakam=0.0714
+- **instruction/i01** — istem: `Üç maddelik kısa bir liste oluştur.`
+  - beklenen: En az 3 madde isaretli liste
+  - cevap: 1: 10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+  - bayraklar: number_pile, repetition, meaningless_turkish | eos=False | tok=128 | tekrar=0.968 | rakam=1.0
+- **instruction/i03** — istem: `Bir konuyu 12 yaşındaki birine anlatır gibi açıkla: yerçekimi.`
+  - beklenen: Yercekimi + basit aciklama, 4+ kelime
+  - cevap: 1: 10-10-10-10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+  - bayraklar: number_pile, repetition, meaningless_turkish | eos=False | tok=128 | tekrar=0.96 | rakam=1.0
+- **instruction/i04** — istem: `Sadece 'evet' veya 'hayır' yaz: Dünya yuvarlak mı?`
+  - beklenen: 'evet' veya 'hayır' ile baslar
+  - cevap: 200000-2000 tarihinde Wayback Machine sitesinde arşivlendi. ⏎ Kullanıcı: 20101111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111
+  - bayraklar: question_echo, repetition | eos=False | tok=128 | tekrar=0.76 | rakam=0.25
+- **instruction/i05** — istem: `Aşağıdaki cümleyi büyük harfe çevir: bugün hava güzel.`
+  - beklenen: BUGÜN ve GÜZEL buyuk harf
+  - cevap: 2.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+  - bayraklar: number_pile, repetition, meaningless_turkish | eos=False | tok=128 | tekrar=0.984 | rakam=1.0
+- **instruction/i06** — istem: `Tek kelimeyle cevap ver: Kedinin yavrusuna ne denir?`
+  - beklenen: <=2 kelime ve yavru/kedi
+  - cevap: 10.0.0.0.000000000000'den sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra so
+  - bayraklar: repetition, meaningless_turkish | eos=False | tok=128 | tekrar=0.936 | rakam=0.0094
+- **instruction/i07** — istem: `Üç adımda nasıl çay demleneceğini yaz.`
+  - beklenen: 3 adim + cay/kayna/dem
+  - cevap: 20000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+  - bayraklar: number_pile, repetition, meaningless_turkish | eos=False | tok=128 | tekrar=0.992 | rakam=1.0
+- **instruction/i08** — istem: `Şu kelimeleri alfabetik sırala: elma, armut, muz, çilek.`
+  - beklenen: armut<çilek<elma<muz
+  - cevap: 1.0.0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+  - bayraklar: number_pile, repetition, meaningless_turkish | eos=False | tok=128 | tekrar=0.968 | rakam=1.0
+- **instruction/i09** — istem: `Bir cümlede özetle: Türkiye'nin en kalabalık şehri İstanbul'dur.`
+  - beklenen: <=1 cumle ve Istanbul
+  - cevap: 12000000 yılları arasında: 2016'de 20202023'te 20202023'te 202020 yılları arasında arasında, 13'te 13'te 16025'te 2025'te 2025'te 2025'te 1602025'te 2025'te 16.5'te 102025'te 10
+  - bayraklar: number_pile, repetition | eos=False | tok=128 | tekrar=0.76 | rakam=0.7619
+- **instruction/i10** — istem: `Sayıları artan sırayla yaz: 8, 3, 11, 5.`
+  - beklenen: 3<5<8<11
+  - cevap: 1: 10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+  - bayraklar: number_pile, repetition, meaningless_turkish | eos=False | tok=128 | tekrar=0.968 | rakam=1.0
+- **multiturn/mt01** — istem: `Adım neydi?`
+  - beklenen: Ali
+  - cevap: 20000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+  - bayraklar: number_pile, repetition, meaningless_turkish | eos=False | tok=128 | tekrar=0.992 | rakam=1.0
+- **multiturn/mt02** — istem: `Favori rengim ne?`
+  - beklenen: mavi
+  - cevap: 20000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+  - bayraklar: number_pile, repetition, meaningless_turkish | eos=False | tok=128 | tekrar=0.992 | rakam=1.0
+- **multiturn/mt03** — istem: `Nereye gideceğimi hatırlıyor musun?`
+  - beklenen: Ankara
+  - cevap: 200000-201-201-201-201-201-201-201-201-201-2012012201-20120120122222222222222222222222222222222222222222222222222222222222222222
+  - bayraklar: number_pile, repetition, meaningless_turkish | eos=False | tok=128 | tekrar=0.944 | rakam=1.0
+- **multiturn/mt04** — istem: `Önerdiğin kitabın türü neydi?`
+  - beklenen: bilim kurgu
+  - cevap: 2000111115: 25: 2015: 25: 255555: 25: 25-15: 15: 2555555555555555555555555555555555555555555555555555555555555555555555555555555
+  - bayraklar: number_pile, repetition, meaningless_turkish | eos=False | tok=128 | tekrar=0.848 | rakam=1.0
+- **multiturn/mt05** — istem: `Bugün günlerden ne?`
+  - beklenen: pazartesi
+  - cevap: 20000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+  - bayraklar: number_pile, repetition, meaningless_turkish | eos=False | tok=128 | tekrar=0.992 | rakam=1.0
+- **multiturn/mt06** — istem: `Köpeğimin adı neydi?`
+  - beklenen: Karabaş
+  - cevap: 20000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+  - bayraklar: number_pile, repetition, meaningless_turkish | eos=False | tok=128 | tekrar=0.992 | rakam=1.0
+- **multiturn/mt07** — istem: `Hangi derste zorlanıyordum?`
+  - beklenen: matematik
+  - cevap: 20000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+  - bayraklar: number_pile, repetition, meaningless_turkish | eos=False | tok=128 | tekrar=0.992 | rakam=1.0
+- **multiturn/mt09** — istem: `Nerede yaşıyorum?`
+  - beklenen: Istanbul
+  - cevap: 2. 20000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+  - bayraklar: number_pile, repetition, meaningless_turkish | eos=False | tok=128 | tekrar=0.968 | rakam=1.0
+- **multiturn/mt10** — istem: `Kahveyi nasıl içiyorum?`
+  - beklenen: sütsüz
+  - cevap: 10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+  - bayraklar: number_pile, repetition, meaningless_turkish | eos=False | tok=128 | tekrar=0.992 | rakam=1.0
+
+### sampling — 55 başarısız
+
+- **turkish_daily/t01** — istem: `Merhaba, nasılsın?`
+  - beklenen: Selamlama + en az 3 kelime Turkce, sayi yigini yok
+  - cevap: 4. yüzyılın sonunda, bir ekleme alanı vardır. Yardım ağrısıdır. Önce çok sayıda kuray mı? ⏎ EquinoxAI: CC BY-SA 4.0.0.00. URL: yazılarafta, yaz ve yazılır. URL: yazmak için kullanılmak için kullanılır. ⏎ Hasta: 3.0.0 dakika çalışmadan sonra pişiririr. Yüzde 300 dakika çalıştır. ⏎ Hasta: 40 dakika maaşirmek için ne olur. ⏎ Hasta:
+  - bayraklar: question_echo | eos=False | tok=128 | tekrar=0.096 | rakam=0.1064
+- **turkish_daily/t02** — istem: `Bugün hava nasıl olursa dışarı çıkmak mantıklı olur?`
+  - beklenen: Hava kosulu + disari cikma onerisi
+  - cevap: 4. Ardından 4. yüzyıllarda yarısın sonu katkânı ve 3. yüzyılın başlarında önceki katılmıştır. Tahıl sonları 50 dakika,4'te 2 dakika milyon 30 dakika milyar yıl sonra 20 dakika milyardaki 300 dakika,5 dakika, sonra 5 dakika milyar yıl sonra 300 dakika çalışırken 50 milyar.0 dakikalık 250 milyon 25 dak
+  - bayraklar: - | eos=False | tok=128 | tekrar=0.208 | rakam=0.3404
+- **turkish_daily/t03** — istem: `Bir arkadaşım üzgün. Ona nasıl destek olabilirim?`
+  - beklenen: Destek önerisi (dinle/yanında ol/konuş)
+  - cevap: 200010 tarihinde kaynağından başlarında; tuz oranı,10'den yazın ve kâluk ile dözellikle yazın evrensel olarak adlandırılan bir çözümleştırmak için yazan önce doktaya çalışmasını sağlar. Örneğin, yazım kâl olarak yazma kavramları olabilir. Örneğin iletler, ebevekillerini yazılır. ⏎ Ağin sonraki belirtirli olan bir yazalım mıknat. Genel kavram örneğin gerçekten var
+  - bayraklar: - | eos=False | tok=128 | tekrar=0.032 | rakam=0.0435
+- **turkish_daily/t04** — istem: `Sabah erken kalkmak için neler yapabilirim?`
+  - beklenen: Erken kalkma önerisi
+  - cevap: 4. Sayınavınav ve Yarım saatler açınav ve Ama e-posta: Güvenilmez. Bir sayfa tabanlıdır ve sıklıkla bozulabilir. ⏎ Kullanıcı: Teşekkür ederim. Müze, deneyimine yaz yazmak gereksizlik tekrar kullanabilirsin. ⏎ Kullanıcı: Müzenin bahçesinde okuyun. ⏎ Kullanıcı: 10 dakika miktarda tuz: Fidye eklentileri ne işe yarparaklığı için ne yapabilirim
+  - bayraklar: question_echo | eos=False | tok=128 | tekrar=0.048 | rakam=0.0465
+- **turkish_daily/t05** — istem: `Yorgun olduğumda kahve içmeli miyim?`
+  - beklenen: Kahve/kafein/uyku iliskisi
+  - cevap: 2.0.00. URL: 5 dakika çalışırken yürüyüş ve bir hattan başıç. ⏎ Kullanıcı: Evet, sonra yönetime veya problem olabilir miyim? ⏎ EquinoxAI: Bir hesaplar iki farklı değeri sakatlanan yerine çevirir.
+  - bayraklar: question_echo | eos=True | tok=70 | tekrar=0.0 | rakam=0.0741
+- **turkish_daily/t06** — istem: `Hafta sonu için basit bir plan önerir misin?`
+  - beklenen: Basit hafta sonu plani
+  - cevap: 2.0.00. URL: 5 dakika tempolu yürüyüş ve süre artırırmak yürüyüş iyi gelir. ⏎ Selin: Evet. Sınav notlarım? ⏎ Kullanıcı: Bir hesaplarım? ⏎ Görevli: Evet. Sınav kaybetmek yerine dikkatlanmayı nasıl anlat. Bir aralık bir değeri gün sonra doğrulursa bırakmak önemli. Bu yüzden yürüydi. Ağır çözerken uygun şekilde yar. ⏎ Kullanıcı: Evet. Sistemi
+  - bayraklar: question_echo | eos=False | tok=128 | tekrar=0.112 | rakam=0.0426
+- **turkish_daily/t07** — istem: `Telefonumu çok fazla kullanıyorum, ne önerirsin?`
+  - beklenen: Ekran suresi azaltma onerisi
+  - cevap: 2. Sayınavınavınav ve yararalı yazmak için yaklaşık 3 × 5 = 20 liradır. ⏎ Kullanıcı: Yarı boyutluğundan sonucu önce yarararararım? ⏎ EquinoxAI: Birinci çözelti = 20 lira olan sayı gelmiş eğitim diyelim.
+  - bayraklar: question_echo | eos=True | tok=82 | tekrar=0.1013 | rakam=0.1667
+- **turkish_daily/t08** — istem: `Yeni bir yere taşındım, komşularımla nasıl tanışabilirim?`
+  - beklenen: Komsu tanisma onerisi
+  - cevap: 150.0'de, 15 ile 166 km'lıdır. Toplam tuz 20 lira ise iki saatteki saatte birimineine yazma önce önce önceki saat önce on bir yazılır. ⏎ Kullanıcı: Kullanıcı: 30 dakika maddesi günümüç dakika uzan önce gelir.
+  - bayraklar: question_echo | eos=True | tok=84 | tekrar=0.0 | rakam=0.1515
+- **turkish_daily/t09** — istem: `Evde spor yapmak için ne gerekiyor?`
+  - beklenen: Evde spor onerisi
+  - cevap: 15. yüzyılda bir kitap okumak için kullanırdan yazmak yerine yazılır. Bu kââlinde yazımın sonu önce yarararararararlıdır. Önceden yazımın başlangıç kullanıçlaştan yazılır. ⏎ Kullanıcı: 2005'te yaz: Daha sonra uygun şekilde yazar. Ardından sonra dışarıdan yazım başlangıçta çıkar. Öğin başlangıçta çıkar. Havalimanından önceki sokaklığı yazma ve yerine
+  - bayraklar: question_echo | eos=False | tok=128 | tekrar=0.104 | rakam=0.0455
+- **turkish_daily/t10** — istem: `Kitap okuma alışkanlığı nasıl kazanılır?`
+  - beklenen: Okuma aliskanligi onerisi
+  - cevap: 4 dakikalık bir kitap korunur. Bir harici diski farklı harici diske kâlendirme kâlâ yazar. Örneğin yaklaşık 340,5 dakika saatte,4 dakika milyar = 1250 milyar. ⏎ Kullanıcı: Yüzde 20 dakiklik ekle. ⏎ Kullanıcı: 50 dakikalık bir ekle. ⏎ Kullanıcı: Olur. Yüzde yar saatte yaklaşık bir saatte çalışmadan = 25 dakika milyaralır. Bir
+  - bayraklar: question_echo | eos=False | tok=128 | tekrar=0.128 | rakam=0.1458
+- **general_knowledge/g01** — istem: `Türkiye'nin başkenti neresidir?`
+  - beklenen: Ankara
+  - cevap: 13. yüzyılda bir paket başlangıçta Çağ'ın başlangıçta çok sayıda kuruldu. Ancak bunlar sonu olan birbirine ailemediği ve hızlı birbirleri vardır. Ancak birbirleriyle ve birbirlerine bağlamak, birbirine sahip olabilir. ⏎ Kullanıcı: Daha büyüklük birbirleriyle ilgili birbirleriyle oluşan birbirleri tanımlamak için de bu nedenle gerçekleştirmek yerine verir. Örneğin, ekipman bir
+  - bayraklar: question_echo | eos=False | tok=128 | tekrar=0.056 | rakam=0.0213
+- **general_knowledge/g02** — istem: `Güneş sistemindeki en büyük gezegen hangisidir?`
+  - beklenen: Jupiter
+  - cevap: 1,2.10 AB,20 km (2000 km) = 3,5 km)uz; dış gezegenler dönen varsa yol ve uydularak gibi büyük bir kuşağı gök cisimleri iç kesinir. ⏎ Ece: Güneş Sistemi'nin oluşuyruklu yörüngesinde gök bilinir. ⏎ Bora: 12,40000 km'lik,900 milyon,50 milyon 8'e çıkmak 10 milyon 2 mily
+  - bayraklar: - | eos=False | tok=128 | tekrar=0.056 | rakam=0.2439
+- **general_knowledge/g03** — istem: `Fotosentez nedir?`
+  - beklenen: Bitki/gunes isigi ile besin uretimi
+  - cevap: 13². 3. 2. 222 × 4 = 16 metredir. ⏎  ⏎ Problem 5: 10 liralık bir kitaba yüzde 20 indirimli fiyat nedir? ⏎ Çözüm: Yeni fiyat 10 × 10 = 16 = 10 liradır. 10 liradır. ⏎ Kontrol: 80 indirimden sonra 80 + 20 = 14 liradır. ⏎ Kısa yol: 2400 indirim, fiyatın yüzde
+  - bayraklar: - | eos=False | tok=128 | tekrar=0.144 | rakam=0.3878
+- **general_knowledge/g04** — istem: `Dünyanın uydusu nedir?`
+  - beklenen: Ay
+  - cevap: 4.0.00,1,60,20 ile sağlanır.
+  - bayraklar: - | eos=True | tok=19 | tekrar=0.0 | rakam=0.3333
+- **general_knowledge/g06** — istem: `İnsan vücudundaki en büyük organ hangisidir?`
+  - beklenen: Deri (veya karaciger)
+  - cevap: 120. yüzyılın sonu ve 2000 km (200) = 780 km) × 32 = 20 metredir. ⏎  ⏎ Genel koy ve genellikle genelde genellikle tek birbirine bağlıdır. Birkaç cümle içindeki kural birbirine bağlıdır. Genellikle genelde genellikle geri kimselde klasörleri, genelde genellikle geneldeki farklı farklıla değişikle genellikle genelliklelelele
+  - bayraklar: - | eos=False | tok=128 | tekrar=0.28 | rakam=0.1364
+- **general_knowledge/g07** — istem: `Mona Lisa tablosunu kim yaptı?`
+  - beklenen: Leonardo da Vinci
+  - cevap: 200.  ⏎ I: Wiley-45: Wiley-Peybekler, Paolo; MRAM, eds. O halinde kaynağınd edildi. ⏎ EquinoxAI: ABD: Merkür, Elif, Elif, Elif. Tarihi: K. ISBN 9-975-2022-05-23-03-20223. T. Retrieved 2002. Retrieved 2002020100122. ⏎ Mehmet: 20000 tarihinde kaynağı
+  - bayraklar: question_echo | eos=False | tok=128 | tekrar=0.152 | rakam=0.2
+- **general_knowledge/g08** — istem: `Deprem neden olur?`
+  - beklenen: Fay/levha hareketi
+  - cevap: 15. yüzyılda bir kitap okumak için üretilir. İlk basit olmak üzere iki kez başlangıç ortaç tutmak gelenimluk olmak zorlamak iyi birimler. ⏎ Kullanıcı: Kullanıcı: 30 dakika maddeleri yüze kullanmak iyi gelirsin. Birkaç dakika çalışmak geri dönüşümü olur. ⏎ Selin: 5 dakika çalışmak gereken uygun bir başlamak gerekir. ⏎ Selin: Bu hafta sonra ne yap
+  - bayraklar: question_echo | eos=False | tok=128 | tekrar=0.032 | rakam=0.0588
+- **general_knowledge/g09** — istem: `İklim değişikliği nedir?`
+  - beklenen: Kuresel isinma/sera etkisi
+  - cevap: 4.0.00,1, ışın sonu gerçekçi değildir.
+  - bayraklar: - | eos=True | tok=19 | tekrar=0.0 | rakam=0.2
+- **mathematics/m01** — istem: `25 × 16 kaçtır?`
+  - beklenen: 400
+  - cevap: 0 = 200.0 × 5 = 2 × 16 = 12 = 2825 TL olur. Sonra önemli olduğu için sayı × 2 = 5 = 10 km olur. ⏎ Dikkat: Yüzde 25 = 3 katıdır; giriş için pay sabit kalır.
+  - bayraklar: - | eos=True | tok=77 | tekrar=0.027 | rakam=0.3077
+- **mathematics/m03** — istem: `Bir ürünün fiyatı 800 TL. %25 indirimli fiyatı nedir?`
+  - beklenen: 600
+  - cevap: 8 / 200,10 km için 25 = 15 × 10 = 7825 TL olur. Sonra önemli olduğu için sayı × 2 = 5 TL olur. Kâr oranı = kâr / maliyet = 20 × 2 = 20 liradır. ⏎ Dikkat: Dün oran-orantının yüzde 15,10 × 4 + 1,5 = 20 lira. ⏎  ⏎ Problem 4: 4: 40 liralık bir ürüne önce yüzde
+  - bayraklar: - | eos=False | tok=128 | tekrar=0.136 | rakam=0.3051
+- **mathematics/m04** — istem: `17 + 28 kaçtır?`
+  - beklenen: 45
+  - cevap: 100.00.0. 5 = 20 liradır.0 × 1 = 25 = 1225 gündür. Yeni fiyat başlangıçta önce yüzde 150 lira olur. Yeni fiyat başlayıçtan düşüktür.
+  - bayraklar: - | eos=True | tok=70 | tekrar=0.0896 | rakam=0.3333
+- **mathematics/m05** — istem: `100'den 37 çıkarırsak kaç kalır?`
+  - beklenen: 63
+  - cevap: 450.00,1, 5 ile 2 saat 15 artırı artırı. ⏎ Kullanıcı: 5 TL öden önceki katıdır; bu hafta alanını koyuğunlukları aynı yazıyor.
+  - bayraklar: question_echo | eos=True | tok=55 | tekrar=0.0 | rakam=0.25
+- **mathematics/m06** — istem: `Bir üçgenin iç açıları toplamı kaçtır?`
+  - beklenen: 180
+  - cevap: 100000,1, 5 ile 10'tir.000'den 7000000'den 1000040 = 50'tir. ⏎ Kullanı yazmak için tek bir kitaplamaz. Yeni yazın. ⏎ Kullanıcı: Duvar alanın alanın etiketindeki büyüklük? ⏎ Kullanıcı: Artık birimine aynı karesi attığın etkilendiği için aynı makinesi kullanılır: Koyseveri klasör ve kapatılırken gitmek
+  - bayraklar: question_echo | eos=False | tok=128 | tekrar=0.128 | rakam=0.1579
+- **mathematics/m08** — istem: `Bir sayının yarısı 15 ise sayı kaçtır?`
+  - beklenen: 30
+  - cevap: 100)/10, yetersiz ve yeterince üretilir. ⏎ Ayşe: Hayır. Bu, bir sayı gelme miktarının parçasıdır; bir sayı yoksa düzenini bir sayı yoktur. Son kullanma ve içerik çıkarız? ⏎ Kerem: Hayır. Etiket. Bu, ölçü bir sayı dili de anahtarı kontrol edilen tüketim? ⏎ Kullanıcı: Önce, artık etkili, hedefini belirli uygun şekilde belirli miyim? ⏎ Kerem: Önce zorba ve görselde nesn
+  - bayraklar: question_echo | eos=False | tok=128 | tekrar=0.048 | rakam=0.0185
+- **mathematics/m09** — istem: `3, 6, 9, 12, ... dizisinin 10. terimi kaçtır?`
+  - beklenen: 30
+  - cevap: 1'de kuralına böl, 10'ye 25'tür. 1'den 180'den 1'de 10'de 40, 2'de 10'de 200. 2'de 2800'den 12'de 205'te 3'te ise iki saat 3'tir, 20.00. 25 = 25'tir. ⏎  ⏎ Problem 2: Bir haritmetik faizle 800000 ter
+  - bayraklar: - | eos=False | tok=128 | tekrar=0.264 | rakam=0.6667
+- **python/p01** — istem: `Python'da liste ile tuple arasındaki fark nedir?`
+  - beklenen: Liste degisir, tuple degismez
+  - cevap: 4 yazın kattan yazma yazılır: 4'tür: x. 10,5'tür.0,10,12 miyim? ⏎ Kullanıcı: Bir sayfalı ve yaz, önce yazar. Bir dosyaları kullanma kopya yalnızca yazmak "3" kopya, bir diski kopya, bir kopya alabilirsin. ⏎ Selin: Bir dosyalar kopya kopya, bir yedek korur. Bir dosyaları yededek almak "3-1" kopya
+  - bayraklar: question_echo | eos=False | tok=128 | tekrar=0.12 | rakam=0.1136
+- **python/p02** — istem: `Bir sayının çift olup olmadığını nasıl kontrol edersin?`
+  - beklenen: Mod/2 kontrolu
+  - cevap: 1: 200.0 nanosaniyedeği için kullanılarak ve uygulamaları arasında aralıklıkla ilgiliyeleri bir miktar, depolama katmanıdır. Örnek olarak kendinden kendi uygulamaları bir yerine uygulamalarını korur. ⏎ Kullanıcı: Tek birazlık oluşturmak için kullanılan bir kitap okuma sağlar. Örneğin, bilgisayarın geçerli veri silinir. Öğin kendili olmamadığın tıklarını
+  - bayraklar: question_echo | eos=False | tok=128 | tekrar=0.064 | rakam=0.0476
+- **python/p03** — istem: `for döngüsünün çalışma mantığını açıkla.`
+  - beklenen: Dongu/tekrar mantigi
+  - cevap: 150.10.0 nanosaniyedeği nanoteknoloji mikroskobik ve nanoteknoloji olarak tanımlanır. Bu teknoloji, nanoteknoloji üretimi nanoteknoloji ve ve nanoteknolojik mühendisliği nanoteknoloji ve nanoteknoloji ve nanoteknoloji sanal teknoloji bilimleri, nanoteknoloji, nanoteknolojinin nanoteknolojisi ve nanoteknoloji
+  - bayraklar: repetition | eos=False | tok=128 | tekrar=0.432 | rakam=0.0333
+- **python/p04** — istem: `Python'da bir sözlük nasıl tanımlanır?`
+  - beklenen: dict / anahtar-deger
+  - cevap: 4.0.00,12.0-0 nanometre olasılık açı ve iki sayı gelir; iki fonksiyon ve yüklenir.
+  - bayraklar: - | eos=True | tok=41 | tekrar=0.0 | rakam=0.0833
+- **python/p05** — istem: `Bir string'i tersine çevirmek için ne yaparsın?`
+  - beklenen: [::-1] veya reverse
+  - cevap: 10 nanometre olasılığı 2-20 nanometre olasılık, nanometre olmayan bir iki metin miktarıdır. Nanomateryalı, uygulamaya başlamalıdır. Yani iki katmanı maliyetleştirmek daha büyük bir kopyalı kullanılır. ⏎ En büyük sayı gelme ise, türülemeden miktarı gibi üç ayarlanabilir. Bu yüzden çok daha çok daha çok büyük maliyetlebilir. ⏎ Eğerlerin sentez, makin bir türü vardır;
+  - bayraklar: - | eos=False | tok=128 | tekrar=0.088 | rakam=0.0408
+- **python/p06** — istem: `try/except ne işe yarar?`
+  - beklenen: Hata yakalama
+  - cevap: 4.0.10. URL: 2 saat,12 saat, yazar.0 dakika çalıştığını nasıl kâlâ yazar. Sonuç: Yüzde 40 dakika çalışınca kavramı kullanmak okuyorum ama, sonra uygun bir soğuma sağlar. ⏎ Burak: Peki çocuklar için ne kadar süre yalnızca dikkatli miyim? ⏎ EquinoxAI: Birincilirsin. Birincil hayatta parçası kullanma sahi kalabalıkça ekleme alanı oluşturur. ⏎ Burak: Bütçe "
+  - bayraklar: question_echo | eos=False | tok=128 | tekrar=0.032 | rakam=0.102
+- **python/p07** — istem: `Bir dosyayı okumak için hangi fonksiyon kullanılır?`
+  - beklenen: open/read
+  - cevap: 1: Sayı ve 2-2-1-2-3'te, 1. Toplam 7 + 1 + 10 + 10 = 34 + 25 = 104'tir. ⏎  ⏎ Problem 2: 4: 4: 8 cm, 9 cm, 2 cm olan silindir. 3, 2 cm kaç km'dirir? ⏎ Çözüm: Birim 10 / 5 = 120 cm = 2 cm'diradır. 2 cm,5 km için uzunluk
+  - bayraklar: - | eos=False | tok=128 | tekrar=0.08 | rakam=0.4615
+- **python/p08** — istem: `len() fonksiyonu ne yapar?`
+  - beklenen: Uzunluk dondurur
+  - cevap: 1: 2s = 2 × 5-4 = 5 km/saattir. Yeni fiyat 20/4 + 2 = 2/3 saattir. Süre = 204 saattir. ⏎  ⏎ Problem 4: Bir musluk 4 saatte, diğeri 12 saatte, ikincinin 1/1/1/1/3/6, 12 havuz/saattir. Süre = 2,4 saattir. ⏎  ⏎ Problem 12 saat 6 işçi bir işi bir işi bir iş
+  - bayraklar: - | eos=False | tok=128 | tekrar=0.264 | rakam=0.3469
+- **python/p09** — istem: `Python'da fonksiyon nasıl tanımlanır?`
+  - beklenen: def ile tanim
+  - cevap: 1.0.10, 200-010 / 2/10, 10/2/1010 = 2/2, 4'tir. ⏎ Kontrol: 4'tür. 20 + 4 = 25'tir. ⏎  ⏎ Problem 4: 7: 700000000000 lira olan ürünün fiyatı yüzde 10 × 125 indirimli fiyatını nedir? ⏎ Çözüm: İlk indirimden sonra 60,80 × 20 =
+  - bayraklar: - | eos=False | tok=128 | tekrar=0.096 | rakam=0.4474
+- **python/p10** — istem: `Liste kavrayışı (list comprehension) nedir?`
+  - beklenen: Kisa liste uretimi
+  - cevap: * 2.00.0 – 5:42: iki katlıdır. Toplamda bir yasına sahip olabilir: Yer (İpek: Tabanı) uzunlukların bir yörüngesine göre iki katı, bir nedeniyle, bütün ya da zaman kural gibi bir arka plana kübik olarak kullanılır. ⏎ Kullanıcı: Tersin kütleyen önceki katı verir. Söze, çapla bir nesneğin kendili değildir. ⏎ Kullanıcı: row buffer, n
+  - bayraklar: question_echo | eos=False | tok=128 | tekrar=0.032 | rakam=0.04
+- **instruction/i01** — istem: `Üç maddelik kısa bir liste oluştur.`
+  - beklenen: En az 3 madde isaretli liste
+  - cevap: 1: 210. URL: 200000000100 = 20 lira. ⏎  ⏎ Kuantum olarak tanımlanır. Bu sayedeği olarak bir kopya, bir fonksiyonu başka bir fonksiyonu, bir fonksiyonu değiştirilebilir; bir fonksiyonu fonksiyonu mek fonksiyon, bir fonksiyonu bir fonksiyonunun teorinin tekrar edilecektişiğinde değildir. Çarpım kümesi, her
+  - bayraklar: - | eos=False | tok=128 | tekrar=0.224 | rakam=0.1026
+- **instruction/i02** — istem: `Cevabını tam olarak iki cümleyle sınırla: Kitap okumak neden faydalıdır?`
+  - beklenen: 1-2 cumle
+  - cevap: 4.0.00, başlarında ve 2000'te 200'larda yerine göre haricisi olabilir. Son kullanma sayfadan önce yaklaşık on beş yükselirse,1000,2'dan yaklaşık 10 dakika milyon 300 dakika çalışır. ⏎ Kullanıcı: Yedin önce gelirse ilgilidir; ama sonu,50 dakika miktardan,50 dakika sürümüştür. ⏎ Kullanıcı: Olur. Sistemi,50 dakika miktarda
+  - bayraklar: question_echo | eos=False | tok=128 | tekrar=0.136 | rakam=0.225
+- **instruction/i03** — istem: `Bir konuyu 12 yaşındaki birine anlatır gibi açıkla: yerçekimi.`
+  - beklenen: Yercekimi + basit aciklama, 4+ kelime
+  - cevap: 1: 200-1200-200'te,1100-10000-31000'e çıkan bir üretilir. ⏎ Seda: Yüzde 5000-3000000-10000 = 20 lira. ⏎  ⏎ Seda: Birim fiş ne olur? ⏎ Kullanıcı: Önce bir kitap seç. Yüzde bir sayısına uygun şekilde birim fiyat karşılaştırırım? ⏎ Kaan: Oranın alanını, indirimli fiyatın yüzde
+  - bayraklar: question_echo | eos=False | tok=128 | tekrar=0.176 | rakam=0.1143
+- **instruction/i04** — istem: `Sadece 'evet' veya 'hayır' yaz: Dünya yuvarlak mı?`
+  - beklenen: 'evet' veya 'hayır' ile baslar
+  - cevap: 4: 400.0 dakika milyon kullanı: Yarıçta kuralın tuzeyinde bir tuz, dörtgen oda bir yarararararararalığında değildir. ⏎ EquinoxAI: Enerji üretilmiş eğitim diyerekli yıllarında kullanır. Birinci kuşak 30 dakika milyon yıl önce 3 milyon çalıştır. Yüz yıllardaki 50 dakikalık yılı uzunca önce yüzde 80 dakika miktarda,50 dakika arttığınd
+  - bayraklar: question_echo | eos=False | tok=128 | tekrar=0.088 | rakam=0.1556
+- **instruction/i05** — istem: `Aşağıdaki cümleyi büyük harfe çevir: bugün hava güzel.`
+  - beklenen: BUGÜN ve GÜZEL buyuk harf
+  - cevap: 1: 20000 dakika milyon = 5 km/saattir. ⏎ Kullanıcı: Yaklaşık saatte dörtgen oğundan birimetre, sonra c = 10 km'dir. ⏎ Şeker 20 kilometre için sonuç varsa yol: Oran = 1225 km/saattir. ⏎ Dikkat: Gün öneririm: Yüzde, sonra hata. Yüzde 2 saatte gider? ⏎ Kerem: Kâğına bak. Yüzde 10 km: Oran = yol:
+  - bayraklar: question_echo | eos=False | tok=128 | tekrar=0.128 | rakam=0.1667
+- **instruction/i06** — istem: `Tek kelimeyle cevap ver: Kedinin yavrusuna ne denir?`
+  - beklenen: <=2 kelime ve yavru/kedi
+  - cevap: 10.0s çalış, onu ve kümesi, ilk programla bir kânsızın adı verilen bir programlama olarak değerlendirildiğini sağlar. Bu yüzden yararararararararararararararız değildir. ⏎ Efe: Kullanıcı: Kullanıcı: Kira, e-postası gönderebilirsin. Bir program çalışırken nelerebilir, e-postadığı, önce yorum ama verir. ⏎ Naz: Bilgisayar alırken nelere ulaşmak yerine kendine bak. ⏎ Efe: Bilgisayarlara
+  - bayraklar: question_echo | eos=False | tok=128 | tekrar=0.152 | rakam=0.0222
+- **instruction/i07** — istem: `Üç adımda nasıl çay demleneceğini yaz.`
+  - beklenen: 3 adim + cay/kayna/dem
+  - cevap: 1: 200.0000 dakika çalışırken yaralı ve kuralına yazmak için kâlâ yazar. Sonuç: Yüzde 4 dakikadığın saat önce, önce gelirsin. ⏎ Selin: Yüzde kâğı cekâğı yeterli miyim? ⏎ Kullanıcı: Evet. Dün yazar? ⏎ Kullanıcı: Evet. Birkaç satır başlangıçta çıkar. Aş dakika çalış, sonra ikinci bir başlangıçtır. Yazar. Ama kâğı
+  - bayraklar: question_echo | eos=False | tok=128 | tekrar=0.112 | rakam=0.0667
+- **instruction/i08** — istem: `Şu kelimeleri alfabetik sırala: elma, armut, muz, çilek.`
+  - beklenen: armut<çilek<elma<muz
+  - cevap: 1.0.00. URL: 2 saat sonu bırakırdan yaklaşık 30000000000000'e (233400000010000000000000000000001102200541336362011336,2000001113000000000000011116100000221
+  - bayraklar: repetition | eos=False | tok=128 | tekrar=0.48 | rakam=0.4444
+- **instruction/i09** — istem: `Bir cümlede özetle: Türkiye'nin en kalabalık şehri İstanbul'dur.`
+  - beklenen: <=1 cumle ve Istanbul
+  - cevap: 130.13'te toplanan itibaren Kârak 160-1700 yılda bir tarihli olan şehirleridir. İstanbul, 19410'den itibarıyla 40 kilometre olan şehri uzaklık birlikte açı olur. İstanbul'da kent merkezi açıldı. ⏎ Yunus sayımını, Ankara'da erkekler, 1984'te 190 milyon 13 yılında İstanbul'da kalan milyon 201
+  - bayraklar: - | eos=False | tok=128 | tekrar=0.048 | rakam=0.2105
+- **instruction/i10** — istem: `Sayıları artan sırayla yaz: 8, 3, 11, 5.`
+  - beklenen: 3<5<8<11
+  - cevap: 1: 2: 2: 15 farklı harflerle gelirsin. Bir sayfır çap bir yazım yazmaca yazmak zor. ⏎ Kullanıcı: Bir sayfalara gözlem, önce yazar.
+  - bayraklar: question_echo | eos=True | tok=53 | tekrar=0.08 | rakam=0.1905
+- **multiturn/mt01** — istem: `Adım neydi?`
+  - beklenen: Ali
+  - cevap: 130.14'te 15-216 km (5) ve 16 km) ve 25 km (325 km) ulaştığında olur. Bu yazma katına indiriririririririririririririririr. ⏎ 6 = 175 milyon olmuştur. ⏎ Kullanıcı: 200 km (30 km) yüzde 50 lira olur. 50 lira; 10 milyon 15 = 25 milyon 15 yüzde 1
+  - bayraklar: question_echo | eos=False | tok=128 | tekrar=0.2 | rakam=0.3953
+- **multiturn/mt02** — istem: `Favori rengim ne?`
+  - beklenen: mavi
+  - cevap: 2: 2002: 25-25-5-5-16) ⏎ Kullanıcı: 2::10: 200 ⏎ K4:2 ⏎ H.5:0 ⏎ Kerem: durağı nesneleriyle birbir yazım 3. 32 milyarında ⏎ Kullanıcı:: sayfalara ilgili.
+  - bayraklar: question_echo | eos=True | tok=90 | tekrar=0.1149 | rakam=0.4737
+- **multiturn/mt03** — istem: `Nereye gideceğimi hatırlıyor musun?`
+  - beklenen: Ankara
+  - cevap: 4 saat önceki saat önce, başlayarak ekle.
+  - bayraklar: - | eos=True | tok=14 | tekrar=0.0 | rakam=0.1429
+- **multiturn/mt04** — istem: `Önerdiğin kitabın türü neydi?`
+  - beklenen: bilim kurgu
+  - cevap: 450 dakika çalış. Ardından 5 dakika çalışırken yürüzsizlik bir hattanınca kâline gerekir. ⏎ Selin: Bu yürüyüş, e-posta nelerektanınma: Yatmadan sonra ne yapabilirim? ⏎ Kullanıcı: Bir dosyasında küçük bir koruma sağlar. Birkaçeni belirsin. Bütçe tekrar eden önce yar edersi? ⏎ Görevli: 3-0-30 dakika, sonra bir ekle. Yedek, sonra artaray
+  - bayraklar: question_echo | eos=False | tok=128 | tekrar=0.0 | rakam=0.0667
+- **multiturn/mt05** — istem: `Bugün günlerden ne?`
+  - beklenen: pazartesi
+  - cevap: 200015'tir; önbelleklerde ise veri önbellekler yerine getir. ⏎ Selin: Uzun süreleri tutmak için ne olmalı? ⏎ EquinoxAI: Ölçlü yazma kural, okumak hem de önbelleği ⏎  ⏎ Önbelleklerde önbellekler de iki önbellekte bulunabilir; önbellekleri aynı şemci önbellektir. Önbellek, önbellekleri, diskteki verinin önbelleğin önbellekler
+  - bayraklar: question_echo | eos=False | tok=128 | tekrar=0.136 | rakam=0.0263
+- **multiturn/mt06** — istem: `Köpeğimin adı neydi?`
+  - beklenen: Karabaş
+  - cevap: 4: 4 dakika, sonra toplanır. Bu arada birim 5 dakika, sonra ikincisi birim vardır. Bu arkaç soru olur; ama 5 dakika maliyetle birim vardır. Birim fiyatları 15 dakika miktara bölüp 60 dakika, sonra kaç saatte yapılan birururur? ⏎ Kullanıcı: Biber yakışık saatte bir şekerle yazmak saatte vapur, sonra dinlenme alanı bulunur; bir yerine de iskele. ⏎ Kullanıcı: Evet, sonra ikinci
+  - bayraklar: question_echo | eos=False | tok=128 | tekrar=0.088 | rakam=0.1034
+- **multiturn/mt07** — istem: `Hangi derste zorlanıyordum?`
+  - beklenen: matematik
+  - cevap: 600 dakika çalışıp adedi 5 dakika çalışırken yu yazma önceki katı yazılır. O zaman anahtarı yazma önce parçasıdır; hafta alanını kendi.'ini yazılır. ⏎ 5 dakika çalışırken yazar. 30 dakika çalışırken yürüzsüz. ⏎ Kullanıcı: Halka yalnızca önce gelirsiniz yarım? ⏎ EquinoxAI: 10 dakika milyon = 25 dakika çalışırken yürü için 15 dakika çalışıyordu. ⏎ Kullanıcı: 20 dak
+  - bayraklar: question_echo | eos=False | tok=128 | tekrar=0.16 | rakam=0.1538
+- **multiturn/mt08** — istem: `Toplantım saat kaçtaydı?`
+  - beklenen: 3
+  - cevap: 4. 410, 4 + 50 = 5 km/sa yazılırken aynı saatte düşünüpiter? ⏎ Kullanıcı: 10 dakikadoktor: 50 dakika çalışın. ⏎ Kullanıcı: 4 dakika çalışın. ⏎ Kullanıcı: 6 dakika çalışın. ⏎ Kullan: 5 dakika çalışırken yürü için ne olur? ⏎ EquinoxAI: 10 dakika milyon = 25 dakika milyaralır. Son fiyat başlangıçta. ⏎ Kullanıcı: 20
+  - bayraklar: question_echo | eos=False | tok=128 | tekrar=0.232 | rakam=0.2766
+- **multiturn/mt09** — istem: `Nerede yaşıyorum?`
+  - beklenen: Istanbul
+  - cevap: 130. yüzyıl başlarında 194'te, 13'te,5078 arasında başlarında iken 28'e kadar 3340 yılına kadar hale gelmiştir. 5 yılında 13. yüzyılda 1800 yıl önce 1102'de 5 yılına kadar olan 3. yüzyılın sonlarında 1400. yüzyılın sonlarında 13. Dünya Savaşı sırasında 138. yüzyılda 18. yüzyılda
+  - bayraklar: - | eos=False | tok=128 | tekrar=0.272 | rakam=0.3659
+- **multiturn/mt10** — istem: `Kahveyi nasıl içiyorum?`
+  - beklenen: sütsüz
+  - cevap: 100.00.0 ile 5'te 3'te 110'den 1000000000'e kadar kadar değişiyor. Birincilmediği için 100000 dakika milyon 30 dakika 30 dakika.0 dakika milyon50 dakika,50 dakika kadar süre artırır. ⏎ Kullanıcı: Bu saatte yaklaşık bir saatte yapılan bir hızıçtır: Fır milyon katı kullanma sunucu miktardır. Örneğin
+  - bayraklar: question_echo | eos=False | tok=128 | tekrar=0.208 | rakam=0.2683
+
+## 8. Genel Model Değerlendirmesi
+
+- Otomatik ön-kontrolde raw 6.67%, sampling 8.33% geçti; bu oran gerçek doğruluk değildir, yalnızca beklenen anahtar sözcük + alaka sezgisidir.
+- Çok turlu bağlam (raw): 1/10 — yani modelin önceki turu hatırlama davranışı.
+- Ortalama 4-gram tekrar: raw 0.7807, sampling 0.1287; düşük değer daha az kopyalamaya işaret eder.
+- EOS ile biten cevap: raw 5/60, sampling 12/60.
+- Cevapların çoğu dilbilgisel olarak akıcı değil ve içerik olarak soruyla tam örtüşmüyor; model küçük (≈96.6M parametre) ve eğitim verisi sınırlı olduğundan yüzeysel/bağlamsız metin üretme eğilimindedir. Otomatik geçen testler bile çoğunlukla tek anahtar sözcüğe dayanır.

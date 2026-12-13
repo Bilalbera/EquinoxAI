@@ -1,0 +1,46 @@
+======================================================================
+MODEL INFERENCE RESULTS
+======================================================================
+
+--- Prompt 1: Merhaba! [greeting] ---
+Generated text: Tür;
+Ayrıca bak:
+
+Tür: "İzın
+...
+Ayrıca bakı
+Çözüm:
+Bil
+Doğu 12. Dış
+...
+Kontrol:
+>>>(x1 / (4, x = 1, 9:
+2.20 = - 10.
+50 + 7
+New tokens: 80
+EOS hit: False
+
+--- Prompt 2: Türkiye'nin başkenti neresidir? [capital] ---
+Generated text: İmparın ve çevresinde aralır.
+New tokens: 13
+EOS hit: True
+
+--- Prompt 3: 2 + 2 kaç eder? [math] ---
+Generated text: 3 = 15, 110 kaçür; iki farklı bir sayılımları 5 × 2: 2 = 10 = 10 lira olur. (2 × 5 = 6 = 10, 1, 150. 3,2 × 5 - 5,6,20'tir.
+New tokens: 80
+EOS hit: False
+
+--- Prompt 4: Python'da liste nedir? [python] ---
+Generated text: 2, 4 ve 1 = 5 × 6 = 2 = 2 + 2,1 + 5: 3, 4² = 4 × 0 × 2 = 2 × toplam 5. Kuz 5 = 110, 2 + 9,5, 2; 4,3/3't
+New tokens: 80
+EOS hit: False
+
+--- Prompt 5: Fotosentez nedir? [photosynthesis] ---
+Generated text: Yaları kullanılır: Evet, sonra küçük birim, iki iki farklı bir öngilizce: Uzun bir değişim.
+New tokens: 29
+EOS hit: True
+
+--- Prompt 6: İstanbul ile Ankara arasındaki farklar nelerdir? [geography] ---
+Generated text: Yaş.
+New tokens: 4
+EOS hit: True

@@ -1,0 +1,353 @@
+{
+  "timestamp": "2026-12-09 01:20:42",
+  "device": "cuda",
+  "elapsed_seconds": 208.9,
+  "passed": 42,
+  "failed": 0,
+  "total": 42,
+  "results": [
+    {
+      "test": "jsonl_integrity",
+      "passed": true,
+      "detail": "9738 rows, 0 problems"
+    },
+    {
+      "test": "record_schema",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "empty_records",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "manifest_paths",
+      "passed": true,
+      "detail": "8 documents"
+    },
+    {
+      "test": "manifest_counts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "manifest_categories",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "exact_duplicates",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "test": "normalized_duplicates",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "test": "near_duplicates_internal",
+      "passed": true,
+      "detail": "0 pairs (>=10 kelime); ornek=[]"
+    },
+    {
+      "test": "math_prompt_unique",
+      "passed": true,
+      "detail": "en sik soru 1 kez"
+    },
+    {
+      "test": "leak_exact",
+      "passed": true,
+      "detail": "0/970"
+    },
+    {
+      "test": "leak_normalized",
+      "passed": true,
+      "detail": "0/970"
+    },
+    {
+      "test": "leak_same_question",
+      "passed": true,
+      "detail": "0/970"
+    },
+    {
+      "test": "leak_near_duplicate",
+      "passed": true,
+      "detail": "0/970; ornek=[]"
+    },
+    {
+      "test": "leak_cross_category",
+      "passed": true,
+      "detail": "0 shared texts"
+    },
+    {
+      "test": "category_split_coverage",
+      "passed": true,
+      "detail": "{\"qa_chat\": [87, 9], \"general_knowledge\": [225, 24], \"mathematics_logic\": [7411, 823], \"coding_programming\": [238, 26], \"science_technology\": [117, 13], \"instruction_following\": [361, 40], \"english_translation\": [231, 25], \"technical_explanations\": [98, 10]}"
+    },
+    {
+      "test": "uniqueness_ratio",
+      "passed": true,
+      "detail": "1.0000"
+    },
+    {
+      "test": "arithmetic_recheck",
+      "passed": true,
+      "detail": "6817 checked, 0 wrong, 1417 other, 0 eski kayit desensiz"
+    },
+    {
+      "test": "fraction_recheck",
+      "passed": true,
+      "detail": "190 checked, 0 wrong"
+    },
+    {
+      "test": "percent_recheck",
+      "passed": true,
+      "detail": "94 checked, 0 wrong"
+    },
+    {
+      "test": "python_code_executes",
+      "passed": true,
+      "detail": "160/160 ok; ilk=[]"
+    },
+    {
+      "test": "tokenizer_vocab",
+      "passed": true,
+      "detail": "248077"
+    },
+    {
+      "test": "special_token_ids",
+      "passed": true,
+      "detail": "{\"<|endoftext|>\": 248044, \"<|im_start|>\": 248045, \"<|im_end|>\": 248046}"
+    },
+    {
+      "test": "tokenizer_roundtrip",
+      "passed": true,
+      "detail": "0 failures"
+    },
+    {
+      "test": "token_id_bounds",
+      "passed": true,
+      "detail": "0 out of range"
+    },
+    {
+      "test": "mask_alignment",
+      "passed": true,
+      "detail": "0/24 misaligned"
+    },
+    {
+      "test": "mask_prompt_excluded",
+      "passed": true,
+      "detail": "14 prompt tokens"
+    },
+    {
+      "test": "mask_eos_kept",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "mask_no_shift",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "dataset_loading",
+      "passed": true,
+      "detail": "{\"qa_chat\": 87, \"general_knowledge\": 225, \"mathematics_logic\": 7411, \"coding_programming\": 238, \"science_technology\": 117, \"instruction_following\": 361, \"english_translation\": 231, \"technical_explanations\": 98}"
+    },
+    {
+      "test": "validation_batches",
+      "passed": true,
+      "detail": "4 batches"
+    },
+    {
+      "test": "train_batch_mask",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "checkpoint_files",
+      "passed": true,
+      "detail": "{\"equinoxai_v5.pt\": 1670.2, \"equinoxai_v5_best.pt\": 1670.2}"
+    },
+    {
+      "test": "checkpoint_config_match",
+      "passed": true,
+      "detail": "{\"vocab_size\": 248077, \"d_model\": 512, \"n_layers\": 6, \"n_heads\": 8, \"ffn_dim\": 2048, \"max_seq_len\": 1000}"
+    },
+    {
+      "test": "checkpoint_fields",
+      "passed": true,
+      "detail": "step=1000"
+    },
+    {
+      "test": "checkpoint_finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "benchmark_rejects_template",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "benchmark_accepts_relevant",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "loss_metrics_separate",
+      "passed": true,
+      "detail": "{\"assistant_answer_loss\": 10.285811, \"all_token_loss\": 10.893785, \"assistant_tokens\": 3527, \"all_tokens\": 8000}"
+    },
+    {
+      "test": "synthetic_training_step",
+      "passed": true,
+      "detail": "loss=12.5547"
+    },
+    {
+      "test": "no_known_bad_content",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "test": "max_answer_share",
+      "passed": true,
+      "detail": "0.0773"
+    }
+  ],
+  "per_category": {
+    "qa_chat": {
+      "rows": 96,
+      "train": 87,
+      "validation": 9,
+      "unique_answers": 96,
+      "tokens": 4500
+    },
+    "general_knowledge": {
+      "rows": 249,
+      "train": 225,
+      "validation": 24,
+      "unique_answers": 249,
+      "tokens": 9113
+    },
+    "mathematics_logic": {
+      "rows": 8234,
+      "train": 7411,
+      "validation": 823,
+      "unique_answers": 8224,
+      "tokens": 284710
+    },
+    "coding_programming": {
+      "rows": 264,
+      "train": 238,
+      "validation": 26,
+      "unique_answers": 264,
+      "tokens": 14179
+    },
+    "science_technology": {
+      "rows": 130,
+      "train": 117,
+      "validation": 13,
+      "unique_answers": 130,
+      "tokens": 5311
+    },
+    "instruction_following": {
+      "rows": 401,
+      "train": 361,
+      "validation": 40,
+      "unique_answers": 283,
+      "tokens": 19454
+    },
+    "english_translation": {
+      "rows": 256,
+      "train": 231,
+      "validation": 25,
+      "unique_answers": 256,
+      "tokens": 9722
+    },
+    "technical_explanations": {
+      "rows": 108,
+      "train": 98,
+      "validation": 10,
+      "unique_answers": 108,
+      "tokens": 4303
+    }
+  },
+  "checkpoints": {
+    "equinoxai_v5.pt": {
+      "sha256": "b951375029003a3171882e2f5e26fe720e8d428cdb9e38cca33b427e6b5fd4d6",
+      "mtime": 1796765166.4034047,
+      "size_mb": 1670.2
+    },
+    "equinoxai_v5_best.pt": {
+      "sha256": "ccbdc70b465608ed3ddcabd46b0dbcabbca4dde13d43f8f4df6018e8035849d3",
+      "mtime": 1796765157.9463272,
+      "size_mb": 1670.2
+    }
+  },
+  "dataset_summary": {
+    "source_count": 8,
+    "duplicate_sources": 0,
+    "cache_id": "ede6f4c4162e99ae",
+    "cache_version": "token-cache-v5",
+    "cache_metadata_status": "missing",
+    "cache_index": "written",
+    "stale_cache_files_discarded": 0,
+    "tokenizer_fingerprint": {
+      "fingerprint_version": "tokenizer-fingerprint-v1",
+      "tokenizer_sha256": "2495c99f8cb85c286c11867e4dc49852dfa02c7efa696a3dcafc1a216b498f8e",
+      "sha256_source": "file",
+      "vocab_size": 248077,
+      "pad_id": 248044,
+      "bos_id": 248045,
+      "eos_id": 248046,
+      "cache_eos_id": 248046
+    },
+    "train_documents": {
+      "qa_chat": 87,
+      "general_knowledge": 225,
+      "mathematics_logic": 7411,
+      "coding_programming": 238,
+      "science_technology": 117,
+      "instruction_following": 361,
+      "english_translation": 231,
+      "technical_explanations": 98
+    },
+    "validation_documents": {
+      "qa_chat": 9,
+      "general_knowledge": 24,
+      "mathematics_logic": 823,
+      "coding_programming": 26,
+      "science_technology": 13,
+      "instruction_following": 40,
+      "english_translation": 25,
+      "technical_explanations": 10
+    },
+    "train_tokens": {
+      "qa_chat": 4159,
+      "general_knowledge": 8456,
+      "mathematics_logic": 263891,
+      "coding_programming": 12999,
+      "science_technology": 4853,
+      "instruction_following": 17906,
+      "english_translation": 9029,
+      "technical_explanations": 3957
+    },
+    "validation_tokens": {
+      "qa_chat": 437,
+      "general_knowledge": 906,
+      "mathematics_logic": 29053,
+      "coding_programming": 1444,
+      "science_technology": 588,
+      "instruction_following": 1949,
+      "english_translation": 949,
+      "technical_explanations": 454
+    },
+    "categories_without_validation": [],
+    "invalid_documents": 0,
+    "too_short_documents": 9738,
+    "token_cache": "C:\\Users\\musab\\OneDrive\\Belgeler\\VisualStudioCode\\EquinoxAI\\Equinox AI\\v1\\training\\data_v5_clean\\.token_cache\\ede6f4c4162e99ae"
+  }
+}

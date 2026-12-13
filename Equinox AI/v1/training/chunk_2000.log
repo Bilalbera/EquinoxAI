@@ -1,0 +1,29 @@
+C:\Users\musab\OneDrive\Belgeler\VisualStudioCode\EquinoxAI\Equinox AI\v1\training\train_chunks.py:107: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  scheduler.step()
+=== CHUNK TRAIN ===
+source: C:\Users\musab\AppData\Local\EquinoxAI\checkpoints_final\equinoxai_v5_10k_latest.pt (step 1800)
+checkpoint dir: C:\Users\musab\AppData\Local\EquinoxAI\checkpoints_final
+start_step=1800 target=2000 chunk=200
+batch=2 grad_accum=8 amp=bf16
+step 1801/2000 loss 1.3699 grad 0.5617 lr 0.00007377 t 2.62s gpu 3.10GB
+step 1810/2000 loss 1.4031 grad 0.6430 lr 0.00007371 t 1.45s gpu 3.10GB
+step 1820/2000 loss 1.2487 grad 0.5598 lr 0.00007364 t 1.43s gpu 3.10GB
+step 1830/2000 loss 1.3435 grad 0.5549 lr 0.00007357 t 1.52s gpu 3.10GB
+step 1840/2000 loss 1.3452 grad 0.6668 lr 0.00007350 t 1.49s gpu 3.10GB
+step 1850/2000 loss 1.1669 grad 0.5383 lr 0.00007343 t 1.36s gpu 3.10GB
+step 1860/2000 loss 1.2266 grad 0.6254 lr 0.00007336 t 1.37s gpu 3.10GB
+step 1870/2000 loss 1.2215 grad 0.5447 lr 0.00007329 t 1.40s gpu 3.10GB
+step 1880/2000 loss 1.2251 grad 0.6277 lr 0.00007322 t 1.34s gpu 3.10GB
+step 1890/2000 loss 1.3631 grad 0.6315 lr 0.00007315 t 1.35s gpu 3.10GB
+step 1900/2000 loss 1.1948 grad 0.6499 lr 0.00007308 t 1.45s gpu 3.10GB
+step 1910/2000 loss 1.3176 grad 0.5889 lr 0.00007301 t 1.93s gpu 3.10GB
+step 1920/2000 loss 1.1762 grad 0.5788 lr 0.00007294 t 1.43s gpu 3.10GB
+step 1930/2000 loss 1.1779 grad 0.6184 lr 0.00007287 t 1.45s gpu 3.10GB
+step 1940/2000 loss 1.1632 grad 0.6278 lr 0.00007280 t 1.40s gpu 3.10GB
+step 1950/2000 loss 1.1919 grad 0.5891 lr 0.00007273 t 1.45s gpu 3.10GB
+step 1960/2000 loss 1.1384 grad 0.6209 lr 0.00007265 t 1.36s gpu 3.10GB
+step 1970/2000 loss 1.1992 grad 0.5821 lr 0.00007258 t 1.26s gpu 3.10GB
+step 1980/2000 loss 1.1987 grad 0.6133 lr 0.00007251 t 1.47s gpu 3.10GB
+step 1990/2000 loss 1.1643 grad 0.6644 lr 0.00007243 t 1.45s gpu 3.10GB
+step 2000/2000 loss 1.1363 grad 0.6009 lr 0.00007236 t 1.40s gpu 3.10GB
+chunk done: step 2000, saved C:\Users\musab\AppData\Local\EquinoxAI\checkpoints_final\chunk_02000.pt, 293.8s

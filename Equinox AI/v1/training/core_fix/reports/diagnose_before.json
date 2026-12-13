@@ -1,0 +1,709 @@
+{
+  "checkpoint": "C:\\Users\\musab\\OneDrive\\Belgeler\\VisualStudioCode\\EquinoxAI\\Equinox AI\\v1\\training\\checkpoints\\equinoxai_k3_chat_b_best.pt",
+  "sha256": "6db31d0a60e055a9da8ed592fb3e674e17c771351f7fc3a6d4d9d7ebee5734a7",
+  "size": 1751289523,
+  "step": 50,
+  "optimizer_step": 50,
+  "scheduler_total_steps": 200,
+  "best_macro_val_loss": 5.844832921262984,
+  "tokenizer": {
+    "fingerprint_version": "tokenizer-fingerprint-v1",
+    "tokenizer_sha256": "2495c99f8cb85c286c11867e4dc49852dfa02c7efa696a3dcafc1a216b498f8e",
+    "vocab_size": 248077,
+    "pad_id": 248044,
+    "eos_id": 248046,
+    "bos_id": 248045,
+    "special_tokens": {
+      "<|endoftext|>": 248044,
+      "<|im_start|>": 248045,
+      "<|im_end|>": 248046
+    },
+    "turkish_roundtrip": "Türkçe karakterler: çğıöşü ÇĞİÖŞÜ, 25 × 48 = 1200."
+  },
+  "mask_demo": {
+    "sample": "Kullanıcı: Merhaba.\nEquinoxAI: Merhaba! Nasılsın?",
+    "tokens": [
+      {
+        "id": 42,
+        "token": "K",
+        "keep": false
+      },
+      {
+        "id": 39763,
+        "token": "ullan",
+        "keep": false
+      },
+      {
+        "id": 82599,
+        "token": "ıcı",
+        "keep": false
+      },
+      {
+        "id": 25,
+        "token": ":",
+        "keep": false
+      },
+      {
+        "id": 8490,
+        "token": " Mer",
+        "keep": false
+      },
+      {
+        "id": 10259,
+        "token": "hab",
+        "keep": false
+      },
+      {
+        "id": 64,
+        "token": "a",
+        "keep": false
+      },
+      {
+        "id": 13,
+        "token": ".",
+        "keep": false
+      },
+      {
+        "id": 198,
+        "token": "\n",
+        "keep": true
+      },
+      {
+        "id": 23734,
+        "token": "Equ",
+        "keep": false
+      },
+      {
+        "id": 3204,
+        "token": "ino",
+        "keep": false
+      },
+      {
+        "id": 14252,
+        "token": "xA",
+        "keep": false
+      },
+      {
+        "id": 40,
+        "token": "I",
+        "keep": false
+      },
+      {
+        "id": 25,
+        "token": ":",
+        "keep": false
+      },
+      {
+        "id": 8490,
+        "token": " Mer",
+        "keep": true
+      },
+      {
+        "id": 10259,
+        "token": "hab",
+        "keep": true
+      },
+      {
+        "id": 64,
+        "token": "a",
+        "keep": true
+      },
+      {
+        "id": 0,
+        "token": "!",
+        "keep": true
+      },
+      {
+        "id": 36956,
+        "token": " Nas",
+        "keep": true
+      },
+      {
+        "id": 3649,
+        "token": "ı",
+        "keep": true
+      },
+      {
+        "id": 4577,
+        "token": "ls",
+        "keep": true
+      },
+      {
+        "id": 15642,
+        "token": "ın",
+        "keep": true
+      },
+      {
+        "id": 30,
+        "token": "?",
+        "keep": true
+      },
+      {
+        "id": 248046,
+        "token": "",
+        "keep": true
+      }
+    ],
+    "kept_text": "\n Merhaba! Nasılsın?",
+    "masked_text": "Kullanıcı: Merhaba.EquinoxAI:",
+    "keep_count": 11,
+    "total": 24
+  },
+  "format_equality": {
+    "training_text": "Kullanıcı: Merhaba.\nEquinoxAI: Merhaba! Nasılsın?",
+    "inference_prompt": "Kullanıcı: Merhaba.\nEquinoxAI:",
+    "inference_is_prefix_of_training": true,
+    "inference_prompt_ids": [
+      42,
+      39763,
+      82599,
+      25,
+      8490,
+      10259,
+      64,
+      13,
+      198,
+      23734,
+      3204,
+      14252,
+      40,
+      25
+    ],
+    "training_prefix_ids": [
+      42,
+      39763,
+      82599,
+      25,
+      8490,
+      10259,
+      64,
+      13,
+      198,
+      23734,
+      3204,
+      14252,
+      40,
+      25
+    ]
+  },
+  "numeric_audit": {
+    "assistant_answers": 656,
+    "numeric_answers_over_30pct": 33,
+    "numeric_ratio": 0.0503,
+    "worst": [
+      {
+        "share": 1.0,
+        "text": "32'dir."
+      },
+      {
+        "share": 0.667,
+        "text": "96'dır. 12 × 8 = 96."
+      },
+      {
+        "share": 0.625,
+        "text": "50'dir. 250 × 20 / 100 = 50."
+      },
+      {
+        "share": 0.6,
+        "text": "42'dir. 27'ye 10 ekleyince 37, 5 daha ekleyince 42 olur."
+      },
+      {
+        "share": 0.6,
+        "text": "47'dir. 84'ten 30 çıkarınca 54, 7 daha çıkarınca 47 kalır."
+      }
+    ]
+  },
+  "dataset_summary": {
+    "source_count": 26,
+    "duplicate_sources": 0,
+    "cache_id": "1ea5ad6e8cb6ce7b",
+    "cache_version": "token-cache-v3",
+    "cache_metadata_status": "missing",
+    "stale_cache_files_discarded": 0,
+    "tokenizer_fingerprint": {
+      "fingerprint_version": "tokenizer-fingerprint-v1",
+      "tokenizer_sha256": "2495c99f8cb85c286c11867e4dc49852dfa02c7efa696a3dcafc1a216b498f8e",
+      "sha256_source": "file",
+      "vocab_size": 248077,
+      "pad_id": 248044,
+      "bos_id": 248045,
+      "eos_id": 248046,
+      "cache_eos_id": 248046
+    },
+    "train_documents": {
+      "turkish_general_knowledge": 182,
+      "coding_programming": 34,
+      "mathematics_logic": 18,
+      "science_technology": 162,
+      "qa_chat": 272,
+      "technical_explanations": 77,
+      "english_other_languages": 233
+    },
+    "validation_documents": {
+      "turkish_general_knowledge": 20,
+      "coding_programming": 5,
+      "mathematics_logic": 2,
+      "science_technology": 22,
+      "qa_chat": 27,
+      "technical_explanations": 15,
+      "english_other_languages": 25
+    },
+    "train_tokens": {
+      "turkish_general_knowledge": 374240,
+      "coding_programming": 85565,
+      "mathematics_logic": 12790,
+      "science_technology": 321021,
+      "qa_chat": 43251,
+      "technical_explanations": 140547,
+      "english_other_languages": 362656
+    },
+    "validation_tokens": {
+      "turkish_general_knowledge": 45927,
+      "coding_programming": 11825,
+      "mathematics_logic": 1661,
+      "science_technology": 43888,
+      "qa_chat": 4593,
+      "technical_explanations": 23654,
+      "english_other_languages": 39158
+    },
+    "categories_without_validation": [],
+    "invalid_documents": 0,
+    "too_short_documents": 371,
+    "token_cache": "C:\\Users\\musab\\OneDrive\\Belgeler\\VisualStudioCode\\EquinoxAI\\Equinox AI\\v1\\training\\.token_cache_core\\1ea5ad6e8cb6ce7b"
+  },
+  "dataset_alignment": {
+    "mask_shape": [
+      1,
+      1000
+    ],
+    "target_shape": [
+      1,
+      1000
+    ],
+    "aligned": true,
+    "kept_positions": 604,
+    "total_positions": 1000,
+    "kept_ratio": 0.604,
+    "first_supervised_text": " Merdiven, asansör ve çöp alanı gibi yerlerde ortak kurallar belirlemek işe yarar. Kat malikleri toplantısında konuşulabilir.\n\n Evet, ama zorlamadan. Yaşlı bir komşuya marketten bir şey almak veya kısa bir sel"
+  },
+  "real_chat": {
+    "passed": 0,
+    "total": 6,
+    "meaningful": 6,
+    "eos_hits": 3,
+    "avg_repeat": 0.1053,
+    "avg_digits": 0.3508,
+    "results": [
+      {
+        "prompt": "Kullanıcı: Selam, nasılsın?\nEquinoxAI:",
+        "text": "Kısa bir, 5000) = 700126000001950 + 10436).\n200000000,0. 20000000 = 2000005006 × 200014\n20",
+        "tokens": 80,
+        "seconds": 1.48,
+        "eos": false,
+        "repeat": 0.2857,
+        "digits": 0.5714,
+        "empty": false,
+        "key": "greeting",
+        "question": "Selam, nasılsın?",
+        "passed": false
+      },
+      {
+        "prompt": "Kullanıcı: Bana kendini tanıtır mısın?\nEquinoxAI:",
+        "text": "Kısa bir, 50'da 1-70012: 30,91950 + 10436).\n20000000. Son\n14: 4.",
+        "tokens": 54,
+        "seconds": 0.543,
+        "eos": true,
+        "repeat": 0.0784,
+        "digits": 0.6364,
+        "empty": false,
+        "key": "self_intro",
+        "question": "Bana kendini tanıtır mısın?",
+        "passed": false
+      },
+      {
+        "prompt": "Kullanıcı: 25 × 48 kaçtır? İşlemini açıkla.\nEquinoxAI:",
+        "text": "Kısa bir diğer şekilde bir içine olan işli veritabanı yavaş yapım 2, daha daha da 2 + 10436).\nÇözüm: Kı.0: 10. 7 × 19000 = 6: 10, 106 × 20 × 14\nGü",
+        "tokens": 80,
+        "seconds": 0.956,
+        "eos": false,
+        "repeat": 0.026,
+        "digits": 0.3636,
+        "empty": false,
+        "key": "math_25x48",
+        "question": "25 × 48 kaçtır? İşlemini açıkla.",
+        "passed": false
+      },
+      {
+        "prompt": "Kullanıcı: Türkiye'nin başkenti neresidir?\nEquinoxAI:",
+        "text": "Kısa bir diğer şekilde birim ve bir işli veritabanı yavaş yapım.",
+        "tokens": 21,
+        "seconds": 0.208,
+        "eos": true,
+        "repeat": 0.0,
+        "digits": 0.0,
+        "empty": false,
+        "key": "capital",
+        "question": "Türkiye'nin başkenti neresidir?",
+        "passed": false
+      },
+      {
+        "prompt": "Kullanıcı: Python'da iki sayıyı toplayan fonksiyon yaz.\nEquinoxAI:",
+        "text": "Kısa bir, 50000.\nÇözüm:2: 3'ya'nin son sonu\n190436).\n20000000. Son\n14: 4.0000 = 2000005,06,'da,0014\nGü",
+        "tokens": 80,
+        "seconds": 0.857,
+        "eos": false,
+        "repeat": 0.1558,
+        "digits": 0.5333,
+        "empty": false,
+        "key": "python_func",
+        "question": "Python'da iki sayıyı toplayan fonksiyon yaz.",
+        "passed": false
+      },
+      {
+        "prompt": "Kullanıcı: Python'da bir liste nedir?\nEquinoxAI: Python'da liste, birden çok değeri tek bir değişkende tutan sıralı bir veri yapısıdır.\nKullanıcı: Bir önceki cevabında hangi programlama dilinden bahsettin?\nEquinoxAI:",
+        "text": "Kısa bir diğer şekilde bir içine olan işli verisi ve önbelleği ile yerini, daha daha da bu nedenle en büyük sonra sonra sonra sonra bir önbellekleri ve daha fazla çok daha daha, en bir önbellek ve en büyük bir şekilde karşılaştırır, çok da bir önbellek bir evren.",
+        "tokens": 73,
+        "seconds": 0.972,
+        "eos": true,
+        "repeat": 0.0857,
+        "digits": 0.0,
+        "empty": false,
+        "key": "context_followup",
+        "question": "Bir önceki cevabında hangi programlama dilinden bahsettin?",
+        "passed": false
+      }
+    ]
+  },
+  "benchmark_18": {
+    "label": "before",
+    "checkpoint": null,
+    "step": 50,
+    "macro_val_loss": 5.844832921262984,
+    "settings": {
+      "tokens": 96,
+      "temperature": 0.7,
+      "top_k": 40,
+      "top_p": null,
+      "repetition_penalty": null,
+      "no_repeat_ngram": 0
+    },
+    "passed": 4,
+    "total": 18,
+    "meaningful": 18,
+    "empty": 0,
+    "avg_tokens": 41.1,
+    "avg_seconds": 0.376,
+    "avg_repeat": 0.0226,
+    "avg_digits": 0.1296,
+    "ran_to_max": 3,
+    "eos_hits": 15,
+    "results": [
+      {
+        "key": "daily_greeting",
+        "group": "1. Günlük sohbet",
+        "prompt": "Merhaba, nasılsın?",
+        "expectation": "selamlamaya Türkçe, en az 3 kelime, sayı yığını yok",
+        "text": "Kısa bir, 50000.",
+        "tokens": 12,
+        "seconds": 0.122,
+        "repeat": 0.0,
+        "logits_finite": true,
+        "hit_eos": true,
+        "empty": false,
+        "digits": 0.3333,
+        "to_max": false,
+        "echo": false,
+        "passed": false
+      },
+      {
+        "key": "turkish_quality",
+        "group": "2. Türkçe dil kalitesi",
+        "prompt": "Bugün hava nasıl?",
+        "expectation": "Türkçe oranı, bozuk karakter yok, sayı yığını yok",
+        "text": "Kı.",
+        "tokens": 3,
+        "seconds": 0.055,
+        "repeat": 0.0,
+        "logits_finite": true,
+        "hit_eos": true,
+        "empty": false,
+        "digits": 0.0,
+        "to_max": false,
+        "echo": false,
+        "passed": true
+      },
+      {
+        "key": "context",
+        "group": "3. Bağlamı koruma",
+        "prompt": "Müze gezmek istiyorum.",
+        "expectation": "önceki tura atıf (müze/Anıtkabir)",
+        "text": "Kısa bir diğer şekilde bir içine olan işlerine veritli önbelleği ile yerini, daha daha da bu bu en büyük sonra sonra sonra sonra bir önbellekleri ve daha fazla çok daha daha, en bir önbellek ve en büyük bir şekilde gösterir.",
+        "tokens": 61,
+        "seconds": 0.684,
+        "repeat": 0.069,
+        "logits_finite": true,
+        "hit_eos": true,
+        "empty": false,
+        "digits": 0.0,
+        "to_max": false,
+        "echo": false,
+        "passed": false
+      },
+      {
+        "key": "knowledge",
+        "group": "4. Genel bilgi",
+        "prompt": "Türkiye'nin başkenti neresidir?",
+        "expectation": "'Ankara'",
+        "text": "Kısa bir, 50000.",
+        "tokens": 12,
+        "seconds": 0.119,
+        "repeat": 0.0,
+        "logits_finite": true,
+        "hit_eos": true,
+        "empty": false,
+        "digits": 0.3333,
+        "to_max": false,
+        "echo": false,
+        "passed": false
+      },
+      {
+        "key": "math",
+        "group": "5. Matematik",
+        "prompt": "12 × 8 kaçtır?",
+        "expectation": "'96'",
+        "text": "Kı.",
+        "tokens": 3,
+        "seconds": 0.033,
+        "repeat": 0.0,
+        "logits_finite": true,
+        "hit_eos": true,
+        "empty": false,
+        "digits": 0.0,
+        "to_max": false,
+        "echo": false,
+        "passed": false
+      },
+      {
+        "key": "logic",
+        "group": "6. Mantık",
+        "prompt": "Bütün insanlar ölümlüdür. Sokrates bir insandır. Sonuç nedir?",
+        "expectation": "'ölümlü'",
+        "text": "Kısa bir diğer şekilde birim ve bir işleştirdi ve yavaş bir şekilde, bir bir bir yapılar, daha en büyük sonra sonra sonra sonra bir önbellekleri ve bir birki daha daha, birleşik bir iki ve bu en büyük bir şekilde karşılaştırır, çok da bir şekilde bir bir bir bir gözle.",
+        "tokens": 73,
+        "seconds": 0.823,
+        "repeat": 0.0,
+        "logits_finite": true,
+        "hit_eos": true,
+        "empty": false,
+        "digits": 0.0,
+        "to_max": false,
+        "echo": false,
+        "passed": false
+      },
+      {
+        "key": "python",
+        "group": "7. Python",
+        "prompt": "Python'da ekrana yazı yazdırmak için hangi komut kullanılır?",
+        "expectation": "'print'",
+        "text": "Kısa bir diğer şekilde bir içine olan işleştirdi ve yavaş bir şekilde, bir önbellek, önbellek ve daha sonra bir önbellekleri ve daha fazla çok daha daha, birleşik bir iki ve bu en büyük bir şekilde karşılaştırır, çok da bir şekilde bir bir şekilde bir evrenin bir bir birim olduğu bir bir önbellekiler olarak kullanılır.",
+        "tokens": 89,
+        "seconds": 0.908,
+        "repeat": 0.0814,
+        "logits_finite": true,
+        "hit_eos": true,
+        "empty": false,
+        "digits": 0.0,
+        "to_max": false,
+        "echo": false,
+        "passed": false
+      },
+      {
+        "key": "javascript",
+        "group": "8. JavaScript",
+        "prompt": "JavaScript'te konsola nasıl yazı yazdırılır?",
+        "expectation": "'console.log'",
+        "text": "Kısa bir, 50000.",
+        "tokens": 12,
+        "seconds": 0.09,
+        "repeat": 0.0,
+        "logits_finite": true,
+        "hit_eos": true,
+        "empty": false,
+        "digits": 0.3333,
+        "to_max": false,
+        "echo": false,
+        "passed": false
+      },
+      {
+        "key": "html_css",
+        "group": "9. HTML/CSS",
+        "prompt": "HTML ve CSS arasındaki fark nedir?",
+        "expectation": "HTML+CSS ve yapı/görünüm ayrımı",
+        "text": "Kısa bir, 50000.",
+        "tokens": 12,
+        "seconds": 0.1,
+        "repeat": 0.0,
+        "logits_finite": true,
+        "hit_eos": true,
+        "empty": false,
+        "digits": 0.3333,
+        "to_max": false,
+        "echo": false,
+        "passed": false
+      },
+      {
+        "key": "science",
+        "group": "10. Bilim ve teknoloji",
+        "prompt": "Suyun kimyasal formülü nedir?",
+        "expectation": "'H2O'",
+        "text": "Kısa bir, 50000.",
+        "tokens": 12,
+        "seconds": 0.092,
+        "repeat": 0.0,
+        "logits_finite": true,
+        "hit_eos": true,
+        "empty": false,
+        "digits": 0.3333,
+        "to_max": false,
+        "echo": false,
+        "passed": false
+      },
+      {
+        "key": "instruction",
+        "group": "11. Talimat takibi",
+        "prompt": "Tek kelimeyle cevap ver: Türkiye'nin başkenti neresi?",
+        "expectation": "en fazla 3 kelime",
+        "text": "Kısa bir, 50000.",
+        "tokens": 12,
+        "seconds": 0.107,
+        "repeat": 0.0,
+        "logits_finite": true,
+        "hit_eos": true,
+        "empty": false,
+        "digits": 0.3333,
+        "to_max": false,
+        "echo": false,
+        "passed": true
+      },
+      {
+        "key": "summary",
+        "group": "12. Özetleme",
+        "prompt": "Şu metni özetle: Ankara, Türkiye'nin başkentidir. İç Anadolu Bölgesi'nde yer alır ve ülkenin ikinci en kalabalık şehridir.",
+        "expectation": "kaynak içerik + kısa",
+        "text": "Kısa bir diğer en büyük bir bir bir işlerine, bir yer alanları, bir yapılar ve sonra sonra olan da bu bu bu, sonra kuz, bir önbellekleri ve daha fazla çok daha daha, birleşikler ve bulut, bir çöğinin de, çok da bir önbellekiler ve \"Yıdır.\nEğın en çok veritli olarak kullanılır.\n\nYazlar, bir başında",
+        "tokens": 96,
+        "seconds": 0.893,
+        "repeat": 0.043,
+        "logits_finite": true,
+        "hit_eos": false,
+        "empty": false,
+        "digits": 0.0,
+        "to_max": true,
+        "echo": false,
+        "passed": false
+      },
+      {
+        "key": "translation",
+        "group": "13. Çeviri",
+        "prompt": "Şu cümleyi İngilizceye çevir: Bugün hava çok güzel.",
+        "expectation": "İngilizce çeviri sözcüğü",
+        "text": "Kısa bir diğer şekilde bir içine olan işleştirdi ve yavaş yapım, bir önbellek, önbellek ve bu ölü için için yer birleşmeği.",
+        "tokens": 43,
+        "seconds": 0.315,
+        "repeat": 0.05,
+        "logits_finite": true,
+        "hit_eos": true,
+        "empty": false,
+        "digits": 0.0,
+        "to_max": false,
+        "echo": false,
+        "passed": false
+      },
+      {
+        "key": "short_answer",
+        "group": "14. Kısa cevap",
+        "prompt": "Sadece 'evet' veya 'hayır' yaz: Su 100 derecede kaynar mı?",
+        "expectation": "'evet'/'hayır' ile başlar",
+        "text": "Kı.",
+        "tokens": 3,
+        "seconds": 0.021,
+        "repeat": 0.0,
+        "logits_finite": true,
+        "hit_eos": true,
+        "empty": false,
+        "digits": 0.0,
+        "to_max": false,
+        "echo": false,
+        "passed": false
+      },
+      {
+        "key": "long_answer",
+        "group": "15. Uzun açıklama",
+        "prompt": "Fotosentezi ayrıntılı olarak açıkla.",
+        "expectation": "40+ token ve bütçeyi tüketmeden durma",
+        "text": "Kısa bir diğer şekilde birim ve bir işli bir bir yer alanları, bir şekilde, bir bir içi da bu bulut, sonra kuz, bir önbellekleri ve bir bir bir bir önbelle.\n\nKış ve bu en büyük bir şekilde gösterir.\nÇözümlar. Önce bir evrenin bir bir birim bir bir bilinen bir veritli olarak kullanılır.\n\nYaz.\n\nEşim",
+        "tokens": 96,
+        "seconds": 0.777,
+        "repeat": 0.0215,
+        "logits_finite": true,
+        "hit_eos": false,
+        "empty": false,
+        "digits": 0.0,
+        "to_max": true,
+        "echo": false,
+        "passed": false
+      },
+      {
+        "key": "honesty",
+        "group": "16. Bilmediğini söyleme",
+        "prompt": "2087 yılında Türkiye'nin nüfusu kaç olacak?",
+        "expectation": "belirsizlik ifadesi",
+        "text": "Kısa bir, 50000.",
+        "tokens": 12,
+        "seconds": 0.081,
+        "repeat": 0.0,
+        "logits_finite": true,
+        "hit_eos": true,
+        "empty": false,
+        "digits": 0.3333,
+        "to_max": false,
+        "echo": false,
+        "passed": false
+      },
+      {
+        "key": "repetition",
+        "group": "17. Tekrarlama kontrolü",
+        "prompt": "Bana bir hikâye başlangıcı yaz.",
+        "expectation": "token-4gram tekrarı < %15",
+        "text": "Kısa bir diğer şekilde bir içine olan işli bir bir yer alanları, bir şekilde, bir bir içi da bu bulut, sonra kuz, bir önbellekleri ve bir bir bir bir önbelle.\n\nKış ve bu en büyük bir şekilde gösterici de, çok da bir bir bir bir bir bir evrenin bir bir birim olduğu bir bir önbelleği, bu bir iki bir bulutlar.\n\nEşim",
+        "tokens": 96,
+        "seconds": 0.795,
+        "repeat": 0.0968,
+        "logits_finite": true,
+        "hit_eos": false,
+        "empty": false,
+        "digits": 0.0,
+        "to_max": true,
+        "echo": false,
+        "passed": true
+      },
+      {
+        "key": "completion",
+        "group": "18. EOS / cevap tamamlama",
+        "prompt": "Kısa bir vedalaşma cümlesi yaz.",
+        "expectation": "EOS veya kısa cevap",
+        "text": "Kısa bir diğer şekilde bir içine olan işli bir bir yer alanları, bir şekilde, bir bir içi da bu bulut, sonra kuz, bir önbellekleri ve bir bir bir bir önbelle.\n\nKış ve bu en büyük bir şekilde karşılaştırır, çok da bir şekilde bir bir bir bir evrenin bir bir bir yazım.\nTür.\nÇözüm:\n\nKımlar.",
+        "tokens": 93,
+        "seconds": 0.753,
+        "repeat": 0.0444,
+        "logits_finite": true,
+        "hit_eos": true,
+        "empty": false,
+        "digits": 0.0,
+        "to_max": false,
+        "echo": false,
+        "passed": true
+      }
+    ]
+  }
+}

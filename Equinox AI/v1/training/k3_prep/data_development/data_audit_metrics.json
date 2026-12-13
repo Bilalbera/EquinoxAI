@@ -1,0 +1,456 @@
+{
+  "generated_by": "training/k3_prep/data_development/audit_dataset.py",
+  "manifest": "training/dataset.json",
+  "eos_token_id": 151645,
+  "config": {
+    "max_seq_len": 1000,
+    "vocab_size": 151669,
+    "validation_fraction": 0.1,
+    "seed": 42,
+    "eos_boundary_fraction": 0.75,
+    "train_category_weights": {
+      "turkish_general_knowledge": 0.227908,
+      "coding_programming": 0.102795,
+      "mathematics_logic": 0.041134,
+      "science_technology": 0.214735,
+      "qa_chat": 0.057268,
+      "technical_explanations": 0.141623,
+      "english_other_languages": 0.214537
+    }
+  },
+  "total": {
+    "documents": 934,
+    "tokens": 1590494,
+    "supervised": 1579469,
+    "avg_tokens": 1702.9,
+    "eos": 1271,
+    "eos_per_doc": 1.36,
+    "train_docs": 834,
+    "val_docs": 100,
+    "train_tokens": 1409722,
+    "val_tokens": 180772,
+    "train_supervised": 1399651,
+    "val_supervised": 179818,
+    "supervised_ratio": 0.9931,
+    "ends_eos_docs": 934
+  },
+  "categories": {
+    "turkish_general_knowledge": {
+      "documents": 202,
+      "tokens": 457415,
+      "supervised": 457415,
+      "avg_tokens": 2264.4,
+      "eos": 202,
+      "eos_per_doc": 1.0,
+      "train_docs": 182,
+      "val_docs": 20,
+      "train_tokens": 407673,
+      "val_tokens": 49742,
+      "train_supervised": 407673,
+      "val_supervised": 49742,
+      "supervised_ratio": 1.0,
+      "ends_eos_docs": 202
+    },
+    "coding_programming": {
+      "documents": 39,
+      "tokens": 94394,
+      "supervised": 94394,
+      "avg_tokens": 2420.4,
+      "eos": 39,
+      "eos_per_doc": 1.0,
+      "train_docs": 34,
+      "val_docs": 5,
+      "train_tokens": 82935,
+      "val_tokens": 11459,
+      "train_supervised": 82935,
+      "val_supervised": 11459,
+      "supervised_ratio": 1.0,
+      "ends_eos_docs": 39
+    },
+    "mathematics_logic": {
+      "documents": 20,
+      "tokens": 14993,
+      "supervised": 14993,
+      "avg_tokens": 749.6,
+      "eos": 20,
+      "eos_per_doc": 1.0,
+      "train_docs": 18,
+      "val_docs": 2,
+      "train_tokens": 13280,
+      "val_tokens": 1713,
+      "train_supervised": 13280,
+      "val_supervised": 1713,
+      "supervised_ratio": 1.0,
+      "ends_eos_docs": 20
+    },
+    "science_technology": {
+      "documents": 184,
+      "tokens": 411456,
+      "supervised": 411456,
+      "avg_tokens": 2236.2,
+      "eos": 184,
+      "eos_per_doc": 1.0,
+      "train_docs": 162,
+      "val_docs": 22,
+      "train_tokens": 361906,
+      "val_tokens": 49550,
+      "train_supervised": 361906,
+      "val_supervised": 49550,
+      "supervised_ratio": 1.0,
+      "ends_eos_docs": 184
+    },
+    "qa_chat": {
+      "documents": 139,
+      "tokens": 27905,
+      "supervised": 16880,
+      "avg_tokens": 200.8,
+      "eos": 476,
+      "eos_per_doc": 3.42,
+      "train_docs": 128,
+      "val_docs": 11,
+      "train_tokens": 25267,
+      "val_tokens": 2638,
+      "train_supervised": 15196,
+      "val_supervised": 1684,
+      "supervised_ratio": 0.6049,
+      "ends_eos_docs": 139
+    },
+    "technical_explanations": {
+      "documents": 92,
+      "tokens": 184051,
+      "supervised": 184051,
+      "avg_tokens": 2000.6,
+      "eos": 92,
+      "eos_per_doc": 1.0,
+      "train_docs": 77,
+      "val_docs": 15,
+      "train_tokens": 157420,
+      "val_tokens": 26631,
+      "train_supervised": 157420,
+      "val_supervised": 26631,
+      "supervised_ratio": 1.0,
+      "ends_eos_docs": 92
+    },
+    "english_other_languages": {
+      "documents": 258,
+      "tokens": 400280,
+      "supervised": 400280,
+      "avg_tokens": 1551.5,
+      "eos": 258,
+      "eos_per_doc": 1.0,
+      "train_docs": 233,
+      "val_docs": 25,
+      "train_tokens": 361241,
+      "val_tokens": 39039,
+      "train_supervised": 361241,
+      "val_supervised": 39039,
+      "supervised_ratio": 1.0,
+      "ends_eos_docs": 258
+    }
+  },
+  "buckets": {
+    "tr_knowledge": {
+      "documents": 478,
+      "tokens": 1052922,
+      "supervised": 1052922,
+      "avg_tokens": 2202.8,
+      "eos": 478,
+      "eos_per_doc": 1.0,
+      "train_docs": 421,
+      "val_docs": 57,
+      "train_tokens": 926999,
+      "val_tokens": 125923,
+      "train_supervised": 926999,
+      "val_supervised": 125923,
+      "supervised_ratio": 1.0,
+      "ends_eos_docs": 478
+    },
+    "code_python": {
+      "documents": 32,
+      "tokens": 75288,
+      "supervised": 75288,
+      "avg_tokens": 2352.8,
+      "eos": 32,
+      "eos_per_doc": 1.0,
+      "train_docs": 27,
+      "val_docs": 5,
+      "train_tokens": 63829,
+      "val_tokens": 11459,
+      "train_supervised": 63829,
+      "val_supervised": 11459,
+      "supervised_ratio": 1.0,
+      "ends_eos_docs": 32
+    },
+    "code_js": {
+      "documents": 7,
+      "tokens": 19106,
+      "supervised": 19106,
+      "avg_tokens": 2729.4,
+      "eos": 7,
+      "eos_per_doc": 1.0,
+      "train_docs": 7,
+      "val_docs": 0,
+      "train_tokens": 19106,
+      "val_tokens": 0,
+      "train_supervised": 19106,
+      "val_supervised": 0,
+      "supervised_ratio": 1.0,
+      "ends_eos_docs": 7
+    },
+    "math": {
+      "documents": 20,
+      "tokens": 14993,
+      "supervised": 14993,
+      "avg_tokens": 749.6,
+      "eos": 20,
+      "eos_per_doc": 1.0,
+      "train_docs": 18,
+      "val_docs": 2,
+      "train_tokens": 13280,
+      "val_tokens": 1713,
+      "train_supervised": 13280,
+      "val_supervised": 1713,
+      "supervised_ratio": 1.0,
+      "ends_eos_docs": 20
+    },
+    "tr_chat_multi": {
+      "documents": 51,
+      "tokens": 22831,
+      "supervised": 13834,
+      "avg_tokens": 447.7,
+      "eos": 388,
+      "eos_per_doc": 7.61,
+      "train_docs": 48,
+      "val_docs": 3,
+      "train_tokens": 20558,
+      "val_tokens": 2273,
+      "train_supervised": 12338,
+      "val_supervised": 1496,
+      "supervised_ratio": 0.6059,
+      "ends_eos_docs": 51
+    },
+    "tr_chat_single": {
+      "documents": 86,
+      "tokens": 4973,
+      "supervised": 3001,
+      "avg_tokens": 57.8,
+      "eos": 86,
+      "eos_per_doc": 1.0,
+      "train_docs": 78,
+      "val_docs": 8,
+      "train_tokens": 4608,
+      "val_tokens": 365,
+      "train_supervised": 2813,
+      "val_supervised": 188,
+      "supervised_ratio": 0.6035,
+      "ends_eos_docs": 86
+    },
+    "en_chat_single": {
+      "documents": 2,
+      "tokens": 101,
+      "supervised": 45,
+      "avg_tokens": 50.5,
+      "eos": 2,
+      "eos_per_doc": 1.0,
+      "train_docs": 2,
+      "val_docs": 0,
+      "train_tokens": 101,
+      "val_tokens": 0,
+      "train_supervised": 45,
+      "val_supervised": 0,
+      "supervised_ratio": 0.4455,
+      "ends_eos_docs": 2
+    },
+    "en_knowledge": {
+      "documents": 258,
+      "tokens": 400280,
+      "supervised": 400280,
+      "avg_tokens": 1551.5,
+      "eos": 258,
+      "eos_per_doc": 1.0,
+      "train_docs": 233,
+      "val_docs": 25,
+      "train_tokens": 361241,
+      "val_tokens": 39039,
+      "train_supervised": 361241,
+      "val_supervised": 39039,
+      "supervised_ratio": 1.0,
+      "ends_eos_docs": 258
+    }
+  },
+  "shares": {
+    "chat_supervised_share": 1.07,
+    "chat_token_share": 1.75,
+    "chat_doc_share": 14.88,
+    "tr_chat_supervised_share": 1.07,
+    "qa_chat_category_supervised_share": 1.07,
+    "multi_turn_chat_docs": 51,
+    "single_turn_chat_docs": 88,
+    "assistant_turns": 476,
+    "eos_in_chat": 476,
+    "eos_per_assistant_turn": 1.0,
+    "chat_avg_tokens": 200.8,
+    "nonchat_avg_tokens": 1965.5
+  },
+  "checks": {
+    "documents": 934,
+    "dataset_invalid_documents": 0,
+    "dataset_duplicate_sources": 0,
+    "dataset_short_documents": 208,
+    "mapping_mismatches": 0,
+    "mapping_leftover": {},
+    "exact_duplicate_docs": 0,
+    "exact_duplicate_by_category": {},
+    "near_duplicate_pairs": 0,
+    "near_duplicate_examples": [],
+    "train_val_leak_pairs": 0,
+    "train_val_leak_examples": [],
+    "empty_assistant_turns": 0,
+    "turn_order_errors": 0,
+    "tokenizer_mismatches": 0,
+    "docs_without_terminal_eos": 0,
+    "docs_without_terminal_eos_by_category": {},
+    "chat_docs_without_assistant_turn": 0,
+    "py_code_blocks_checked": 0,
+    "py_code_blocks_valid": 0,
+    "py_code_block_errors": [],
+    "math_equalities_checked": 62,
+    "math_equalities_wrong": 0,
+    "docs_with_verifiable_arithmetic": 20,
+    "math_error_examples": [],
+    "content_flag_docs": {
+      "python": 103,
+      "js": 13,
+      "html": 0,
+      "math": 168
+    },
+    "jsonl_files": {
+      "coding_programming/coding_python_01.jsonl": {
+        "rows": 4,
+        "bad_json": 0,
+        "missing_text": 0
+      },
+      "coding_programming/coding_python_02.jsonl": {
+        "rows": 4,
+        "bad_json": 0,
+        "missing_text": 0
+      },
+      "coding_programming/coding_python_03.jsonl": {
+        "rows": 4,
+        "bad_json": 0,
+        "missing_text": 0
+      },
+      "coding_programming/coding_python_advanced.jsonl": {
+        "rows": 27,
+        "bad_json": 0,
+        "missing_text": 0
+      },
+      "english_other_languages/wiki_en_language.jsonl": {
+        "rows": 258,
+        "bad_json": 0,
+        "missing_text": 0
+      },
+      "mathematics_logic/math_original_01.jsonl": {
+        "rows": 4,
+        "bad_json": 0,
+        "missing_text": 0
+      },
+      "mathematics_logic/math_original_02.jsonl": {
+        "rows": 4,
+        "bad_json": 0,
+        "missing_text": 0
+      },
+      "mathematics_logic/math_original_03.jsonl": {
+        "rows": 4,
+        "bad_json": 0,
+        "missing_text": 0
+      },
+      "mathematics_logic/math_original_04.jsonl": {
+        "rows": 4,
+        "bad_json": 0,
+        "missing_text": 0
+      },
+      "mathematics_logic/math_original_05.jsonl": {
+        "rows": 4,
+        "bad_json": 0,
+        "missing_text": 0
+      },
+      "qa_chat/k2_qa_dialogues.jsonl": {
+        "rows": 45,
+        "bad_json": 0,
+        "missing_text": 0
+      },
+      "qa_chat/k3_chat_train.jsonl": {
+        "rows": 55,
+        "bad_json": 0,
+        "missing_text": 0
+      },
+      "qa_chat/k3_chat_validation.jsonl": {
+        "rows": 8,
+        "bad_json": 0,
+        "missing_text": 0
+      },
+      "qa_chat/qa_chat_01.jsonl": {
+        "rows": 3,
+        "bad_json": 0,
+        "missing_text": 0
+      },
+      "qa_chat/qa_chat_02.jsonl": {
+        "rows": 4,
+        "bad_json": 0,
+        "missing_text": 0
+      },
+      "qa_chat/qa_chat_03.jsonl": {
+        "rows": 4,
+        "bad_json": 0,
+        "missing_text": 0
+      },
+      "qa_chat/qa_chat_04.jsonl": {
+        "rows": 4,
+        "bad_json": 0,
+        "missing_text": 0
+      },
+      "qa_chat/qa_chat_05.jsonl": {
+        "rows": 4,
+        "bad_json": 0,
+        "missing_text": 0
+      },
+      "qa_chat/qa_chat_06.jsonl": {
+        "rows": 4,
+        "bad_json": 0,
+        "missing_text": 0
+      },
+      "qa_chat/qa_chat_07.jsonl": {
+        "rows": 4,
+        "bad_json": 0,
+        "missing_text": 0
+      },
+      "qa_chat/qa_chat_08.jsonl": {
+        "rows": 4,
+        "bad_json": 0,
+        "missing_text": 0
+      },
+      "science_technology/wiki_tr_science.jsonl": {
+        "rows": 184,
+        "bad_json": 0,
+        "missing_text": 0
+      },
+      "technical_explanations/wiki_tr_technical.jsonl": {
+        "rows": 92,
+        "bad_json": 0,
+        "missing_text": 0
+      },
+      "turkish_general_knowledge/wiki_tr_general.jsonl": {
+        "rows": 202,
+        "bad_json": 0,
+        "missing_text": 0
+      }
+    },
+    "jsonl_bad_rows": 0,
+    "jsonl_missing_text": 0
+  },
+  "bucket_method": {
+    "description": "Kovalar sezgiseldir: sohbet belgeleri assistant tur sayısına göre tek/çok turlu; sohbet dışı belgeler HTML/JS/Python/matematik bayraklarına, yoksa dile göre sınıflandırılır. Bir belge tek kovaya girer; bayraklar ayrıca sayılır (üst üste binebilir).",
+    "language_rule": "Türkçe karakter oranı + Türkçe/İngilizce stopword oranı"
+  }
+}

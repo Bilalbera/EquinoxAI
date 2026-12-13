@@ -1,0 +1,118 @@
+{
+  "schema_version": 2,
+  "dataset_version": "5.0-clean",
+  "description": "EquinoxAI V5 temizlenmis veri seti (orijinal V5 korunur)",
+  "total_target_documents": 9738,
+  "seed": 20261208,
+  "collected_at": "2026-12-08",
+  "categories": {
+    "qa_chat": {
+      "documents": [
+        {
+          "path": "data_v5_clean/qa_chat.jsonl",
+          "title": "V5 clean qa_chat",
+          "document_count": 96,
+          "source": "EquinoxAI V5 clean",
+          "license": "project-authored",
+          "source_type": "generated+authored+verified"
+        }
+      ],
+      "files": []
+    },
+    "general_knowledge": {
+      "documents": [
+        {
+          "path": "data_v5_clean/general_knowledge.jsonl",
+          "title": "V5 clean general_knowledge",
+          "document_count": 249,
+          "source": "EquinoxAI V5 clean",
+          "license": "project-authored",
+          "source_type": "generated+authored+verified"
+        }
+      ],
+      "files": []
+    },
+    "mathematics_logic": {
+      "documents": [
+        {
+          "path": "data_v5_clean/mathematics_logic.jsonl",
+          "title": "V5 clean mathematics_logic",
+          "document_count": 8234,
+          "source": "EquinoxAI V5 clean",
+          "license": "project-authored",
+          "source_type": "generated+authored+verified"
+        }
+      ],
+      "files": []
+    },
+    "coding_programming": {
+      "documents": [
+        {
+          "path": "data_v5_clean/coding_programming.jsonl",
+          "title": "V5 clean coding_programming",
+          "document_count": 264,
+          "source": "EquinoxAI V5 clean",
+          "license": "project-authored",
+          "source_type": "generated+authored+verified"
+        }
+      ],
+      "files": []
+    },
+    "science_technology": {
+      "documents": [
+        {
+          "path": "data_v5_clean/science_technology.jsonl",
+          "title": "V5 clean science_technology",
+          "document_count": 130,
+          "source": "EquinoxAI V5 clean",
+          "license": "project-authored",
+          "source_type": "generated+authored+verified"
+        }
+      ],
+      "files": []
+    },
+    "instruction_following": {
+      "documents": [
+        {
+          "path": "data_v5_clean/instruction_following.jsonl",
+          "title": "V5 clean instruction_following",
+          "document_count": 401,
+          "source": "EquinoxAI V5 clean",
+          "license": "project-authored",
+          "source_type": "generated+authored+verified"
+        }
+      ],
+      "files": []
+    },
+    "english_translation": {
+      "documents": [
+        {
+          "path": "data_v5_clean/english_translation.jsonl",
+          "title": "V5 clean english_translation",
+          "document_count": 256,
+          "source": "EquinoxAI V5 clean",
+          "license": "project-authored",
+          "source_type": "generated+authored+verified"
+        }
+      ],
+      "files": []
+    },
+    "technical_explanations": {
+      "documents": [
+        {
+          "path": "data_v5_clean/technical_explanations.jsonl",
+          "title": "V5 clean technical_explanations",
+          "document_count": 108,
+          "source": "EquinoxAI V5 clean",
+          "license": "project-authored",
+          "source_type": "generated+authored+verified"
+        }
+      ],
+      "files": []
+    }
+  },
+  "total_actual_documents": 9738,
+  "total_train_documents": 8768,
+  "total_validation_documents": 970,
+  "total_tokens": 351292
+}

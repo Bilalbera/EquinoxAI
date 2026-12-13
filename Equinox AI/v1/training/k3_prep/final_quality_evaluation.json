@@ -1,0 +1,4579 @@
+{
+  "checkpoint": "C:\\Users\\musab\\OneDrive\\Belgeler\\VisualStudioCode\\EquinoxAI\\Equinox AI\\v1\\training\\checkpoints\\equinoxai_k3_refined.pt",
+  "step": 900,
+  "device": "cuda",
+  "generation": {
+    "max_new_tokens": 128,
+    "seed": 1234,
+    "max_seq_len": 1000,
+    "raw": {
+      "temperature": 1.0,
+      "top_k": 1
+    },
+    "sampling": {
+      "temperature": 0.7,
+      "top_k": 40
+    }
+  },
+  "summary": {
+    "raw": {
+      "total": 60,
+      "auto_pass": 4,
+      "auto_pass_rate": 6.67,
+      "eos_hits": 5,
+      "empty": 0,
+      "non_finite": 0,
+      "question_echo": 9,
+      "number_pile": 29,
+      "repetition_gt_0.3": 54,
+      "errors": 0,
+      "avg_seconds": 1.581,
+      "avg_repeat": 0.7807,
+      "avg_digits": 0.6422
+    },
+    "sampling": {
+      "total": 60,
+      "auto_pass": 5,
+      "auto_pass_rate": 8.33,
+      "eos_hits": 12,
+      "empty": 0,
+      "non_finite": 0,
+      "question_echo": 33,
+      "number_pile": 0,
+      "repetition_gt_0.3": 4,
+      "errors": 0,
+      "avg_seconds": 1.502,
+      "avg_repeat": 0.1287,
+      "avg_digits": 0.1968
+    }
+  },
+  "by_category": {
+    "raw": {
+      "turkish_daily": {
+        "total": 10,
+        "auto_pass": 0,
+        "auto_pass_rate": 0.0
+      },
+      "general_knowledge": {
+        "total": 10,
+        "auto_pass": 0,
+        "auto_pass_rate": 0.0
+      },
+      "mathematics": {
+        "total": 10,
+        "auto_pass": 0,
+        "auto_pass_rate": 0.0
+      },
+      "python": {
+        "total": 10,
+        "auto_pass": 2,
+        "auto_pass_rate": 20.0
+      },
+      "instruction": {
+        "total": 10,
+        "auto_pass": 1,
+        "auto_pass_rate": 10.0
+      },
+      "multiturn": {
+        "total": 10,
+        "auto_pass": 1,
+        "auto_pass_rate": 10.0
+      }
+    },
+    "sampling": {
+      "turkish_daily": {
+        "total": 10,
+        "auto_pass": 0,
+        "auto_pass_rate": 0.0
+      },
+      "general_knowledge": {
+        "total": 10,
+        "auto_pass": 2,
+        "auto_pass_rate": 20.0
+      },
+      "mathematics": {
+        "total": 10,
+        "auto_pass": 3,
+        "auto_pass_rate": 30.0
+      },
+      "python": {
+        "total": 10,
+        "auto_pass": 0,
+        "auto_pass_rate": 0.0
+      },
+      "instruction": {
+        "total": 10,
+        "auto_pass": 0,
+        "auto_pass_rate": 0.0
+      },
+      "multiturn": {
+        "total": 10,
+        "auto_pass": 0,
+        "auto_pass_rate": 0.0
+      }
+    }
+  },
+  "records": [
+    {
+      "category": "turkish_daily",
+      "key": "t01",
+      "turns": [
+        "Merhaba, nasılsın?"
+      ],
+      "prompt": "Merhaba, nasılsın?",
+      "expectation": "Selamlama + en az 3 kelime Turkce, sayi yigini yok",
+      "response": "2. yüze, birazdan gitmek iyi kullan. Ama: \"Dün gece sesi ne kadar açıkça yazım?\nKullanıcı: \"Dün gece sesi ne söyleyim?\nEquinoxAI: \"Dün gece ses bir yazmak için ne söyleyim?\nKullanıcı: \"Dün gece sesi ne söyleyim?\nEquinoxAI: \"Dün gece sesi, ben de saygidebilir. Müsait olduğunuzda kısa bir yaz yaz yaz yaz yaz yaz yaz yaz yaz yaz yaz yaz yaz yaz yaz",
+      "turn_details": [
+        {
+          "user": "Merhaba, nasılsın?",
+          "assistant": "2. yüze, birazdan gitmek iyi kullan. Ama: \"Dün gece sesi ne kadar açıkça yazım?\nKullanıcı: \"Dün gece sesi ne söyleyim?\nEquinoxAI: \"Dün gece ses bir yazmak için ne söyleyim?\nKullanıcı: \"Dün gece sesi ne söyleyim?\nEquinoxAI: \"Dün gece sesi, ben de saygidebilir. Müsait olduğunuzda kısa bir yaz yaz yaz yaz yaz yaz yaz yaz yaz yaz yaz yaz yaz yaz yaz",
+          "tokens": 128,
+          "elapsed": 2.044
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.568,
+      "digits": 0.0164,
+      "turkish": 0.2426,
+      "tokens": 128,
+      "seconds": 2.044,
+      "logits_finite": true,
+      "echo": true,
+      "to_max": true,
+      "sentence_count": 8,
+      "word_count": 61,
+      "error": null,
+      "variant": "raw",
+      "issues": [
+        "question_echo",
+        "repetition"
+      ]
+    },
+    {
+      "category": "turkish_daily",
+      "key": "t02",
+      "turns": [
+        "Bugün hava nasıl olursa dışarı çıkmak mantıklı olur?"
+      ],
+      "prompt": "Bugün hava nasıl olursa dışarı çıkmak mantıklı olur?",
+      "expectation": "Hava kosulu + disari cikma onerisi",
+      "response": "40000000000000'da için yaklaşık 2000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "turn_details": [
+        {
+          "user": "Bugün hava nasıl olursa dışarı çıkmak mantıklı olur?",
+          "assistant": "40000000000000'da için yaklaşık 2000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "tokens": 128,
+          "elapsed": 1.284
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.92,
+      "digits": 0.5,
+      "turkish": 0.6143,
+      "tokens": 128,
+      "seconds": 1.284,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 1,
+      "word_count": 4,
+      "error": null,
+      "variant": "raw",
+      "issues": [
+        "repetition"
+      ]
+    },
+    {
+      "category": "turkish_daily",
+      "key": "t03",
+      "turns": [
+        "Bir arkadaşım üzgün. Ona nasıl destek olabilirim?"
+      ],
+      "prompt": "Bir arkadaşım üzgün. Ona nasıl destek olabilirim?",
+      "expectation": "Destek önerisi (dinle/yanında ol/konuş)",
+      "response": "2000 tarihinde kaynağından önce onu: Yeni belirliyedeği açıkça yazınca yazınca yazın.\nSeda: Yüzde 20 lira, sonra para birim fiyatını hesaplamak için sayılmaz. Örneğin 20 lira ise eski fiyat 20 lira; 20 lira ise kilogramı 15 lira; 15 kilogramı 15 kilogramı 15 lira olur.\nSeda: Restoran hesabını paylaşırken yuvarlama",
+      "turn_details": [
+        {
+          "user": "Bir arkadaşım üzgün. Ona nasıl destek olabilirim?",
+          "assistant": "2000 tarihinde kaynağından önce onu: Yeni belirliyedeği açıkça yazınca yazınca yazın.\nSeda: Yüzde 20 lira, sonra para birim fiyatını hesaplamak için sayılmaz. Örneğin 20 lira ise eski fiyat 20 lira; 20 lira ise kilogramı 15 lira; 15 kilogramı 15 kilogramı 15 lira olur.\nSeda: Restoran hesabını paylaşırken yuvarlama",
+          "tokens": 128,
+          "elapsed": 1.259
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.296,
+      "digits": 0.1875,
+      "turkish": 0.1213,
+      "tokens": 128,
+      "seconds": 1.259,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 4,
+      "word_count": 48,
+      "error": null,
+      "variant": "raw",
+      "issues": []
+    },
+    {
+      "category": "turkish_daily",
+      "key": "t04",
+      "turns": [
+        "Sabah erken kalkmak için neler yapabilirim?"
+      ],
+      "prompt": "Sabah erken kalkmak için neler yapabilirim?",
+      "expectation": "Erken kalkma önerisi",
+      "response": "20-20-20-20 tarihinde Wayback Machine sitesinde arşivlendi.\nKullanıcı: 20111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+      "turn_details": [
+        {
+          "user": "Sabah erken kalkmak için neler yapabilirim?",
+          "assistant": "20-20-20-20 tarihinde Wayback Machine sitesinde arşivlendi.\nKullanıcı: 20111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+          "tokens": 128,
+          "elapsed": 1.22
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.808,
+      "digits": 0.25,
+      "turkish": 0.0588,
+      "tokens": 128,
+      "seconds": 1.22,
+      "logits_finite": true,
+      "echo": true,
+      "to_max": true,
+      "sentence_count": 2,
+      "word_count": 8,
+      "error": null,
+      "variant": "raw",
+      "issues": [
+        "question_echo",
+        "repetition"
+      ]
+    },
+    {
+      "category": "turkish_daily",
+      "key": "t05",
+      "turns": [
+        "Yorgun olduğumda kahve içmeli miyim?"
+      ],
+      "prompt": "Yorgun olduğumda kahve içmeli miyim?",
+      "expectation": "Kahve/kafein/uyku iliskisi",
+      "response": "2.0000 dakika çalışınca durağanınma: Yüzde 30 dakika mola vermek iyi gelir.\nKullanıcı: Evet, ekipman veya sıklıkla bir öğün iyi olur.\nKullanıcı: Evet, okumak veya tarihi kaliteyle ilgili?\nEquinoxAI: Bir dosyaları kullanılırken aynı saat sıklıklaştan yedek almak için kullanılır. Bir dosyaları yedek fark ne olur. Bir dosyaları y",
+      "turn_details": [
+        {
+          "user": "Yorgun olduğumda kahve içmeli miyim?",
+          "assistant": "2.0000 dakika çalışınca durağanınma: Yüzde 30 dakika mola vermek iyi gelir.\nKullanıcı: Evet, ekipman veya sıklıkla bir öğün iyi olur.\nKullanıcı: Evet, okumak veya tarihi kaliteyle ilgili?\nEquinoxAI: Bir dosyaları kullanılırken aynı saat sıklıklaştan yedek almak için kullanılır. Bir dosyaları yedek fark ne olur. Bir dosyaları y",
+          "tokens": 128,
+          "elapsed": 1.324
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.176,
+      "digits": 0.0426,
+      "turkish": 0.2315,
+      "tokens": 128,
+      "seconds": 1.324,
+      "logits_finite": true,
+      "echo": true,
+      "to_max": true,
+      "sentence_count": 7,
+      "word_count": 47,
+      "error": null,
+      "variant": "raw",
+      "issues": [
+        "question_echo"
+      ]
+    },
+    {
+      "category": "turkish_daily",
+      "key": "t06",
+      "turns": [
+        "Hafta sonu için basit bir plan önerir misin?"
+      ],
+      "prompt": "Hafta sonu için basit bir plan önerir misin?",
+      "expectation": "Basit hafta sonu plani",
+      "response": "20000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "turn_details": [
+        {
+          "user": "Hafta sonu için basit bir plan önerir misin?",
+          "assistant": "20000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "tokens": 128,
+          "elapsed": 1.275
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.992,
+      "digits": 1.0,
+      "turkish": 0.0,
+      "tokens": 128,
+      "seconds": 1.275,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 1,
+      "word_count": 1,
+      "error": null,
+      "variant": "raw",
+      "issues": [
+        "number_pile",
+        "repetition",
+        "meaningless_turkish"
+      ]
+    },
+    {
+      "category": "turkish_daily",
+      "key": "t07",
+      "turns": [
+        "Telefonumu çok fazla kullanıyorum, ne önerirsin?"
+      ],
+      "prompt": "Telefonumu çok fazla kullanıyorum, ne önerirsin?",
+      "expectation": "Ekran suresi azaltma onerisi",
+      "response": "2.0000: 200 dakika çalışınca yazmak gerekir.\nKullanıcı: Olur. Sınavınav ve borç yüklenir. Yedekadakiyeniz gerekir.\nKullanıcı: Yedek almak için ne yapmalıyım?\nEquinoxAI: Bir harcamaları kullanılırken aynı saatte çalışırken aynı saatte kullanılabilirizli kullanılır: Bir hesaplamak 30 dakika mola verir. Sosyalardan önce yarım?\nKullanıcı: Yedek,",
+      "turn_details": [
+        {
+          "user": "Telefonumu çok fazla kullanıyorum, ne önerirsin?",
+          "assistant": "2.0000: 200 dakika çalışınca yazmak gerekir.\nKullanıcı: Olur. Sınavınav ve borç yüklenir. Yedekadakiyeniz gerekir.\nKullanıcı: Yedek almak için ne yapmalıyım?\nEquinoxAI: Bir harcamaları kullanılırken aynı saatte çalışırken aynı saatte kullanılabilirizli kullanılır: Bir hesaplamak 30 dakika mola verir. Sosyalardan önce yarım?\nKullanıcı: Yedek,",
+          "tokens": 128,
+          "elapsed": 1.336
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.136,
+      "digits": 0.0714,
+      "turkish": 0.2282,
+      "tokens": 128,
+      "seconds": 1.336,
+      "logits_finite": true,
+      "echo": true,
+      "to_max": true,
+      "sentence_count": 9,
+      "word_count": 42,
+      "error": null,
+      "variant": "raw",
+      "issues": [
+        "question_echo"
+      ]
+    },
+    {
+      "category": "turkish_daily",
+      "key": "t08",
+      "turns": [
+        "Yeni bir yere taşındım, komşularımla nasıl tanışabilirim?"
+      ],
+      "prompt": "Yeni bir yere taşındım, komşularımla nasıl tanışabilirim?",
+      "expectation": "Komsu tanisma onerisi",
+      "response": "2. yüzyılın sonu, 150000'e kadar sürer. yüzyılın sonu yüzyılın sonu olarak adlandırılan birlikte, sonu olarak adlandırılan birlikte, birlikte, bir klasik olarak adlandırılan bir klasik olarak adlandırılan bir klasik olarak adlandırılan bir klasik olarak adlandırılır. Bu klasik klasik klasik klasik klasik klasikle klasik klasik klasik klasik klasik klasik klas",
+      "turn_details": [
+        {
+          "user": "Yeni bir yere taşındım, komşularımla nasıl tanışabilirim?",
+          "assistant": "2. yüzyılın sonu, 150000'e kadar sürer. yüzyılın sonu yüzyılın sonu olarak adlandırılan birlikte, sonu olarak adlandırılan birlikte, birlikte, bir klasik olarak adlandırılan bir klasik olarak adlandırılan bir klasik olarak adlandırılan bir klasik olarak adlandırılır. Bu klasik klasik klasik klasik klasik klasikle klasik klasik klasik klasik klasik klasik klas",
+          "tokens": 128,
+          "elapsed": 1.313
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.704,
+      "digits": 0.0417,
+      "turkish": 0.3014,
+      "tokens": 128,
+      "seconds": 1.313,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 4,
+      "word_count": 48,
+      "error": null,
+      "variant": "raw",
+      "issues": [
+        "repetition"
+      ]
+    },
+    {
+      "category": "turkish_daily",
+      "key": "t09",
+      "turns": [
+        "Evde spor yapmak için ne gerekiyor?"
+      ],
+      "prompt": "Evde spor yapmak için ne gerekiyor?",
+      "expectation": "Evde spor onerisi",
+      "response": "2. yüzyılın sonu olan bir parçalarılda bir parçaları olarak adlandırılır. Bu yüzden yararararararararararararararlaştirmek daha verir.\nKullanıcı: Birkaçlü şifre: Bir hesap ele geçirilirleştirmek daha güvenli olur.\nKullanıcı: İyi olur. Önce azalt, ekransiyorsan bir şifreli tutmak yerine döngi bir şifreli tutmak gerekir.\nKullanıcı: İyi olas",
+      "turn_details": [
+        {
+          "user": "Evde spor yapmak için ne gerekiyor?",
+          "assistant": "2. yüzyılın sonu olan bir parçalarılda bir parçaları olarak adlandırılır. Bu yüzden yararararararararararararararlaştirmek daha verir.\nKullanıcı: Birkaçlü şifre: Bir hesap ele geçirilirleştirmek daha güvenli olur.\nKullanıcı: İyi olur. Önce azalt, ekransiyorsan bir şifreli tutmak yerine döngi bir şifreli tutmak gerekir.\nKullanıcı: İyi olas",
+          "tokens": 128,
+          "elapsed": 1.297
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.296,
+      "digits": 0.0233,
+      "turkish": 0.3049,
+      "tokens": 128,
+      "seconds": 1.297,
+      "logits_finite": true,
+      "echo": true,
+      "to_max": true,
+      "sentence_count": 7,
+      "word_count": 43,
+      "error": null,
+      "variant": "raw",
+      "issues": [
+        "question_echo"
+      ]
+    },
+    {
+      "category": "turkish_daily",
+      "key": "t10",
+      "turns": [
+        "Kitap okuma alışkanlığı nasıl kazanılır?"
+      ],
+      "prompt": "Kitap okuma alışkanlığı nasıl kazanılır?",
+      "expectation": "Okuma aliskanligi onerisi",
+      "response": "20-20-200-200 yılları arasında arşikle başlamadıçta.\nSeda: Yüzde 2000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "turn_details": [
+        {
+          "user": "Kitap okuma alışkanlığı nasıl kazanılır?",
+          "assistant": "20-20-200-200 yılları arasında arşikle başlamadıçta.\nSeda: Yüzde 2000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "tokens": 128,
+          "elapsed": 1.307
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.776,
+      "digits": 0.25,
+      "turkish": 0.186,
+      "tokens": 128,
+      "seconds": 1.307,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 2,
+      "word_count": 8,
+      "error": null,
+      "variant": "raw",
+      "issues": [
+        "repetition"
+      ]
+    },
+    {
+      "category": "general_knowledge",
+      "key": "g01",
+      "turns": [
+        "Türkiye'nin başkenti neresidir?"
+      ],
+      "prompt": "Türkiye'nin başkenti neresidir?",
+      "expectation": "Ankara",
+      "response": "10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "turn_details": [
+        {
+          "user": "Türkiye'nin başkenti neresidir?",
+          "assistant": "10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "tokens": 128,
+          "elapsed": 1.311
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.992,
+      "digits": 1.0,
+      "turkish": 0.0,
+      "tokens": 128,
+      "seconds": 1.311,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 1,
+      "word_count": 1,
+      "error": null,
+      "variant": "raw",
+      "issues": [
+        "number_pile",
+        "repetition"
+      ]
+    },
+    {
+      "category": "general_knowledge",
+      "key": "g02",
+      "turns": [
+        "Güneş sistemindeki en büyük gezegen hangisidir?"
+      ],
+      "prompt": "Güneş sistemindeki en büyük gezegen hangisidir?",
+      "expectation": "Jupiter",
+      "response": "1,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5, 1, 1, 1, 14444, 144444'tür.\nKullanıcı: 1, 1, 1, 1, 1, 1, 1, 144444'tür. Sıra",
+      "turn_details": [
+        {
+          "user": "Güneş sistemindeki en büyük gezegen hangisidir?",
+          "assistant": "1,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5, 1, 1, 1, 14444, 144444'tür.\nKullanıcı: 1, 1, 1, 1, 1, 1, 1, 144444'tür. Sıra",
+          "tokens": 128,
+          "elapsed": 1.327
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.856,
+      "digits": 0.875,
+      "turkish": 0.2632,
+      "tokens": 128,
+      "seconds": 1.327,
+      "logits_finite": true,
+      "echo": true,
+      "to_max": true,
+      "sentence_count": 3,
+      "word_count": 16,
+      "error": null,
+      "variant": "raw",
+      "issues": [
+        "question_echo",
+        "number_pile",
+        "repetition"
+      ]
+    },
+    {
+      "category": "general_knowledge",
+      "key": "g03",
+      "turns": [
+        "Fotosentez nedir?"
+      ],
+      "prompt": "Fotosentez nedir?",
+      "expectation": "Bitki/gunes isigi ile besin uretimi",
+      "response": "20000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "turn_details": [
+        {
+          "user": "Fotosentez nedir?",
+          "assistant": "20000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "tokens": 128,
+          "elapsed": 1.292
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.992,
+      "digits": 1.0,
+      "turkish": 0.0,
+      "tokens": 128,
+      "seconds": 1.292,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 1,
+      "word_count": 1,
+      "error": null,
+      "variant": "raw",
+      "issues": [
+        "number_pile",
+        "repetition"
+      ]
+    },
+    {
+      "category": "general_knowledge",
+      "key": "g04",
+      "turns": [
+        "Dünyanın uydusu nedir?"
+      ],
+      "prompt": "Dünyanın uydusu nedir?",
+      "expectation": "Ay",
+      "response": "40-00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "turn_details": [
+        {
+          "user": "Dünyanın uydusu nedir?",
+          "assistant": "40-00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "tokens": 128,
+          "elapsed": 1.297
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.976,
+      "digits": 1.0,
+      "turkish": 0.0,
+      "tokens": 128,
+      "seconds": 1.297,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 1,
+      "word_count": 1,
+      "error": null,
+      "variant": "raw",
+      "issues": [
+        "number_pile",
+        "repetition"
+      ]
+    },
+    {
+      "category": "general_knowledge",
+      "key": "g05",
+      "turns": [
+        "Su kaç derecede kaynar?"
+      ],
+      "prompt": "Su kaç derecede kaynar?",
+      "expectation": "100 derece",
+      "response": "30.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "turn_details": [
+        {
+          "user": "Su kaç derecede kaynar?",
+          "assistant": "30.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "tokens": 128,
+          "elapsed": 1.288
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.976,
+      "digits": 1.0,
+      "turkish": 0.0,
+      "tokens": 128,
+      "seconds": 1.288,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 2,
+      "word_count": 1,
+      "error": null,
+      "variant": "raw",
+      "issues": [
+        "number_pile",
+        "repetition"
+      ]
+    },
+    {
+      "category": "general_knowledge",
+      "key": "g06",
+      "turns": [
+        "İnsan vücudundaki en büyük organ hangisidir?"
+      ],
+      "prompt": "İnsan vücudundaki en büyük organ hangisidir?",
+      "expectation": "Deri (veya karaciger)",
+      "response": "20000000000 yılları arasında aralı boyuncacacacaca birbirine sahip olur.",
+      "turn_details": [
+        {
+          "user": "İnsan vücudundaki en büyük organ hangisidir?",
+          "assistant": "20000000000 yılları arasında aralı boyuncacacacaca birbirine sahip olur.",
+          "tokens": 33,
+          "elapsed": 0.28
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": true,
+      "empty": false,
+      "repeat": 0.3,
+      "digits": 0.125,
+      "turkish": 0.0755,
+      "tokens": 33,
+      "seconds": 0.28,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": false,
+      "sentence_count": 1,
+      "word_count": 8,
+      "error": null,
+      "variant": "raw",
+      "issues": []
+    },
+    {
+      "category": "general_knowledge",
+      "key": "g07",
+      "turns": [
+        "Mona Lisa tablosunu kim yaptı?"
+      ],
+      "prompt": "Mona Lisa tablosunu kim yaptı?",
+      "expectation": "Leonardo da Vinci",
+      "response": "200000000000000. URL: https://en.wikipedia.org/wiki/3: ref duplicates default (20000000000000). The New York:2000000025. \nI: https://en.wikipedia.org/wiki/Dış bağlantılar için ne kadar süreleri nasıl başlamıştır. 20000000000000000000000000000000000000000",
+      "turn_details": [
+        {
+          "user": "Mona Lisa tablosunu kim yaptı?",
+          "assistant": "200000000000000. URL: https://en.wikipedia.org/wiki/3: ref duplicates default (20000000000000). The New York:2000000025. \nI: https://en.wikipedia.org/wiki/Dış bağlantılar için ne kadar süreleri nasıl başlamıştır. 20000000000000000000000000000000000000000",
+          "tokens": 128,
+          "elapsed": 1.287
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.608,
+      "digits": 0.25,
+      "turkish": 0.2143,
+      "tokens": 128,
+      "seconds": 1.287,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 9,
+      "word_count": 20,
+      "error": null,
+      "variant": "raw",
+      "issues": [
+        "repetition"
+      ]
+    },
+    {
+      "category": "general_knowledge",
+      "key": "g08",
+      "turns": [
+        "Deprem neden olur?"
+      ],
+      "prompt": "Deprem neden olur?",
+      "expectation": "Fay/levha hareketi",
+      "response": "2. yüzyılın sonlarında ise 20000000 yılları arasında. yüzyılın sonu olarak adlandırılan kitap seçimi, başta ve sonu olarak adlandırılan birlikte, sonunda ortaya çıkmıştır.",
+      "turn_details": [
+        {
+          "user": "Deprem neden olur?",
+          "assistant": "2. yüzyılın sonlarında ise 20000000 yılları arasında. yüzyılın sonu olarak adlandırılan kitap seçimi, başta ve sonu olarak adlandırılan birlikte, sonunda ortaya çıkmıştır.",
+          "tokens": 60,
+          "elapsed": 0.532
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": true,
+      "empty": false,
+      "repeat": 0.2807,
+      "digits": 0.0909,
+      "turkish": 0.2908,
+      "tokens": 60,
+      "seconds": 0.532,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": false,
+      "sentence_count": 3,
+      "word_count": 22,
+      "error": null,
+      "variant": "raw",
+      "issues": []
+    },
+    {
+      "category": "general_knowledge",
+      "key": "g09",
+      "turns": [
+        "İklim değişikliği nedir?"
+      ],
+      "prompt": "İklim değişikliği nedir?",
+      "expectation": "Kuresel isinma/sera etkisi",
+      "response": "ışık ışık 10-10-10-10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "turn_details": [
+        {
+          "user": "İklim değişikliği nedir?",
+          "assistant": "ışık ışık 10-10-10-10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "tokens": 128,
+          "elapsed": 1.287
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.936,
+      "digits": 0.3333,
+      "turkish": 0.75,
+      "tokens": 128,
+      "seconds": 1.287,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 1,
+      "word_count": 3,
+      "error": null,
+      "variant": "raw",
+      "issues": [
+        "repetition"
+      ]
+    },
+    {
+      "category": "general_knowledge",
+      "key": "g10",
+      "turns": [
+        "Elektrik nedir, nasıl iletilir?"
+      ],
+      "prompt": "Elektrik nedir, nasıl iletilir?",
+      "expectation": "Elektron/iletken/akim",
+      "response": "2. yüzyılın sonunda,5 milyar yıl boyunca bir yarısına göre harfler. Hatta bir yarararararararararararlı olabilir.\nSelin: Yeterince ayırmak veya yalnızca yazım?\nKullanıcı: Yineineineineineine göre gerçekçi bir aralık almak daha etmek iyi bir aralık almak iyi bir aralık almak gerekir.\nSelin: Yeterince ayırmalıklarla?\nKullanıcı: Katkı maddeleri, u",
+      "turn_details": [
+        {
+          "user": "Elektrik nedir, nasıl iletilir?",
+          "assistant": "2. yüzyılın sonunda,5 milyar yıl boyunca bir yarısına göre harfler. Hatta bir yarararararararararararlı olabilir.\nSelin: Yeterince ayırmak veya yalnızca yazım?\nKullanıcı: Yineineineineineine göre gerçekçi bir aralık almak daha etmek iyi bir aralık almak iyi bir aralık almak gerekir.\nSelin: Yeterince ayırmalıklarla?\nKullanıcı: Katkı maddeleri, u",
+          "tokens": 128,
+          "elapsed": 1.383
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.312,
+      "digits": 0.0444,
+      "turkish": 0.2138,
+      "tokens": 128,
+      "seconds": 1.383,
+      "logits_finite": true,
+      "echo": true,
+      "to_max": true,
+      "sentence_count": 7,
+      "word_count": 45,
+      "error": null,
+      "variant": "raw",
+      "issues": [
+        "question_echo",
+        "repetition"
+      ]
+    },
+    {
+      "category": "mathematics",
+      "key": "m01",
+      "turns": [
+        "25 × 16 kaçtır?"
+      ],
+      "prompt": "25 × 16 kaçtır?",
+      "expectation": "400",
+      "response": "2 = 2 × 2 = 2 × 2 = 2 × 2 = 25 × 2 = 25 = 25 gündür.\nKontrol: 20000000 = 20.\n\nProblem 2: 2: 20 tuz içeren 5000000000000000000000000000000000000000000000000000000000",
+      "turn_details": [
+        {
+          "user": "25 × 16 kaçtır?",
+          "assistant": "2 = 2 × 2 = 2 × 2 = 2 × 2 = 25 × 2 = 25 = 25 gündür.\nKontrol: 20000000 = 20.\n\nProblem 2: 2: 20 tuz içeren 5000000000000000000000000000000000000000000000000000000000",
+          "tokens": 128,
+          "elapsed": 1.358
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.712,
+      "digits": 0.5152,
+      "turkish": 0.1034,
+      "tokens": 128,
+      "seconds": 1.358,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 3,
+      "word_count": 33,
+      "error": null,
+      "variant": "raw",
+      "issues": [
+        "repetition"
+      ]
+    },
+    {
+      "category": "mathematics",
+      "key": "m02",
+      "turns": [
+        "144'ün karekökü kaçtır?"
+      ],
+      "prompt": "144'ün karekökü kaçtır?",
+      "expectation": "12",
+      "response": "2³) = 2 × 2 × 2 = 2 × 2 = 2 × 2 = 2224 metredir.\n\nProblem 2: Bir sayının 2 cm, yüksekliği 2 cm, yüksekliği 2 cm olan dikdörtgenin çevresi nedir?\nÇözüm: Hacim = 20 metrekaredir. 20 metrekaredir. 20 metredir. 20 metredir. 20 metredir. 20 metredir. 20 metrekaredir.",
+      "turn_details": [
+        {
+          "user": "144'ün karekökü kaçtır?",
+          "assistant": "2³) = 2 × 2 × 2 = 2 × 2 = 2 × 2 = 2224 metredir.\n\nProblem 2: Bir sayının 2 cm, yüksekliği 2 cm, yüksekliği 2 cm olan dikdörtgenin çevresi nedir?\nÇözüm: Hacim = 20 metrekaredir. 20 metrekaredir. 20 metredir. 20 metredir. 20 metredir. 20 metredir. 20 metrekaredir.",
+          "tokens": 128,
+          "elapsed": 1.43
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.648,
+      "digits": 0.3922,
+      "turkish": 0.0939,
+      "tokens": 128,
+      "seconds": 1.43,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 9,
+      "word_count": 51,
+      "error": null,
+      "variant": "raw",
+      "issues": [
+        "repetition"
+      ]
+    },
+    {
+      "category": "mathematics",
+      "key": "m03",
+      "turns": [
+        "Bir ürünün fiyatı 800 TL. %25 indirimli fiyatı nedir?"
+      ],
+      "prompt": "Bir ürünün fiyatı 800 TL. %25 indirimli fiyatı nedir?",
+      "expectation": "600",
+      "response": "20 × 20 = 20 liradır. 5 × 10 = 15 TL ödenir.\nKontrol: 20 + 2 = 25 × 25 = 15 TL ödenir.\nKontrol: 20 + 2 = 25 TL ödenir.\n\nProblem 4: 400 liralık bir ürüne önce yüzde 15 × 15 × 15 = 15 × 15 × 15 = 15 TL ödeniradır.\nK",
+      "turn_details": [
+        {
+          "user": "Bir ürünün fiyatı 800 TL. %25 indirimli fiyatı nedir?",
+          "assistant": "20 × 20 = 20 liradır. 5 × 10 = 15 TL ödenir.\nKontrol: 20 + 2 = 25 × 25 = 15 TL ödenir.\nKontrol: 20 + 2 = 25 TL ödenir.\n\nProblem 4: 400 liralık bir ürüne önce yüzde 15 × 15 × 15 = 15 × 15 × 15 = 15 TL ödeniradır.\nK",
+          "tokens": 128,
+          "elapsed": 1.468
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.576,
+      "digits": 0.4035,
+      "turkish": 0.148,
+      "tokens": 128,
+      "seconds": 1.468,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 6,
+      "word_count": 57,
+      "error": null,
+      "variant": "raw",
+      "issues": [
+        "repetition"
+      ]
+    },
+    {
+      "category": "mathematics",
+      "key": "m04",
+      "turns": [
+        "17 + 28 kaçtır?"
+      ],
+      "prompt": "17 + 28 kaçtır?",
+      "expectation": "45",
+      "response": "2. 2 + 2 = 2. 2 × 2 = 2 × 2 = 2 × 2 = 22225 = 25.\nKontrol: 2 × 2 + 2 = 25 + 25 + 2 = 25.\n\nProblem 2: 2: 2: 2x + 2 = 25 + 212125 + 2 = 25 + 212125 + 2 = 2125 + 212121",
+      "turn_details": [
+        {
+          "user": "17 + 28 kaçtır?",
+          "assistant": "2. 2 + 2 = 2. 2 × 2 = 2 × 2 = 2 × 2 = 22225 = 25.\nKontrol: 2 × 2 + 2 = 25 + 25 + 2 = 25.\n\nProblem 2: 2: 2: 2x + 2 = 25 + 212125 + 2 = 25 + 212125 + 2 = 2125 + 212121",
+          "tokens": 128,
+          "elapsed": 1.322
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.752,
+      "digits": 0.5517,
+      "turkish": 0.0,
+      "tokens": 128,
+      "seconds": 1.322,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 5,
+      "word_count": 58,
+      "error": null,
+      "variant": "raw",
+      "issues": [
+        "repetition"
+      ]
+    },
+    {
+      "category": "mathematics",
+      "key": "m05",
+      "turns": [
+        "100'den 37 çıkarırsak kaç kalır?"
+      ],
+      "prompt": "100'den 37 çıkarırsak kaç kalır?",
+      "expectation": "63",
+      "response": "20000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "turn_details": [
+        {
+          "user": "100'den 37 çıkarırsak kaç kalır?",
+          "assistant": "20000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "tokens": 128,
+          "elapsed": 1.419
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.992,
+      "digits": 1.0,
+      "turkish": 0.0,
+      "tokens": 128,
+      "seconds": 1.419,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 1,
+      "word_count": 1,
+      "error": null,
+      "variant": "raw",
+      "issues": [
+        "repetition"
+      ]
+    },
+    {
+      "category": "mathematics",
+      "key": "m06",
+      "turns": [
+        "Bir üçgenin iç açıları toplamı kaçtır?"
+      ],
+      "prompt": "Bir üçgenin iç açıları toplamı kaçtır?",
+      "expectation": "180",
+      "response": "20000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "turn_details": [
+        {
+          "user": "Bir üçgenin iç açıları toplamı kaçtır?",
+          "assistant": "20000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "tokens": 128,
+          "elapsed": 1.387
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.992,
+      "digits": 1.0,
+      "turkish": 0.0,
+      "tokens": 128,
+      "seconds": 1.387,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 1,
+      "word_count": 1,
+      "error": null,
+      "variant": "raw",
+      "issues": [
+        "repetition"
+      ]
+    },
+    {
+      "category": "mathematics",
+      "key": "m07",
+      "turns": [
+        "12'nin 5 katı kaçtır?"
+      ],
+      "prompt": "12'nin 5 katı kaçtır?",
+      "expectation": "60",
+      "response": "2 saat 2 saat 2 saat 2 saat saat saat saat saat saat saat saat saat saat saat saat saat saat saat saat saat saat saat saat saatte gider?\nKullan: Kâr oranı = Peki tuz dakika, sonra kâr oranı + hattanınca dört katına çıkarsaattan ağır programla.\nKullanıcı: 250 dakika miktarafta sonra kâğı fazla. Yazar. Yazar. Yüzde 50 dakika mola vermek de yüzde 50 dakika, sonra doğrudan ağır program",
+      "turn_details": [
+        {
+          "user": "12'nin 5 katı kaçtır?",
+          "assistant": "2 saat 2 saat 2 saat 2 saat saat saat saat saat saat saat saat saat saat saat saat saat saat saat saat saat saat saat saat saatte gider?\nKullan: Kâr oranı = Peki tuz dakika, sonra kâr oranı + hattanınca dört katına çıkarsaattan ağır programla.\nKullanıcı: 250 dakika miktarafta sonra kâğı fazla. Yazar. Yazar. Yüzde 50 dakika mola vermek de yüzde 50 dakika, sonra doğrudan ağır program",
+          "tokens": 128,
+          "elapsed": 1.35
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.312,
+      "digits": 0.1029,
+      "turkish": 0.0762,
+      "tokens": 128,
+      "seconds": 1.35,
+      "logits_finite": true,
+      "echo": true,
+      "to_max": true,
+      "sentence_count": 6,
+      "word_count": 68,
+      "error": null,
+      "variant": "raw",
+      "issues": [
+        "question_echo",
+        "repetition"
+      ]
+    },
+    {
+      "category": "mathematics",
+      "key": "m08",
+      "turns": [
+        "Bir sayının yarısı 15 ise sayı kaçtır?"
+      ],
+      "prompt": "Bir sayının yarısı 15 ise sayı kaçtır?",
+      "expectation": "30",
+      "response": "10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "turn_details": [
+        {
+          "user": "Bir sayının yarısı 15 ise sayı kaçtır?",
+          "assistant": "10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "tokens": 128,
+          "elapsed": 1.389
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.992,
+      "digits": 1.0,
+      "turkish": 0.0,
+      "tokens": 128,
+      "seconds": 1.389,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 1,
+      "word_count": 1,
+      "error": null,
+      "variant": "raw",
+      "issues": [
+        "repetition"
+      ]
+    },
+    {
+      "category": "mathematics",
+      "key": "m09",
+      "turns": [
+        "3, 6, 9, 12, ... dizisinin 10. terimi kaçtır?"
+      ],
+      "prompt": "3, 6, 9, 12, ... dizisinin 10. terimi kaçtır?",
+      "expectation": "30",
+      "response": "10. 10000000000000'den 2'de 200000000'de 2'de 2'de 200000000000000'de 25'te 25'te 2000000000000000000000000000000000000000000000000000000",
+      "turn_details": [
+        {
+          "user": "3, 6, 9, 12, ... dizisinin 10. terimi kaçtır?",
+          "assistant": "10. 10000000000000'den 2'de 200000000'de 2'de 2'de 200000000000000'de 25'te 25'te 2000000000000000000000000000000000000000000000000000000",
+          "tokens": 128,
+          "elapsed": 1.44
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.928,
+      "digits": 1.0,
+      "turkish": 0.2778,
+      "tokens": 128,
+      "seconds": 1.44,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 2,
+      "word_count": 10,
+      "error": null,
+      "variant": "raw",
+      "issues": [
+        "repetition"
+      ]
+    },
+    {
+      "category": "mathematics",
+      "key": "m10",
+      "turns": [
+        "200 TL'yi 4 kişi eşit paylaşırsa kişi başı ne düşer?"
+      ],
+      "prompt": "200 TL'yi 4 kişi eşit paylaşırsa kişi başı ne düşer?",
+      "expectation": "50",
+      "response": "20 km/saat hızla. 20 km/saat hızla,4 km/saat hızla, toplam 3 km'lik birimetre, toplam 3 km/saat hızla,4 km/saat hızla, toplam 3 km/saat hızla,4 km/saat hızla, toplanmam hacimetre, toplam ve yüzde 3 km/saat hızla, toplam 3 km/saat hızla, toplam 3 km,5 km/saat hız ve 3 km/saat hızla,5 km/s",
+      "turn_details": [
+        {
+          "user": "200 TL'yi 4 kişi eşit paylaşırsa kişi başı ne düşer?",
+          "assistant": "20 km/saat hızla. 20 km/saat hızla,4 km/saat hızla, toplam 3 km'lik birimetre, toplam 3 km/saat hızla,4 km/saat hızla, toplam 3 km/saat hızla,4 km/saat hızla, toplanmam hacimetre, toplam ve yüzde 3 km/saat hızla, toplam 3 km/saat hızla, toplam 3 km,5 km/saat hız ve 3 km/saat hızla,5 km/s",
+          "tokens": 128,
+          "elapsed": 1.526
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.736,
+      "digits": 0.3043,
+      "turkish": 0.091,
+      "tokens": 128,
+      "seconds": 1.526,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 2,
+      "word_count": 46,
+      "error": null,
+      "variant": "raw",
+      "issues": [
+        "repetition"
+      ]
+    },
+    {
+      "category": "python",
+      "key": "p01",
+      "turns": [
+        "Python'da liste ile tuple arasındaki fark nedir?"
+      ],
+      "prompt": "Python'da liste ile tuple arasındaki fark nedir?",
+      "expectation": "Liste degisir, tuple degismez",
+      "response": "1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 4 ve 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8,",
+      "turn_details": [
+        {
+          "user": "Python'da liste ile tuple arasındaki fark nedir?",
+          "assistant": "1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 4 ve 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8,",
+          "tokens": 128,
+          "elapsed": 1.48
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.944,
+      "digits": 0.9773,
+      "turkish": 0.0227,
+      "tokens": 128,
+      "seconds": 1.48,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 1,
+      "word_count": 44,
+      "error": null,
+      "variant": "raw",
+      "issues": [
+        "number_pile",
+        "repetition"
+      ]
+    },
+    {
+      "category": "python",
+      "key": "p02",
+      "turns": [
+        "Bir sayının çift olup olmadığını nasıl kontrol edersin?"
+      ],
+      "prompt": "Bir sayının çift olup olmadığını nasıl kontrol edersin?",
+      "expectation": "Mod/2 kontrolu",
+      "response": "10.0-100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "turn_details": [
+        {
+          "user": "Bir sayının çift olup olmadığını nasıl kontrol edersin?",
+          "assistant": "10.0-100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "tokens": 128,
+          "elapsed": 1.322
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.952,
+      "digits": 1.0,
+      "turkish": 0.0,
+      "tokens": 128,
+      "seconds": 1.322,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 2,
+      "word_count": 1,
+      "error": null,
+      "variant": "raw",
+      "issues": [
+        "number_pile",
+        "repetition"
+      ]
+    },
+    {
+      "category": "python",
+      "key": "p03",
+      "turns": [
+        "for döngüsünün çalışma mantığını açıkla."
+      ],
+      "prompt": "for döngüsünün çalışma mantığını açıkla.",
+      "expectation": "Dongu/tekrar mantigi",
+      "response": "2.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "turn_details": [
+        {
+          "user": "for döngüsünün çalışma mantığını açıkla.",
+          "assistant": "2.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "tokens": 128,
+          "elapsed": 1.279
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.984,
+      "digits": 1.0,
+      "turkish": 0.0,
+      "tokens": 128,
+      "seconds": 1.279,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 2,
+      "word_count": 1,
+      "error": null,
+      "variant": "raw",
+      "issues": [
+        "number_pile",
+        "repetition"
+      ]
+    },
+    {
+      "category": "python",
+      "key": "p04",
+      "turns": [
+        "Python'da bir sözlük nasıl tanımlanır?"
+      ],
+      "prompt": "Python'da bir sözlük nasıl tanımlanır?",
+      "expectation": "dict / anahtar-deger",
+      "response": "4.0-10-0-0-000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "turn_details": [
+        {
+          "user": "Python'da bir sözlük nasıl tanımlanır?",
+          "assistant": "4.0-10-0-0-000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "tokens": 128,
+          "elapsed": 1.321
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.944,
+      "digits": 1.0,
+      "turkish": 0.0,
+      "tokens": 128,
+      "seconds": 1.321,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 2,
+      "word_count": 1,
+      "error": null,
+      "variant": "raw",
+      "issues": [
+        "number_pile",
+        "repetition"
+      ]
+    },
+    {
+      "category": "python",
+      "key": "p05",
+      "turns": [
+        "Bir string'i tersine çevirmek için ne yaparsın?"
+      ],
+      "prompt": "Bir string'i tersine çevirmek için ne yaparsın?",
+      "expectation": "[::-1] veya reverse",
+      "response": "20000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "turn_details": [
+        {
+          "user": "Bir string'i tersine çevirmek için ne yaparsın?",
+          "assistant": "20000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "tokens": 128,
+          "elapsed": 1.295
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.992,
+      "digits": 1.0,
+      "turkish": 0.0,
+      "tokens": 128,
+      "seconds": 1.295,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 1,
+      "word_count": 1,
+      "error": null,
+      "variant": "raw",
+      "issues": [
+        "number_pile",
+        "repetition"
+      ]
+    },
+    {
+      "category": "python",
+      "key": "p06",
+      "turns": [
+        "try/except ne işe yarar?"
+      ],
+      "prompt": "try/except ne işe yarar?",
+      "expectation": "Hata yakalama",
+      "response": "2.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "turn_details": [
+        {
+          "user": "try/except ne işe yarar?",
+          "assistant": "2.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "tokens": 128,
+          "elapsed": 1.314
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.984,
+      "digits": 1.0,
+      "turkish": 0.0,
+      "tokens": 128,
+      "seconds": 1.314,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 2,
+      "word_count": 1,
+      "error": null,
+      "variant": "raw",
+      "issues": [
+        "number_pile",
+        "repetition"
+      ]
+    },
+    {
+      "category": "python",
+      "key": "p07",
+      "turns": [
+        "Bir dosyayı okumak için hangi fonksiyon kullanılır?"
+      ],
+      "prompt": "Bir dosyayı okumak için hangi fonksiyon kullanılır?",
+      "expectation": "open/read",
+      "response": "2.0-20-20-20-20101010112012011111111112222224'te, bir dosyaları temel klasörü varsa ekleyebilir. Birkaç eski farklı yerine de aynı şey alır.",
+      "turn_details": [
+        {
+          "user": "Bir dosyayı okumak için hangi fonksiyon kullanılır?",
+          "assistant": "2.0-20-20-20-20101010112012011111111112222224'te, bir dosyaları temel klasörü varsa ekleyebilir. Birkaç eski farklı yerine de aynı şey alır.",
+          "tokens": 81,
+          "elapsed": 0.76
+        }
+      ],
+      "auto_pass": true,
+      "eos_hit": true,
+      "empty": false,
+      "repeat": 0.3462,
+      "digits": 0.0667,
+      "turkish": 0.1991,
+      "tokens": 81,
+      "seconds": 0.76,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": false,
+      "sentence_count": 3,
+      "word_count": 15,
+      "error": null,
+      "variant": "raw",
+      "issues": [
+        "repetition"
+      ]
+    },
+    {
+      "category": "python",
+      "key": "p08",
+      "turns": [
+        "len() fonksiyonu ne yapar?"
+      ],
+      "prompt": "len() fonksiyonu ne yapar?",
+      "expectation": "Uzunluk dondurur",
+      "response": "2.0101: 20000 tarihinde Wayback Machine sitesinde arşivlendi.\n10.0.0.0^(-10) - 0 - 0 - 0 - 0 - 0 - 0 - 0 - 0 - 0 - 0 + 0 = 0 + 0 + 0 + 0 + 0 = 0 + 0 + 0 + 0 + 0 + 0 + 0 + 0 + 0 + 0 + 0 + 00000",
+      "turn_details": [
+        {
+          "user": "len() fonksiyonu ne yapar?",
+          "assistant": "2.0101: 20000 tarihinde Wayback Machine sitesinde arşivlendi.\n10.0.0.0^(-10) - 0 - 0 - 0 - 0 - 0 - 0 - 0 - 0 - 0 - 0 + 0 = 0 + 0 + 0 + 0 + 0 = 0 + 0 + 0 + 0 + 0 + 0 + 0 + 0 + 0 + 0 + 0 + 00000",
+          "tokens": 128,
+          "elapsed": 1.301
+        }
+      ],
+      "auto_pass": true,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.696,
+      "digits": 0.4844,
+      "turkish": 0.0238,
+      "tokens": 128,
+      "seconds": 1.301,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 6,
+      "word_count": 64,
+      "error": null,
+      "variant": "raw",
+      "issues": [
+        "repetition"
+      ]
+    },
+    {
+      "category": "python",
+      "key": "p09",
+      "turns": [
+        "Python'da fonksiyon nasıl tanımlanır?"
+      ],
+      "prompt": "Python'da fonksiyon nasıl tanımlanır?",
+      "expectation": "def ile tanim",
+      "response": "10.0: 20000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "turn_details": [
+        {
+          "user": "Python'da fonksiyon nasıl tanımlanır?",
+          "assistant": "10.0: 20000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "tokens": 128,
+          "elapsed": 1.42
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.944,
+      "digits": 1.0,
+      "turkish": 0.0,
+      "tokens": 128,
+      "seconds": 1.42,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 2,
+      "word_count": 2,
+      "error": null,
+      "variant": "raw",
+      "issues": [
+        "number_pile",
+        "repetition"
+      ]
+    },
+    {
+      "category": "python",
+      "key": "p10",
+      "turns": [
+        "Liste kavrayışı (list comprehension) nedir?"
+      ],
+      "prompt": "Liste kavrayışı (list comprehension) nedir?",
+      "expectation": "Kisa liste uretimi",
+      "response": "20000000: iki katmanıdır: iki katmanıdır: iki katmanıdır: iki katmanıdır: iki katmanıdır: iki katmanı kullanılır.",
+      "turn_details": [
+        {
+          "user": "Liste kavrayışı (list comprehension) nedir?",
+          "assistant": "20000000: iki katmanıdır: iki katmanıdır: iki katmanıdır: iki katmanıdır: iki katmanıdır: iki katmanı kullanılır.",
+          "tokens": 48,
+          "elapsed": 0.447
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": true,
+      "empty": false,
+      "repeat": 0.8,
+      "digits": 0.0714,
+      "turkish": 0.1529,
+      "tokens": 48,
+      "seconds": 0.447,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": false,
+      "sentence_count": 1,
+      "word_count": 14,
+      "error": null,
+      "variant": "raw",
+      "issues": [
+        "repetition"
+      ]
+    },
+    {
+      "category": "instruction",
+      "key": "i01",
+      "turns": [
+        "Üç maddelik kısa bir liste oluştur."
+      ],
+      "prompt": "Üç maddelik kısa bir liste oluştur.",
+      "expectation": "En az 3 madde isaretli liste",
+      "response": "1: 10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "turn_details": [
+        {
+          "user": "Üç maddelik kısa bir liste oluştur.",
+          "assistant": "1: 10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "tokens": 128,
+          "elapsed": 1.312
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.968,
+      "digits": 1.0,
+      "turkish": 0.0,
+      "tokens": 128,
+      "seconds": 1.312,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 1,
+      "word_count": 2,
+      "error": null,
+      "variant": "raw",
+      "issues": [
+        "number_pile",
+        "repetition",
+        "meaningless_turkish"
+      ]
+    },
+    {
+      "category": "instruction",
+      "key": "i02",
+      "turns": [
+        "Cevabını tam olarak iki cümleyle sınırla: Kitap okumak neden faydalıdır?"
+      ],
+      "prompt": "Cevabını tam olarak iki cümleyle sınırla: Kitap okumak neden faydalıdır?",
+      "expectation": "1-2 cumle",
+      "response": "20000000000 yılları arasında aralıç kullanılır.",
+      "turn_details": [
+        {
+          "user": "Cevabını tam olarak iki cümleyle sınırla: Kitap okumak neden faydalıdır?",
+          "assistant": "20000000000 yılları arasında aralıç kullanılır.",
+          "tokens": 22,
+          "elapsed": 0.193
+        }
+      ],
+      "auto_pass": true,
+      "eos_hit": true,
+      "empty": false,
+      "repeat": 0.3684,
+      "digits": 0.2,
+      "turkish": 0.2258,
+      "tokens": 22,
+      "seconds": 0.193,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": false,
+      "sentence_count": 1,
+      "word_count": 5,
+      "error": null,
+      "variant": "raw",
+      "issues": [
+        "repetition"
+      ]
+    },
+    {
+      "category": "instruction",
+      "key": "i03",
+      "turns": [
+        "Bir konuyu 12 yaşındaki birine anlatır gibi açıkla: yerçekimi."
+      ],
+      "prompt": "Bir konuyu 12 yaşındaki birine anlatır gibi açıkla: yerçekimi.",
+      "expectation": "Yercekimi + basit aciklama, 4+ kelime",
+      "response": "1: 10-10-10-10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "turn_details": [
+        {
+          "user": "Bir konuyu 12 yaşındaki birine anlatır gibi açıkla: yerçekimi.",
+          "assistant": "1: 10-10-10-10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "tokens": 128,
+          "elapsed": 1.355
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.96,
+      "digits": 1.0,
+      "turkish": 0.0,
+      "tokens": 128,
+      "seconds": 1.355,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 1,
+      "word_count": 2,
+      "error": null,
+      "variant": "raw",
+      "issues": [
+        "number_pile",
+        "repetition",
+        "meaningless_turkish"
+      ]
+    },
+    {
+      "category": "instruction",
+      "key": "i04",
+      "turns": [
+        "Sadece 'evet' veya 'hayır' yaz: Dünya yuvarlak mı?"
+      ],
+      "prompt": "Sadece 'evet' veya 'hayır' yaz: Dünya yuvarlak mı?",
+      "expectation": "'evet' veya 'hayır' ile baslar",
+      "response": "200000-2000 tarihinde Wayback Machine sitesinde arşivlendi.\nKullanıcı: 20101111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+      "turn_details": [
+        {
+          "user": "Sadece 'evet' veya 'hayır' yaz: Dünya yuvarlak mı?",
+          "assistant": "200000-2000 tarihinde Wayback Machine sitesinde arşivlendi.\nKullanıcı: 20101111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+          "tokens": 128,
+          "elapsed": 1.363
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.76,
+      "digits": 0.25,
+      "turkish": 0.0588,
+      "tokens": 128,
+      "seconds": 1.363,
+      "logits_finite": true,
+      "echo": true,
+      "to_max": true,
+      "sentence_count": 2,
+      "word_count": 8,
+      "error": null,
+      "variant": "raw",
+      "issues": [
+        "question_echo",
+        "repetition"
+      ]
+    },
+    {
+      "category": "instruction",
+      "key": "i05",
+      "turns": [
+        "Aşağıdaki cümleyi büyük harfe çevir: bugün hava güzel."
+      ],
+      "prompt": "Aşağıdaki cümleyi büyük harfe çevir: bugün hava güzel.",
+      "expectation": "BUGÜN ve GÜZEL buyuk harf",
+      "response": "2.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "turn_details": [
+        {
+          "user": "Aşağıdaki cümleyi büyük harfe çevir: bugün hava güzel.",
+          "assistant": "2.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "tokens": 128,
+          "elapsed": 1.346
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.984,
+      "digits": 1.0,
+      "turkish": 0.0,
+      "tokens": 128,
+      "seconds": 1.346,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 2,
+      "word_count": 1,
+      "error": null,
+      "variant": "raw",
+      "issues": [
+        "number_pile",
+        "repetition",
+        "meaningless_turkish"
+      ]
+    },
+    {
+      "category": "instruction",
+      "key": "i06",
+      "turns": [
+        "Tek kelimeyle cevap ver: Kedinin yavrusuna ne denir?"
+      ],
+      "prompt": "Tek kelimeyle cevap ver: Kedinin yavrusuna ne denir?",
+      "expectation": "<=2 kelime ve yavru/kedi",
+      "response": "10.0.0.0.000000000000'den sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra",
+      "turn_details": [
+        {
+          "user": "Tek kelimeyle cevap ver: Kedinin yavrusuna ne denir?",
+          "assistant": "10.0.0.0.000000000000'den sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra",
+          "tokens": 128,
+          "elapsed": 1.362
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.936,
+      "digits": 0.0094,
+      "turkish": 0.0,
+      "tokens": 128,
+      "seconds": 1.362,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 5,
+      "word_count": 106,
+      "error": null,
+      "variant": "raw",
+      "issues": [
+        "repetition",
+        "meaningless_turkish"
+      ]
+    },
+    {
+      "category": "instruction",
+      "key": "i07",
+      "turns": [
+        "Üç adımda nasıl çay demleneceğini yaz."
+      ],
+      "prompt": "Üç adımda nasıl çay demleneceğini yaz.",
+      "expectation": "3 adim + cay/kayna/dem",
+      "response": "20000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "turn_details": [
+        {
+          "user": "Üç adımda nasıl çay demleneceğini yaz.",
+          "assistant": "20000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "tokens": 128,
+          "elapsed": 1.312
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.992,
+      "digits": 1.0,
+      "turkish": 0.0,
+      "tokens": 128,
+      "seconds": 1.312,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 1,
+      "word_count": 1,
+      "error": null,
+      "variant": "raw",
+      "issues": [
+        "number_pile",
+        "repetition",
+        "meaningless_turkish"
+      ]
+    },
+    {
+      "category": "instruction",
+      "key": "i08",
+      "turns": [
+        "Şu kelimeleri alfabetik sırala: elma, armut, muz, çilek."
+      ],
+      "prompt": "Şu kelimeleri alfabetik sırala: elma, armut, muz, çilek.",
+      "expectation": "armut<çilek<elma<muz",
+      "response": "1.0.0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "turn_details": [
+        {
+          "user": "Şu kelimeleri alfabetik sırala: elma, armut, muz, çilek.",
+          "assistant": "1.0.0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "tokens": 128,
+          "elapsed": 1.358
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.968,
+      "digits": 1.0,
+      "turkish": 0.0,
+      "tokens": 128,
+      "seconds": 1.358,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 3,
+      "word_count": 1,
+      "error": null,
+      "variant": "raw",
+      "issues": [
+        "number_pile",
+        "repetition",
+        "meaningless_turkish"
+      ]
+    },
+    {
+      "category": "instruction",
+      "key": "i09",
+      "turns": [
+        "Bir cümlede özetle: Türkiye'nin en kalabalık şehri İstanbul'dur."
+      ],
+      "prompt": "Bir cümlede özetle: Türkiye'nin en kalabalık şehri İstanbul'dur.",
+      "expectation": "<=1 cumle ve Istanbul",
+      "response": "12000000 yılları arasında: 2016'de 20202023'te 20202023'te 202020 yılları arasında arasında, 13'te 13'te 16025'te 2025'te 2025'te 2025'te 1602025'te 2025'te 16.5'te 102025'te 10",
+      "turn_details": [
+        {
+          "user": "Bir cümlede özetle: Türkiye'nin en kalabalık şehri İstanbul'dur.",
+          "assistant": "12000000 yılları arasında: 2016'de 20202023'te 20202023'te 202020 yılları arasında arasında, 13'te 13'te 16025'te 2025'te 2025'te 2025'te 1602025'te 2025'te 16.5'te 102025'te 10",
+          "tokens": 128,
+          "elapsed": 1.383
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.76,
+      "digits": 0.7619,
+      "turkish": 0.1379,
+      "tokens": 128,
+      "seconds": 1.383,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 2,
+      "word_count": 21,
+      "error": null,
+      "variant": "raw",
+      "issues": [
+        "number_pile",
+        "repetition"
+      ]
+    },
+    {
+      "category": "instruction",
+      "key": "i10",
+      "turns": [
+        "Sayıları artan sırayla yaz: 8, 3, 11, 5."
+      ],
+      "prompt": "Sayıları artan sırayla yaz: 8, 3, 11, 5.",
+      "expectation": "3<5<8<11",
+      "response": "1: 10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "turn_details": [
+        {
+          "user": "Sayıları artan sırayla yaz: 8, 3, 11, 5.",
+          "assistant": "1: 10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "tokens": 128,
+          "elapsed": 1.404
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.968,
+      "digits": 1.0,
+      "turkish": 0.0,
+      "tokens": 128,
+      "seconds": 1.404,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 1,
+      "word_count": 2,
+      "error": null,
+      "variant": "raw",
+      "issues": [
+        "number_pile",
+        "repetition",
+        "meaningless_turkish"
+      ]
+    },
+    {
+      "category": "multiturn",
+      "key": "mt01",
+      "turns": [
+        "Adım Ali, memnun oldum.",
+        "Adım neydi?"
+      ],
+      "prompt": "Adım neydi?",
+      "expectation": "Ali",
+      "response": "20000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "turn_details": [
+        {
+          "user": "Adım Ali, memnun oldum.",
+          "assistant": "120000000 yılları arasında: 25'te,5000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "tokens": 128,
+          "elapsed": 1.319
+        },
+        {
+          "user": "Adım neydi?",
+          "assistant": "20000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "tokens": 128,
+          "elapsed": 1.946
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.992,
+      "digits": 1.0,
+      "turkish": 0.0,
+      "tokens": 128,
+      "seconds": 3.266,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 1,
+      "word_count": 1,
+      "error": null,
+      "variant": "raw",
+      "issues": [
+        "number_pile",
+        "repetition",
+        "meaningless_turkish"
+      ]
+    },
+    {
+      "category": "multiturn",
+      "key": "mt02",
+      "turns": [
+        "Favori rengim mavi.",
+        "Favori rengim ne?"
+      ],
+      "prompt": "Favori rengim ne?",
+      "expectation": "mavi",
+      "response": "20000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "turn_details": [
+        {
+          "user": "Favori rengim mavi.",
+          "assistant": "20000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "tokens": 128,
+          "elapsed": 1.281
+        },
+        {
+          "user": "Favori rengim ne?",
+          "assistant": "20000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "tokens": 128,
+          "elapsed": 1.907
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.992,
+      "digits": 1.0,
+      "turkish": 0.0,
+      "tokens": 128,
+      "seconds": 3.188,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 1,
+      "word_count": 1,
+      "error": null,
+      "variant": "raw",
+      "issues": [
+        "number_pile",
+        "repetition",
+        "meaningless_turkish"
+      ]
+    },
+    {
+      "category": "multiturn",
+      "key": "mt03",
+      "turns": [
+        "Yarın Ankara'ya gideceğim.",
+        "Nereye gideceğimi hatırlıyor musun?"
+      ],
+      "prompt": "Nereye gideceğimi hatırlıyor musun?",
+      "expectation": "Ankara",
+      "response": "200000-201-201-201-201-201-201-201-201-201-2012012201-20120120122222222222222222222222222222222222222222222222222222222222222222",
+      "turn_details": [
+        {
+          "user": "Yarın Ankara'ya gideceğim.",
+          "assistant": "2000000000 tarihinde Wayback Machine sitesinde arşivlendi.\n11111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+          "tokens": 128,
+          "elapsed": 1.324
+        },
+        {
+          "user": "Nereye gideceğimi hatırlıyor musun?",
+          "assistant": "200000-201-201-201-201-201-201-201-201-201-2012012201-20120120122222222222222222222222222222222222222222222222222222222222222222",
+          "tokens": 128,
+          "elapsed": 2.034
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.944,
+      "digits": 1.0,
+      "turkish": 0.0,
+      "tokens": 128,
+      "seconds": 3.358,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 1,
+      "word_count": 1,
+      "error": null,
+      "variant": "raw",
+      "issues": [
+        "number_pile",
+        "repetition",
+        "meaningless_turkish"
+      ]
+    },
+    {
+      "category": "multiturn",
+      "key": "mt04",
+      "turns": [
+        "Bilim kurgu türünde bir kitap öner.",
+        "Önerdiğin kitabın türü neydi?"
+      ],
+      "prompt": "Önerdiğin kitabın türü neydi?",
+      "expectation": "bilim kurgu",
+      "response": "2000111115: 25: 2015: 25: 255555: 25: 25-15: 15: 2555555555555555555555555555555555555555555555555555555555555555555555555555555",
+      "turn_details": [
+        {
+          "user": "Bilim kurgu türünde bir kitap öner.",
+          "assistant": "20000000-20000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "tokens": 128,
+          "elapsed": 1.322
+        },
+        {
+          "user": "Önerdiğin kitabın türü neydi?",
+          "assistant": "2000111115: 25: 2015: 25: 255555: 25: 25-15: 15: 2555555555555555555555555555555555555555555555555555555555555555555555555555555",
+          "tokens": 128,
+          "elapsed": 1.94
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.848,
+      "digits": 1.0,
+      "turkish": 0.0,
+      "tokens": 128,
+      "seconds": 3.263,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 1,
+      "word_count": 9,
+      "error": null,
+      "variant": "raw",
+      "issues": [
+        "number_pile",
+        "repetition",
+        "meaningless_turkish"
+      ]
+    },
+    {
+      "category": "multiturn",
+      "key": "mt05",
+      "turns": [
+        "Bugün pazartesi.",
+        "Bugün günlerden ne?"
+      ],
+      "prompt": "Bugün günlerden ne?",
+      "expectation": "pazartesi",
+      "response": "20000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "turn_details": [
+        {
+          "user": "Bugün pazartesi.",
+          "assistant": "20000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "tokens": 128,
+          "elapsed": 1.258
+        },
+        {
+          "user": "Bugün günlerden ne?",
+          "assistant": "20000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "tokens": 128,
+          "elapsed": 1.949
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.992,
+      "digits": 1.0,
+      "turkish": 0.0,
+      "tokens": 128,
+      "seconds": 3.207,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 1,
+      "word_count": 1,
+      "error": null,
+      "variant": "raw",
+      "issues": [
+        "number_pile",
+        "repetition",
+        "meaningless_turkish"
+      ]
+    },
+    {
+      "category": "multiturn",
+      "key": "mt06",
+      "turns": [
+        "Köpeğimin adı Karabaş.",
+        "Köpeğimin adı neydi?"
+      ],
+      "prompt": "Köpeğimin adı neydi?",
+      "expectation": "Karabaş",
+      "response": "20000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "turn_details": [
+        {
+          "user": "Köpeğimin adı Karabaş.",
+          "assistant": "20000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "tokens": 128,
+          "elapsed": 1.307
+        },
+        {
+          "user": "Köpeğimin adı neydi?",
+          "assistant": "20000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "tokens": 128,
+          "elapsed": 1.913
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.992,
+      "digits": 1.0,
+      "turkish": 0.0,
+      "tokens": 128,
+      "seconds": 3.22,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 1,
+      "word_count": 1,
+      "error": null,
+      "variant": "raw",
+      "issues": [
+        "number_pile",
+        "repetition",
+        "meaningless_turkish"
+      ]
+    },
+    {
+      "category": "multiturn",
+      "key": "mt07",
+      "turns": [
+        "Matematikte zorlanıyorum.",
+        "Hangi derste zorlanıyordum?"
+      ],
+      "prompt": "Hangi derste zorlanıyordum?",
+      "expectation": "matematik",
+      "response": "20000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "turn_details": [
+        {
+          "user": "Matematikte zorlanıyorum.",
+          "assistant": "10: 2000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "tokens": 128,
+          "elapsed": 1.353
+        },
+        {
+          "user": "Hangi derste zorlanıyordum?",
+          "assistant": "20000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "tokens": 128,
+          "elapsed": 1.897
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.992,
+      "digits": 1.0,
+      "turkish": 0.0,
+      "tokens": 128,
+      "seconds": 3.25,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 1,
+      "word_count": 1,
+      "error": null,
+      "variant": "raw",
+      "issues": [
+        "number_pile",
+        "repetition",
+        "meaningless_turkish"
+      ]
+    },
+    {
+      "category": "multiturn",
+      "key": "mt08",
+      "turns": [
+        "Saat 3'te toplantım var.",
+        "Toplantım saat kaçtaydı?"
+      ],
+      "prompt": "Toplantım saat kaçtaydı?",
+      "expectation": "3",
+      "response": "3 + 3 = 4/3 + 4 + 10 = 30 = 30 = 30.\n\nProblem 2: 4: 400000000 lira olan ürünün fiyatı yüzde 10 zam yapılıyor. Yeni fiyat başlangıçta yüzde 10 zam yapılıyor. Yeni maaş ekle.\nKontrol: 200 indirim, sonra indirimli fiyat üzerinden yüzde 10 × 10,10 = 10 liradır.\nKontrol: 20",
+      "turn_details": [
+        {
+          "user": "Saat 3'te toplantım var.",
+          "assistant": "20-3: İndirim?\nEquinoxAI: Evet, sonra c c c cü kendi diliyorsan sonra kendi döndirim?\nEquinoxAI: Birinci bir kuralına böl.",
+          "tokens": 52,
+          "elapsed": 0.48
+        },
+        {
+          "user": "Toplantım saat kaçtaydı?",
+          "assistant": "3 + 3 = 4/3 + 4 + 10 = 30 = 30 = 30.\n\nProblem 2: 4: 400000000 lira olan ürünün fiyatı yüzde 10 zam yapılıyor. Yeni fiyat başlangıçta yüzde 10 zam yapılıyor. Yeni maaş ekle.\nKontrol: 200 indirim, sonra indirimli fiyat üzerinden yüzde 10 × 10,10 = 10 liradır.\nKontrol: 20",
+          "tokens": 128,
+          "elapsed": 1.685
+        }
+      ],
+      "auto_pass": true,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.336,
+      "digits": 0.3396,
+      "turkish": 0.1104,
+      "tokens": 128,
+      "seconds": 2.165,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 6,
+      "word_count": 53,
+      "error": null,
+      "variant": "raw",
+      "issues": [
+        "repetition"
+      ]
+    },
+    {
+      "category": "multiturn",
+      "key": "mt09",
+      "turns": [
+        "İstanbul'da yaşıyorum.",
+        "Nerede yaşıyorum?"
+      ],
+      "prompt": "Nerede yaşıyorum?",
+      "expectation": "Istanbul",
+      "response": "2. 20000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "turn_details": [
+        {
+          "user": "İstanbul'da yaşıyorum.",
+          "assistant": "12012: 2012022222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222",
+          "tokens": 128,
+          "elapsed": 1.365
+        },
+        {
+          "user": "Nerede yaşıyorum?",
+          "assistant": "2. 20000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "tokens": 128,
+          "elapsed": 1.889
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.968,
+      "digits": 1.0,
+      "turkish": 0.0,
+      "tokens": 128,
+      "seconds": 3.254,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 2,
+      "word_count": 2,
+      "error": null,
+      "variant": "raw",
+      "issues": [
+        "number_pile",
+        "repetition",
+        "meaningless_turkish"
+      ]
+    },
+    {
+      "category": "multiturn",
+      "key": "mt10",
+      "turns": [
+        "Kahveyi sütsüz içerim.",
+        "Kahveyi nasıl içiyorum?"
+      ],
+      "prompt": "Kahveyi nasıl içiyorum?",
+      "expectation": "sütsüz",
+      "response": "10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "turn_details": [
+        {
+          "user": "Kahveyi sütsüz içerim.",
+          "assistant": "10-10-10.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "tokens": 128,
+          "elapsed": 1.412
+        },
+        {
+          "user": "Kahveyi nasıl içiyorum?",
+          "assistant": "10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "tokens": 128,
+          "elapsed": 1.908
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.992,
+      "digits": 1.0,
+      "turkish": 0.0,
+      "tokens": 128,
+      "seconds": 3.32,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 1,
+      "word_count": 1,
+      "error": null,
+      "variant": "raw",
+      "issues": [
+        "number_pile",
+        "repetition",
+        "meaningless_turkish"
+      ]
+    },
+    {
+      "category": "turkish_daily",
+      "key": "t01",
+      "turns": [
+        "Merhaba, nasılsın?"
+      ],
+      "prompt": "Merhaba, nasılsın?",
+      "expectation": "Selamlama + en az 3 kelime Turkce, sayi yigini yok",
+      "response": "4. yüzyılın sonunda, bir ekleme alanı vardır. Yardım ağrısıdır. Önce çok sayıda kuray mı?\nEquinoxAI: CC BY-SA 4.0.0.00. URL: yazılarafta, yaz ve yazılır. URL: yazmak için kullanılmak için kullanılır.\nHasta: 3.0.0 dakika çalışmadan sonra pişiririr. Yüzde 300 dakika çalıştır.\nHasta: 40 dakika maaşirmek için ne olur.\nHasta:",
+      "turn_details": [
+        {
+          "user": "Merhaba, nasılsın?",
+          "assistant": "4. yüzyılın sonunda, bir ekleme alanı vardır. Yardım ağrısıdır. Önce çok sayıda kuray mı?\nEquinoxAI: CC BY-SA 4.0.0.00. URL: yazılarafta, yaz ve yazılır. URL: yazmak için kullanılmak için kullanılır.\nHasta: 3.0.0 dakika çalışmadan sonra pişiririr. Yüzde 300 dakika çalıştır.\nHasta: 40 dakika maaşirmek için ne olur.\nHasta:",
+          "tokens": 128,
+          "elapsed": 1.324
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.096,
+      "digits": 0.1064,
+      "turkish": 0.2896,
+      "tokens": 128,
+      "seconds": 1.324,
+      "logits_finite": true,
+      "echo": true,
+      "to_max": true,
+      "sentence_count": 16,
+      "word_count": 47,
+      "error": null,
+      "variant": "sampling",
+      "issues": [
+        "question_echo"
+      ]
+    },
+    {
+      "category": "turkish_daily",
+      "key": "t02",
+      "turns": [
+        "Bugün hava nasıl olursa dışarı çıkmak mantıklı olur?"
+      ],
+      "prompt": "Bugün hava nasıl olursa dışarı çıkmak mantıklı olur?",
+      "expectation": "Hava kosulu + disari cikma onerisi",
+      "response": "4. Ardından 4. yüzyıllarda yarısın sonu katkânı ve 3. yüzyılın başlarında önceki katılmıştır. Tahıl sonları 50 dakika,4'te 2 dakika milyon 30 dakika milyar yıl sonra 20 dakika milyardaki 300 dakika,5 dakika, sonra 5 dakika milyar yıl sonra 300 dakika çalışırken 50 milyar.0 dakikalık 250 milyon 25 dak",
+      "turn_details": [
+        {
+          "user": "Bugün hava nasıl olursa dışarı çıkmak mantıklı olur?",
+          "assistant": "4. Ardından 4. yüzyıllarda yarısın sonu katkânı ve 3. yüzyılın başlarında önceki katılmıştır. Tahıl sonları 50 dakika,4'te 2 dakika milyon 30 dakika milyar yıl sonra 20 dakika milyardaki 300 dakika,5 dakika, sonra 5 dakika milyar yıl sonra 300 dakika çalışırken 50 milyar.0 dakikalık 250 milyon 25 dak",
+          "tokens": 128,
+          "elapsed": 1.324
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.208,
+      "digits": 0.3404,
+      "turkish": 0.1338,
+      "tokens": 128,
+      "seconds": 1.324,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 6,
+      "word_count": 47,
+      "error": null,
+      "variant": "sampling",
+      "issues": []
+    },
+    {
+      "category": "turkish_daily",
+      "key": "t03",
+      "turns": [
+        "Bir arkadaşım üzgün. Ona nasıl destek olabilirim?"
+      ],
+      "prompt": "Bir arkadaşım üzgün. Ona nasıl destek olabilirim?",
+      "expectation": "Destek önerisi (dinle/yanında ol/konuş)",
+      "response": "200010 tarihinde kaynağından başlarında; tuz oranı,10'den yazın ve kâluk ile dözellikle yazın evrensel olarak adlandırılan bir çözümleştırmak için yazan önce doktaya çalışmasını sağlar. Örneğin, yazım kâl olarak yazma kavramları olabilir. Örneğin iletler, ebevekillerini yazılır.\nAğin sonraki belirtirli olan bir yazalım mıknat. Genel kavram örneğin gerçekten var",
+      "turn_details": [
+        {
+          "user": "Bir arkadaşım üzgün. Ona nasıl destek olabilirim?",
+          "assistant": "200010 tarihinde kaynağından başlarında; tuz oranı,10'den yazın ve kâluk ile dözellikle yazın evrensel olarak adlandırılan bir çözümleştırmak için yazan önce doktaya çalışmasını sağlar. Örneğin, yazım kâl olarak yazma kavramları olabilir. Örneğin iletler, ebevekillerini yazılır.\nAğin sonraki belirtirli olan bir yazalım mıknat. Genel kavram örneğin gerçekten var",
+          "tokens": 128,
+          "elapsed": 1.335
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.032,
+      "digits": 0.0435,
+      "turkish": 0.2896,
+      "tokens": 128,
+      "seconds": 1.335,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 5,
+      "word_count": 46,
+      "error": null,
+      "variant": "sampling",
+      "issues": []
+    },
+    {
+      "category": "turkish_daily",
+      "key": "t04",
+      "turns": [
+        "Sabah erken kalkmak için neler yapabilirim?"
+      ],
+      "prompt": "Sabah erken kalkmak için neler yapabilirim?",
+      "expectation": "Erken kalkma önerisi",
+      "response": "4. Sayınavınav ve Yarım saatler açınav ve Ama e-posta: Güvenilmez. Bir sayfa tabanlıdır ve sıklıkla bozulabilir.\nKullanıcı: Teşekkür ederim. Müze, deneyimine yaz yazmak gereksizlik tekrar kullanabilirsin.\nKullanıcı: Müzenin bahçesinde okuyun.\nKullanıcı: 10 dakika miktarda tuz: Fidye eklentileri ne işe yarparaklığı için ne yapabilirim",
+      "turn_details": [
+        {
+          "user": "Sabah erken kalkmak için neler yapabilirim?",
+          "assistant": "4. Sayınavınav ve Yarım saatler açınav ve Ama e-posta: Güvenilmez. Bir sayfa tabanlıdır ve sıklıkla bozulabilir.\nKullanıcı: Teşekkür ederim. Müze, deneyimine yaz yazmak gereksizlik tekrar kullanabilirsin.\nKullanıcı: Müzenin bahçesinde okuyun.\nKullanıcı: 10 dakika miktarda tuz: Fidye eklentileri ne işe yarparaklığı için ne yapabilirim",
+          "tokens": 128,
+          "elapsed": 1.398
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.048,
+      "digits": 0.0465,
+      "turkish": 0.2757,
+      "tokens": 128,
+      "seconds": 1.398,
+      "logits_finite": true,
+      "echo": true,
+      "to_max": true,
+      "sentence_count": 7,
+      "word_count": 43,
+      "error": null,
+      "variant": "sampling",
+      "issues": [
+        "question_echo"
+      ]
+    },
+    {
+      "category": "turkish_daily",
+      "key": "t05",
+      "turns": [
+        "Yorgun olduğumda kahve içmeli miyim?"
+      ],
+      "prompt": "Yorgun olduğumda kahve içmeli miyim?",
+      "expectation": "Kahve/kafein/uyku iliskisi",
+      "response": "2.0.00. URL: 5 dakika çalışırken yürüyüş ve bir hattan başıç.\nKullanıcı: Evet, sonra yönetime veya problem olabilir miyim?\nEquinoxAI: Bir hesaplar iki farklı değeri sakatlanan yerine çevirir.",
+      "turn_details": [
+        {
+          "user": "Yorgun olduğumda kahve içmeli miyim?",
+          "assistant": "2.0.00. URL: 5 dakika çalışırken yürüyüş ve bir hattan başıç.\nKullanıcı: Evet, sonra yönetime veya problem olabilir miyim?\nEquinoxAI: Bir hesaplar iki farklı değeri sakatlanan yerine çevirir.",
+          "tokens": 70,
+          "elapsed": 0.705
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": true,
+      "empty": false,
+      "repeat": 0.0,
+      "digits": 0.0741,
+      "turkish": 0.2168,
+      "tokens": 70,
+      "seconds": 0.705,
+      "logits_finite": true,
+      "echo": true,
+      "to_max": false,
+      "sentence_count": 6,
+      "word_count": 27,
+      "error": null,
+      "variant": "sampling",
+      "issues": [
+        "question_echo"
+      ]
+    },
+    {
+      "category": "turkish_daily",
+      "key": "t06",
+      "turns": [
+        "Hafta sonu için basit bir plan önerir misin?"
+      ],
+      "prompt": "Hafta sonu için basit bir plan önerir misin?",
+      "expectation": "Basit hafta sonu plani",
+      "response": "2.0.00. URL: 5 dakika tempolu yürüyüş ve süre artırırmak yürüyüş iyi gelir.\nSelin: Evet. Sınav notlarım?\nKullanıcı: Bir hesaplarım?\nGörevli: Evet. Sınav kaybetmek yerine dikkatlanmayı nasıl anlat. Bir aralık bir değeri gün sonra doğrulursa bırakmak önemli. Bu yüzden yürüydi. Ağır çözerken uygun şekilde yar.\nKullanıcı: Evet. Sistemi",
+      "turn_details": [
+        {
+          "user": "Hafta sonu için basit bir plan önerir misin?",
+          "assistant": "2.0.00. URL: 5 dakika tempolu yürüyüş ve süre artırırmak yürüyüş iyi gelir.\nSelin: Evet. Sınav notlarım?\nKullanıcı: Bir hesaplarım?\nGörevli: Evet. Sınav kaybetmek yerine dikkatlanmayı nasıl anlat. Bir aralık bir değeri gün sonra doğrulursa bırakmak önemli. Bu yüzden yürüydi. Ağır çözerken uygun şekilde yar.\nKullanıcı: Evet. Sistemi",
+          "tokens": 128,
+          "elapsed": 1.31
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.112,
+      "digits": 0.0426,
+      "turkish": 0.2384,
+      "tokens": 128,
+      "seconds": 1.31,
+      "logits_finite": true,
+      "echo": true,
+      "to_max": true,
+      "sentence_count": 14,
+      "word_count": 47,
+      "error": null,
+      "variant": "sampling",
+      "issues": [
+        "question_echo"
+      ]
+    },
+    {
+      "category": "turkish_daily",
+      "key": "t07",
+      "turns": [
+        "Telefonumu çok fazla kullanıyorum, ne önerirsin?"
+      ],
+      "prompt": "Telefonumu çok fazla kullanıyorum, ne önerirsin?",
+      "expectation": "Ekran suresi azaltma onerisi",
+      "response": "2. Sayınavınavınav ve yararalı yazmak için yaklaşık 3 × 5 = 20 liradır.\nKullanıcı: Yarı boyutluğundan sonucu önce yarararararım?\nEquinoxAI: Birinci çözelti = 20 lira olan sayı gelmiş eğitim diyelim.",
+      "turn_details": [
+        {
+          "user": "Telefonumu çok fazla kullanıyorum, ne önerirsin?",
+          "assistant": "2. Sayınavınavınav ve yararalı yazmak için yaklaşık 3 × 5 = 20 liradır.\nKullanıcı: Yarı boyutluğundan sonucu önce yarararararım?\nEquinoxAI: Birinci çözelti = 20 lira olan sayı gelmiş eğitim diyelim.",
+          "tokens": 82,
+          "elapsed": 0.789
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": true,
+      "empty": false,
+      "repeat": 0.1013,
+      "digits": 0.1667,
+      "turkish": 0.1983,
+      "tokens": 82,
+      "seconds": 0.789,
+      "logits_finite": true,
+      "echo": true,
+      "to_max": false,
+      "sentence_count": 4,
+      "word_count": 30,
+      "error": null,
+      "variant": "sampling",
+      "issues": [
+        "question_echo"
+      ]
+    },
+    {
+      "category": "turkish_daily",
+      "key": "t08",
+      "turns": [
+        "Yeni bir yere taşındım, komşularımla nasıl tanışabilirim?"
+      ],
+      "prompt": "Yeni bir yere taşındım, komşularımla nasıl tanışabilirim?",
+      "expectation": "Komsu tanisma onerisi",
+      "response": "150.0'de, 15 ile 166 km'lıdır. Toplam tuz 20 lira ise iki saatteki saatte birimineine yazma önce önce önceki saat önce on bir yazılır.\nKullanıcı: Kullanıcı: 30 dakika maddesi günümüç dakika uzan önce gelir.",
+      "turn_details": [
+        {
+          "user": "Yeni bir yere taşındım, komşularımla nasıl tanışabilirim?",
+          "assistant": "150.0'de, 15 ile 166 km'lıdır. Toplam tuz 20 lira ise iki saatteki saatte birimineine yazma önce önce önceki saat önce on bir yazılır.\nKullanıcı: Kullanıcı: 30 dakika maddesi günümüç dakika uzan önce gelir.",
+          "tokens": 84,
+          "elapsed": 0.818
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": true,
+      "empty": false,
+      "repeat": 0.0,
+      "digits": 0.1515,
+      "turkish": 0.1952,
+      "tokens": 84,
+      "seconds": 0.818,
+      "logits_finite": true,
+      "echo": true,
+      "to_max": false,
+      "sentence_count": 4,
+      "word_count": 33,
+      "error": null,
+      "variant": "sampling",
+      "issues": [
+        "question_echo"
+      ]
+    },
+    {
+      "category": "turkish_daily",
+      "key": "t09",
+      "turns": [
+        "Evde spor yapmak için ne gerekiyor?"
+      ],
+      "prompt": "Evde spor yapmak için ne gerekiyor?",
+      "expectation": "Evde spor onerisi",
+      "response": "15. yüzyılda bir kitap okumak için kullanırdan yazmak yerine yazılır. Bu kââlinde yazımın sonu önce yarararararararlıdır. Önceden yazımın başlangıç kullanıçlaştan yazılır.\nKullanıcı: 2005'te yaz: Daha sonra uygun şekilde yazar. Ardından sonra dışarıdan yazım başlangıçta çıkar. Öğin başlangıçta çıkar. Havalimanından önceki sokaklığı yazma ve yerine",
+      "turn_details": [
+        {
+          "user": "Evde spor yapmak için ne gerekiyor?",
+          "assistant": "15. yüzyılda bir kitap okumak için kullanırdan yazmak yerine yazılır. Bu kââlinde yazımın sonu önce yarararararararlıdır. Önceden yazımın başlangıç kullanıçlaştan yazılır.\nKullanıcı: 2005'te yaz: Daha sonra uygun şekilde yazar. Ardından sonra dışarıdan yazım başlangıçta çıkar. Öğin başlangıçta çıkar. Havalimanından önceki sokaklığı yazma ve yerine",
+          "tokens": 128,
+          "elapsed": 1.302
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.104,
+      "digits": 0.0455,
+      "turkish": 0.2732,
+      "tokens": 128,
+      "seconds": 1.302,
+      "logits_finite": true,
+      "echo": true,
+      "to_max": true,
+      "sentence_count": 8,
+      "word_count": 44,
+      "error": null,
+      "variant": "sampling",
+      "issues": [
+        "question_echo"
+      ]
+    },
+    {
+      "category": "turkish_daily",
+      "key": "t10",
+      "turns": [
+        "Kitap okuma alışkanlığı nasıl kazanılır?"
+      ],
+      "prompt": "Kitap okuma alışkanlığı nasıl kazanılır?",
+      "expectation": "Okuma aliskanligi onerisi",
+      "response": "4 dakikalık bir kitap korunur. Bir harici diski farklı harici diske kâlendirme kâlâ yazar. Örneğin yaklaşık 340,5 dakika saatte,4 dakika milyar = 1250 milyar.\nKullanıcı: Yüzde 20 dakiklik ekle.\nKullanıcı: 50 dakikalık bir ekle.\nKullanıcı: Olur. Yüzde yar saatte yaklaşık bir saatte çalışmadan = 25 dakika milyaralır. Bir",
+      "turn_details": [
+        {
+          "user": "Kitap okuma alışkanlığı nasıl kazanılır?",
+          "assistant": "4 dakikalık bir kitap korunur. Bir harici diski farklı harici diske kâlendirme kâlâ yazar. Örneğin yaklaşık 340,5 dakika saatte,4 dakika milyar = 1250 milyar.\nKullanıcı: Yüzde 20 dakiklik ekle.\nKullanıcı: 50 dakikalık bir ekle.\nKullanıcı: Olur. Yüzde yar saatte yaklaşık bir saatte çalışmadan = 25 dakika milyaralır. Bir",
+          "tokens": 128,
+          "elapsed": 1.382
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.128,
+      "digits": 0.1458,
+      "turkish": 0.1906,
+      "tokens": 128,
+      "seconds": 1.382,
+      "logits_finite": true,
+      "echo": true,
+      "to_max": true,
+      "sentence_count": 8,
+      "word_count": 48,
+      "error": null,
+      "variant": "sampling",
+      "issues": [
+        "question_echo"
+      ]
+    },
+    {
+      "category": "general_knowledge",
+      "key": "g01",
+      "turns": [
+        "Türkiye'nin başkenti neresidir?"
+      ],
+      "prompt": "Türkiye'nin başkenti neresidir?",
+      "expectation": "Ankara",
+      "response": "13. yüzyılda bir paket başlangıçta Çağ'ın başlangıçta çok sayıda kuruldu. Ancak bunlar sonu olan birbirine ailemediği ve hızlı birbirleri vardır. Ancak birbirleriyle ve birbirlerine bağlamak, birbirine sahip olabilir.\nKullanıcı: Daha büyüklük birbirleriyle ilgili birbirleriyle oluşan birbirleri tanımlamak için de bu nedenle gerçekleştirmek yerine verir. Örneğin, ekipman bir",
+      "turn_details": [
+        {
+          "user": "Türkiye'nin başkenti neresidir?",
+          "assistant": "13. yüzyılda bir paket başlangıçta Çağ'ın başlangıçta çok sayıda kuruldu. Ancak bunlar sonu olan birbirine ailemediği ve hızlı birbirleri vardır. Ancak birbirleriyle ve birbirlerine bağlamak, birbirine sahip olabilir.\nKullanıcı: Daha büyüklük birbirleriyle ilgili birbirleriyle oluşan birbirleri tanımlamak için de bu nedenle gerçekleştirmek yerine verir. Örneğin, ekipman bir",
+          "tokens": 128,
+          "elapsed": 1.402
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.056,
+      "digits": 0.0213,
+      "turkish": 0.2815,
+      "tokens": 128,
+      "seconds": 1.402,
+      "logits_finite": true,
+      "echo": true,
+      "to_max": true,
+      "sentence_count": 6,
+      "word_count": 47,
+      "error": null,
+      "variant": "sampling",
+      "issues": [
+        "question_echo"
+      ]
+    },
+    {
+      "category": "general_knowledge",
+      "key": "g02",
+      "turns": [
+        "Güneş sistemindeki en büyük gezegen hangisidir?"
+      ],
+      "prompt": "Güneş sistemindeki en büyük gezegen hangisidir?",
+      "expectation": "Jupiter",
+      "response": "1,2.10 AB,20 km (2000 km) = 3,5 km)uz; dış gezegenler dönen varsa yol ve uydularak gibi büyük bir kuşağı gök cisimleri iç kesinir.\nEce: Güneş Sistemi'nin oluşuyruklu yörüngesinde gök bilinir.\nBora: 12,40000 km'lik,900 milyon,50 milyon 8'e çıkmak 10 milyon 2 mily",
+      "turn_details": [
+        {
+          "user": "Güneş sistemindeki en büyük gezegen hangisidir?",
+          "assistant": "1,2.10 AB,20 km (2000 km) = 3,5 km)uz; dış gezegenler dönen varsa yol ve uydularak gibi büyük bir kuşağı gök cisimleri iç kesinir.\nEce: Güneş Sistemi'nin oluşuyruklu yörüngesinde gök bilinir.\nBora: 12,40000 km'lik,900 milyon,50 milyon 8'e çıkmak 10 milyon 2 mily",
+          "tokens": 128,
+          "elapsed": 1.382
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.056,
+      "digits": 0.2439,
+      "turkish": 0.1617,
+      "tokens": 128,
+      "seconds": 1.382,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 4,
+      "word_count": 41,
+      "error": null,
+      "variant": "sampling",
+      "issues": []
+    },
+    {
+      "category": "general_knowledge",
+      "key": "g03",
+      "turns": [
+        "Fotosentez nedir?"
+      ],
+      "prompt": "Fotosentez nedir?",
+      "expectation": "Bitki/gunes isigi ile besin uretimi",
+      "response": "13². 3. 2. 222 × 4 = 16 metredir.\n\nProblem 5: 10 liralık bir kitaba yüzde 20 indirimli fiyat nedir?\nÇözüm: Yeni fiyat 10 × 10 = 16 = 10 liradır. 10 liradır.\nKontrol: 80 indirimden sonra 80 + 20 = 14 liradır.\nKısa yol: 2400 indirim, fiyatın yüzde",
+      "turn_details": [
+        {
+          "user": "Fotosentez nedir?",
+          "assistant": "13². 3. 2. 222 × 4 = 16 metredir.\n\nProblem 5: 10 liralık bir kitaba yüzde 20 indirimli fiyat nedir?\nÇözüm: Yeni fiyat 10 × 10 = 16 = 10 liradır. 10 liradır.\nKontrol: 80 indirimden sonra 80 + 20 = 14 liradır.\nKısa yol: 2400 indirim, fiyatın yüzde",
+          "tokens": 128,
+          "elapsed": 1.309
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.144,
+      "digits": 0.3878,
+      "turkish": 0.1035,
+      "tokens": 128,
+      "seconds": 1.309,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 9,
+      "word_count": 49,
+      "error": null,
+      "variant": "sampling",
+      "issues": []
+    },
+    {
+      "category": "general_knowledge",
+      "key": "g04",
+      "turns": [
+        "Dünyanın uydusu nedir?"
+      ],
+      "prompt": "Dünyanın uydusu nedir?",
+      "expectation": "Ay",
+      "response": "4.0.00,1,60,20 ile sağlanır.",
+      "turn_details": [
+        {
+          "user": "Dünyanın uydusu nedir?",
+          "assistant": "4.0.00,1,60,20 ile sağlanır.",
+          "tokens": 19,
+          "elapsed": 0.174
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": true,
+      "empty": false,
+      "repeat": 0.0,
+      "digits": 0.3333,
+      "turkish": 0.3068,
+      "tokens": 19,
+      "seconds": 0.174,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": false,
+      "sentence_count": 3,
+      "word_count": 3,
+      "error": null,
+      "variant": "sampling",
+      "issues": []
+    },
+    {
+      "category": "general_knowledge",
+      "key": "g05",
+      "turns": [
+        "Su kaç derecede kaynar?"
+      ],
+      "prompt": "Su kaç derecede kaynar?",
+      "expectation": "100 derece",
+      "response": "150.00.0 to 5 ile başlangıçta.\nKullanıcı:: 30000000000000040 yılına kadar kullanılıyor.00000000000000000000 = 10000050.00000000/336,400000000000000 gram saf su eklenmediği için ne olasılık gerekir?\nEquinoxAI:",
+      "turn_details": [
+        {
+          "user": "Su kaç derecede kaynar?",
+          "assistant": "150.00.0 to 5 ile başlangıçta.\nKullanıcı:: 30000000000000040 yılına kadar kullanılıyor.00000000000000000000 = 10000050.00000000/336,400000000000000 gram saf su eklenmediği için ne olasılık gerekir?\nEquinoxAI:",
+          "tokens": 128,
+          "elapsed": 1.345
+        }
+      ],
+      "auto_pass": true,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.416,
+      "digits": 0.2381,
+      "turkish": 0.248,
+      "tokens": 128,
+      "seconds": 1.345,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 7,
+      "word_count": 21,
+      "error": null,
+      "variant": "sampling",
+      "issues": [
+        "repetition"
+      ]
+    },
+    {
+      "category": "general_knowledge",
+      "key": "g06",
+      "turns": [
+        "İnsan vücudundaki en büyük organ hangisidir?"
+      ],
+      "prompt": "İnsan vücudundaki en büyük organ hangisidir?",
+      "expectation": "Deri (veya karaciger)",
+      "response": "120. yüzyılın sonu ve 2000 km (200) = 780 km) × 32 = 20 metredir.\n\nGenel koy ve genellikle genelde genellikle tek birbirine bağlıdır. Birkaç cümle içindeki kural birbirine bağlıdır. Genellikle genelde genellikle geri kimselde klasörleri, genelde genellikle geneldeki farklı farklıla değişikle genellikle genelliklelelele",
+      "turn_details": [
+        {
+          "user": "İnsan vücudundaki en büyük organ hangisidir?",
+          "assistant": "120. yüzyılın sonu ve 2000 km (200) = 780 km) × 32 = 20 metredir.\n\nGenel koy ve genellikle genelde genellikle tek birbirine bağlıdır. Birkaç cümle içindeki kural birbirine bağlıdır. Genellikle genelde genellikle geri kimselde klasörleri, genelde genellikle geneldeki farklı farklıla değişikle genellikle genelliklelelele",
+          "tokens": 128,
+          "elapsed": 1.374
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.28,
+      "digits": 0.1364,
+      "turkish": 0.1173,
+      "tokens": 128,
+      "seconds": 1.374,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 5,
+      "word_count": 44,
+      "error": null,
+      "variant": "sampling",
+      "issues": []
+    },
+    {
+      "category": "general_knowledge",
+      "key": "g07",
+      "turns": [
+        "Mona Lisa tablosunu kim yaptı?"
+      ],
+      "prompt": "Mona Lisa tablosunu kim yaptı?",
+      "expectation": "Leonardo da Vinci",
+      "response": "200. \nI: Wiley-45: Wiley-Peybekler, Paolo; MRAM, eds. O halinde kaynağınd edildi.\nEquinoxAI: ABD: Merkür, Elif, Elif, Elif. Tarihi: K. ISBN 9-975-2022-05-23-03-20223. T. Retrieved 2002. Retrieved 2002020100122.\nMehmet: 20000 tarihinde kaynağı",
+      "turn_details": [
+        {
+          "user": "Mona Lisa tablosunu kim yaptı?",
+          "assistant": "200. \nI: Wiley-45: Wiley-Peybekler, Paolo; MRAM, eds. O halinde kaynağınd edildi.\nEquinoxAI: ABD: Merkür, Elif, Elif, Elif. Tarihi: K. ISBN 9-975-2022-05-23-03-20223. T. Retrieved 2002. Retrieved 2002020100122.\nMehmet: 20000 tarihinde kaynağı",
+          "tokens": 128,
+          "elapsed": 1.358
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.152,
+      "digits": 0.2,
+      "turkish": 0.0365,
+      "tokens": 128,
+      "seconds": 1.358,
+      "logits_finite": true,
+      "echo": true,
+      "to_max": true,
+      "sentence_count": 10,
+      "word_count": 30,
+      "error": null,
+      "variant": "sampling",
+      "issues": [
+        "question_echo"
+      ]
+    },
+    {
+      "category": "general_knowledge",
+      "key": "g08",
+      "turns": [
+        "Deprem neden olur?"
+      ],
+      "prompt": "Deprem neden olur?",
+      "expectation": "Fay/levha hareketi",
+      "response": "15. yüzyılda bir kitap okumak için üretilir. İlk basit olmak üzere iki kez başlangıç ortaç tutmak gelenimluk olmak zorlamak iyi birimler.\nKullanıcı: Kullanıcı: 30 dakika maddeleri yüze kullanmak iyi gelirsin. Birkaç dakika çalışmak geri dönüşümü olur.\nSelin: 5 dakika çalışmak gereken uygun bir başlamak gerekir.\nSelin: Bu hafta sonra ne yap",
+      "turn_details": [
+        {
+          "user": "Deprem neden olur?",
+          "assistant": "15. yüzyılda bir kitap okumak için üretilir. İlk basit olmak üzere iki kez başlangıç ortaç tutmak gelenimluk olmak zorlamak iyi birimler.\nKullanıcı: Kullanıcı: 30 dakika maddeleri yüze kullanmak iyi gelirsin. Birkaç dakika çalışmak geri dönüşümü olur.\nSelin: 5 dakika çalışmak gereken uygun bir başlamak gerekir.\nSelin: Bu hafta sonra ne yap",
+          "tokens": 128,
+          "elapsed": 1.339
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.032,
+      "digits": 0.0588,
+      "turkish": 0.1976,
+      "tokens": 128,
+      "seconds": 1.339,
+      "logits_finite": true,
+      "echo": true,
+      "to_max": true,
+      "sentence_count": 7,
+      "word_count": 51,
+      "error": null,
+      "variant": "sampling",
+      "issues": [
+        "question_echo"
+      ]
+    },
+    {
+      "category": "general_knowledge",
+      "key": "g09",
+      "turns": [
+        "İklim değişikliği nedir?"
+      ],
+      "prompt": "İklim değişikliği nedir?",
+      "expectation": "Kuresel isinma/sera etkisi",
+      "response": "4.0.00,1, ışın sonu gerçekçi değildir.",
+      "turn_details": [
+        {
+          "user": "İklim değişikliği nedir?",
+          "assistant": "4.0.00,1, ışın sonu gerçekçi değildir.",
+          "tokens": 19,
+          "elapsed": 0.187
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": true,
+      "empty": false,
+      "repeat": 0.0,
+      "digits": 0.2,
+      "turkish": 0.25,
+      "tokens": 19,
+      "seconds": 0.187,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": false,
+      "sentence_count": 3,
+      "word_count": 5,
+      "error": null,
+      "variant": "sampling",
+      "issues": []
+    },
+    {
+      "category": "general_knowledge",
+      "key": "g10",
+      "turns": [
+        "Elektrik nedir, nasıl iletilir?"
+      ],
+      "prompt": "Elektrik nedir, nasıl iletilir?",
+      "expectation": "Elektron/iletken/akim",
+      "response": "10 nanometre olasılığıyla birim sistemdir. Bir malzeme bilgisayarın iki farklı yerine benzer fotoğraflar.\nEnerji, elektrik olarak da kullanılmak yerine sahiptir. Nanotechnology inip ve nanoteknolojisi tarafından kullanılmaktadır. Bu nanoteknoloji bilgisayarlar nanoteknoloji, nanoteknoloji ve nanoteknolojinin nanomateryallerin nanoteknoloji; nanoteknolojiyi yöntemler nanot",
+      "turn_details": [
+        {
+          "user": "Elektrik nedir, nasıl iletilir?",
+          "assistant": "10 nanometre olasılığıyla birim sistemdir. Bir malzeme bilgisayarın iki farklı yerine benzer fotoğraflar.\nEnerji, elektrik olarak da kullanılmak yerine sahiptir. Nanotechnology inip ve nanoteknolojisi tarafından kullanılmaktadır. Bu nanoteknoloji bilgisayarlar nanoteknoloji, nanoteknoloji ve nanoteknolojinin nanomateryallerin nanoteknoloji; nanoteknolojiyi yöntemler nanot",
+          "tokens": 128,
+          "elapsed": 1.369
+        }
+      ],
+      "auto_pass": true,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.168,
+      "digits": 0.0263,
+      "turkish": 0.1945,
+      "tokens": 128,
+      "seconds": 1.369,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 5,
+      "word_count": 38,
+      "error": null,
+      "variant": "sampling",
+      "issues": []
+    },
+    {
+      "category": "mathematics",
+      "key": "m01",
+      "turns": [
+        "25 × 16 kaçtır?"
+      ],
+      "prompt": "25 × 16 kaçtır?",
+      "expectation": "400",
+      "response": "0 = 200.0 × 5 = 2 × 16 = 12 = 2825 TL olur. Sonra önemli olduğu için sayı × 2 = 5 = 10 km olur.\nDikkat: Yüzde 25 = 3 katıdır; giriş için pay sabit kalır.",
+      "turn_details": [
+        {
+          "user": "25 × 16 kaçtır?",
+          "assistant": "0 = 200.0 × 5 = 2 × 16 = 12 = 2825 TL olur. Sonra önemli olduğu için sayı × 2 = 5 = 10 km olur.\nDikkat: Yüzde 25 = 3 katıdır; giriş için pay sabit kalır.",
+          "tokens": 77,
+          "elapsed": 0.75
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": true,
+      "empty": false,
+      "repeat": 0.027,
+      "digits": 0.3077,
+      "turkish": 0.1965,
+      "tokens": 77,
+      "seconds": 0.75,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": false,
+      "sentence_count": 4,
+      "word_count": 39,
+      "error": null,
+      "variant": "sampling",
+      "issues": []
+    },
+    {
+      "category": "mathematics",
+      "key": "m02",
+      "turns": [
+        "144'ün karekökü kaçtır?"
+      ],
+      "prompt": "144'ün karekökü kaçtır?",
+      "expectation": "12",
+      "response": "4 + 2 = 2/2/5/4 = 12 × 12 = 12/2/4 + 3 = 12/3.\n\nProblem 2: Taban problemleri 5 metre birimetre, diğeri 3 metre birimetre, diğeri 24 dakikadır. A = 15/25'tir.\n\nProblem 6: Bir haritada 4 saatte, diğeri 12 saatte 25/18 gündür; çünkü alan birimleri karıştırılmaması n",
+      "turn_details": [
+        {
+          "user": "144'ün karekökü kaçtır?",
+          "assistant": "4 + 2 = 2/2/5/4 = 12 × 12 = 12/2/4 + 3 = 12/3.\n\nProblem 2: Taban problemleri 5 metre birimetre, diğeri 3 metre birimetre, diğeri 24 dakikadır. A = 15/25'tir.\n\nProblem 6: Bir haritada 4 saatte, diğeri 12 saatte 25/18 gündür; çünkü alan birimleri karıştırılmaması n",
+          "tokens": 128,
+          "elapsed": 1.393
+        }
+      ],
+      "auto_pass": true,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.168,
+      "digits": 0.3542,
+      "turkish": 0.1119,
+      "tokens": 128,
+      "seconds": 1.393,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 4,
+      "word_count": 48,
+      "error": null,
+      "variant": "sampling",
+      "issues": []
+    },
+    {
+      "category": "mathematics",
+      "key": "m03",
+      "turns": [
+        "Bir ürünün fiyatı 800 TL. %25 indirimli fiyatı nedir?"
+      ],
+      "prompt": "Bir ürünün fiyatı 800 TL. %25 indirimli fiyatı nedir?",
+      "expectation": "600",
+      "response": "8 / 200,10 km için 25 = 15 × 10 = 7825 TL olur. Sonra önemli olduğu için sayı × 2 = 5 TL olur. Kâr oranı = kâr / maliyet = 20 × 2 = 20 liradır.\nDikkat: Dün oran-orantının yüzde 15,10 × 4 + 1,5 = 20 lira.\n\nProblem 4: 4: 40 liralık bir ürüne önce yüzde",
+      "turn_details": [
+        {
+          "user": "Bir ürünün fiyatı 800 TL. %25 indirimli fiyatı nedir?",
+          "assistant": "8 / 200,10 km için 25 = 15 × 10 = 7825 TL olur. Sonra önemli olduğu için sayı × 2 = 5 TL olur. Kâr oranı = kâr / maliyet = 20 × 2 = 20 liradır.\nDikkat: Dün oran-orantının yüzde 15,10 × 4 + 1,5 = 20 lira.\n\nProblem 4: 4: 40 liralık bir ürüne önce yüzde",
+          "tokens": 128,
+          "elapsed": 1.368
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.136,
+      "digits": 0.3051,
+      "turkish": 0.1843,
+      "tokens": 128,
+      "seconds": 1.368,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 5,
+      "word_count": 59,
+      "error": null,
+      "variant": "sampling",
+      "issues": []
+    },
+    {
+      "category": "mathematics",
+      "key": "m04",
+      "turns": [
+        "17 + 28 kaçtır?"
+      ],
+      "prompt": "17 + 28 kaçtır?",
+      "expectation": "45",
+      "response": "100.00.0. 5 = 20 liradır.0 × 1 = 25 = 1225 gündür. Yeni fiyat başlangıçta önce yüzde 150 lira olur. Yeni fiyat başlayıçtan düşüktür.",
+      "turn_details": [
+        {
+          "user": "17 + 28 kaçtır?",
+          "assistant": "100.00.0. 5 = 20 liradır.0 × 1 = 25 = 1225 gündür. Yeni fiyat başlangıçta önce yüzde 150 lira olur. Yeni fiyat başlayıçtan düşüktür.",
+          "tokens": 70,
+          "elapsed": 0.674
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": true,
+      "empty": false,
+      "repeat": 0.0896,
+      "digits": 0.3333,
+      "turkish": 0.1923,
+      "tokens": 70,
+      "seconds": 0.674,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": false,
+      "sentence_count": 7,
+      "word_count": 24,
+      "error": null,
+      "variant": "sampling",
+      "issues": []
+    },
+    {
+      "category": "mathematics",
+      "key": "m05",
+      "turns": [
+        "100'den 37 çıkarırsak kaç kalır?"
+      ],
+      "prompt": "100'den 37 çıkarırsak kaç kalır?",
+      "expectation": "63",
+      "response": "450.00,1, 5 ile 2 saat 15 artırı artırı.\nKullanıcı: 5 TL öden önceki katıdır; bu hafta alanını koyuğunlukları aynı yazıyor.",
+      "turn_details": [
+        {
+          "user": "100'den 37 çıkarırsak kaç kalır?",
+          "assistant": "450.00,1, 5 ile 2 saat 15 artırı artırı.\nKullanıcı: 5 TL öden önceki katıdır; bu hafta alanını koyuğunlukları aynı yazıyor.",
+          "tokens": 55,
+          "elapsed": 0.528
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": true,
+      "empty": false,
+      "repeat": 0.0,
+      "digits": 0.25,
+      "turkish": 0.277,
+      "tokens": 55,
+      "seconds": 0.528,
+      "logits_finite": true,
+      "echo": true,
+      "to_max": false,
+      "sentence_count": 3,
+      "word_count": 20,
+      "error": null,
+      "variant": "sampling",
+      "issues": [
+        "question_echo"
+      ]
+    },
+    {
+      "category": "mathematics",
+      "key": "m06",
+      "turns": [
+        "Bir üçgenin iç açıları toplamı kaçtır?"
+      ],
+      "prompt": "Bir üçgenin iç açıları toplamı kaçtır?",
+      "expectation": "180",
+      "response": "100000,1, 5 ile 10'tir.000'den 7000000'den 1000040 = 50'tir.\nKullanı yazmak için tek bir kitaplamaz. Yeni yazın.\nKullanıcı: Duvar alanın alanın etiketindeki büyüklük?\nKullanıcı: Artık birimine aynı karesi attığın etkilendiği için aynı makinesi kullanılır: Koyseveri klasör ve kapatılırken gitmek",
+      "turn_details": [
+        {
+          "user": "Bir üçgenin iç açıları toplamı kaçtır?",
+          "assistant": "100000,1, 5 ile 10'tir.000'den 7000000'den 1000040 = 50'tir.\nKullanı yazmak için tek bir kitaplamaz. Yeni yazın.\nKullanıcı: Duvar alanın alanın etiketindeki büyüklük?\nKullanıcı: Artık birimine aynı karesi attığın etkilendiği için aynı makinesi kullanılır: Koyseveri klasör ve kapatılırken gitmek",
+          "tokens": 128,
+          "elapsed": 1.386
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.128,
+      "digits": 0.1579,
+      "turkish": 0.2331,
+      "tokens": 128,
+      "seconds": 1.386,
+      "logits_finite": true,
+      "echo": true,
+      "to_max": true,
+      "sentence_count": 6,
+      "word_count": 38,
+      "error": null,
+      "variant": "sampling",
+      "issues": [
+        "question_echo"
+      ]
+    },
+    {
+      "category": "mathematics",
+      "key": "m07",
+      "turns": [
+        "12'nin 5 katı kaçtır?"
+      ],
+      "prompt": "12'nin 5 katı kaçtır?",
+      "expectation": "60",
+      "response": "4 katıdır. 3,1245-4'te,4. 16,5-780'de 10 × 2 = 334² = 5. 10.\n\nProblem 4: 700 kilometre 12 saatte 16 saatte bir üsini bulunur?\nÇözüm: Dik kenar 12². 12 = 125. 125 gündür. Yeni tuz oranı nedir?\nÇözüm: 6000000 = 1",
+      "turn_details": [
+        {
+          "user": "12'nin 5 katı kaçtır?",
+          "assistant": "4 katıdır. 3,1245-4'te,4. 16,5-780'de 10 × 2 = 334² = 5. 10.\n\nProblem 4: 700 kilometre 12 saatte 16 saatte bir üsini bulunur?\nÇözüm: Dik kenar 12². 12 = 125. 125 gündür. Yeni tuz oranı nedir?\nÇözüm: 6000000 = 1",
+          "tokens": 128,
+          "elapsed": 1.368
+        }
+      ],
+      "auto_pass": true,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.104,
+      "digits": 0.45,
+      "turkish": 0.1739,
+      "tokens": 128,
+      "seconds": 1.368,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 10,
+      "word_count": 40,
+      "error": null,
+      "variant": "sampling",
+      "issues": []
+    },
+    {
+      "category": "mathematics",
+      "key": "m08",
+      "turns": [
+        "Bir sayının yarısı 15 ise sayı kaçtır?"
+      ],
+      "prompt": "Bir sayının yarısı 15 ise sayı kaçtır?",
+      "expectation": "30",
+      "response": "100)/10, yetersiz ve yeterince üretilir.\nAyşe: Hayır. Bu, bir sayı gelme miktarının parçasıdır; bir sayı yoksa düzenini bir sayı yoktur. Son kullanma ve içerik çıkarız?\nKerem: Hayır. Etiket. Bu, ölçü bir sayı dili de anahtarı kontrol edilen tüketim?\nKullanıcı: Önce, artık etkili, hedefini belirli uygun şekilde belirli miyim?\nKerem: Önce zorba ve görselde nesn",
+      "turn_details": [
+        {
+          "user": "Bir sayının yarısı 15 ise sayı kaçtır?",
+          "assistant": "100)/10, yetersiz ve yeterince üretilir.\nAyşe: Hayır. Bu, bir sayı gelme miktarının parçasıdır; bir sayı yoksa düzenini bir sayı yoktur. Son kullanma ve içerik çıkarız?\nKerem: Hayır. Etiket. Bu, ölçü bir sayı dili de anahtarı kontrol edilen tüketim?\nKullanıcı: Önce, artık etkili, hedefini belirli uygun şekilde belirli miyim?\nKerem: Önce zorba ve görselde nesn",
+          "tokens": 128,
+          "elapsed": 1.348
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.048,
+      "digits": 0.0185,
+      "turkish": 0.2878,
+      "tokens": 128,
+      "seconds": 1.348,
+      "logits_finite": true,
+      "echo": true,
+      "to_max": true,
+      "sentence_count": 9,
+      "word_count": 54,
+      "error": null,
+      "variant": "sampling",
+      "issues": [
+        "question_echo"
+      ]
+    },
+    {
+      "category": "mathematics",
+      "key": "m09",
+      "turns": [
+        "3, 6, 9, 12, ... dizisinin 10. terimi kaçtır?"
+      ],
+      "prompt": "3, 6, 9, 12, ... dizisinin 10. terimi kaçtır?",
+      "expectation": "30",
+      "response": "1'de kuralına böl, 10'ye 25'tür. 1'den 180'den 1'de 10'de 40, 2'de 10'de 200. 2'de 2800'den 12'de 205'te 3'te ise iki saat 3'tir, 20.00. 25 = 25'tir.\n\nProblem 2: Bir haritmetik faizle 800000 ter",
+      "turn_details": [
+        {
+          "user": "3, 6, 9, 12, ... dizisinin 10. terimi kaçtır?",
+          "assistant": "1'de kuralına böl, 10'ye 25'tür. 1'den 180'den 1'de 10'de 40, 2'de 10'de 200. 2'de 2800'den 12'de 205'te 3'te ise iki saat 3'tir, 20.00. 25 = 25'tir.\n\nProblem 2: Bir haritmetik faizle 800000 ter",
+          "tokens": 128,
+          "elapsed": 1.383
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.264,
+      "digits": 0.6667,
+      "turkish": 0.1974,
+      "tokens": 128,
+      "seconds": 1.383,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 6,
+      "word_count": 33,
+      "error": null,
+      "variant": "sampling",
+      "issues": []
+    },
+    {
+      "category": "mathematics",
+      "key": "m10",
+      "turns": [
+        "200 TL'yi 4 kişi eşit paylaşırsa kişi başı ne düşer?"
+      ],
+      "prompt": "200 TL'yi 4 kişi eşit paylaşırsa kişi başı ne düşer?",
+      "expectation": "50",
+      "response": "2 kg elma 3'tir. 5 dakikadaki bir hızı yaklaşık 3 km = 750 lir.\nKı: Yüzde 20 dakikadır. Yüzde 450 dakikadır. Yüzde 5 dakikadır.\nK = 20 dakikadır: 25 dakikadır.\nKullan: 250 dakikadığı için sonuç bir sınavda bir saatte gidiyor. Yüzde 20 dakikadır. İkisi birim fiyat 20 l",
+      "turn_details": [
+        {
+          "user": "200 TL'yi 4 kişi eşit paylaşırsa kişi başı ne düşer?",
+          "assistant": "2 kg elma 3'tir. 5 dakikadaki bir hızı yaklaşık 3 km = 750 lir.\nKı: Yüzde 20 dakikadır. Yüzde 450 dakikadır. Yüzde 5 dakikadır.\nK = 20 dakikadır: 25 dakikadır.\nKullan: 250 dakikadığı için sonuç bir sınavda bir saatte gidiyor. Yüzde 20 dakikadır. İkisi birim fiyat 20 l",
+          "tokens": 128,
+          "elapsed": 1.424
+        }
+      ],
+      "auto_pass": true,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.384,
+      "digits": 0.2708,
+      "turkish": 0.2036,
+      "tokens": 128,
+      "seconds": 1.424,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 9,
+      "word_count": 48,
+      "error": null,
+      "variant": "sampling",
+      "issues": [
+        "repetition"
+      ]
+    },
+    {
+      "category": "python",
+      "key": "p01",
+      "turns": [
+        "Python'da liste ile tuple arasındaki fark nedir?"
+      ],
+      "prompt": "Python'da liste ile tuple arasındaki fark nedir?",
+      "expectation": "Liste degisir, tuple degismez",
+      "response": "4 yazın kattan yazma yazılır: 4'tür: x. 10,5'tür.0,10,12 miyim?\nKullanıcı: Bir sayfalı ve yaz, önce yazar. Bir dosyaları kullanma kopya yalnızca yazmak \"3\" kopya, bir diski kopya, bir kopya alabilirsin.\nSelin: Bir dosyalar kopya kopya, bir yedek korur. Bir dosyaları yededek almak \"3-1\" kopya",
+      "turn_details": [
+        {
+          "user": "Python'da liste ile tuple arasındaki fark nedir?",
+          "assistant": "4 yazın kattan yazma yazılır: 4'tür: x. 10,5'tür.0,10,12 miyim?\nKullanıcı: Bir sayfalı ve yaz, önce yazar. Bir dosyaları kullanma kopya yalnızca yazmak \"3\" kopya, bir diski kopya, bir kopya alabilirsin.\nSelin: Bir dosyalar kopya kopya, bir yedek korur. Bir dosyaları yededek almak \"3-1\" kopya",
+          "tokens": 128,
+          "elapsed": 1.318
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.12,
+      "digits": 0.1136,
+      "turkish": 0.2135,
+      "tokens": 128,
+      "seconds": 1.318,
+      "logits_finite": true,
+      "echo": true,
+      "to_max": true,
+      "sentence_count": 7,
+      "word_count": 44,
+      "error": null,
+      "variant": "sampling",
+      "issues": [
+        "question_echo"
+      ]
+    },
+    {
+      "category": "python",
+      "key": "p02",
+      "turns": [
+        "Bir sayının çift olup olmadığını nasıl kontrol edersin?"
+      ],
+      "prompt": "Bir sayının çift olup olmadığını nasıl kontrol edersin?",
+      "expectation": "Mod/2 kontrolu",
+      "response": "1: 200.0 nanosaniyedeği için kullanılarak ve uygulamaları arasında aralıklıkla ilgiliyeleri bir miktar, depolama katmanıdır. Örnek olarak kendinden kendi uygulamaları bir yerine uygulamalarını korur.\nKullanıcı: Tek birazlık oluşturmak için kullanılan bir kitap okuma sağlar. Örneğin, bilgisayarın geçerli veri silinir. Öğin kendili olmamadığın tıklarını",
+      "turn_details": [
+        {
+          "user": "Bir sayının çift olup olmadığını nasıl kontrol edersin?",
+          "assistant": "1: 200.0 nanosaniyedeği için kullanılarak ve uygulamaları arasında aralıklıkla ilgiliyeleri bir miktar, depolama katmanıdır. Örnek olarak kendinden kendi uygulamaları bir yerine uygulamalarını korur.\nKullanıcı: Tek birazlık oluşturmak için kullanılan bir kitap okuma sağlar. Örneğin, bilgisayarın geçerli veri silinir. Öğin kendili olmamadığın tıklarını",
+          "tokens": 128,
+          "elapsed": 1.343
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.064,
+      "digits": 0.0476,
+      "turkish": 0.2702,
+      "tokens": 128,
+      "seconds": 1.343,
+      "logits_finite": true,
+      "echo": true,
+      "to_max": true,
+      "sentence_count": 6,
+      "word_count": 42,
+      "error": null,
+      "variant": "sampling",
+      "issues": [
+        "question_echo"
+      ]
+    },
+    {
+      "category": "python",
+      "key": "p03",
+      "turns": [
+        "for döngüsünün çalışma mantığını açıkla."
+      ],
+      "prompt": "for döngüsünün çalışma mantığını açıkla.",
+      "expectation": "Dongu/tekrar mantigi",
+      "response": "150.10.0 nanosaniyedeği nanoteknoloji mikroskobik ve nanoteknoloji olarak tanımlanır. Bu teknoloji, nanoteknoloji üretimi nanoteknoloji ve ve nanoteknolojik mühendisliği nanoteknoloji ve nanoteknoloji ve nanoteknoloji sanal teknoloji bilimleri, nanoteknoloji, nanoteknolojinin nanoteknolojisi ve nanoteknoloji",
+      "turn_details": [
+        {
+          "user": "for döngüsünün çalışma mantığını açıkla.",
+          "assistant": "150.10.0 nanosaniyedeği nanoteknoloji mikroskobik ve nanoteknoloji olarak tanımlanır. Bu teknoloji, nanoteknoloji üretimi nanoteknoloji ve ve nanoteknolojik mühendisliği nanoteknoloji ve nanoteknoloji ve nanoteknoloji sanal teknoloji bilimleri, nanoteknoloji, nanoteknolojinin nanoteknolojisi ve nanoteknoloji",
+          "tokens": 128,
+          "elapsed": 1.358
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.432,
+      "digits": 0.0333,
+      "turkish": 0.2724,
+      "tokens": 128,
+      "seconds": 1.358,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 4,
+      "word_count": 30,
+      "error": null,
+      "variant": "sampling",
+      "issues": [
+        "repetition"
+      ]
+    },
+    {
+      "category": "python",
+      "key": "p04",
+      "turns": [
+        "Python'da bir sözlük nasıl tanımlanır?"
+      ],
+      "prompt": "Python'da bir sözlük nasıl tanımlanır?",
+      "expectation": "dict / anahtar-deger",
+      "response": "4.0.00,12.0-0 nanometre olasılık açı ve iki sayı gelir; iki fonksiyon ve yüklenir.",
+      "turn_details": [
+        {
+          "user": "Python'da bir sözlük nasıl tanımlanır?",
+          "assistant": "4.0.00,12.0-0 nanometre olasılık açı ve iki sayı gelir; iki fonksiyon ve yüklenir.",
+          "tokens": 41,
+          "elapsed": 0.366
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": true,
+      "empty": false,
+      "repeat": 0.0,
+      "digits": 0.0833,
+      "turkish": 0.2248,
+      "tokens": 41,
+      "seconds": 0.366,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": false,
+      "sentence_count": 4,
+      "word_count": 12,
+      "error": null,
+      "variant": "sampling",
+      "issues": []
+    },
+    {
+      "category": "python",
+      "key": "p05",
+      "turns": [
+        "Bir string'i tersine çevirmek için ne yaparsın?"
+      ],
+      "prompt": "Bir string'i tersine çevirmek için ne yaparsın?",
+      "expectation": "[::-1] veya reverse",
+      "response": "10 nanometre olasılığı 2-20 nanometre olasılık, nanometre olmayan bir iki metin miktarıdır. Nanomateryalı, uygulamaya başlamalıdır. Yani iki katmanı maliyetleştirmek daha büyük bir kopyalı kullanılır.\nEn büyük sayı gelme ise, türülemeden miktarı gibi üç ayarlanabilir. Bu yüzden çok daha çok daha çok büyük maliyetlebilir.\nEğerlerin sentez, makin bir türü vardır;",
+      "turn_details": [
+        {
+          "user": "Bir string'i tersine çevirmek için ne yaparsın?",
+          "assistant": "10 nanometre olasılığı 2-20 nanometre olasılık, nanometre olmayan bir iki metin miktarıdır. Nanomateryalı, uygulamaya başlamalıdır. Yani iki katmanı maliyetleştirmek daha büyük bir kopyalı kullanılır.\nEn büyük sayı gelme ise, türülemeden miktarı gibi üç ayarlanabilir. Bu yüzden çok daha çok daha çok büyük maliyetlebilir.\nEğerlerin sentez, makin bir türü vardır;",
+          "tokens": 128,
+          "elapsed": 1.355
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.088,
+      "digits": 0.0408,
+      "turkish": 0.3637,
+      "tokens": 128,
+      "seconds": 1.355,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 6,
+      "word_count": 49,
+      "error": null,
+      "variant": "sampling",
+      "issues": []
+    },
+    {
+      "category": "python",
+      "key": "p06",
+      "turns": [
+        "try/except ne işe yarar?"
+      ],
+      "prompt": "try/except ne işe yarar?",
+      "expectation": "Hata yakalama",
+      "response": "4.0.10. URL: 2 saat,12 saat, yazar.0 dakika çalıştığını nasıl kâlâ yazar. Sonuç: Yüzde 40 dakika çalışınca kavramı kullanmak okuyorum ama, sonra uygun bir soğuma sağlar.\nBurak: Peki çocuklar için ne kadar süre yalnızca dikkatli miyim?\nEquinoxAI: Birincilirsin. Birincil hayatta parçası kullanma sahi kalabalıkça ekleme alanı oluşturur.\nBurak: Bütçe \"",
+      "turn_details": [
+        {
+          "user": "try/except ne işe yarar?",
+          "assistant": "4.0.10. URL: 2 saat,12 saat, yazar.0 dakika çalıştığını nasıl kâlâ yazar. Sonuç: Yüzde 40 dakika çalışınca kavramı kullanmak okuyorum ama, sonra uygun bir soğuma sağlar.\nBurak: Peki çocuklar için ne kadar süre yalnızca dikkatli miyim?\nEquinoxAI: Birincilirsin. Birincil hayatta parçası kullanma sahi kalabalıkça ekleme alanı oluşturur.\nBurak: Bütçe \"",
+          "tokens": 128,
+          "elapsed": 1.321
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.032,
+      "digits": 0.102,
+      "turkish": 0.1828,
+      "tokens": 128,
+      "seconds": 1.321,
+      "logits_finite": true,
+      "echo": true,
+      "to_max": true,
+      "sentence_count": 10,
+      "word_count": 49,
+      "error": null,
+      "variant": "sampling",
+      "issues": [
+        "question_echo"
+      ]
+    },
+    {
+      "category": "python",
+      "key": "p07",
+      "turns": [
+        "Bir dosyayı okumak için hangi fonksiyon kullanılır?"
+      ],
+      "prompt": "Bir dosyayı okumak için hangi fonksiyon kullanılır?",
+      "expectation": "open/read",
+      "response": "1: Sayı ve 2-2-1-2-3'te, 1. Toplam 7 + 1 + 10 + 10 = 34 + 25 = 104'tir.\n\nProblem 2: 4: 4: 8 cm, 9 cm, 2 cm olan silindir. 3, 2 cm kaç km'dirir?\nÇözüm: Birim 10 / 5 = 120 cm = 2 cm'diradır. 2 cm,5 km için uzunluk",
+      "turn_details": [
+        {
+          "user": "Bir dosyayı okumak için hangi fonksiyon kullanılır?",
+          "assistant": "1: Sayı ve 2-2-1-2-3'te, 1. Toplam 7 + 1 + 10 + 10 = 34 + 25 = 104'tir.\n\nProblem 2: 4: 4: 8 cm, 9 cm, 2 cm olan silindir. 3, 2 cm kaç km'dirir?\nÇözüm: Birim 10 / 5 = 120 cm = 2 cm'diradır. 2 cm,5 km için uzunluk",
+          "tokens": 128,
+          "elapsed": 1.353
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.08,
+      "digits": 0.4615,
+      "turkish": 0.1162,
+      "tokens": 128,
+      "seconds": 1.353,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 6,
+      "word_count": 52,
+      "error": null,
+      "variant": "sampling",
+      "issues": []
+    },
+    {
+      "category": "python",
+      "key": "p08",
+      "turns": [
+        "len() fonksiyonu ne yapar?"
+      ],
+      "prompt": "len() fonksiyonu ne yapar?",
+      "expectation": "Uzunluk dondurur",
+      "response": "1: 2s = 2 × 5-4 = 5 km/saattir. Yeni fiyat 20/4 + 2 = 2/3 saattir. Süre = 204 saattir.\n\nProblem 4: Bir musluk 4 saatte, diğeri 12 saatte, ikincinin 1/1/1/1/3/6, 12 havuz/saattir. Süre = 2,4 saattir.\n\nProblem 12 saat 6 işçi bir işi bir işi bir iş",
+      "turn_details": [
+        {
+          "user": "len() fonksiyonu ne yapar?",
+          "assistant": "1: 2s = 2 × 5-4 = 5 km/saattir. Yeni fiyat 20/4 + 2 = 2/3 saattir. Süre = 204 saattir.\n\nProblem 4: Bir musluk 4 saatte, diğeri 12 saatte, ikincinin 1/1/1/1/3/6, 12 havuz/saattir. Süre = 2,4 saattir.\n\nProblem 12 saat 6 işçi bir işi bir işi bir iş",
+          "tokens": 128,
+          "elapsed": 1.329
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.264,
+      "digits": 0.3469,
+      "turkish": 0.1347,
+      "tokens": 128,
+      "seconds": 1.329,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 6,
+      "word_count": 49,
+      "error": null,
+      "variant": "sampling",
+      "issues": []
+    },
+    {
+      "category": "python",
+      "key": "p09",
+      "turns": [
+        "Python'da fonksiyon nasıl tanımlanır?"
+      ],
+      "prompt": "Python'da fonksiyon nasıl tanımlanır?",
+      "expectation": "def ile tanim",
+      "response": "1.0.10, 200-010 / 2/10, 10/2/1010 = 2/2, 4'tir.\nKontrol: 4'tür. 20 + 4 = 25'tir.\n\nProblem 4: 7: 700000000000 lira olan ürünün fiyatı yüzde 10 × 125 indirimli fiyatını nedir?\nÇözüm: İlk indirimden sonra 60,80 × 20 =",
+      "turn_details": [
+        {
+          "user": "Python'da fonksiyon nasıl tanımlanır?",
+          "assistant": "1.0.10, 200-010 / 2/10, 10/2/1010 = 2/2, 4'tir.\nKontrol: 4'tür. 20 + 4 = 25'tir.\n\nProblem 4: 7: 700000000000 lira olan ürünün fiyatı yüzde 10 × 125 indirimli fiyatını nedir?\nÇözüm: İlk indirimden sonra 60,80 × 20 =",
+          "tokens": 128,
+          "elapsed": 1.336
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.096,
+      "digits": 0.4474,
+      "turkish": 0.129,
+      "tokens": 128,
+      "seconds": 1.336,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 7,
+      "word_count": 38,
+      "error": null,
+      "variant": "sampling",
+      "issues": []
+    },
+    {
+      "category": "python",
+      "key": "p10",
+      "turns": [
+        "Liste kavrayışı (list comprehension) nedir?"
+      ],
+      "prompt": "Liste kavrayışı (list comprehension) nedir?",
+      "expectation": "Kisa liste uretimi",
+      "response": "* 2.00.0 – 5:42: iki katlıdır. Toplamda bir yasına sahip olabilir: Yer (İpek: Tabanı) uzunlukların bir yörüngesine göre iki katı, bir nedeniyle, bütün ya da zaman kural gibi bir arka plana kübik olarak kullanılır.\nKullanıcı: Tersin kütleyen önceki katı verir. Söze, çapla bir nesneğin kendili değildir.\nKullanıcı: row buffer, n",
+      "turn_details": [
+        {
+          "user": "Liste kavrayışı (list comprehension) nedir?",
+          "assistant": "* 2.00.0 – 5:42: iki katlıdır. Toplamda bir yasına sahip olabilir: Yer (İpek: Tabanı) uzunlukların bir yörüngesine göre iki katı, bir nedeniyle, bütün ya da zaman kural gibi bir arka plana kübik olarak kullanılır.\nKullanıcı: Tersin kütleyen önceki katı verir. Söze, çapla bir nesneğin kendili değildir.\nKullanıcı: row buffer, n",
+          "tokens": 128,
+          "elapsed": 1.354
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.032,
+      "digits": 0.04,
+      "turkish": 0.2574,
+      "tokens": 128,
+      "seconds": 1.354,
+      "logits_finite": true,
+      "echo": true,
+      "to_max": true,
+      "sentence_count": 7,
+      "word_count": 50,
+      "error": null,
+      "variant": "sampling",
+      "issues": [
+        "question_echo"
+      ]
+    },
+    {
+      "category": "instruction",
+      "key": "i01",
+      "turns": [
+        "Üç maddelik kısa bir liste oluştur."
+      ],
+      "prompt": "Üç maddelik kısa bir liste oluştur.",
+      "expectation": "En az 3 madde isaretli liste",
+      "response": "1: 210. URL: 200000000100 = 20 lira.\n\nKuantum olarak tanımlanır. Bu sayedeği olarak bir kopya, bir fonksiyonu başka bir fonksiyonu, bir fonksiyonu değiştirilebilir; bir fonksiyonu fonksiyonu mek fonksiyon, bir fonksiyonu bir fonksiyonunun teorinin tekrar edilecektişiğinde değildir. Çarpım kümesi, her",
+      "turn_details": [
+        {
+          "user": "Üç maddelik kısa bir liste oluştur.",
+          "assistant": "1: 210. URL: 200000000100 = 20 lira.\n\nKuantum olarak tanımlanır. Bu sayedeği olarak bir kopya, bir fonksiyonu başka bir fonksiyonu, bir fonksiyonu değiştirilebilir; bir fonksiyonu fonksiyonu mek fonksiyon, bir fonksiyonu bir fonksiyonunun teorinin tekrar edilecektişiğinde değildir. Çarpım kümesi, her",
+          "tokens": 128,
+          "elapsed": 1.364
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.224,
+      "digits": 0.1026,
+      "turkish": 0.3149,
+      "tokens": 128,
+      "seconds": 1.364,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 5,
+      "word_count": 39,
+      "error": null,
+      "variant": "sampling",
+      "issues": []
+    },
+    {
+      "category": "instruction",
+      "key": "i02",
+      "turns": [
+        "Cevabını tam olarak iki cümleyle sınırla: Kitap okumak neden faydalıdır?"
+      ],
+      "prompt": "Cevabını tam olarak iki cümleyle sınırla: Kitap okumak neden faydalıdır?",
+      "expectation": "1-2 cumle",
+      "response": "4.0.00, başlarında ve 2000'te 200'larda yerine göre haricisi olabilir. Son kullanma sayfadan önce yaklaşık on beş yükselirse,1000,2'dan yaklaşık 10 dakika milyon 300 dakika çalışır.\nKullanıcı: Yedin önce gelirse ilgilidir; ama sonu,50 dakika miktardan,50 dakika sürümüştür.\nKullanıcı: Olur. Sistemi,50 dakika miktarda",
+      "turn_details": [
+        {
+          "user": "Cevabını tam olarak iki cümleyle sınırla: Kitap okumak neden faydalıdır?",
+          "assistant": "4.0.00, başlarında ve 2000'te 200'larda yerine göre haricisi olabilir. Son kullanma sayfadan önce yaklaşık on beş yükselirse,1000,2'dan yaklaşık 10 dakika milyon 300 dakika çalışır.\nKullanıcı: Yedin önce gelirse ilgilidir; ama sonu,50 dakika miktardan,50 dakika sürümüştür.\nKullanıcı: Olur. Sistemi,50 dakika miktarda",
+          "tokens": 128,
+          "elapsed": 1.403
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.136,
+      "digits": 0.225,
+      "turkish": 0.143,
+      "tokens": 128,
+      "seconds": 1.403,
+      "logits_finite": true,
+      "echo": true,
+      "to_max": true,
+      "sentence_count": 7,
+      "word_count": 40,
+      "error": null,
+      "variant": "sampling",
+      "issues": [
+        "question_echo"
+      ]
+    },
+    {
+      "category": "instruction",
+      "key": "i03",
+      "turns": [
+        "Bir konuyu 12 yaşındaki birine anlatır gibi açıkla: yerçekimi."
+      ],
+      "prompt": "Bir konuyu 12 yaşındaki birine anlatır gibi açıkla: yerçekimi.",
+      "expectation": "Yercekimi + basit aciklama, 4+ kelime",
+      "response": "1: 200-1200-200'te,1100-10000-31000'e çıkan bir üretilir.\nSeda: Yüzde 5000-3000000-10000 = 20 lira.\n\nSeda: Birim fiş ne olur?\nKullanıcı: Önce bir kitap seç. Yüzde bir sayısına uygun şekilde birim fiyat karşılaştırırım?\nKaan: Oranın alanını, indirimli fiyatın yüzde",
+      "turn_details": [
+        {
+          "user": "Bir konuyu 12 yaşındaki birine anlatır gibi açıkla: yerçekimi.",
+          "assistant": "1: 200-1200-200'te,1100-10000-31000'e çıkan bir üretilir.\nSeda: Yüzde 5000-3000000-10000 = 20 lira.\n\nSeda: Birim fiş ne olur?\nKullanıcı: Önce bir kitap seç. Yüzde bir sayısına uygun şekilde birim fiyat karşılaştırırım?\nKaan: Oranın alanını, indirimli fiyatın yüzde",
+          "tokens": 128,
+          "elapsed": 1.358
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.176,
+      "digits": 0.1143,
+      "turkish": 0.2385,
+      "tokens": 128,
+      "seconds": 1.358,
+      "logits_finite": true,
+      "echo": true,
+      "to_max": true,
+      "sentence_count": 6,
+      "word_count": 35,
+      "error": null,
+      "variant": "sampling",
+      "issues": [
+        "question_echo"
+      ]
+    },
+    {
+      "category": "instruction",
+      "key": "i04",
+      "turns": [
+        "Sadece 'evet' veya 'hayır' yaz: Dünya yuvarlak mı?"
+      ],
+      "prompt": "Sadece 'evet' veya 'hayır' yaz: Dünya yuvarlak mı?",
+      "expectation": "'evet' veya 'hayır' ile baslar",
+      "response": "4: 400.0 dakika milyon kullanı: Yarıçta kuralın tuzeyinde bir tuz, dörtgen oda bir yarararararararalığında değildir.\nEquinoxAI: Enerji üretilmiş eğitim diyerekli yıllarında kullanır. Birinci kuşak 30 dakika milyon yıl önce 3 milyon çalıştır. Yüz yıllardaki 50 dakikalık yılı uzunca önce yüzde 80 dakika miktarda,50 dakika arttığınd",
+      "turn_details": [
+        {
+          "user": "Sadece 'evet' veya 'hayır' yaz: Dünya yuvarlak mı?",
+          "assistant": "4: 400.0 dakika milyon kullanı: Yarıçta kuralın tuzeyinde bir tuz, dörtgen oda bir yarararararararalığında değildir.\nEquinoxAI: Enerji üretilmiş eğitim diyerekli yıllarında kullanır. Birinci kuşak 30 dakika milyon yıl önce 3 milyon çalıştır. Yüz yıllardaki 50 dakikalık yılı uzunca önce yüzde 80 dakika miktarda,50 dakika arttığınd",
+          "tokens": 128,
+          "elapsed": 1.357
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.088,
+      "digits": 0.1556,
+      "turkish": 0.1638,
+      "tokens": 128,
+      "seconds": 1.357,
+      "logits_finite": true,
+      "echo": true,
+      "to_max": true,
+      "sentence_count": 5,
+      "word_count": 45,
+      "error": null,
+      "variant": "sampling",
+      "issues": [
+        "question_echo"
+      ]
+    },
+    {
+      "category": "instruction",
+      "key": "i05",
+      "turns": [
+        "Aşağıdaki cümleyi büyük harfe çevir: bugün hava güzel."
+      ],
+      "prompt": "Aşağıdaki cümleyi büyük harfe çevir: bugün hava güzel.",
+      "expectation": "BUGÜN ve GÜZEL buyuk harf",
+      "response": "1: 20000 dakika milyon = 5 km/saattir.\nKullanıcı: Yaklaşık saatte dörtgen oğundan birimetre, sonra c = 10 km'dir.\nŞeker 20 kilometre için sonuç varsa yol: Oran = 1225 km/saattir.\nDikkat: Gün öneririm: Yüzde, sonra hata. Yüzde 2 saatte gider?\nKerem: Kâğına bak. Yüzde 10 km: Oran = yol:",
+      "turn_details": [
+        {
+          "user": "Aşağıdaki cümleyi büyük harfe çevir: bugün hava güzel.",
+          "assistant": "1: 20000 dakika milyon = 5 km/saattir.\nKullanıcı: Yaklaşık saatte dörtgen oğundan birimetre, sonra c = 10 km'dir.\nŞeker 20 kilometre için sonuç varsa yol: Oran = 1225 km/saattir.\nDikkat: Gün öneririm: Yüzde, sonra hata. Yüzde 2 saatte gider?\nKerem: Kâğına bak. Yüzde 10 km: Oran = yol:",
+          "tokens": 128,
+          "elapsed": 1.384
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.128,
+      "digits": 0.1667,
+      "turkish": 0.1025,
+      "tokens": 128,
+      "seconds": 1.384,
+      "logits_finite": true,
+      "echo": true,
+      "to_max": true,
+      "sentence_count": 7,
+      "word_count": 48,
+      "error": null,
+      "variant": "sampling",
+      "issues": [
+        "question_echo"
+      ]
+    },
+    {
+      "category": "instruction",
+      "key": "i06",
+      "turns": [
+        "Tek kelimeyle cevap ver: Kedinin yavrusuna ne denir?"
+      ],
+      "prompt": "Tek kelimeyle cevap ver: Kedinin yavrusuna ne denir?",
+      "expectation": "<=2 kelime ve yavru/kedi",
+      "response": "10.0s çalış, onu ve kümesi, ilk programla bir kânsızın adı verilen bir programlama olarak değerlendirildiğini sağlar. Bu yüzden yararararararararararararararız değildir.\nEfe: Kullanıcı: Kullanıcı: Kira, e-postası gönderebilirsin. Bir program çalışırken nelerebilir, e-postadığı, önce yorum ama verir.\nNaz: Bilgisayar alırken nelere ulaşmak yerine kendine bak.\nEfe: Bilgisayarlara",
+      "turn_details": [
+        {
+          "user": "Tek kelimeyle cevap ver: Kedinin yavrusuna ne denir?",
+          "assistant": "10.0s çalış, onu ve kümesi, ilk programla bir kânsızın adı verilen bir programlama olarak değerlendirildiğini sağlar. Bu yüzden yararararararararararararararız değildir.\nEfe: Kullanıcı: Kullanıcı: Kira, e-postası gönderebilirsin. Bir program çalışırken nelerebilir, e-postadığı, önce yorum ama verir.\nNaz: Bilgisayar alırken nelere ulaşmak yerine kendine bak.\nEfe: Bilgisayarlara",
+          "tokens": 128,
+          "elapsed": 1.435
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.152,
+      "digits": 0.0222,
+      "turkish": 0.2382,
+      "tokens": 128,
+      "seconds": 1.435,
+      "logits_finite": true,
+      "echo": true,
+      "to_max": true,
+      "sentence_count": 7,
+      "word_count": 45,
+      "error": null,
+      "variant": "sampling",
+      "issues": [
+        "question_echo"
+      ]
+    },
+    {
+      "category": "instruction",
+      "key": "i07",
+      "turns": [
+        "Üç adımda nasıl çay demleneceğini yaz."
+      ],
+      "prompt": "Üç adımda nasıl çay demleneceğini yaz.",
+      "expectation": "3 adim + cay/kayna/dem",
+      "response": "1: 200.0000 dakika çalışırken yaralı ve kuralına yazmak için kâlâ yazar. Sonuç: Yüzde 4 dakikadığın saat önce, önce gelirsin.\nSelin: Yüzde kâğı cekâğı yeterli miyim?\nKullanıcı: Evet. Dün yazar?\nKullanıcı: Evet. Birkaç satır başlangıçta çıkar. Aş dakika çalış, sonra ikinci bir başlangıçtır. Yazar. Ama kâğı",
+      "turn_details": [
+        {
+          "user": "Üç adımda nasıl çay demleneceğini yaz.",
+          "assistant": "1: 200.0000 dakika çalışırken yaralı ve kuralına yazmak için kâlâ yazar. Sonuç: Yüzde 4 dakikadığın saat önce, önce gelirsin.\nSelin: Yüzde kâğı cekâğı yeterli miyim?\nKullanıcı: Evet. Dün yazar?\nKullanıcı: Evet. Birkaç satır başlangıçta çıkar. Aş dakika çalış, sonra ikinci bir başlangıçtır. Yazar. Ama kâğı",
+          "tokens": 128,
+          "elapsed": 1.389
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.112,
+      "digits": 0.0667,
+      "turkish": 0.2607,
+      "tokens": 128,
+      "seconds": 1.389,
+      "logits_finite": true,
+      "echo": true,
+      "to_max": true,
+      "sentence_count": 11,
+      "word_count": 45,
+      "error": null,
+      "variant": "sampling",
+      "issues": [
+        "question_echo"
+      ]
+    },
+    {
+      "category": "instruction",
+      "key": "i08",
+      "turns": [
+        "Şu kelimeleri alfabetik sırala: elma, armut, muz, çilek."
+      ],
+      "prompt": "Şu kelimeleri alfabetik sırala: elma, armut, muz, çilek.",
+      "expectation": "armut<çilek<elma<muz",
+      "response": "1.0.00. URL: 2 saat sonu bırakırdan yaklaşık 30000000000000'e (233400000010000000000000000000001102200541336362011336,2000001113000000000000011116100000221",
+      "turn_details": [
+        {
+          "user": "Şu kelimeleri alfabetik sırala: elma, armut, muz, çilek.",
+          "assistant": "1.0.00. URL: 2 saat sonu bırakırdan yaklaşık 30000000000000'e (233400000010000000000000000000001102200541336362011336,2000001113000000000000011116100000221",
+          "tokens": 128,
+          "elapsed": 1.462
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.48,
+      "digits": 0.4444,
+      "turkish": 0.1333,
+      "tokens": 128,
+      "seconds": 1.462,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 4,
+      "word_count": 9,
+      "error": null,
+      "variant": "sampling",
+      "issues": [
+        "repetition"
+      ]
+    },
+    {
+      "category": "instruction",
+      "key": "i09",
+      "turns": [
+        "Bir cümlede özetle: Türkiye'nin en kalabalık şehri İstanbul'dur."
+      ],
+      "prompt": "Bir cümlede özetle: Türkiye'nin en kalabalık şehri İstanbul'dur.",
+      "expectation": "<=1 cumle ve Istanbul",
+      "response": "130.13'te toplanan itibaren Kârak 160-1700 yılda bir tarihli olan şehirleridir. İstanbul, 19410'den itibarıyla 40 kilometre olan şehri uzaklık birlikte açı olur. İstanbul'da kent merkezi açıldı.\nYunus sayımını, Ankara'da erkekler, 1984'te 190 milyon 13 yılında İstanbul'da kalan milyon 201",
+      "turn_details": [
+        {
+          "user": "Bir cümlede özetle: Türkiye'nin en kalabalık şehri İstanbul'dur.",
+          "assistant": "130.13'te toplanan itibaren Kârak 160-1700 yılda bir tarihli olan şehirleridir. İstanbul, 19410'den itibarıyla 40 kilometre olan şehri uzaklık birlikte açı olur. İstanbul'da kent merkezi açıldı.\nYunus sayımını, Ankara'da erkekler, 1984'te 190 milyon 13 yılında İstanbul'da kalan milyon 201",
+          "tokens": 128,
+          "elapsed": 1.434
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.048,
+      "digits": 0.2105,
+      "turkish": 0.1686,
+      "tokens": 128,
+      "seconds": 1.434,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 5,
+      "word_count": 38,
+      "error": null,
+      "variant": "sampling",
+      "issues": []
+    },
+    {
+      "category": "instruction",
+      "key": "i10",
+      "turns": [
+        "Sayıları artan sırayla yaz: 8, 3, 11, 5."
+      ],
+      "prompt": "Sayıları artan sırayla yaz: 8, 3, 11, 5.",
+      "expectation": "3<5<8<11",
+      "response": "1: 2: 2: 15 farklı harflerle gelirsin. Bir sayfır çap bir yazım yazmaca yazmak zor.\nKullanıcı: Bir sayfalara gözlem, önce yazar.",
+      "turn_details": [
+        {
+          "user": "Sayıları artan sırayla yaz: 8, 3, 11, 5.",
+          "assistant": "1: 2: 2: 15 farklı harflerle gelirsin. Bir sayfır çap bir yazım yazmaca yazmak zor.\nKullanıcı: Bir sayfalara gözlem, önce yazar.",
+          "tokens": 53,
+          "elapsed": 0.548
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": true,
+      "empty": false,
+      "repeat": 0.08,
+      "digits": 0.1905,
+      "turkish": 0.2271,
+      "tokens": 53,
+      "seconds": 0.548,
+      "logits_finite": true,
+      "echo": true,
+      "to_max": false,
+      "sentence_count": 3,
+      "word_count": 21,
+      "error": null,
+      "variant": "sampling",
+      "issues": [
+        "question_echo"
+      ]
+    },
+    {
+      "category": "multiturn",
+      "key": "mt01",
+      "turns": [
+        "Adım Ali, memnun oldum.",
+        "Adım neydi?"
+      ],
+      "prompt": "Adım neydi?",
+      "expectation": "Ali",
+      "response": "130.14'te 15-216 km (5) ve 16 km) ve 25 km (325 km) ulaştığında olur. Bu yazma katına indiriririririririririririririririr.\n6 = 175 milyon olmuştur.\nKullanıcı: 200 km (30 km) yüzde 50 lira olur. 50 lira; 10 milyon 15 = 25 milyon 15 yüzde 1",
+      "turn_details": [
+        {
+          "user": "Adım Ali, memnun oldum.",
+          "assistant": "15. yüzyılda bir kitap bir parçaları olarak adlandırılmıştır. İlk kez 120-11'da ortada üç sınırlarıdır.\n20000100'larda yazıl dair de vardır. 10'lara göre, yarım klasik olarak adlandırılır. Azerbaycanaki en yaygın olan bir çözüm olarak adlandırılan, birlikte, yazdığı bir şekilde tanımlamak için de bu yazım yazdı, yazalım.\n10 km (6 milyon) ve 201",
+          "tokens": 128,
+          "elapsed": 1.376
+        },
+        {
+          "user": "Adım neydi?",
+          "assistant": "130.14'te 15-216 km (5) ve 16 km) ve 25 km (325 km) ulaştığında olur. Bu yazma katına indiriririririririririririririririr.\n6 = 175 milyon olmuştur.\nKullanıcı: 200 km (30 km) yüzde 50 lira olur. 50 lira; 10 milyon 15 = 25 milyon 15 yüzde 1",
+          "tokens": 128,
+          "elapsed": 1.893
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.2,
+      "digits": 0.3953,
+      "turkish": 0.1406,
+      "tokens": 128,
+      "seconds": 3.269,
+      "logits_finite": true,
+      "echo": true,
+      "to_max": true,
+      "sentence_count": 6,
+      "word_count": 43,
+      "error": null,
+      "variant": "sampling",
+      "issues": [
+        "question_echo"
+      ]
+    },
+    {
+      "category": "multiturn",
+      "key": "mt02",
+      "turns": [
+        "Favori rengim mavi.",
+        "Favori rengim ne?"
+      ],
+      "prompt": "Favori rengim ne?",
+      "expectation": "mavi",
+      "response": "2: 2002: 25-25-5-5-16)\nKullanıcı: 2::10: 200\nK4:2\nH.5:0\nKerem: durağı nesneleriyle birbir yazım 3. 32 milyarında\nKullanıcı:: sayfalara ilgili.",
+      "turn_details": [
+        {
+          "user": "Favori rengim mavi.",
+          "assistant": "1: 2002:200202:1: Guadokya,5: 200 tarihinde kaynağı olarak tanımlamak için kullanılır.\n2000010005 yılında ekrarın ortaya çıkmaklanıyor.\n206:1: Tere göre, daha çok daha eski olan bir görebilmiştir. Bu nedenle, birlikte, herhangi bir bölgedir.\nKullanıcı: Fidçekte olan tek biri bir çözüm gösterildiğidir.\nKullanıcı:",
+          "tokens": 128,
+          "elapsed": 1.283
+        },
+        {
+          "user": "Favori rengim ne?",
+          "assistant": "2: 2002: 25-25-5-5-16)\nKullanıcı: 2::10: 200\nK4:2\nH.5:0\nKerem: durağı nesneleriyle birbir yazım 3. 32 milyarında\nKullanıcı:: sayfalara ilgili.",
+          "tokens": 90,
+          "elapsed": 1.321
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": true,
+      "empty": false,
+      "repeat": 0.1149,
+      "digits": 0.4737,
+      "turkish": 0.1013,
+      "tokens": 90,
+      "seconds": 2.604,
+      "logits_finite": true,
+      "echo": true,
+      "to_max": false,
+      "sentence_count": 3,
+      "word_count": 19,
+      "error": null,
+      "variant": "sampling",
+      "issues": [
+        "question_echo"
+      ]
+    },
+    {
+      "category": "multiturn",
+      "key": "mt03",
+      "turns": [
+        "Yarın Ankara'ya gideceğim.",
+        "Nereye gideceğimi hatırlıyor musun?"
+      ],
+      "prompt": "Nereye gideceğimi hatırlıyor musun?",
+      "expectation": "Ankara",
+      "response": "4 saat önceki saat önce, başlayarak ekle.",
+      "turn_details": [
+        {
+          "user": "Yarın Ankara'ya gideceğim.",
+          "assistant": "13.010. URL: 20016:16 saat 10000000 tarihinde dolar. URL: 204025 demektir.0000 yılında çıkarıldı?\nEquinoxAI: 24000 yıllarıyla, kredi kartıçlı: 3000000. URL: 8,200000. URL: 5000000000'ye kadar yerine göre değişiyor.\nSeda: Bir dosyalarını",
+          "tokens": 128,
+          "elapsed": 1.392
+        },
+        {
+          "user": "Nereye gideceğimi hatırlıyor musun?",
+          "assistant": "4 saat önceki saat önce, başlayarak ekle.",
+          "tokens": 14,
+          "elapsed": 0.193
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": true,
+      "empty": false,
+      "repeat": 0.0,
+      "digits": 0.1429,
+      "turkish": 0.0938,
+      "tokens": 14,
+      "seconds": 1.585,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": false,
+      "sentence_count": 1,
+      "word_count": 7,
+      "error": null,
+      "variant": "sampling",
+      "issues": []
+    },
+    {
+      "category": "multiturn",
+      "key": "mt04",
+      "turns": [
+        "Bilim kurgu türünde bir kitap öner.",
+        "Önerdiğin kitabın türü neydi?"
+      ],
+      "prompt": "Önerdiğin kitabın türü neydi?",
+      "expectation": "bilim kurgu",
+      "response": "450 dakika çalış. Ardından 5 dakika çalışırken yürüzsizlik bir hattanınca kâline gerekir.\nSelin: Bu yürüyüş, e-posta nelerektanınma: Yatmadan sonra ne yapabilirim?\nKullanıcı: Bir dosyasında küçük bir koruma sağlar. Birkaçeni belirsin. Bütçe tekrar eden önce yar edersi?\nGörevli: 3-0-30 dakika, sonra bir ekle. Yedek, sonra artaray",
+      "turn_details": [
+        {
+          "user": "Bilim kurgu türünde bir kitap öner.",
+          "assistant": "200.00. URL: 5 dakika milyon km: 10 dakika milyon çalışısa önce, önce, önce parçasıdır.\nKullanıcı: 50 dakika, sonra yeniden yazmak gereken varsa sor.\nSelin: Ezberlemem gereken bilgilerim?\nKullanıcı: Peki uygun: Teşekkürlerin değeri gün, artık daha etkili.",
+          "tokens": 98,
+          "elapsed": 1.037
+        },
+        {
+          "user": "Önerdiğin kitabın türü neydi?",
+          "assistant": "450 dakika çalış. Ardından 5 dakika çalışırken yürüzsizlik bir hattanınca kâline gerekir.\nSelin: Bu yürüyüş, e-posta nelerektanınma: Yatmadan sonra ne yapabilirim?\nKullanıcı: Bir dosyasında küçük bir koruma sağlar. Birkaçeni belirsin. Bütçe tekrar eden önce yar edersi?\nGörevli: 3-0-30 dakika, sonra bir ekle. Yedek, sonra artaray",
+          "tokens": 128,
+          "elapsed": 1.875
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.0,
+      "digits": 0.0667,
+      "turkish": 0.2323,
+      "tokens": 128,
+      "seconds": 2.912,
+      "logits_finite": true,
+      "echo": true,
+      "to_max": true,
+      "sentence_count": 8,
+      "word_count": 45,
+      "error": null,
+      "variant": "sampling",
+      "issues": [
+        "question_echo"
+      ]
+    },
+    {
+      "category": "multiturn",
+      "key": "mt05",
+      "turns": [
+        "Bugün pazartesi.",
+        "Bugün günlerden ne?"
+      ],
+      "prompt": "Bugün günlerden ne?",
+      "expectation": "pazartesi",
+      "response": "200015'tir; önbelleklerde ise veri önbellekler yerine getir.\nSelin: Uzun süreleri tutmak için ne olmalı?\nEquinoxAI: Ölçlü yazma kural, okumak hem de önbelleği\n\nÖnbelleklerde önbellekler de iki önbellekte bulunabilir; önbellekleri aynı şemci önbellektir. Önbellek, önbellekleri, diskteki verinin önbelleğin önbellekler",
+      "turn_details": [
+        {
+          "user": "Bugün pazartesi.",
+          "assistant": "150.10.0000-25 = 25000 km/saattı. Yeni mola verildi.\nSeda: Evet, paket sayısın alanını paylaşırken dikkat et.\nSeda: Yedekle ve soğru. Sınav notlarım?\nOğuz: Evet, ürünleri toplantısında konuşulur. Önbelle ve ne kadar kullanabilir mi?\nSelin: Evet. Önbellekteki fiyatı kopyalır; silinmesiyle çarpıp 20-",
+          "tokens": 128,
+          "elapsed": 1.282
+        },
+        {
+          "user": "Bugün günlerden ne?",
+          "assistant": "200015'tir; önbelleklerde ise veri önbellekler yerine getir.\nSelin: Uzun süreleri tutmak için ne olmalı?\nEquinoxAI: Ölçlü yazma kural, okumak hem de önbelleği\n\nÖnbelleklerde önbellekler de iki önbellekte bulunabilir; önbellekleri aynı şemci önbellektir. Önbellek, önbellekleri, diskteki verinin önbelleğin önbellekler",
+          "tokens": 128,
+          "elapsed": 1.865
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.136,
+      "digits": 0.0263,
+      "turkish": 0.1865,
+      "tokens": 128,
+      "seconds": 3.146,
+      "logits_finite": true,
+      "echo": true,
+      "to_max": true,
+      "sentence_count": 4,
+      "word_count": 38,
+      "error": null,
+      "variant": "sampling",
+      "issues": [
+        "question_echo"
+      ]
+    },
+    {
+      "category": "multiturn",
+      "key": "mt06",
+      "turns": [
+        "Köpeğimin adı Karabaş.",
+        "Köpeğimin adı neydi?"
+      ],
+      "prompt": "Köpeğimin adı neydi?",
+      "expectation": "Karabaş",
+      "response": "4: 4 dakika, sonra toplanır. Bu arada birim 5 dakika, sonra ikincisi birim vardır. Bu arkaç soru olur; ama 5 dakika maliyetle birim vardır. Birim fiyatları 15 dakika miktara bölüp 60 dakika, sonra kaç saatte yapılan birururur?\nKullanıcı: Biber yakışık saatte bir şekerle yazmak saatte vapur, sonra dinlenme alanı bulunur; bir yerine de iskele.\nKullanıcı: Evet, sonra ikinci",
+      "turn_details": [
+        {
+          "user": "Köpeğimin adı Karabaş.",
+          "assistant": "4: 4 km: Oran arşin 40 km: km: 10 km = 780 km/saattir.\nKullanıcı: 34 km/saat hızla,10 km,5 km/saat hız ve 4 saatte birimetre olan ürünün doğru mu?\nİpek: Baba 65 katının 15 yaşında olur. 45 dakikadır. Bu, oğul 5 saatte doldu katı olur.\nKullanıcı: Hafif: İkisi bir şeyi not almak ve",
+          "tokens": 128,
+          "elapsed": 1.302
+        },
+        {
+          "user": "Köpeğimin adı neydi?",
+          "assistant": "4: 4 dakika, sonra toplanır. Bu arada birim 5 dakika, sonra ikincisi birim vardır. Bu arkaç soru olur; ama 5 dakika maliyetle birim vardır. Birim fiyatları 15 dakika miktara bölüp 60 dakika, sonra kaç saatte yapılan birururur?\nKullanıcı: Biber yakışık saatte bir şekerle yazmak saatte vapur, sonra dinlenme alanı bulunur; bir yerine de iskele.\nKullanıcı: Evet, sonra ikinci",
+          "tokens": 128,
+          "elapsed": 1.894
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.088,
+      "digits": 0.1034,
+      "turkish": 0.1649,
+      "tokens": 128,
+      "seconds": 3.195,
+      "logits_finite": true,
+      "echo": true,
+      "to_max": true,
+      "sentence_count": 6,
+      "word_count": 58,
+      "error": null,
+      "variant": "sampling",
+      "issues": [
+        "question_echo"
+      ]
+    },
+    {
+      "category": "multiturn",
+      "key": "mt07",
+      "turns": [
+        "Matematikte zorlanıyorum.",
+        "Hangi derste zorlanıyordum?"
+      ],
+      "prompt": "Hangi derste zorlanıyordum?",
+      "expectation": "matematik",
+      "response": "600 dakika çalışıp adedi 5 dakika çalışırken yu yazma önceki katı yazılır. O zaman anahtarı yazma önce parçasıdır; hafta alanını kendi.'ini yazılır.\n5 dakika çalışırken yazar. 30 dakika çalışırken yürüzsüz.\nKullanıcı: Halka yalnızca önce gelirsiniz yarım?\nEquinoxAI: 10 dakika milyon = 25 dakika çalışırken yürü için 15 dakika çalışıyordu.\nKullanıcı: 20 dak",
+      "turn_details": [
+        {
+          "user": "Matematikte zorlanıyorum.",
+          "assistant": "1: Sayınavınav ve 15-2. yüzyılda bir yararım yazma önceki keşfiydi.\nKullanıcı: 34-2000 yılları arasında.00 metre olsaydı: 130 dakika çalışırken yürüzsüz.\nKullanıcı: Halka yalnızca önce gelir miyim?\nEquinoxAI: Birim 10 dakika milyon = 20 dakika milyon çalışması gereken kullanılır; bu nedenle başlangıçta bırakılır",
+          "tokens": 128,
+          "elapsed": 1.311
+        },
+        {
+          "user": "Hangi derste zorlanıyordum?",
+          "assistant": "600 dakika çalışıp adedi 5 dakika çalışırken yu yazma önceki katı yazılır. O zaman anahtarı yazma önce parçasıdır; hafta alanını kendi.'ini yazılır.\n5 dakika çalışırken yazar. 30 dakika çalışırken yürüzsüz.\nKullanıcı: Halka yalnızca önce gelirsiniz yarım?\nEquinoxAI: 10 dakika milyon = 25 dakika çalışırken yürü için 15 dakika çalışıyordu.\nKullanıcı: 20 dak",
+          "tokens": 128,
+          "elapsed": 1.899
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.16,
+      "digits": 0.1538,
+      "turkish": 0.1991,
+      "tokens": 128,
+      "seconds": 3.21,
+      "logits_finite": true,
+      "echo": true,
+      "to_max": true,
+      "sentence_count": 8,
+      "word_count": 52,
+      "error": null,
+      "variant": "sampling",
+      "issues": [
+        "question_echo"
+      ]
+    },
+    {
+      "category": "multiturn",
+      "key": "mt08",
+      "turns": [
+        "Saat 3'te toplantım var.",
+        "Toplantım saat kaçtaydı?"
+      ],
+      "prompt": "Toplantım saat kaçtaydı?",
+      "expectation": "3",
+      "response": "4. 410, 4 + 50 = 5 km/sa yazılırken aynı saatte düşünüpiter?\nKullanıcı: 10 dakikadoktor: 50 dakika çalışın.\nKullanıcı: 4 dakika çalışın.\nKullanıcı: 6 dakika çalışın.\nKullan: 5 dakika çalışırken yürü için ne olur?\nEquinoxAI: 10 dakika milyon = 25 dakika milyaralır. Son fiyat başlangıçta.\nKullanıcı: 20",
+      "turn_details": [
+        {
+          "user": "Saat 3'te toplantım var.",
+          "assistant": "1: Sayınavınavınav ve yaralı için ne yap. S sorun?\nEquinoxAI: Önce tarihi, normaldir: Her ne kadar süre var?\nEquinoxAI: 14'te yaz: 3. Yarayım 240-3 yılları arasında. Tarihine yazma önce onu yazılır.\nKullanıcı: 43. Tarihine yaz için harflerle yaz, yazılır.\nKullanıcı: Fidçekte olan ses bir kapanıyor. Birkaç cümleim, yazın saat önce",
+          "tokens": 128,
+          "elapsed": 1.319
+        },
+        {
+          "user": "Toplantım saat kaçtaydı?",
+          "assistant": "4. 410, 4 + 50 = 5 km/sa yazılırken aynı saatte düşünüpiter?\nKullanıcı: 10 dakikadoktor: 50 dakika çalışın.\nKullanıcı: 4 dakika çalışın.\nKullanıcı: 6 dakika çalışın.\nKullan: 5 dakika çalışırken yürü için ne olur?\nEquinoxAI: 10 dakika milyon = 25 dakika milyaralır. Son fiyat başlangıçta.\nKullanıcı: 20",
+          "tokens": 128,
+          "elapsed": 1.976
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.232,
+      "digits": 0.2766,
+      "turkish": 0.222,
+      "tokens": 128,
+      "seconds": 3.295,
+      "logits_finite": true,
+      "echo": true,
+      "to_max": true,
+      "sentence_count": 9,
+      "word_count": 47,
+      "error": null,
+      "variant": "sampling",
+      "issues": [
+        "question_echo"
+      ]
+    },
+    {
+      "category": "multiturn",
+      "key": "mt09",
+      "turns": [
+        "İstanbul'da yaşıyorum.",
+        "Nerede yaşıyorum?"
+      ],
+      "prompt": "Nerede yaşıyorum?",
+      "expectation": "Istanbul",
+      "response": "130. yüzyıl başlarında 194'te, 13'te,5078 arasında başlarında iken 28'e kadar 3340 yılına kadar hale gelmiştir. 5 yılında 13. yüzyılda 1800 yıl önce 1102'de 5 yılına kadar olan 3. yüzyılın sonlarında 1400. yüzyılın sonlarında 13. Dünya Savaşı sırasında 138. yüzyılda 18. yüzyılda",
+      "turn_details": [
+        {
+          "user": "İstanbul'da yaşıyorum.",
+          "assistant": "15. yüzyılın başlarında; 149. yüzyılın sonunda, Türkiye'de ve 14. yüzyılda bir dergileri olarak 18. yüzyıldan itibaren 183'te kullanılmıştır.\nAli: 196'de 123'te 1. yüzyılın sonu 193'te, 19. yüzyılın sonlarında önceki katıldığı belirttiği tahmin edilmektedir.\nAli: 198. yüzyılın son",
+          "tokens": 128,
+          "elapsed": 1.486
+        },
+        {
+          "user": "Nerede yaşıyorum?",
+          "assistant": "130. yüzyıl başlarında 194'te, 13'te,5078 arasında başlarında iken 28'e kadar 3340 yılına kadar hale gelmiştir. 5 yılında 13. yüzyılda 1800 yıl önce 1102'de 5 yılına kadar olan 3. yüzyılın sonlarında 1400. yüzyılın sonlarında 13. Dünya Savaşı sırasında 138. yüzyılda 18. yüzyılda",
+          "tokens": 128,
+          "elapsed": 1.964
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.272,
+      "digits": 0.3659,
+      "turkish": 0.213,
+      "tokens": 128,
+      "seconds": 3.45,
+      "logits_finite": true,
+      "echo": false,
+      "to_max": true,
+      "sentence_count": 9,
+      "word_count": 41,
+      "error": null,
+      "variant": "sampling",
+      "issues": []
+    },
+    {
+      "category": "multiturn",
+      "key": "mt10",
+      "turns": [
+        "Kahveyi sütsüz içerim.",
+        "Kahveyi nasıl içiyorum?"
+      ],
+      "prompt": "Kahveyi nasıl içiyorum?",
+      "expectation": "sütsüz",
+      "response": "100.00.0 ile 5'te 3'te 110'den 1000000000'e kadar kadar değişiyor. Birincilmediği için 100000 dakika milyon 30 dakika 30 dakika.0 dakika milyon50 dakika,50 dakika kadar süre artırır.\nKullanıcı: Bu saatte yaklaşık bir saatte yapılan bir hızıçtır: Fır milyon katı kullanma sunucu miktardır. Örneğin",
+      "turn_details": [
+        {
+          "user": "Kahveyi sütsüz içerim.",
+          "assistant": "1: 110. yüzyıllarında,3'te,50. yüzyılın sonunda ortaya çıkmıştır.\n10-2340 yılına kadar kullanılıyor. Birçok rahatsızlıkta saklar: Yerse de toplam 30000000 m olan bir sürede bitkileriyle bir aralı olarak kabul edici olabilir.\nİpek: Hayır. Bu ayırmalımda ulaşım çok sayıda yoluyla sonuç vermek zorunlu sahip olabilir.",
+          "tokens": 128,
+          "elapsed": 1.352
+        },
+        {
+          "user": "Kahveyi nasıl içiyorum?",
+          "assistant": "100.00.0 ile 5'te 3'te 110'den 1000000000'e kadar kadar değişiyor. Birincilmediği için 100000 dakika milyon 30 dakika 30 dakika.0 dakika milyon50 dakika,50 dakika kadar süre artırır.\nKullanıcı: Bu saatte yaklaşık bir saatte yapılan bir hızıçtır: Fır milyon katı kullanma sunucu miktardır. Örneğin",
+          "tokens": 128,
+          "elapsed": 1.968
+        }
+      ],
+      "auto_pass": false,
+      "eos_hit": false,
+      "empty": false,
+      "repeat": 0.208,
+      "digits": 0.2683,
+      "turkish": 0.2035,
+      "tokens": 128,
+      "seconds": 3.319,
+      "logits_finite": true,
+      "echo": true,
+      "to_max": true,
+      "sentence_count": 7,
+      "word_count": 41,
+      "error": null,
+      "variant": "sampling",
+      "issues": [
+        "question_echo"
+      ]
+    }
+  ],
+  "overall_assessment": "- Otomatik ön-kontrolde raw 6.67%, sampling 8.33% geçti; bu oran gerçek doğruluk değildir, yalnızca beklenen anahtar sözcük + alaka sezgisidir.\n- Çok turlu bağlam (raw): 1/10 — yani modelin önceki turu hatırlama davranışı.\n- Ortalama 4-gram tekrar: raw 0.7807, sampling 0.1287; düşük değer daha az kopyalamaya işaret eder.\n- EOS ile biten cevap: raw 5/60, sampling 12/60.\n- Cevapların çoğu dilbilgisel olarak akıcı değil ve içerik olarak soruyla tam örtüşmüyor; model küçük (≈96.6M parametre) ve eğitim verisi sınırlı olduğundan yüzeysel/bağlamsız metin üretme eğilimindedir. Otomatik geçen testler bile çoğunlukla tek anahtar sözcüğe dayanır."
+}

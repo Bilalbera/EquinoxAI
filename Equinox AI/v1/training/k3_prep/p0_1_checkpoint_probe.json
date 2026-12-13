@@ -1,0 +1,597 @@
+{
+  "message": "Merhaba, nasılsın?",
+  "checkpoints": [
+    {
+      "label": "K3 best",
+      "file": "equinoxai_k3_best.pt",
+      "step": 200,
+      "old_prompt": {
+        "text": "Kullanıcı: Merhaba, nasılsın?\nEquinoxAI: ",
+        "ids": [
+          42,
+          41120,
+          85554,
+          25,
+          8755,
+          10573,
+          64,
+          11,
+          17141,
+          3777,
+          4730,
+          16116,
+          5267,
+          24509,
+          3313,
+          14673,
+          40,
+          25,
+          220
+        ],
+        "last_id": 220,
+        "last_piece": "Ġ",
+        "top10": [
+          {
+            "id": 17,
+            "piece": "2",
+            "prob": 0.269691
+          },
+          {
+            "id": 16,
+            "piece": "1",
+            "prob": 0.225567
+          },
+          {
+            "id": 18,
+            "piece": "3",
+            "prob": 0.213845
+          },
+          {
+            "id": 19,
+            "piece": "4",
+            "prob": 0.097573
+          },
+          {
+            "id": 20,
+            "piece": "5",
+            "prob": 0.075427
+          },
+          {
+            "id": 23,
+            "piece": "8",
+            "prob": 0.02278
+          },
+          {
+            "id": 22,
+            "piece": "7",
+            "prob": 0.021228
+          },
+          {
+            "id": 21,
+            "piece": "6",
+            "prob": 0.015639
+          },
+          {
+            "id": 24,
+            "piece": "9",
+            "prob": 0.009751
+          },
+          {
+            "id": 1571,
+            "piece": "ister",
+            "prob": 0.006397
+          }
+        ],
+        "digit_mass": 0.95426,
+        "space_prob": 0.000107,
+        "greedy_10_ids": [
+          17,
+          13,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15
+        ],
+        "greedy_10_text": "2.00000000",
+        "greedy_first_is_digit": false
+      },
+      "new_prompt": {
+        "text": "Kullanıcı: Merhaba, nasılsın?\nEquinoxAI:",
+        "ids": [
+          42,
+          41120,
+          85554,
+          25,
+          8755,
+          10573,
+          64,
+          11,
+          17141,
+          3777,
+          4730,
+          16116,
+          5267,
+          24509,
+          3313,
+          14673,
+          40,
+          25
+        ],
+        "last_id": 25,
+        "last_piece": ":",
+        "top10": [
+          {
+            "id": 8755,
+            "piece": "ĠMer",
+            "prob": 0.130114
+          },
+          {
+            "id": 13534,
+            "piece": "ĠCC",
+            "prob": 0.037924
+          },
+          {
+            "id": 330,
+            "piece": "Ġ\"",
+            "prob": 0.029552
+          },
+          {
+            "id": 393,
+            "piece": "ĠP",
+            "prob": 0.028841
+          },
+          {
+            "id": 3703,
+            "piece": "Ġhttps",
+            "prob": 0.027648
+          },
+          {
+            "id": 362,
+            "piece": "ĠA",
+            "prob": 0.022063
+          },
+          {
+            "id": 136373,
+            "piece": "ĠSaÄŁ",
+            "prob": 0.016895
+          },
+          {
+            "id": 30512,
+            "piece": "ĠÃľ",
+            "prob": 0.013708
+          },
+          {
+            "id": 1818,
+            "piece": "ĠPl",
+            "prob": 0.013365
+          },
+          {
+            "id": 3393,
+            "piece": "ĠTest",
+            "prob": 0.012974
+          }
+        ],
+        "digit_mass": 0.001842,
+        "space_prob": 0.011805,
+        "greedy_10_ids": [
+          8755,
+          10573,
+          64,
+          11,
+          137031,
+          297,
+          4730,
+          359,
+          13,
+          362
+        ],
+        "greedy_10_text": " Merhaba, geçmiş olsun. A",
+        "greedy_first_is_digit": false
+      }
+    },
+    {
+      "label": "K3 Refined final",
+      "file": "equinoxai_k3_refined.pt",
+      "step": 900,
+      "old_prompt": {
+        "text": "Kullanıcı: Merhaba, nasılsın?\nEquinoxAI: ",
+        "ids": [
+          42,
+          41120,
+          85554,
+          25,
+          8755,
+          10573,
+          64,
+          11,
+          17141,
+          3777,
+          4730,
+          16116,
+          5267,
+          24509,
+          3313,
+          14673,
+          40,
+          25,
+          220
+        ],
+        "last_id": 220,
+        "last_piece": "Ġ",
+        "top10": [
+          {
+            "id": 17,
+            "piece": "2",
+            "prob": 0.220786
+          },
+          {
+            "id": 16,
+            "piece": "1",
+            "prob": 0.198175
+          },
+          {
+            "id": 18,
+            "piece": "3",
+            "prob": 0.194532
+          },
+          {
+            "id": 19,
+            "piece": "4",
+            "prob": 0.191078
+          },
+          {
+            "id": 20,
+            "piece": "5",
+            "prob": 0.092936
+          },
+          {
+            "id": 23,
+            "piece": "8",
+            "prob": 0.023663
+          },
+          {
+            "id": 21,
+            "piece": "6",
+            "prob": 0.016573
+          },
+          {
+            "id": 22,
+            "piece": "7",
+            "prob": 0.011819
+          },
+          {
+            "id": 24,
+            "piece": "9",
+            "prob": 0.009981
+          },
+          {
+            "id": 3777,
+            "piece": "Ä±",
+            "prob": 0.004414
+          }
+        ],
+        "digit_mass": 0.960846,
+        "space_prob": 0.000357,
+        "greedy_10_ids": [
+          17,
+          13,
+          134135,
+          2986,
+          11,
+          15248,
+          1370,
+          35155,
+          16345,
+          73753
+        ],
+        "greedy_10_text": "2. yüze, birazdan gitmek",
+        "greedy_first_is_digit": false
+      },
+      "new_prompt": {
+        "text": "Kullanıcı: Merhaba, nasılsın?\nEquinoxAI:",
+        "ids": [
+          42,
+          41120,
+          85554,
+          25,
+          8755,
+          10573,
+          64,
+          11,
+          17141,
+          3777,
+          4730,
+          16116,
+          5267,
+          24509,
+          3313,
+          14673,
+          40,
+          25
+        ],
+        "last_id": 25,
+        "last_piece": ":",
+        "top10": [
+          {
+            "id": 330,
+            "piece": "Ġ\"",
+            "prob": 0.128331
+          },
+          {
+            "id": 8755,
+            "piece": "ĠMer",
+            "prob": 0.088288
+          },
+          {
+            "id": 362,
+            "piece": "ĠA",
+            "prob": 0.072519
+          },
+          {
+            "id": 393,
+            "piece": "ĠP",
+            "prob": 0.038655
+          },
+          {
+            "id": 7355,
+            "piece": "ĠBen",
+            "prob": 0.026928
+          },
+          {
+            "id": 7543,
+            "piece": "ĠIl",
+            "prob": 0.023808
+          },
+          {
+            "id": 5227,
+            "piece": "ĠHar",
+            "prob": 0.013796
+          },
+          {
+            "id": 468,
+            "piece": "ĠE",
+            "prob": 0.013138
+          },
+          {
+            "id": 13534,
+            "piece": "ĠCC",
+            "prob": 0.012604
+          },
+          {
+            "id": 576,
+            "piece": "ĠThe",
+            "prob": 0.012013
+          }
+        ],
+        "digit_mass": 0.000201,
+        "space_prob": 0.007533,
+        "greedy_10_ids": [
+          330,
+          35,
+          16074,
+          3893,
+          346,
+          15537,
+          72,
+          834,
+          9011,
+          135050
+        ],
+        "greedy_10_text": " \"Dün gece sesi neye yazılı",
+        "greedy_first_is_digit": false
+      }
+    },
+    {
+      "label": "K3 Refined best",
+      "file": "equinoxai_k3_refined_best.pt",
+      "step": 100,
+      "old_prompt": {
+        "text": "Kullanıcı: Merhaba, nasılsın?\nEquinoxAI: ",
+        "ids": [
+          42,
+          41120,
+          85554,
+          25,
+          8755,
+          10573,
+          64,
+          11,
+          17141,
+          3777,
+          4730,
+          16116,
+          5267,
+          24509,
+          3313,
+          14673,
+          40,
+          25,
+          220
+        ],
+        "last_id": 220,
+        "last_piece": "Ġ",
+        "top10": [
+          {
+            "id": 17,
+            "piece": "2",
+            "prob": 0.344293
+          },
+          {
+            "id": 16,
+            "piece": "1",
+            "prob": 0.197605
+          },
+          {
+            "id": 18,
+            "piece": "3",
+            "prob": 0.14524
+          },
+          {
+            "id": 19,
+            "piece": "4",
+            "prob": 0.129437
+          },
+          {
+            "id": 20,
+            "piece": "5",
+            "prob": 0.057515
+          },
+          {
+            "id": 3777,
+            "piece": "Ä±",
+            "prob": 0.020853
+          },
+          {
+            "id": 23,
+            "piece": "8",
+            "prob": 0.015304
+          },
+          {
+            "id": 21,
+            "piece": "6",
+            "prob": 0.014418
+          },
+          {
+            "id": 22,
+            "piece": "7",
+            "prob": 0.012577
+          },
+          {
+            "id": 24,
+            "piece": "9",
+            "prob": 0.010402
+          }
+        ],
+        "digit_mass": 0.930476,
+        "space_prob": 0.000218,
+        "greedy_10_ids": [
+          17,
+          13,
+          134135,
+          2986,
+          11,
+          220,
+          17,
+          11,
+          220,
+          17
+        ],
+        "greedy_10_text": "2. yüze, 2, 2",
+        "greedy_first_is_digit": false
+      },
+      "new_prompt": {
+        "text": "Kullanıcı: Merhaba, nasılsın?\nEquinoxAI:",
+        "ids": [
+          42,
+          41120,
+          85554,
+          25,
+          8755,
+          10573,
+          64,
+          11,
+          17141,
+          3777,
+          4730,
+          16116,
+          5267,
+          24509,
+          3313,
+          14673,
+          40,
+          25
+        ],
+        "last_id": 25,
+        "last_piece": ":",
+        "top10": [
+          {
+            "id": 8755,
+            "piece": "ĠMer",
+            "prob": 0.107212
+          },
+          {
+            "id": 330,
+            "piece": "Ġ\"",
+            "prob": 0.043846
+          },
+          {
+            "id": 362,
+            "piece": "ĠA",
+            "prob": 0.039536
+          },
+          {
+            "id": 393,
+            "piece": "ĠP",
+            "prob": 0.034298
+          },
+          {
+            "id": 3703,
+            "piece": "Ġhttps",
+            "prob": 0.027109
+          },
+          {
+            "id": 3393,
+            "piece": "ĠTest",
+            "prob": 0.018912
+          },
+          {
+            "id": 1527,
+            "piece": "ĠAn",
+            "prob": 0.017288
+          },
+          {
+            "id": 30512,
+            "piece": "ĠÃľ",
+            "prob": 0.016896
+          },
+          {
+            "id": 220,
+            "piece": "Ġ",
+            "prob": 0.01647
+          },
+          {
+            "id": 1818,
+            "piece": "ĠPl",
+            "prob": 0.015133
+          }
+        ],
+        "digit_mass": 0.002041,
+        "space_prob": 0.01647,
+        "greedy_10_ids": [
+          8755,
+          10573,
+          64,
+          11,
+          137031,
+          297,
+          4730,
+          359,
+          13,
+          27227
+        ],
+        "greedy_10_text": " Merhaba, geçmiş olsun. Bu",
+        "greedy_first_is_digit": false
+      }
+    }
+  ],
+  "sha256_before": {
+    "equinoxai_k3_best.pt": "659e4e6ecea82494ed6733358e2354630d37b0ae5c34ad4dbc2a342669f642e7",
+    "equinoxai_k3_refined.pt": "ee3c5e3a1839f440092f94696535d2c1d02c6eecf5a87563b1bff780dae5be98",
+    "equinoxai_k3_refined_best.pt": "5293be5f4e3c56db500bfc62c2c64d14dce6e808d7f031b34795cec68470b916"
+  },
+  "sha256_after": {
+    "equinoxai_k3_best.pt": "659e4e6ecea82494ed6733358e2354630d37b0ae5c34ad4dbc2a342669f642e7",
+    "equinoxai_k3_refined.pt": "ee3c5e3a1839f440092f94696535d2c1d02c6eecf5a87563b1bff780dae5be98",
+    "equinoxai_k3_refined_best.pt": "5293be5f4e3c56db500bfc62c2c64d14dce6e808d7f031b34795cec68470b916"
+  },
+  "sha256_unchanged": {
+    "equinoxai_k3_best.pt": true,
+    "equinoxai_k3_refined.pt": true,
+    "equinoxai_k3_refined_best.pt": true
+  },
+  "all_unchanged": true
+}

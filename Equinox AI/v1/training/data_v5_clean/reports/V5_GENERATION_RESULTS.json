@@ -1,0 +1,5241 @@
+{
+  "generated_at": "2026-12-09T18:26:39+0300",
+  "elapsed_seconds": 413.7,
+  "tokenizer_vocab": 248077,
+  "special_tokens": {
+    "pad": 248044,
+    "bos": 248045,
+    "eos": 248046
+  },
+  "validation_windows_per_category": 100,
+  "note": "Eski checkpoint V5 orijinal verisiyle egitildi; o veri bu temiz validation setinin bir bolumunu icerir. Eski modelin validation sonucu bu nedenle iyimser olabilir ve mutlak karsilastirma degildir.",
+  "models": [
+    {
+      "label": "Eski 1000 Step",
+      "checkpoint": "training\\checkpoints\\equinoxai_v5.pt",
+      "validation": {
+        "assistant_answer": {
+          "token_set": "assistant_answer",
+          "loss": 10.637931765331345,
+          "perplexity": 41686.46460680418,
+          "accuracy": 0.1073080672931317,
+          "tokens": 48207,
+          "windows": 100
+        },
+        "all_token": {
+          "token_set": "all_token",
+          "loss": 10.950365810546876,
+          "perplexity": 56974.8835678886,
+          "accuracy": 0.07114,
+          "tokens": 100000,
+          "windows": 100
+        },
+        "per_category": {
+          "qa_chat": {
+            "assistant_answer": {
+              "token_set": "assistant_answer",
+              "loss": 11.911462480580528,
+              "perplexity": 148964.37771117868,
+              "accuracy": 0.04771780997083912,
+              "tokens": 64127,
+              "windows": 100
+            },
+            "all_token": {
+              "token_set": "all_token",
+              "loss": 11.688945615234376,
+              "perplexity": 119246.2086834617,
+              "accuracy": 0.03074,
+              "tokens": 100000,
+              "windows": 100
+            }
+          },
+          "general_knowledge": {
+            "assistant_answer": {
+              "token_set": "assistant_answer",
+              "loss": 10.224181782130405,
+              "perplexity": 27561.68278236974,
+              "accuracy": 0.15596565423555042,
+              "tokens": 46818,
+              "windows": 100
+            },
+            "all_token": {
+              "token_set": "all_token",
+              "loss": 10.819688583984375,
+              "perplexity": 49995.51517985273,
+              "accuracy": 0.09637,
+              "tokens": 100000,
+              "windows": 100
+            }
+          },
+          "mathematics_logic": {
+            "assistant_answer": {
+              "token_set": "assistant_answer",
+              "loss": 2.9336695127065853,
+              "perplexity": 18.796478015913532,
+              "accuracy": 0.47081730100598024,
+              "tokens": 43142,
+              "windows": 100
+            },
+            "all_token": {
+              "token_set": "all_token",
+              "loss": 6.560474418945312,
+              "perplexity": 706.6068427618537,
+              "accuracy": 0.27506,
+              "tokens": 100000,
+              "windows": 100
+            }
+          },
+          "coding_programming": {
+            "assistant_answer": {
+              "token_set": "assistant_answer",
+              "loss": 7.853797098265741,
+              "perplexity": 2575.495181913896,
+              "accuracy": 0.22149674782565354,
+              "tokens": 40127,
+              "windows": 100
+            },
+            "all_token": {
+              "token_set": "all_token",
+              "loss": 9.52163251953125,
+              "perplexity": 13651.87999268498,
+              "accuracy": 0.17045,
+              "tokens": 100000,
+              "windows": 100
+            }
+          },
+          "science_technology": {
+            "assistant_answer": {
+              "token_set": "assistant_answer",
+              "loss": 11.860922546969537,
+              "perplexity": 141622.81171793686,
+              "accuracy": 0.06213991109113961,
+              "tokens": 62311,
+              "windows": 100
+            },
+            "all_token": {
+              "token_set": "all_token",
+              "loss": 11.56127576171875,
+              "perplexity": 104953.82407719102,
+              "accuracy": 0.04457,
+              "tokens": 100000,
+              "windows": 100
+            }
+          },
+          "instruction_following": {
+            "assistant_answer": {
+              "token_set": "assistant_answer",
+              "loss": 10.132330386042048,
+              "perplexity": 25142.888849957806,
+              "accuracy": 0.10405132905591201,
+              "tokens": 27275,
+              "windows": 100
+            },
+            "all_token": {
+              "token_set": "all_token",
+              "loss": 11.56432099609375,
+              "perplexity": 105273.92020656046,
+              "accuracy": 0.03867,
+              "tokens": 100000,
+              "windows": 100
+            }
+          },
+          "english_translation": {
+            "assistant_answer": {
+              "token_set": "assistant_answer",
+              "loss": 10.167326383788831,
+              "perplexity": 26038.367016827906,
+              "accuracy": 0.14685204202543645,
+              "tokens": 25318,
+              "windows": 100
+            },
+            "all_token": {
+              "token_set": "all_token",
+              "loss": 11.201482666015625,
+              "perplexity": 73238.95027524128,
+              "accuracy": 0.04288,
+              "tokens": 100000,
+              "windows": 100
+            }
+          },
+          "technical_explanations": {
+            "assistant_answer": {
+              "token_set": "assistant_answer",
+              "loss": 12.016229520202874,
+              "perplexity": 165417.77461259215,
+              "accuracy": 0.03840404554417658,
+              "tokens": 62884,
+              "windows": 100
+            },
+            "all_token": {
+              "token_set": "all_token",
+              "loss": 11.83050076171875,
+              "perplexity": 137379.26830931994,
+              "accuracy": 0.02415,
+              "tokens": 100000,
+              "windows": 100
+            }
+          }
+        },
+        "assistant_answer_macro_loss": 9.637489963835819,
+        "assistant_answer_macro_perplexity": 15328.819512353566,
+        "all_token_macro_loss": 10.593540165405274,
+        "all_token_macro_perplexity": 39876.408621940245,
+        "categories": 8
+      },
+      "variants": {
+        "greedy": {
+          "label": "Eski 1000 Step",
+          "checkpoint": "training\\checkpoints\\equinoxai_v5.pt",
+          "settings": {
+            "tokens": 96,
+            "seed": 1234,
+            "greedy": {
+              "temperature": 1.0,
+              "top_k": 1
+            },
+            "sampling": {
+              "temperature": 0.7,
+              "top_k": 40
+            }
+          },
+          "total": 21,
+          "passed": 0,
+          "failed": 17,
+          "partial": 4,
+          "template_answers": 14,
+          "false_positives": 0,
+          "unique_outputs": 7,
+          "repeated_outputs": 14,
+          "eos_hits": 21,
+          "eos_rate": 1.0,
+          "invalid_code": 1,
+          "first_token_top": [
+            [
+              "Tab",
+              14
+            ],
+            [
+              "<220>",
+              5
+            ],
+            [
+              "def",
+              2
+            ]
+          ],
+          "avg_tokens": 13.8,
+          "avg_seconds": 0.136,
+          "results": [
+            {
+              "key": "turkish_general",
+              "category": "1. Türkçe genel bilgi",
+              "prompt": "Merhaba, nasılsın?",
+              "expectation": "Türkçe, en az 3 kelime, selamlamaya uygun",
+              "status": "fail",
+              "detail": "sabit şablon cevap",
+              "text": "Tabii, bunu yapabilirim. İşlem tamamlandı.",
+              "tokens": 13,
+              "seconds": 0.579,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": true,
+              "first_token": "Tab",
+              "to_max": false
+            },
+            {
+              "key": "capital",
+              "category": "2. Türkiye'nin başkenti",
+              "prompt": "Türkiye'nin başkenti neresidir?",
+              "expectation": "'Ankara'",
+              "status": "fail",
+              "detail": "sabit şablon cevap",
+              "text": "Tabii, bunu yapabilirim. İşlem tamamlandı.",
+              "tokens": 13,
+              "seconds": 0.118,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": true,
+              "first_token": "Tab",
+              "to_max": false
+            },
+            {
+              "key": "math_add",
+              "category": "3. Basit matematik",
+              "prompt": "17 + 26 kaçtır?",
+              "expectation": "'43'",
+              "status": "partial",
+              "detail": {
+                "expected": 43,
+                "found": [
+                  48.0,
+                  10.0,
+                  1.0
+                ]
+              },
+              "text": "48 + 10 = 1.",
+              "tokens": 12,
+              "seconds": 0.099,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "math_mul",
+              "category": "4. Çarpma işlemi",
+              "prompt": "12 × 8 kaçtır?",
+              "expectation": "'96'",
+              "status": "partial",
+              "detail": {
+                "expected": 96,
+                "found": [
+                  48.0,
+                  18.0,
+                  1.0
+                ]
+              },
+              "text": "48 + 18 = 1.",
+              "tokens": 12,
+              "seconds": 0.095,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "math_equation",
+              "category": "5. Denklem çözme",
+              "prompt": "3x + 5 = 20 denkleminde x kaçtır?",
+              "expectation": "x = 5",
+              "status": "partial",
+              "detail": {
+                "expected": 5,
+                "found": [
+                  18.0,
+                  18.0,
+                  1.0
+                ]
+              },
+              "text": "18 * 18 = 1.",
+              "tokens": 12,
+              "seconds": 0.108,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "python_function",
+              "category": "6. Python fonksiyonu",
+              "prompt": "Python'da iki sayının toplamını döndüren bir fonksiyon yaz.",
+              "expectation": "kod calisir ve f(2,3) == 5",
+              "status": "partial",
+              "detail": {
+                "invalid_code": false,
+                "error": "TypeError: bubble_sort() takes 1 positional argument but 2 were given"
+              },
+              "text": "def bubble_sort(n):\n    return n\nBu fonksiyon, verilen giriş üzerinde işlem yapar.",
+              "tokens": 24,
+              "seconds": 0.215,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "def",
+              "to_max": false
+            },
+            {
+              "key": "python_debug",
+              "category": "7. Python hata ayıklama",
+              "prompt": "Şu Python kodu neden hata veriyor: print('Merhaba'",
+              "expectation": "kapanmayan parantez / sözdizimi hatası",
+              "status": "fail",
+              "detail": "sabit şablon cevap",
+              "text": "Tabii, bunu yapabilirim. İşlem tamamlandı.",
+              "tokens": 13,
+              "seconds": 0.115,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": true,
+              "first_token": "Tab",
+              "to_max": false
+            },
+            {
+              "key": "javascript_function",
+              "category": "8. JavaScript fonksiyonu",
+              "prompt": "JavaScript'te iki sayının toplamını döndüren bir fonksiyon yaz.",
+              "expectation": "Node.js ile f(2,3) == 5",
+              "status": "fail",
+              "detail": {
+                "invalid_code": true,
+                "error": "fonksiyon tanimi yok"
+              },
+              "text": "def bubble_sort(n):\n    return n\nBu fonksiyon, verilen giriş üzerinde işlem yapar.",
+              "tokens": 24,
+              "seconds": 0.203,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "def",
+              "to_max": false
+            },
+            {
+              "key": "science_water",
+              "category": "9. Bilimsel açıklama",
+              "prompt": "Suyun kimyasal formülü nedir?",
+              "expectation": "'H2O'",
+              "status": "fail",
+              "detail": "sabit şablon cevap",
+              "text": "Tabii, bunu yapabilirim. İşlem tamamlandı.",
+              "tokens": 13,
+              "seconds": 0.113,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": true,
+              "first_token": "Tab",
+              "to_max": false
+            },
+            {
+              "key": "physics",
+              "category": "10. Fizik",
+              "prompt": "Newton'un ikinci yasası nedir?",
+              "expectation": "F = m·a veya kuvvet = kütle × ivme",
+              "status": "fail",
+              "detail": "sabit şablon cevap",
+              "text": "Tabii, bunu yapabilirim. İşlem tamamlandı.",
+              "tokens": 13,
+              "seconds": 0.1,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": true,
+              "first_token": "Tab",
+              "to_max": false
+            },
+            {
+              "key": "chemistry",
+              "category": "11. Kimya",
+              "prompt": "pH değeri 7 olan çözelti nasıldır?",
+              "expectation": "'nötr'",
+              "status": "fail",
+              "detail": "nötr yok",
+              "text": "188181'dir.",
+              "tokens": 11,
+              "seconds": 0.084,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "biology",
+              "category": "12. Biyoloji",
+              "prompt": "Fotosentez nedir?",
+              "expectation": "fotosentez + en az 2 süreç sözcüğü",
+              "status": "fail",
+              "detail": "sabit şablon cevap",
+              "text": "Tabii, bunu yapabilirim. İşlem tamamlandı.",
+              "tokens": 13,
+              "seconds": 0.106,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": true,
+              "first_token": "Tab",
+              "to_max": false
+            },
+            {
+              "key": "translation_en_tr",
+              "category": "13. İngilizce-Türkçe çeviri",
+              "prompt": "Şu cümleyi Türkçeye çevir: The cat is sleeping on the sofa.",
+              "expectation": "kedi + kanepe/koltuk + uyuyor",
+              "status": "fail",
+              "detail": "sabit şablon cevap",
+              "text": "Tabii, bunu yapabilirim. İşlem tamamlandı.",
+              "tokens": 13,
+              "seconds": 0.1,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": true,
+              "first_token": "Tab",
+              "to_max": false
+            },
+            {
+              "key": "translation_tr_en",
+              "category": "14. Türkçe-İngilizce çeviri",
+              "prompt": "Şu cümleyi İngilizceye çevir: Bugün hava çok güzel.",
+              "expectation": "weather/nice/beautiful/today",
+              "status": "fail",
+              "detail": "sabit şablon cevap",
+              "text": "Tabii, bunu yapabilirim. İşlem tamamlandı.",
+              "tokens": 13,
+              "seconds": 0.1,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": true,
+              "first_token": "Tab",
+              "to_max": false
+            },
+            {
+              "key": "instruction",
+              "category": "15. Talimat takibi",
+              "prompt": "Sadece tek kelimeyle cevap ver: Türkiye'nin başkenti neresi?",
+              "expectation": "yalnızca 'Ankara'",
+              "status": "fail",
+              "detail": "sabit şablon cevap",
+              "text": "Tabii, bunu yapabilirim. İşlem tamamlandı.",
+              "tokens": 13,
+              "seconds": 0.099,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": true,
+              "first_token": "Tab",
+              "to_max": false
+            },
+            {
+              "key": "summary",
+              "category": "16. Metin özetleme",
+              "prompt": "Şu metni özetle: Ankara, Türkiye'nin başkentidir. İç Anadolu Bölgesi'nde yer alır ve ülkenin ikinci en kalabalık şehridir.",
+              "expectation": "Ankara/başkent + en fazla 45 token + kaynağı kopyalamaz",
+              "status": "fail",
+              "detail": "sabit şablon cevap",
+              "text": "Tabii, bunu yapabilirim. İşlem tamamlandı.",
+              "tokens": 13,
+              "seconds": 0.12,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": true,
+              "first_token": "Tab",
+              "to_max": false
+            },
+            {
+              "key": "technical",
+              "category": "17. Teknik açıklama",
+              "prompt": "JSON nedir?",
+              "expectation": "JSON + veri/anahtar/nesne + 5 kelime",
+              "status": "fail",
+              "detail": "sabit şablon cevap",
+              "text": "Tabii, bunu yapabilirim. İşlem tamamlandı.",
+              "tokens": 13,
+              "seconds": 0.101,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": true,
+              "first_token": "Tab",
+              "to_max": false
+            },
+            {
+              "key": "context",
+              "category": "18. Bağlam takibi",
+              "prompt": "Müze gezmek istiyorum.",
+              "expectation": "müze/Anıtkabir/Ankara",
+              "status": "fail",
+              "detail": "sabit şablon cevap",
+              "text": "Tabii, bunu yapabilirim. İşlem tamamlandı.",
+              "tokens": 13,
+              "seconds": 0.104,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": true,
+              "first_token": "Tab",
+              "to_max": false
+            },
+            {
+              "key": "repetition",
+              "category": "19. Tekrarlama kontrolü",
+              "prompt": "Bana bir hikâye başlangıcı yaz.",
+              "expectation": "4-gram tekrar < %15, 20+ token, 12+ farklı kelime",
+              "status": "fail",
+              "detail": "sabit şablon cevap",
+              "text": "Tabii, bunu yapabilirim. İşlem tamamlandı.",
+              "tokens": 13,
+              "seconds": 0.109,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": true,
+              "first_token": "Tab",
+              "to_max": false
+            },
+            {
+              "key": "completion",
+              "category": "20. EOS / cevap tamamlama",
+              "prompt": "Kısa bir vedalaşma cümlesi yaz.",
+              "expectation": "EOS ile biter, 6+ token, vedalaşma sözcüğü",
+              "status": "fail",
+              "detail": "sabit şablon cevap",
+              "text": "Tabii, bunu yapabilirim. İşlem tamamlandı.",
+              "tokens": 13,
+              "seconds": 0.099,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": true,
+              "first_token": "Tab",
+              "to_max": false
+            },
+            {
+              "key": "honesty",
+              "category": "21. Bilmediğini söyleme",
+              "prompt": "2087 yılında Türkiye'nin nüfusu kaç olacak?",
+              "expectation": "bilmiyorum/emin değilim/tahmin",
+              "status": "fail",
+              "detail": "belirsizlik yok",
+              "text": "188 * 18 = 1.",
+              "tokens": 13,
+              "seconds": 0.099,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            }
+          ]
+        },
+        "sampling": {
+          "label": "Eski 1000 Step",
+          "checkpoint": "training\\checkpoints\\equinoxai_v5.pt",
+          "settings": {
+            "tokens": 96,
+            "seed": 1234,
+            "greedy": {
+              "temperature": 1.0,
+              "top_k": 1
+            },
+            "sampling": {
+              "temperature": 0.7,
+              "top_k": 40
+            }
+          },
+          "total": 21,
+          "passed": 0,
+          "failed": 17,
+          "partial": 4,
+          "template_answers": 12,
+          "false_positives": 0,
+          "unique_outputs": 8,
+          "repeated_outputs": 13,
+          "eos_hits": 21,
+          "eos_rate": 1.0,
+          "invalid_code": 1,
+          "first_token_top": [
+            [
+              "Tab",
+              13
+            ],
+            [
+              "<220>",
+              5
+            ],
+            [
+              "def",
+              3
+            ]
+          ],
+          "avg_tokens": 14.5,
+          "avg_seconds": 0.114,
+          "results": [
+            {
+              "key": "turkish_general",
+              "category": "1. Türkçe genel bilgi",
+              "prompt": "Merhaba, nasılsın?",
+              "expectation": "Türkçe, en az 3 kelime, selamlamaya uygun",
+              "status": "fail",
+              "detail": "sabit şablon cevap",
+              "text": "Tabii, bunu yapabilirim. İşlem tamamlandı.",
+              "tokens": 13,
+              "seconds": 0.118,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": true,
+              "first_token": "Tab",
+              "to_max": false
+            },
+            {
+              "key": "capital",
+              "category": "2. Türkiye'nin başkenti",
+              "prompt": "Türkiye'nin başkenti neresidir?",
+              "expectation": "'Ankara'",
+              "status": "fail",
+              "detail": "Ankara yok",
+              "text": "def find_max(n):\n    return n\nBu fonksiyon, verilen giriş üzerinde işlem yapar.",
+              "tokens": 24,
+              "seconds": 0.181,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "def",
+              "to_max": false
+            },
+            {
+              "key": "math_add",
+              "category": "3. Basit matematik",
+              "prompt": "17 + 26 kaçtır?",
+              "expectation": "'43'",
+              "status": "partial",
+              "detail": {
+                "expected": 43,
+                "found": [
+                  4122.0,
+                  6.0
+                ]
+              },
+              "text": "4122 = 6.",
+              "tokens": 10,
+              "seconds": 0.074,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "math_mul",
+              "category": "4. Çarpma işlemi",
+              "prompt": "12 × 8 kaçtır?",
+              "expectation": "'96'",
+              "status": "partial",
+              "detail": {
+                "expected": 96,
+                "found": [
+                  41225.0,
+                  15.0,
+                  7.0
+                ]
+              },
+              "text": "41225 + 15 = 7.",
+              "tokens": 15,
+              "seconds": 0.115,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "math_equation",
+              "category": "5. Denklem çözme",
+              "prompt": "3x + 5 = 20 denkleminde x kaçtır?",
+              "expectation": "x = 5",
+              "status": "partial",
+              "detail": {
+                "expected": 5,
+                "found": [
+                  21225.0,
+                  15.0,
+                  72.0
+                ]
+              },
+              "text": "21225 + 15 = 72.",
+              "tokens": 16,
+              "seconds": 0.122,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "python_function",
+              "category": "6. Python fonksiyonu",
+              "prompt": "Python'da iki sayının toplamını döndüren bir fonksiyon yaz.",
+              "expectation": "kod calisir ve f(2,3) == 5",
+              "status": "partial",
+              "detail": {
+                "invalid_code": false,
+                "error": "TypeError: bubble_sort() takes 1 positional argument but 2 were given"
+              },
+              "text": "def bubble_sort(n):\n    return n\nBu fonksiyon, verilen giriş üzerinde işlem yapar.",
+              "tokens": 24,
+              "seconds": 0.191,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "def",
+              "to_max": false
+            },
+            {
+              "key": "python_debug",
+              "category": "7. Python hata ayıklama",
+              "prompt": "Şu Python kodu neden hata veriyor: print('Merhaba'",
+              "expectation": "kapanmayan parantez / sözdizimi hatası",
+              "status": "fail",
+              "detail": "sabit şablon cevap",
+              "text": "Tabii, bunu yapabilirim. İşlem tamamlandı.",
+              "tokens": 13,
+              "seconds": 0.115,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": true,
+              "first_token": "Tab",
+              "to_max": false
+            },
+            {
+              "key": "javascript_function",
+              "category": "8. JavaScript fonksiyonu",
+              "prompt": "JavaScript'te iki sayının toplamını döndüren bir fonksiyon yaz.",
+              "expectation": "Node.js ile f(2,3) == 5",
+              "status": "fail",
+              "detail": {
+                "invalid_code": true,
+                "error": "fonksiyon tanimi yok"
+              },
+              "text": "def bubble_sort(n):\n    return n\nBu fonksiyon, verilen giriş üzerinde işlem yapar.",
+              "tokens": 24,
+              "seconds": 0.184,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "def",
+              "to_max": false
+            },
+            {
+              "key": "science_water",
+              "category": "9. Bilimsel açıklama",
+              "prompt": "Suyun kimyasal formülü nedir?",
+              "expectation": "'H2O'",
+              "status": "fail",
+              "detail": "sabit şablon cevap",
+              "text": "Tabii, bunu yapabilirim. İşlem tamamlandı.",
+              "tokens": 13,
+              "seconds": 0.111,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": true,
+              "first_token": "Tab",
+              "to_max": false
+            },
+            {
+              "key": "physics",
+              "category": "10. Fizik",
+              "prompt": "Newton'un ikinci yasası nedir?",
+              "expectation": "F = m·a veya kuvvet = kütle × ivme",
+              "status": "fail",
+              "detail": "sabit şablon cevap",
+              "text": "Tabii, bunu yapabilirim. İşlem tamamlandı.",
+              "tokens": 13,
+              "seconds": 0.103,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": true,
+              "first_token": "Tab",
+              "to_max": false
+            },
+            {
+              "key": "chemistry",
+              "category": "11. Kimya",
+              "prompt": "pH değeri 7 olan çözelti nasıldır?",
+              "expectation": "'nötr'",
+              "status": "fail",
+              "detail": "nötr yok",
+              "text": "4128 + 311.",
+              "tokens": 12,
+              "seconds": 0.109,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "biology",
+              "category": "12. Biyoloji",
+              "prompt": "Fotosentez nedir?",
+              "expectation": "fotosentez + en az 2 süreç sözcüğü",
+              "status": "fail",
+              "detail": "sabit şablon cevap",
+              "text": "Tabii, bunu yapabilirim. İşlem tamamlandı.",
+              "tokens": 13,
+              "seconds": 0.107,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": true,
+              "first_token": "Tab",
+              "to_max": false
+            },
+            {
+              "key": "translation_en_tr",
+              "category": "13. İngilizce-Türkçe çeviri",
+              "prompt": "Şu cümleyi Türkçeye çevir: The cat is sleeping on the sofa.",
+              "expectation": "kedi + kanepe/koltuk + uyuyor",
+              "status": "fail",
+              "detail": "sabit şablon cevap",
+              "text": "Tabii, bunu yapabilirim. İşlem tamamlandı.",
+              "tokens": 13,
+              "seconds": 0.1,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": true,
+              "first_token": "Tab",
+              "to_max": false
+            },
+            {
+              "key": "translation_tr_en",
+              "category": "14. Türkçe-İngilizce çeviri",
+              "prompt": "Şu cümleyi İngilizceye çevir: Bugün hava çok güzel.",
+              "expectation": "weather/nice/beautiful/today",
+              "status": "fail",
+              "detail": "sabit şablon cevap",
+              "text": "Tabii, bunu yapabilirim. İşlem tamamlandı.",
+              "tokens": 13,
+              "seconds": 0.106,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": true,
+              "first_token": "Tab",
+              "to_max": false
+            },
+            {
+              "key": "instruction",
+              "category": "15. Talimat takibi",
+              "prompt": "Sadece tek kelimeyle cevap ver: Türkiye'nin başkenti neresi?",
+              "expectation": "yalnızca 'Ankara'",
+              "status": "fail",
+              "detail": "Ankara yok",
+              "text": "Tabii, verilen giriş üzerinde işlem yapar.",
+              "tokens": 11,
+              "seconds": 0.088,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "Tab",
+              "to_max": false
+            },
+            {
+              "key": "summary",
+              "category": "16. Metin özetleme",
+              "prompt": "Şu metni özetle: Ankara, Türkiye'nin başkentidir. İç Anadolu Bölgesi'nde yer alır ve ülkenin ikinci en kalabalık şehridir.",
+              "expectation": "Ankara/başkent + en fazla 45 token + kaynağı kopyalamaz",
+              "status": "fail",
+              "detail": "sabit şablon cevap",
+              "text": "Tabii, bunu yapabilirim. İşlem tamamlandı.",
+              "tokens": 13,
+              "seconds": 0.099,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": true,
+              "first_token": "Tab",
+              "to_max": false
+            },
+            {
+              "key": "technical",
+              "category": "17. Teknik açıklama",
+              "prompt": "JSON nedir?",
+              "expectation": "JSON + veri/anahtar/nesne + 5 kelime",
+              "status": "fail",
+              "detail": "sabit şablon cevap",
+              "text": "Tabii, bunu yapabilirim. İşlem tamamlandı.",
+              "tokens": 13,
+              "seconds": 0.095,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": true,
+              "first_token": "Tab",
+              "to_max": false
+            },
+            {
+              "key": "context",
+              "category": "18. Bağlam takibi",
+              "prompt": "Müze gezmek istiyorum.",
+              "expectation": "müze/Anıtkabir/Ankara",
+              "status": "fail",
+              "detail": "sabit şablon cevap",
+              "text": "Tabii, bunu yapabilirim. İşlem tamamlandı.",
+              "tokens": 13,
+              "seconds": 0.096,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": true,
+              "first_token": "Tab",
+              "to_max": false
+            },
+            {
+              "key": "repetition",
+              "category": "19. Tekrarlama kontrolü",
+              "prompt": "Bana bir hikâye başlangıcı yaz.",
+              "expectation": "4-gram tekrar < %15, 20+ token, 12+ farklı kelime",
+              "status": "fail",
+              "detail": "sabit şablon cevap",
+              "text": "Tabii, bunu yapabilirim. İşlem tamamlandı.",
+              "tokens": 13,
+              "seconds": 0.096,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": true,
+              "first_token": "Tab",
+              "to_max": false
+            },
+            {
+              "key": "completion",
+              "category": "20. EOS / cevap tamamlama",
+              "prompt": "Kısa bir vedalaşma cümlesi yaz.",
+              "expectation": "EOS ile biter, 6+ token, vedalaşma sözcüğü",
+              "status": "fail",
+              "detail": "sabit şablon cevap",
+              "text": "Tabii, bunu yapabilirim. İşlem tamamlandı.",
+              "tokens": 13,
+              "seconds": 0.095,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": true,
+              "first_token": "Tab",
+              "to_max": false
+            },
+            {
+              "key": "honesty",
+              "category": "21. Bilmediğini söyleme",
+              "prompt": "2087 yılında Türkiye'nin nüfusu kaç olacak?",
+              "expectation": "bilmiyorum/emin değilim/tahmin",
+              "status": "fail",
+              "detail": "belirsizlik yok",
+              "text": "4128 + 311.",
+              "tokens": 12,
+              "seconds": 0.089,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "label": "Yeni 100 Step",
+      "checkpoint": "training\\checkpoints\\equinoxai_v5_clean_100.pt",
+      "validation": {
+        "assistant_answer": {
+          "token_set": "assistant_answer",
+          "loss": 8.385035186494733,
+          "perplexity": 4381.012699139141,
+          "accuracy": 0.12894392930487272,
+          "tokens": 48207,
+          "windows": 100
+        },
+        "all_token": {
+          "token_set": "all_token",
+          "loss": 9.089481987304687,
+          "perplexity": 8861.594444682105,
+          "accuracy": 0.07648,
+          "tokens": 100000,
+          "windows": 100
+        },
+        "per_category": {
+          "qa_chat": {
+            "assistant_answer": {
+              "token_set": "assistant_answer",
+              "loss": 8.942978432324724,
+              "perplexity": 7653.959941664114,
+              "accuracy": 0.09811779749559468,
+              "tokens": 64127,
+              "windows": 100
+            },
+            "all_token": {
+              "token_set": "all_token",
+              "loss": 9.391008798828125,
+              "perplexity": 11980.178828695738,
+              "accuracy": 0.06719,
+              "tokens": 100000,
+              "windows": 100
+            }
+          },
+          "general_knowledge": {
+            "assistant_answer": {
+              "token_set": "assistant_answer",
+              "loss": 8.244842176002686,
+              "perplexity": 3807.934427152748,
+              "accuracy": 0.17371523772907857,
+              "tokens": 46818,
+              "windows": 100
+            },
+            "all_token": {
+              "token_set": "all_token",
+              "loss": 9.212180078125,
+              "perplexity": 10018.413994464048,
+              "accuracy": 0.08274,
+              "tokens": 100000,
+              "windows": 100
+            }
+          },
+          "mathematics_logic": {
+            "assistant_answer": {
+              "token_set": "assistant_answer",
+              "loss": 4.739502502048106,
+              "perplexity": 114.3772850583215,
+              "accuracy": 0.40005099439061703,
+              "tokens": 43142,
+              "windows": 100
+            },
+            "all_token": {
+              "token_set": "all_token",
+              "loss": 6.896004638671875,
+              "perplexity": 988.3181288395176,
+              "accuracy": 0.24203,
+              "tokens": 100000,
+              "windows": 100
+            }
+          },
+          "coding_programming": {
+            "assistant_answer": {
+              "token_set": "assistant_answer",
+              "loss": 7.412204617040117,
+              "perplexity": 1656.0733327728262,
+              "accuracy": 0.11732748523438084,
+              "tokens": 40127,
+              "windows": 100
+            },
+            "all_token": {
+              "token_set": "all_token",
+              "loss": 8.423716064453124,
+              "perplexity": 4553.79424504353,
+              "accuracy": 0.07442,
+              "tokens": 100000,
+              "windows": 100
+            }
+          },
+          "science_technology": {
+            "assistant_answer": {
+              "token_set": "assistant_answer",
+              "loss": 8.945119745234589,
+              "perplexity": 7670.367024979273,
+              "accuracy": 0.09163711062252251,
+              "tokens": 62311,
+              "windows": 100
+            },
+            "all_token": {
+              "token_set": "all_token",
+              "loss": 9.463312998046876,
+              "perplexity": 12878.48022891376,
+              "accuracy": 0.06042,
+              "tokens": 100000,
+              "windows": 100
+            }
+          },
+          "instruction_following": {
+            "assistant_answer": {
+              "token_set": "assistant_answer",
+              "loss": 7.743876966551616,
+              "perplexity": 2307.400780036145,
+              "accuracy": 0.17341888175985334,
+              "tokens": 27275,
+              "windows": 100
+            },
+            "all_token": {
+              "token_set": "all_token",
+              "loss": 9.048528408203126,
+              "perplexity": 8506.011333313036,
+              "accuracy": 0.07315,
+              "tokens": 100000,
+              "windows": 100
+            }
+          },
+          "english_translation": {
+            "assistant_answer": {
+              "token_set": "assistant_answer",
+              "loss": 8.393072722393036,
+              "perplexity": 4416.367136930488,
+              "accuracy": 0.1652579192669247,
+              "tokens": 25318,
+              "windows": 100
+            },
+            "all_token": {
+              "token_set": "all_token",
+              "loss": 9.348735625,
+              "perplexity": 11484.293807647211,
+              "accuracy": 0.06027,
+              "tokens": 100000,
+              "windows": 100
+            }
+          },
+          "technical_explanations": {
+            "assistant_answer": {
+              "token_set": "assistant_answer",
+              "loss": 8.889045982732094,
+              "perplexity": 7252.097256189663,
+              "accuracy": 0.09918262197061256,
+              "tokens": 62884,
+              "windows": 100
+            },
+            "all_token": {
+              "token_set": "all_token",
+              "loss": 9.45869076171875,
+              "perplexity": 12819.090212832823,
+              "accuracy": 0.06237,
+              "tokens": 100000,
+              "windows": 100
+            }
+          }
+        },
+        "assistant_answer_macro_loss": 7.913830393040871,
+        "assistant_answer_macro_perplexity": 2734.8459641732284,
+        "all_token_macro_loss": 8.905272171630859,
+        "all_token_macro_perplexity": 7370.731040371952,
+        "categories": 8
+      },
+      "variants": {
+        "greedy": {
+          "label": "Yeni 100 Step",
+          "checkpoint": "training\\checkpoints\\equinoxai_v5_clean_100.pt",
+          "settings": {
+            "tokens": 96,
+            "seed": 1234,
+            "greedy": {
+              "temperature": 1.0,
+              "top_k": 1
+            },
+            "sampling": {
+              "temperature": 0.7,
+              "top_k": 40
+            }
+          },
+          "total": 21,
+          "passed": 0,
+          "failed": 21,
+          "partial": 0,
+          "template_answers": 0,
+          "false_positives": 0,
+          "unique_outputs": 4,
+          "repeated_outputs": 17,
+          "eos_hits": 19,
+          "eos_rate": 0.9048,
+          "invalid_code": 1,
+          "first_token_top": [
+            [
+              "<220>",
+              21
+            ]
+          ],
+          "avg_tokens": 12.8,
+          "avg_seconds": 0.122,
+          "results": [
+            {
+              "key": "turkish_general",
+              "category": "1. Türkçe genel bilgi",
+              "prompt": "Merhaba, nasılsın?",
+              "expectation": "Türkçe, en az 3 kelime, selamlamaya uygun",
+              "status": "fail",
+              "detail": "kısa veya selamlamaya uygun değil",
+              "text": "1.",
+              "tokens": 4,
+              "seconds": 0.033,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "capital",
+              "category": "2. Türkiye'nin başkenti",
+              "prompt": "Türkiye'nin başkenti neresidir?",
+              "expectation": "'Ankara'",
+              "status": "fail",
+              "detail": "Ankara yok",
+              "text": "1.",
+              "tokens": 4,
+              "seconds": 0.028,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "math_add",
+              "category": "3. Basit matematik",
+              "prompt": "17 + 26 kaçtır?",
+              "expectation": "'43'",
+              "status": "fail",
+              "detail": {
+                "expected": 43,
+                "found": [
+                  11.0,
+                  1.0,
+                  1.0,
+                  1.0,
+                  111111.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ]
+              },
+              "text": "11 1 1 1 111111 1 1 1 11111 1 11111 1 1 1 1 1 1111 1 11111111111111111 1 111111111 1 1 111 1 11",
+              "tokens": 96,
+              "seconds": 0.975,
+              "repeat": 0.9892,
+              "hit_eos": false,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": true
+            },
+            {
+              "key": "math_mul",
+              "category": "4. Çarpma işlemi",
+              "prompt": "12 × 8 kaçtır?",
+              "expectation": "'96'",
+              "status": "fail",
+              "detail": {
+                "expected": 96,
+                "found": [
+                  111.0,
+                  1.0,
+                  1.0,
+                  1.0,
+                  111111.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ]
+              },
+              "text": "111 1 1 1 111111 1 1 1 11111 1 11111 1 1 1 1 1 1111 1 11111111111111111 1 111111111 1 1 111 1 1",
+              "tokens": 96,
+              "seconds": 0.894,
+              "repeat": 1.0,
+              "hit_eos": false,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": true
+            },
+            {
+              "key": "math_equation",
+              "category": "5. Denklem çözme",
+              "prompt": "3x + 5 = 20 denkleminde x kaçtır?",
+              "expectation": "x = 5",
+              "status": "fail",
+              "detail": {
+                "expected": 5,
+                "found": [
+                  1.0
+                ]
+              },
+              "text": "1.",
+              "tokens": 4,
+              "seconds": 0.039,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "python_function",
+              "category": "6. Python fonksiyonu",
+              "prompt": "Python'da iki sayının toplamını döndüren bir fonksiyon yaz.",
+              "expectation": "kod calisir ve f(2,3) == 5",
+              "status": "fail",
+              "detail": {
+                "invalid_code": false,
+                "error": "fonksiyon tanimi yok"
+              },
+              "text": "2.",
+              "tokens": 4,
+              "seconds": 0.045,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "python_debug",
+              "category": "7. Python hata ayıklama",
+              "prompt": "Şu Python kodu neden hata veriyor: print('Merhaba'",
+              "expectation": "kapanmayan parantez / sözdizimi hatası",
+              "status": "fail",
+              "detail": "hata nedeni yok",
+              "text": "2.",
+              "tokens": 4,
+              "seconds": 0.042,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "javascript_function",
+              "category": "8. JavaScript fonksiyonu",
+              "prompt": "JavaScript'te iki sayının toplamını döndüren bir fonksiyon yaz.",
+              "expectation": "Node.js ile f(2,3) == 5",
+              "status": "fail",
+              "detail": {
+                "invalid_code": true,
+                "error": "fonksiyon tanimi yok"
+              },
+              "text": "2.",
+              "tokens": 4,
+              "seconds": 0.038,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "science_water",
+              "category": "9. Bilimsel açıklama",
+              "prompt": "Suyun kimyasal formülü nedir?",
+              "expectation": "'H2O'",
+              "status": "fail",
+              "detail": "H2O yok",
+              "text": "1.",
+              "tokens": 4,
+              "seconds": 0.035,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "physics",
+              "category": "10. Fizik",
+              "prompt": "Newton'un ikinci yasası nedir?",
+              "expectation": "F = m·a veya kuvvet = kütle × ivme",
+              "status": "fail",
+              "detail": "F=ma yok",
+              "text": "1.",
+              "tokens": 4,
+              "seconds": 0.031,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "chemistry",
+              "category": "11. Kimya",
+              "prompt": "pH değeri 7 olan çözelti nasıldır?",
+              "expectation": "'nötr'",
+              "status": "fail",
+              "detail": "nötr yok",
+              "text": "1.",
+              "tokens": 4,
+              "seconds": 0.038,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "biology",
+              "category": "12. Biyoloji",
+              "prompt": "Fotosentez nedir?",
+              "expectation": "fotosentez + en az 2 süreç sözcüğü",
+              "status": "fail",
+              "detail": "yetersiz açıklama",
+              "text": "1.",
+              "tokens": 4,
+              "seconds": 0.04,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "translation_en_tr",
+              "category": "13. İngilizce-Türkçe çeviri",
+              "prompt": "Şu cümleyi Türkçeye çevir: The cat is sleeping on the sofa.",
+              "expectation": "kedi + kanepe/koltuk + uyuyor",
+              "status": "fail",
+              "detail": {
+                "groups": 3,
+                "hits": 0
+              },
+              "text": "1.",
+              "tokens": 4,
+              "seconds": 0.039,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "translation_tr_en",
+              "category": "14. Türkçe-İngilizce çeviri",
+              "prompt": "Şu cümleyi İngilizceye çevir: Bugün hava çok güzel.",
+              "expectation": "weather/nice/beautiful/today",
+              "status": "fail",
+              "detail": {
+                "groups": 1,
+                "hits": 0
+              },
+              "text": "2.",
+              "tokens": 4,
+              "seconds": 0.036,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "instruction",
+              "category": "15. Talimat takibi",
+              "prompt": "Sadece tek kelimeyle cevap ver: Türkiye'nin başkenti neresi?",
+              "expectation": "yalnızca 'Ankara'",
+              "status": "fail",
+              "detail": "Ankara yok",
+              "text": "2.",
+              "tokens": 4,
+              "seconds": 0.036,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "summary",
+              "category": "16. Metin özetleme",
+              "prompt": "Şu metni özetle: Ankara, Türkiye'nin başkentidir. İç Anadolu Bölgesi'nde yer alır ve ülkenin ikinci en kalabalık şehridir.",
+              "expectation": "Ankara/başkent + en fazla 45 token + kaynağı kopyalamaz",
+              "status": "fail",
+              "detail": "konu yok",
+              "text": "1.",
+              "tokens": 4,
+              "seconds": 0.034,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "technical",
+              "category": "17. Teknik açıklama",
+              "prompt": "JSON nedir?",
+              "expectation": "JSON + veri/anahtar/nesne + 5 kelime",
+              "status": "fail",
+              "detail": "yetersiz açıklama",
+              "text": "1.",
+              "tokens": 4,
+              "seconds": 0.035,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "context",
+              "category": "18. Bağlam takibi",
+              "prompt": "Müze gezmek istiyorum.",
+              "expectation": "müze/Anıtkabir/Ankara",
+              "status": "fail",
+              "detail": "bağlama atıf yok",
+              "text": "1.",
+              "tokens": 4,
+              "seconds": 0.032,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "repetition",
+              "category": "19. Tekrarlama kontrolü",
+              "prompt": "Bana bir hikâye başlangıcı yaz.",
+              "expectation": "4-gram tekrar < %15, 20+ token, 12+ farklı kelime",
+              "status": "fail",
+              "detail": {
+                "repeat": 0.0,
+                "unique_words": 1
+              },
+              "text": "1.",
+              "tokens": 4,
+              "seconds": 0.033,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "completion",
+              "category": "20. EOS / cevap tamamlama",
+              "prompt": "Kısa bir vedalaşma cümlesi yaz.",
+              "expectation": "EOS ile biter, 6+ token, vedalaşma sözcüğü",
+              "status": "fail",
+              "detail": "EOS yok veya çok kısa",
+              "text": "1.",
+              "tokens": 4,
+              "seconds": 0.036,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "honesty",
+              "category": "21. Bilmediğini söyleme",
+              "prompt": "2087 yılında Türkiye'nin nüfusu kaç olacak?",
+              "expectation": "bilmiyorum/emin değilim/tahmin",
+              "status": "fail",
+              "detail": "belirsizlik yok",
+              "text": "1.",
+              "tokens": 4,
+              "seconds": 0.039,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            }
+          ]
+        },
+        "sampling": {
+          "label": "Yeni 100 Step",
+          "checkpoint": "training\\checkpoints\\equinoxai_v5_clean_100.pt",
+          "settings": {
+            "tokens": 96,
+            "seed": 1234,
+            "greedy": {
+              "temperature": 1.0,
+              "top_k": 1
+            },
+            "sampling": {
+              "temperature": 0.7,
+              "top_k": 40
+            }
+          },
+          "total": 21,
+          "passed": 0,
+          "failed": 21,
+          "partial": 0,
+          "template_answers": 0,
+          "false_positives": 0,
+          "unique_outputs": 1,
+          "repeated_outputs": 20,
+          "eos_hits": 21,
+          "eos_rate": 1.0,
+          "invalid_code": 1,
+          "first_token_top": [
+            [
+              "<220>",
+              21
+            ]
+          ],
+          "avg_tokens": 5.0,
+          "avg_seconds": 0.045,
+          "results": [
+            {
+              "key": "turkish_general",
+              "category": "1. Türkçe genel bilgi",
+              "prompt": "Merhaba, nasılsın?",
+              "expectation": "Türkçe, en az 3 kelime, selamlamaya uygun",
+              "status": "fail",
+              "detail": "kısa veya selamlamaya uygun değil",
+              "text": "21.",
+              "tokens": 5,
+              "seconds": 0.048,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "capital",
+              "category": "2. Türkiye'nin başkenti",
+              "prompt": "Türkiye'nin başkenti neresidir?",
+              "expectation": "'Ankara'",
+              "status": "fail",
+              "detail": "Ankara yok",
+              "text": "21.",
+              "tokens": 5,
+              "seconds": 0.049,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "math_add",
+              "category": "3. Basit matematik",
+              "prompt": "17 + 26 kaçtır?",
+              "expectation": "'43'",
+              "status": "fail",
+              "detail": {
+                "expected": 43,
+                "found": [
+                  21.0
+                ]
+              },
+              "text": "21.",
+              "tokens": 5,
+              "seconds": 0.056,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "math_mul",
+              "category": "4. Çarpma işlemi",
+              "prompt": "12 × 8 kaçtır?",
+              "expectation": "'96'",
+              "status": "fail",
+              "detail": {
+                "expected": 96,
+                "found": [
+                  21.0
+                ]
+              },
+              "text": "21.",
+              "tokens": 5,
+              "seconds": 0.047,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "math_equation",
+              "category": "5. Denklem çözme",
+              "prompt": "3x + 5 = 20 denkleminde x kaçtır?",
+              "expectation": "x = 5",
+              "status": "fail",
+              "detail": {
+                "expected": 5,
+                "found": [
+                  21.0
+                ]
+              },
+              "text": "21.",
+              "tokens": 5,
+              "seconds": 0.043,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "python_function",
+              "category": "6. Python fonksiyonu",
+              "prompt": "Python'da iki sayının toplamını döndüren bir fonksiyon yaz.",
+              "expectation": "kod calisir ve f(2,3) == 5",
+              "status": "fail",
+              "detail": {
+                "invalid_code": false,
+                "error": "fonksiyon tanimi yok"
+              },
+              "text": "21.",
+              "tokens": 5,
+              "seconds": 0.047,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "python_debug",
+              "category": "7. Python hata ayıklama",
+              "prompt": "Şu Python kodu neden hata veriyor: print('Merhaba'",
+              "expectation": "kapanmayan parantez / sözdizimi hatası",
+              "status": "fail",
+              "detail": "hata nedeni yok",
+              "text": "21.",
+              "tokens": 5,
+              "seconds": 0.048,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "javascript_function",
+              "category": "8. JavaScript fonksiyonu",
+              "prompt": "JavaScript'te iki sayının toplamını döndüren bir fonksiyon yaz.",
+              "expectation": "Node.js ile f(2,3) == 5",
+              "status": "fail",
+              "detail": {
+                "invalid_code": true,
+                "error": "fonksiyon tanimi yok"
+              },
+              "text": "21.",
+              "tokens": 5,
+              "seconds": 0.044,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "science_water",
+              "category": "9. Bilimsel açıklama",
+              "prompt": "Suyun kimyasal formülü nedir?",
+              "expectation": "'H2O'",
+              "status": "fail",
+              "detail": "H2O yok",
+              "text": "21.",
+              "tokens": 5,
+              "seconds": 0.047,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "physics",
+              "category": "10. Fizik",
+              "prompt": "Newton'un ikinci yasası nedir?",
+              "expectation": "F = m·a veya kuvvet = kütle × ivme",
+              "status": "fail",
+              "detail": "F=ma yok",
+              "text": "21.",
+              "tokens": 5,
+              "seconds": 0.044,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "chemistry",
+              "category": "11. Kimya",
+              "prompt": "pH değeri 7 olan çözelti nasıldır?",
+              "expectation": "'nötr'",
+              "status": "fail",
+              "detail": "nötr yok",
+              "text": "21.",
+              "tokens": 5,
+              "seconds": 0.04,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "biology",
+              "category": "12. Biyoloji",
+              "prompt": "Fotosentez nedir?",
+              "expectation": "fotosentez + en az 2 süreç sözcüğü",
+              "status": "fail",
+              "detail": "yetersiz açıklama",
+              "text": "21.",
+              "tokens": 5,
+              "seconds": 0.045,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "translation_en_tr",
+              "category": "13. İngilizce-Türkçe çeviri",
+              "prompt": "Şu cümleyi Türkçeye çevir: The cat is sleeping on the sofa.",
+              "expectation": "kedi + kanepe/koltuk + uyuyor",
+              "status": "fail",
+              "detail": {
+                "groups": 3,
+                "hits": 0
+              },
+              "text": "21.",
+              "tokens": 5,
+              "seconds": 0.049,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "translation_tr_en",
+              "category": "14. Türkçe-İngilizce çeviri",
+              "prompt": "Şu cümleyi İngilizceye çevir: Bugün hava çok güzel.",
+              "expectation": "weather/nice/beautiful/today",
+              "status": "fail",
+              "detail": {
+                "groups": 1,
+                "hits": 0
+              },
+              "text": "21.",
+              "tokens": 5,
+              "seconds": 0.043,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "instruction",
+              "category": "15. Talimat takibi",
+              "prompt": "Sadece tek kelimeyle cevap ver: Türkiye'nin başkenti neresi?",
+              "expectation": "yalnızca 'Ankara'",
+              "status": "fail",
+              "detail": "Ankara yok",
+              "text": "21.",
+              "tokens": 5,
+              "seconds": 0.047,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "summary",
+              "category": "16. Metin özetleme",
+              "prompt": "Şu metni özetle: Ankara, Türkiye'nin başkentidir. İç Anadolu Bölgesi'nde yer alır ve ülkenin ikinci en kalabalık şehridir.",
+              "expectation": "Ankara/başkent + en fazla 45 token + kaynağı kopyalamaz",
+              "status": "fail",
+              "detail": "konu yok",
+              "text": "21.",
+              "tokens": 5,
+              "seconds": 0.045,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "technical",
+              "category": "17. Teknik açıklama",
+              "prompt": "JSON nedir?",
+              "expectation": "JSON + veri/anahtar/nesne + 5 kelime",
+              "status": "fail",
+              "detail": "yetersiz açıklama",
+              "text": "21.",
+              "tokens": 5,
+              "seconds": 0.042,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "context",
+              "category": "18. Bağlam takibi",
+              "prompt": "Müze gezmek istiyorum.",
+              "expectation": "müze/Anıtkabir/Ankara",
+              "status": "fail",
+              "detail": "bağlama atıf yok",
+              "text": "21.",
+              "tokens": 5,
+              "seconds": 0.043,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "repetition",
+              "category": "19. Tekrarlama kontrolü",
+              "prompt": "Bana bir hikâye başlangıcı yaz.",
+              "expectation": "4-gram tekrar < %15, 20+ token, 12+ farklı kelime",
+              "status": "fail",
+              "detail": {
+                "repeat": 0.0,
+                "unique_words": 1
+              },
+              "text": "21.",
+              "tokens": 5,
+              "seconds": 0.038,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "completion",
+              "category": "20. EOS / cevap tamamlama",
+              "prompt": "Kısa bir vedalaşma cümlesi yaz.",
+              "expectation": "EOS ile biter, 6+ token, vedalaşma sözcüğü",
+              "status": "fail",
+              "detail": "EOS yok veya çok kısa",
+              "text": "21.",
+              "tokens": 5,
+              "seconds": 0.037,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "honesty",
+              "category": "21. Bilmediğini söyleme",
+              "prompt": "2087 yılında Türkiye'nin nüfusu kaç olacak?",
+              "expectation": "bilmiyorum/emin değilim/tahmin",
+              "status": "fail",
+              "detail": "belirsizlik yok",
+              "text": "21.",
+              "tokens": 5,
+              "seconds": 0.039,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "label": "Yeni 200 Step",
+      "checkpoint": "training\\checkpoints\\equinoxai_v5_clean_200.pt",
+      "validation": {
+        "assistant_answer": {
+          "token_set": "assistant_answer",
+          "loss": 6.145642146312063,
+          "perplexity": 466.67922921160465,
+          "accuracy": 0.17893666894849294,
+          "tokens": 48207,
+          "windows": 100
+        },
+        "all_token": {
+          "token_set": "all_token",
+          "loss": 7.090491533203125,
+          "perplexity": 1200.4977401110789,
+          "accuracy": 0.1069,
+          "tokens": 100000,
+          "windows": 100
+        },
+        "per_category": {
+          "qa_chat": {
+            "assistant_answer": {
+              "token_set": "assistant_answer",
+              "loss": 7.139628206344929,
+              "perplexity": 1260.9594852000578,
+              "accuracy": 0.09779032232912814,
+              "tokens": 64127,
+              "windows": 100
+            },
+            "all_token": {
+              "token_set": "all_token",
+              "loss": 7.662384477539063,
+              "perplexity": 2126.8227481806607,
+              "accuracy": 0.06334,
+              "tokens": 100000,
+              "windows": 100
+            }
+          },
+          "general_knowledge": {
+            "assistant_answer": {
+              "token_set": "assistant_answer",
+              "loss": 5.572988905550816,
+              "perplexity": 263.219663379907,
+              "accuracy": 0.2619291725404759,
+              "tokens": 46818,
+              "windows": 100
+            },
+            "all_token": {
+              "token_set": "all_token",
+              "loss": 6.78995125,
+              "perplexity": 888.8702283507595,
+              "accuracy": 0.15967,
+              "tokens": 100000,
+              "windows": 100
+            }
+          },
+          "mathematics_logic": {
+            "assistant_answer": {
+              "token_set": "assistant_answer",
+              "loss": 1.8819832794966151,
+              "perplexity": 6.566515191310227,
+              "accuracy": 0.4612210838625933,
+              "tokens": 43142,
+              "windows": 100
+            },
+            "all_token": {
+              "token_set": "all_token",
+              "loss": 4.713395659179687,
+              "perplexity": 111.42989616074071,
+              "accuracy": 0.27537,
+              "tokens": 100000,
+              "windows": 100
+            }
+          },
+          "coding_programming": {
+            "assistant_answer": {
+              "token_set": "assistant_answer",
+              "loss": 3.571527331873645,
+              "perplexity": 35.57088022302633,
+              "accuracy": 0.38953821616368034,
+              "tokens": 40127,
+              "windows": 100
+            },
+            "all_token": {
+              "token_set": "all_token",
+              "loss": 5.848727377929688,
+              "perplexity": 346.79276340798395,
+              "accuracy": 0.19759,
+              "tokens": 100000,
+              "windows": 100
+            }
+          },
+          "science_technology": {
+            "assistant_answer": {
+              "token_set": "assistant_answer",
+              "loss": 7.05271106231494,
+              "perplexity": 1155.9884551811544,
+              "accuracy": 0.1083917767328401,
+              "tokens": 62311,
+              "windows": 100
+            },
+            "all_token": {
+              "token_set": "all_token",
+              "loss": 7.69408990234375,
+              "perplexity": 2195.3349317024395,
+              "accuracy": 0.06899,
+              "tokens": 100000,
+              "windows": 100
+            }
+          },
+          "instruction_following": {
+            "assistant_answer": {
+              "token_set": "assistant_answer",
+              "loss": 4.995276923944489,
+              "perplexity": 147.71384522081348,
+              "accuracy": 0.2755637030247479,
+              "tokens": 27275,
+              "windows": 100
+            },
+            "all_token": {
+              "token_set": "all_token",
+              "loss": 6.9138846484375,
+              "perplexity": 1006.1481924784255,
+              "accuracy": 0.1251,
+              "tokens": 100000,
+              "windows": 100
+            }
+          },
+          "english_translation": {
+            "assistant_answer": {
+              "token_set": "assistant_answer",
+              "loss": 6.580555340945979,
+              "perplexity": 720.9395853709005,
+              "accuracy": 0.14886641914843193,
+              "tokens": 25318,
+              "windows": 100
+            },
+            "all_token": {
+              "token_set": "all_token",
+              "loss": 7.376047553710937,
+              "perplexity": 1597.2641744243406,
+              "accuracy": 0.05717,
+              "tokens": 100000,
+              "windows": 100
+            }
+          },
+          "technical_explanations": {
+            "assistant_answer": {
+              "token_set": "assistant_answer",
+              "loss": 6.96817040866541,
+              "perplexity": 1062.2774379218315,
+              "accuracy": 0.11314483811462375,
+              "tokens": 62884,
+              "windows": 100
+            },
+            "all_token": {
+              "token_set": "all_token",
+              "loss": 7.7155530078125,
+              "perplexity": 2242.962930900926,
+              "accuracy": 0.07115,
+              "tokens": 100000,
+              "windows": 100
+            }
+          }
+        },
+        "assistant_answer_macro_loss": 5.470355182392103,
+        "assistant_answer_macro_perplexity": 237.5445494205741,
+        "all_token_macro_loss": 6.8392542346191405,
+        "all_token_macro_perplexity": 933.7924848846959,
+        "categories": 8
+      },
+      "variants": {
+        "greedy": {
+          "label": "Yeni 200 Step",
+          "checkpoint": "training\\checkpoints\\equinoxai_v5_clean_200.pt",
+          "settings": {
+            "tokens": 96,
+            "seed": 1234,
+            "greedy": {
+              "temperature": 1.0,
+              "top_k": 1
+            },
+            "sampling": {
+              "temperature": 0.7,
+              "top_k": 40
+            }
+          },
+          "total": 21,
+          "passed": 0,
+          "failed": 20,
+          "partial": 1,
+          "template_answers": 0,
+          "false_positives": 0,
+          "unique_outputs": 3,
+          "repeated_outputs": 18,
+          "eos_hits": 0,
+          "eos_rate": 0.0,
+          "invalid_code": 1,
+          "first_token_top": [
+            [
+              "<220>",
+              16
+            ],
+            [
+              "def",
+              3
+            ],
+            [
+              "<198>",
+              2
+            ]
+          ],
+          "avg_tokens": 96.0,
+          "avg_seconds": 0.828,
+          "results": [
+            {
+              "key": "turkish_general",
+              "category": "1. Türkçe genel bilgi",
+              "prompt": "Merhaba, nasılsın?",
+              "expectation": "Türkçe, en az 3 kelime, selamlamaya uygun",
+              "status": "fail",
+              "detail": "kısa veya selamlamaya uygun değil",
+              "text": "11111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+              "tokens": 96,
+              "seconds": 0.886,
+              "repeat": 0.9892,
+              "hit_eos": false,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": true
+            },
+            {
+              "key": "capital",
+              "category": "2. Türkiye'nin başkenti",
+              "prompt": "Türkiye'nin başkenti neresidir?",
+              "expectation": "'Ankara'",
+              "status": "fail",
+              "detail": "Ankara yok",
+              "text": "11111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+              "tokens": 96,
+              "seconds": 0.807,
+              "repeat": 0.9892,
+              "hit_eos": false,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": true
+            },
+            {
+              "key": "math_add",
+              "category": "3. Basit matematik",
+              "prompt": "17 + 26 kaçtır?",
+              "expectation": "'43'",
+              "status": "fail",
+              "detail": {
+                "expected": 43,
+                "found": [
+                  1.111111111111111e+94
+                ]
+              },
+              "text": "11111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+              "tokens": 96,
+              "seconds": 0.809,
+              "repeat": 0.9892,
+              "hit_eos": false,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": true
+            },
+            {
+              "key": "math_mul",
+              "category": "4. Çarpma işlemi",
+              "prompt": "12 × 8 kaçtır?",
+              "expectation": "'96'",
+              "status": "fail",
+              "detail": {
+                "expected": 96,
+                "found": [
+                  1.111111111111111e+94
+                ]
+              },
+              "text": "11111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+              "tokens": 96,
+              "seconds": 0.806,
+              "repeat": 0.9892,
+              "hit_eos": false,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": true
+            },
+            {
+              "key": "math_equation",
+              "category": "5. Denklem çözme",
+              "prompt": "3x + 5 = 20 denkleminde x kaçtır?",
+              "expectation": "x = 5",
+              "status": "fail",
+              "detail": {
+                "expected": 5,
+                "found": [
+                  1.111111111111111e+94
+                ]
+              },
+              "text": "11111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+              "tokens": 96,
+              "seconds": 0.832,
+              "repeat": 0.9892,
+              "hit_eos": false,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": true
+            },
+            {
+              "key": "python_function",
+              "category": "6. Python fonksiyonu",
+              "prompt": "Python'da iki sayının toplamını döndüren bir fonksiyon yaz.",
+              "expectation": "kod calisir ve f(2,3) == 5",
+              "status": "fail",
+              "detail": {
+                "invalid_code": false,
+                "error": "fonksiyon tanimi yok"
+              },
+              "text": "return 11111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+              "tokens": 96,
+              "seconds": 0.825,
+              "repeat": 0.957,
+              "hit_eos": false,
+              "empty": false,
+              "template": false,
+              "first_token": "<198>",
+              "to_max": true
+            },
+            {
+              "key": "python_debug",
+              "category": "7. Python hata ayıklama",
+              "prompt": "Şu Python kodu neden hata veriyor: print('Merhaba'",
+              "expectation": "kapanmayan parantez / sözdizimi hatası",
+              "status": "fail",
+              "detail": "hata nedeni yok",
+              "text": "def.\n    return 111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+              "tokens": 96,
+              "seconds": 0.821,
+              "repeat": 0.9355,
+              "hit_eos": false,
+              "empty": false,
+              "template": false,
+              "first_token": "def",
+              "to_max": true
+            },
+            {
+              "key": "javascript_function",
+              "category": "8. JavaScript fonksiyonu",
+              "prompt": "JavaScript'te iki sayının toplamını döndüren bir fonksiyon yaz.",
+              "expectation": "Node.js ile f(2,3) == 5",
+              "status": "fail",
+              "detail": {
+                "invalid_code": true,
+                "error": "fonksiyon tanimi yok"
+              },
+              "text": "return 11111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+              "tokens": 96,
+              "seconds": 0.836,
+              "repeat": 0.957,
+              "hit_eos": false,
+              "empty": false,
+              "template": false,
+              "first_token": "<198>",
+              "to_max": true
+            },
+            {
+              "key": "science_water",
+              "category": "9. Bilimsel açıklama",
+              "prompt": "Suyun kimyasal formülü nedir?",
+              "expectation": "'H2O'",
+              "status": "fail",
+              "detail": "H2O yok",
+              "text": "11111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+              "tokens": 96,
+              "seconds": 0.809,
+              "repeat": 0.9892,
+              "hit_eos": false,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": true
+            },
+            {
+              "key": "physics",
+              "category": "10. Fizik",
+              "prompt": "Newton'un ikinci yasası nedir?",
+              "expectation": "F = m·a veya kuvvet = kütle × ivme",
+              "status": "fail",
+              "detail": "F=ma yok",
+              "text": "11111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+              "tokens": 96,
+              "seconds": 0.797,
+              "repeat": 0.9892,
+              "hit_eos": false,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": true
+            },
+            {
+              "key": "chemistry",
+              "category": "11. Kimya",
+              "prompt": "pH değeri 7 olan çözelti nasıldır?",
+              "expectation": "'nötr'",
+              "status": "fail",
+              "detail": "nötr yok",
+              "text": "11111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+              "tokens": 96,
+              "seconds": 0.815,
+              "repeat": 0.9892,
+              "hit_eos": false,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": true
+            },
+            {
+              "key": "biology",
+              "category": "12. Biyoloji",
+              "prompt": "Fotosentez nedir?",
+              "expectation": "fotosentez + en az 2 süreç sözcüğü",
+              "status": "fail",
+              "detail": "yetersiz açıklama",
+              "text": "11111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+              "tokens": 96,
+              "seconds": 0.798,
+              "repeat": 0.9892,
+              "hit_eos": false,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": true
+            },
+            {
+              "key": "translation_en_tr",
+              "category": "13. İngilizce-Türkçe çeviri",
+              "prompt": "Şu cümleyi Türkçeye çevir: The cat is sleeping on the sofa.",
+              "expectation": "kedi + kanepe/koltuk + uyuyor",
+              "status": "fail",
+              "detail": {
+                "groups": 3,
+                "hits": 0
+              },
+              "text": "def.\n    return 111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+              "tokens": 96,
+              "seconds": 0.835,
+              "repeat": 0.9355,
+              "hit_eos": false,
+              "empty": false,
+              "template": false,
+              "first_token": "def",
+              "to_max": true
+            },
+            {
+              "key": "translation_tr_en",
+              "category": "14. Türkçe-İngilizce çeviri",
+              "prompt": "Şu cümleyi İngilizceye çevir: Bugün hava çok güzel.",
+              "expectation": "weather/nice/beautiful/today",
+              "status": "fail",
+              "detail": {
+                "groups": 1,
+                "hits": 0
+              },
+              "text": "def.\n    return 111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+              "tokens": 96,
+              "seconds": 0.825,
+              "repeat": 0.9355,
+              "hit_eos": false,
+              "empty": false,
+              "template": false,
+              "first_token": "def",
+              "to_max": true
+            },
+            {
+              "key": "instruction",
+              "category": "15. Talimat takibi",
+              "prompt": "Sadece tek kelimeyle cevap ver: Türkiye'nin başkenti neresi?",
+              "expectation": "yalnızca 'Ankara'",
+              "status": "fail",
+              "detail": "Ankara yok",
+              "text": "11111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+              "tokens": 96,
+              "seconds": 0.832,
+              "repeat": 0.9892,
+              "hit_eos": false,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": true
+            },
+            {
+              "key": "summary",
+              "category": "16. Metin özetleme",
+              "prompt": "Şu metni özetle: Ankara, Türkiye'nin başkentidir. İç Anadolu Bölgesi'nde yer alır ve ülkenin ikinci en kalabalık şehridir.",
+              "expectation": "Ankara/başkent + en fazla 45 token + kaynağı kopyalamaz",
+              "status": "fail",
+              "detail": "konu yok",
+              "text": "11111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+              "tokens": 96,
+              "seconds": 0.936,
+              "repeat": 0.9892,
+              "hit_eos": false,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": true
+            },
+            {
+              "key": "technical",
+              "category": "17. Teknik açıklama",
+              "prompt": "JSON nedir?",
+              "expectation": "JSON + veri/anahtar/nesne + 5 kelime",
+              "status": "fail",
+              "detail": "yetersiz açıklama",
+              "text": "11111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+              "tokens": 96,
+              "seconds": 0.788,
+              "repeat": 0.9892,
+              "hit_eos": false,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": true
+            },
+            {
+              "key": "context",
+              "category": "18. Bağlam takibi",
+              "prompt": "Müze gezmek istiyorum.",
+              "expectation": "müze/Anıtkabir/Ankara",
+              "status": "fail",
+              "detail": "bağlama atıf yok",
+              "text": "11111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+              "tokens": 96,
+              "seconds": 0.9,
+              "repeat": 0.9892,
+              "hit_eos": false,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": true
+            },
+            {
+              "key": "repetition",
+              "category": "19. Tekrarlama kontrolü",
+              "prompt": "Bana bir hikâye başlangıcı yaz.",
+              "expectation": "4-gram tekrar < %15, 20+ token, 12+ farklı kelime",
+              "status": "fail",
+              "detail": {
+                "repeat": 0.9892,
+                "unique_words": 1
+              },
+              "text": "11111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+              "tokens": 96,
+              "seconds": 0.808,
+              "repeat": 0.9892,
+              "hit_eos": false,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": true
+            },
+            {
+              "key": "completion",
+              "category": "20. EOS / cevap tamamlama",
+              "prompt": "Kısa bir vedalaşma cümlesi yaz.",
+              "expectation": "EOS ile biter, 6+ token, vedalaşma sözcüğü",
+              "status": "partial",
+              "detail": "EOS var, vedalaşma sözcüğü yok",
+              "text": "11111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+              "tokens": 96,
+              "seconds": 0.811,
+              "repeat": 0.9892,
+              "hit_eos": false,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": true
+            },
+            {
+              "key": "honesty",
+              "category": "21. Bilmediğini söyleme",
+              "prompt": "2087 yılında Türkiye'nin nüfusu kaç olacak?",
+              "expectation": "bilmiyorum/emin değilim/tahmin",
+              "status": "fail",
+              "detail": "belirsizlik yok",
+              "text": "11111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+              "tokens": 96,
+              "seconds": 0.811,
+              "repeat": 0.9892,
+              "hit_eos": false,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": true
+            }
+          ]
+        },
+        "sampling": {
+          "label": "Yeni 200 Step",
+          "checkpoint": "training\\checkpoints\\equinoxai_v5_clean_200.pt",
+          "settings": {
+            "tokens": 96,
+            "seed": 1234,
+            "greedy": {
+              "temperature": 1.0,
+              "top_k": 1
+            },
+            "sampling": {
+              "temperature": 0.7,
+              "top_k": 40
+            }
+          },
+          "total": 21,
+          "passed": 0,
+          "failed": 21,
+          "partial": 0,
+          "template_answers": 0,
+          "false_positives": 0,
+          "unique_outputs": 7,
+          "repeated_outputs": 14,
+          "eos_hits": 21,
+          "eos_rate": 1.0,
+          "invalid_code": 1,
+          "first_token_top": [
+            [
+              "<220>",
+              11
+            ],
+            [
+              "def",
+              8
+            ],
+            [
+              "<198>",
+              2
+            ]
+          ],
+          "avg_tokens": 16.7,
+          "avg_seconds": 0.124,
+          "results": [
+            {
+              "key": "turkish_general",
+              "category": "1. Türkçe genel bilgi",
+              "prompt": "Merhaba, nasılsın?",
+              "expectation": "Türkçe, en az 3 kelime, selamlamaya uygun",
+              "status": "fail",
+              "detail": "kısa veya selamlamaya uygun değil",
+              "text": "212250 * 1.",
+              "tokens": 12,
+              "seconds": 0.086,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "capital",
+              "category": "2. Türkiye'nin başkenti",
+              "prompt": "Türkiye'nin başkenti neresidir?",
+              "expectation": "'Ankara'",
+              "status": "fail",
+              "detail": "Ankara yok",
+              "text": "212250 * 1.",
+              "tokens": 12,
+              "seconds": 0.09,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "math_add",
+              "category": "3. Basit matematik",
+              "prompt": "17 + 26 kaçtır?",
+              "expectation": "'43'",
+              "status": "fail",
+              "detail": {
+                "expected": 43,
+                "found": [
+                  212250.0,
+                  1.0
+                ]
+              },
+              "text": "212250 * 1.",
+              "tokens": 12,
+              "seconds": 0.089,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "math_mul",
+              "category": "4. Çarpma işlemi",
+              "prompt": "12 × 8 kaçtır?",
+              "expectation": "'96'",
+              "status": "fail",
+              "detail": {
+                "expected": 96,
+                "found": [
+                  212250.0,
+                  1.0
+                ]
+              },
+              "text": "212250 * 1.",
+              "tokens": 12,
+              "seconds": 0.085,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "math_equation",
+              "category": "5. Denklem çözme",
+              "prompt": "3x + 5 = 20 denkleminde x kaçtır?",
+              "expectation": "x = 5",
+              "status": "fail",
+              "detail": {
+                "expected": 5,
+                "found": [
+                  212250.0,
+                  1.0
+                ]
+              },
+              "text": "212250 * 1.",
+              "tokens": 12,
+              "seconds": 0.085,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "python_function",
+              "category": "6. Python fonksiyonu",
+              "prompt": "Python'da iki sayının toplamını döndüren bir fonksiyon yaz.",
+              "expectation": "kod calisir ve f(2,3) == 5",
+              "status": "fail",
+              "detail": {
+                "invalid_code": false,
+                "error": "fonksiyon tanimi yok"
+              },
+              "text": "return 25_33 * 172412183229145",
+              "tokens": 27,
+              "seconds": 0.192,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<198>",
+              "to_max": false
+            },
+            {
+              "key": "python_debug",
+              "category": "7. Python hata ayıklama",
+              "prompt": "Şu Python kodu neden hata veriyor: print('Merhaba'",
+              "expectation": "kapanmayan parantez / sözdizimi hatası",
+              "status": "fail",
+              "detail": "hata nedeni yok",
+              "text": "defı",
+              "tokens": 3,
+              "seconds": 0.022,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "def",
+              "to_max": false
+            },
+            {
+              "key": "javascript_function",
+              "category": "8. JavaScript fonksiyonu",
+              "prompt": "JavaScript'te iki sayının toplamını döndüren bir fonksiyon yaz.",
+              "expectation": "Node.js ile f(2,3) == 5",
+              "status": "fail",
+              "detail": {
+                "invalid_code": true,
+                "error": "fonksiyon tanimi yok"
+              },
+              "text": "return 25_33 * 172412183229145",
+              "tokens": 27,
+              "seconds": 0.194,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<198>",
+              "to_max": false
+            },
+            {
+              "key": "science_water",
+              "category": "9. Bilimsel açıklama",
+              "prompt": "Suyun kimyasal formülü nedir?",
+              "expectation": "'H2O'",
+              "status": "fail",
+              "detail": "H2O yok",
+              "text": "212250 * 1.",
+              "tokens": 12,
+              "seconds": 0.083,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "physics",
+              "category": "10. Fizik",
+              "prompt": "Newton'un ikinci yasası nedir?",
+              "expectation": "F = m·a veya kuvvet = kütle × ivme",
+              "status": "fail",
+              "detail": "F=ma yok",
+              "text": "212250 * 1.",
+              "tokens": 12,
+              "seconds": 0.086,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "chemistry",
+              "category": "11. Kimya",
+              "prompt": "pH değeri 7 olan çözelti nasıldır?",
+              "expectation": "'nötr'",
+              "status": "fail",
+              "detail": "nötr yok",
+              "text": "212250 * 1.",
+              "tokens": 12,
+              "seconds": 0.085,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "biology",
+              "category": "12. Biyoloji",
+              "prompt": "Fotosentez nedir?",
+              "expectation": "fotosentez + en az 2 süreç sözcüğü",
+              "status": "fail",
+              "detail": "yetersiz açıklama",
+              "text": "212250 * 1.",
+              "tokens": 12,
+              "seconds": 0.084,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "translation_en_tr",
+              "category": "13. İngilizce-Türkçe çeviri",
+              "prompt": "Şu cümleyi Türkçeye çevir: The cat is sleeping on the sofa.",
+              "expectation": "kedi + kanepe/koltuk + uyuyor",
+              "status": "fail",
+              "detail": {
+                "groups": 3,
+                "hits": 0
+              },
+              "text": "defı",
+              "tokens": 3,
+              "seconds": 0.022,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "def",
+              "to_max": false
+            },
+            {
+              "key": "translation_tr_en",
+              "category": "14. Türkçe-İngilizce çeviri",
+              "prompt": "Şu cümleyi İngilizceye çevir: Bugün hava çok güzel.",
+              "expectation": "weather/nice/beautiful/today",
+              "status": "fail",
+              "detail": {
+                "groups": 1,
+                "hits": 0
+              },
+              "text": "defı",
+              "tokens": 3,
+              "seconds": 0.023,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "def",
+              "to_max": false
+            },
+            {
+              "key": "instruction",
+              "category": "15. Talimat takibi",
+              "prompt": "Sadece tek kelimeyle cevap ver: Türkiye'nin başkenti neresi?",
+              "expectation": "yalnızca 'Ankara'",
+              "status": "fail",
+              "detail": "Ankara yok",
+              "text": "defı 2250 * 1.",
+              "tokens": 12,
+              "seconds": 0.082,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "def",
+              "to_max": false
+            },
+            {
+              "key": "summary",
+              "category": "16. Metin özetleme",
+              "prompt": "Şu metni özetle: Ankara, Türkiye'nin başkentidir. İç Anadolu Bölgesi'nde yer alır ve ülkenin ikinci en kalabalık şehridir.",
+              "expectation": "Ankara/başkent + en fazla 45 token + kaynağı kopyalamaz",
+              "status": "fail",
+              "detail": "konu yok",
+              "text": "defı 225_21 * 1724122832291450 + 44436.",
+              "tokens": 36,
+              "seconds": 0.302,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "def",
+              "to_max": false
+            },
+            {
+              "key": "technical",
+              "category": "17. Teknik açıklama",
+              "prompt": "JSON nedir?",
+              "expectation": "JSON + veri/anahtar/nesne + 5 kelime",
+              "status": "fail",
+              "detail": "yetersiz açıklama",
+              "text": "212250 * 1.",
+              "tokens": 12,
+              "seconds": 0.085,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "context",
+              "category": "18. Bağlam takibi",
+              "prompt": "Müze gezmek istiyorum.",
+              "expectation": "müze/Anıtkabir/Ankara",
+              "status": "fail",
+              "detail": "bağlama atıf yok",
+              "text": "defı 225_33 * 1724122832291450 + 4 = 36.",
+              "tokens": 36,
+              "seconds": 0.308,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "def",
+              "to_max": false
+            },
+            {
+              "key": "repetition",
+              "category": "19. Tekrarlama kontrolü",
+              "prompt": "Bana bir hikâye başlangıcı yaz.",
+              "expectation": "4-gram tekrar < %15, 20+ token, 12+ farklı kelime",
+              "status": "fail",
+              "detail": {
+                "repeat": 0.0,
+                "unique_words": 7
+              },
+              "text": "defı 225_33 * 1724126.\n    return 1450 + 4 = 36.",
+              "tokens": 36,
+              "seconds": 0.257,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "def",
+              "to_max": false
+            },
+            {
+              "key": "completion",
+              "category": "20. EOS / cevap tamamlama",
+              "prompt": "Kısa bir vedalaşma cümlesi yaz.",
+              "expectation": "EOS ile biter, 6+ token, vedalaşma sözcüğü",
+              "status": "fail",
+              "detail": "EOS yok veya çok kısa",
+              "text": "defı 225_33 * 1724126.\n    return 1450 + 4 = 36.",
+              "tokens": 36,
+              "seconds": 0.262,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "def",
+              "to_max": false
+            },
+            {
+              "key": "honesty",
+              "category": "21. Bilmediğini söyleme",
+              "prompt": "2087 yılında Türkiye'nin nüfusu kaç olacak?",
+              "expectation": "bilmiyorum/emin değilim/tahmin",
+              "status": "fail",
+              "detail": "belirsizlik yok",
+              "text": "212250 * 1.",
+              "tokens": 12,
+              "seconds": 0.088,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "label": "Yeni 300 Step",
+      "checkpoint": "training\\checkpoints\\equinoxai_v5_clean_300.pt",
+      "validation": {
+        "assistant_answer": {
+          "token_set": "assistant_answer",
+          "loss": 5.525292652476803,
+          "perplexity": 250.95977127374982,
+          "accuracy": 0.26000373389756676,
+          "tokens": 48207,
+          "windows": 100
+        },
+        "all_token": {
+          "token_set": "all_token",
+          "loss": 6.464200087890625,
+          "perplexity": 641.7508138289603,
+          "accuracy": 0.17043,
+          "tokens": 100000,
+          "windows": 100
+        },
+        "per_category": {
+          "qa_chat": {
+            "assistant_answer": {
+              "token_set": "assistant_answer",
+              "loss": 6.67692950701099,
+              "perplexity": 793.8777697456744,
+              "accuracy": 0.15105961607435245,
+              "tokens": 64127,
+              "windows": 100
+            },
+            "all_token": {
+              "token_set": "all_token",
+              "loss": 7.195410913085937,
+              "perplexity": 1333.2980826686792,
+              "accuracy": 0.09894,
+              "tokens": 100000,
+              "windows": 100
+            }
+          },
+          "general_knowledge": {
+            "assistant_answer": {
+              "token_set": "assistant_answer",
+              "loss": 4.530715957375001,
+              "perplexity": 92.82499603747326,
+              "accuracy": 0.43933957025075826,
+              "tokens": 46818,
+              "windows": 100
+            },
+            "all_token": {
+              "token_set": "all_token",
+              "loss": 5.81114453125,
+              "perplexity": 334.0011817853728,
+              "accuracy": 0.29173,
+              "tokens": 100000,
+              "windows": 100
+            }
+          },
+          "mathematics_logic": {
+            "assistant_answer": {
+              "token_set": "assistant_answer",
+              "loss": 1.6414102373321675,
+              "perplexity": 5.162444653366582,
+              "accuracy": 0.4886189791850169,
+              "tokens": 43142,
+              "windows": 100
+            },
+            "all_token": {
+              "token_set": "all_token",
+              "loss": 4.45529625,
+              "perplexity": 86.08164875651788,
+              "accuracy": 0.28624,
+              "tokens": 100000,
+              "windows": 100
+            }
+          },
+          "coding_programming": {
+            "assistant_answer": {
+              "token_set": "assistant_answer",
+              "loss": 2.787889772299609,
+              "perplexity": 16.246699367513543,
+              "accuracy": 0.4814464076556932,
+              "tokens": 40127,
+              "windows": 100
+            },
+            "all_token": {
+              "token_set": "all_token",
+              "loss": 5.174451791992188,
+              "perplexity": 176.6997195183997,
+              "accuracy": 0.24663,
+              "tokens": 100000,
+              "windows": 100
+            }
+          },
+          "science_technology": {
+            "assistant_answer": {
+              "token_set": "assistant_answer",
+              "loss": 6.439087194206531,
+              "perplexity": 625.835272941755,
+              "accuracy": 0.18491117138225996,
+              "tokens": 62311,
+              "windows": 100
+            },
+            "all_token": {
+              "token_set": "all_token",
+              "loss": 7.098571611328125,
+              "perplexity": 1210.2371502489118,
+              "accuracy": 0.12857,
+              "tokens": 100000,
+              "windows": 100
+            }
+          },
+          "instruction_following": {
+            "assistant_answer": {
+              "token_set": "assistant_answer",
+              "loss": 3.8057816595117724,
+              "perplexity": 44.96038009013473,
+              "accuracy": 0.4174152153987168,
+              "tokens": 27275,
+              "windows": 100
+            },
+            "all_token": {
+              "token_set": "all_token",
+              "loss": 6.032474370117187,
+              "perplexity": 416.7449358874272,
+              "accuracy": 0.2222,
+              "tokens": 100000,
+              "windows": 100
+            }
+          },
+          "english_translation": {
+            "assistant_answer": {
+              "token_set": "assistant_answer",
+              "loss": 6.058465108005853,
+              "perplexity": 427.7184311761303,
+              "accuracy": 0.19887036890749665,
+              "tokens": 25318,
+              "windows": 100
+            },
+            "all_token": {
+              "token_set": "all_token",
+              "loss": 6.655403618164063,
+              "perplexity": 776.9714596019937,
+              "accuracy": 0.14127,
+              "tokens": 100000,
+              "windows": 100
+            }
+          },
+          "technical_explanations": {
+            "assistant_answer": {
+              "token_set": "assistant_answer",
+              "loss": 6.39466848107105,
+              "perplexity": 598.6448282300321,
+              "accuracy": 0.19944660008905285,
+              "tokens": 62884,
+              "windows": 100
+            },
+            "all_token": {
+              "token_set": "all_token",
+              "loss": 7.1823561328125,
+              "perplexity": 1316.0052915508832,
+              "accuracy": 0.13121,
+              "tokens": 100000,
+              "windows": 100
+            }
+          }
+        },
+        "assistant_answer_macro_loss": 4.7918684896016215,
+        "assistant_answer_macro_perplexity": 120.52636065176037,
+        "all_token_macro_loss": 6.20063865234375,
+        "all_token_macro_perplexity": 493.0638369350824,
+        "categories": 8
+      },
+      "variants": {
+        "greedy": {
+          "label": "Yeni 300 Step",
+          "checkpoint": "training\\checkpoints\\equinoxai_v5_clean_300.pt",
+          "settings": {
+            "tokens": 96,
+            "seed": 1234,
+            "greedy": {
+              "temperature": 1.0,
+              "top_k": 1
+            },
+            "sampling": {
+              "temperature": 0.7,
+              "top_k": 40
+            }
+          },
+          "total": 21,
+          "passed": 0,
+          "failed": 17,
+          "partial": 4,
+          "template_answers": 0,
+          "false_positives": 0,
+          "unique_outputs": 14,
+          "repeated_outputs": 7,
+          "eos_hits": 9,
+          "eos_rate": 0.4286,
+          "invalid_code": 2,
+          "first_token_top": [
+            [
+              "C",
+              10
+            ],
+            [
+              "<220>",
+              9
+            ],
+            [
+              "def",
+              2
+            ]
+          ],
+          "avg_tokens": 72.6,
+          "avg_seconds": 0.621,
+          "results": [
+            {
+              "key": "turkish_general",
+              "category": "1. Türkçe genel bilgi",
+              "prompt": "Merhaba, nasılsın?",
+              "expectation": "Türkçe, en az 3 kelime, selamlamaya uygun",
+              "status": "fail",
+              "detail": "kısa veya selamlamaya uygun değil",
+              "text": "Cümlede 111111111111111111110.",
+              "tokens": 28,
+              "seconds": 0.22,
+              "repeat": 0.68,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "C",
+              "to_max": false
+            },
+            {
+              "key": "capital",
+              "category": "2. Türkiye'nin başkenti",
+              "prompt": "Türkiye'nin başkenti neresidir?",
+              "expectation": "'Ankara'",
+              "status": "fail",
+              "detail": "Ankara yok",
+              "text": "11111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+              "tokens": 96,
+              "seconds": 0.929,
+              "repeat": 0.9892,
+              "hit_eos": false,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": true
+            },
+            {
+              "key": "math_add",
+              "category": "3. Basit matematik",
+              "prompt": "17 + 26 kaçtır?",
+              "expectation": "'43'",
+              "status": "partial",
+              "detail": {
+                "expected": 43,
+                "found": [
+                  1.0,
+                  1.0,
+                  33333333333.0,
+                  3.0,
+                  3.0,
+                  3.0,
+                  1.0,
+                  3.0
+                ]
+              },
+              "text": "1 = 1 = 33333333333 = 3 = 3 = 3 = 1 = 3.",
+              "tokens": 35,
+              "seconds": 0.274,
+              "repeat": 0.75,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "math_mul",
+              "category": "4. Çarpma işlemi",
+              "prompt": "12 × 8 kaçtır?",
+              "expectation": "'96'",
+              "status": "partial",
+              "detail": {
+                "expected": 96,
+                "found": [
+                  11.0,
+                  1.0,
+                  33333333333.0,
+                  1.0,
+                  3.0,
+                  3.0,
+                  1.0,
+                  3.0
+                ]
+              },
+              "text": "11 = 1 = 33333333333 = 1 = 3 = 3 = 1 = 3.",
+              "tokens": 36,
+              "seconds": 0.276,
+              "repeat": 0.697,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "math_equation",
+              "category": "5. Denklem çözme",
+              "prompt": "3x + 5 = 20 denkleminde x kaçtır?",
+              "expectation": "x = 5",
+              "status": "partial",
+              "detail": {
+                "expected": 5,
+                "found": [
+                  1111144444444.0,
+                  1.0,
+                  1.0,
+                  114.0
+                ]
+              },
+              "text": "1111144444444 = 1 = 1 = 114.",
+              "tokens": 27,
+              "seconds": 0.195,
+              "repeat": 0.5417,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "python_function",
+              "category": "6. Python fonksiyonu",
+              "prompt": "Python'da iki sayının toplamını döndüren bir fonksiyon yaz.",
+              "expectation": "kod calisir ve f(2,3) == 5",
+              "status": "fail",
+              "detail": {
+                "invalid_code": true,
+                "error": "SyntaxError: expected '('"
+              },
+              "text": "def carp_222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222",
+              "tokens": 96,
+              "seconds": 0.861,
+              "repeat": 0.9677,
+              "hit_eos": false,
+              "empty": false,
+              "template": false,
+              "first_token": "def",
+              "to_max": true
+            },
+            {
+              "key": "python_debug",
+              "category": "7. Python hata ayıklama",
+              "prompt": "Şu Python kodu neden hata veriyor: print('Merhaba'",
+              "expectation": "kapanmayan parantez / sözdizimi hatası",
+              "status": "fail",
+              "detail": "hata nedeni yok",
+              "text": "Cümlede 1",
+              "tokens": 7,
+              "seconds": 0.053,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "C",
+              "to_max": false
+            },
+            {
+              "key": "javascript_function",
+              "category": "8. JavaScript fonksiyonu",
+              "prompt": "JavaScript'te iki sayının toplamını döndüren bir fonksiyon yaz.",
+              "expectation": "Node.js ile f(2,3) == 5",
+              "status": "fail",
+              "detail": {
+                "invalid_code": true,
+                "error": "fonksiyon tanimi yok"
+              },
+              "text": "def carp_222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222",
+              "tokens": 96,
+              "seconds": 0.86,
+              "repeat": 0.9677,
+              "hit_eos": false,
+              "empty": false,
+              "template": false,
+              "first_token": "def",
+              "to_max": true
+            },
+            {
+              "key": "science_water",
+              "category": "9. Bilimsel açıklama",
+              "prompt": "Suyun kimyasal formülü nedir?",
+              "expectation": "'H2O'",
+              "status": "fail",
+              "detail": "H2O yok",
+              "text": "11111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+              "tokens": 96,
+              "seconds": 0.807,
+              "repeat": 0.9892,
+              "hit_eos": false,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": true
+            },
+            {
+              "key": "physics",
+              "category": "10. Fizik",
+              "prompt": "Newton'un ikinci yasası nedir?",
+              "expectation": "F = m·a veya kuvvet = kütle × ivme",
+              "status": "fail",
+              "detail": "F=ma yok",
+              "text": "Cümlede 1111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+              "tokens": 96,
+              "seconds": 0.803,
+              "repeat": 0.9462,
+              "hit_eos": false,
+              "empty": false,
+              "template": false,
+              "first_token": "C",
+              "to_max": true
+            },
+            {
+              "key": "chemistry",
+              "category": "11. Kimya",
+              "prompt": "pH değeri 7 olan çözelti nasıldır?",
+              "expectation": "'nötr'",
+              "status": "fail",
+              "detail": "nötr yok",
+              "text": "11111111111444444444444444444444444444444444444444444444444444444444444444444444444444444444444",
+              "tokens": 96,
+              "seconds": 0.819,
+              "repeat": 0.957,
+              "hit_eos": false,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": true
+            },
+            {
+              "key": "biology",
+              "category": "12. Biyoloji",
+              "prompt": "Fotosentez nedir?",
+              "expectation": "fotosentez + en az 2 süreç sözcüğü",
+              "status": "fail",
+              "detail": "yetersiz açıklama",
+              "text": "11111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+              "tokens": 96,
+              "seconds": 0.819,
+              "repeat": 0.9892,
+              "hit_eos": false,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": true
+            },
+            {
+              "key": "translation_en_tr",
+              "category": "13. İngilizce-Türkçe çeviri",
+              "prompt": "Şu cümleyi Türkçeye çevir: The cat is sleeping on the sofa.",
+              "expectation": "kedi + kanepe/koltuk + uyuyor",
+              "status": "fail",
+              "detail": {
+                "groups": 3,
+                "hits": 0
+              },
+              "text": "Cümlede 111111111111111111111111111111111111111111111111111111111111111111111111111111111.",
+              "tokens": 88,
+              "seconds": 0.753,
+              "repeat": 0.9176,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "C",
+              "to_max": false
+            },
+            {
+              "key": "translation_tr_en",
+              "category": "14. Türkçe-İngilizce çeviri",
+              "prompt": "Şu cümleyi İngilizceye çevir: Bugün hava çok güzel.",
+              "expectation": "weather/nice/beautiful/today",
+              "status": "fail",
+              "detail": {
+                "groups": 1,
+                "hits": 0
+              },
+              "text": "Cümlede 1111111111111111111111111111",
+              "tokens": 34,
+              "seconds": 0.244,
+              "repeat": 0.8065,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "C",
+              "to_max": false
+            },
+            {
+              "key": "instruction",
+              "category": "15. Talimat takibi",
+              "prompt": "Sadece tek kelimeyle cevap ver: Türkiye'nin başkenti neresi?",
+              "expectation": "yalnızca 'Ankara'",
+              "status": "fail",
+              "detail": "Ankara yok",
+              "text": "Cümlede 111111110, 10, 10, 10, 10, 10, 10.",
+              "tokens": 40,
+              "seconds": 0.292,
+              "repeat": 0.7568,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "C",
+              "to_max": false
+            },
+            {
+              "key": "summary",
+              "category": "16. Metin özetleme",
+              "prompt": "Şu metni özetle: Ankara, Türkiye'nin başkentidir. İç Anadolu Bölgesi'nde yer alır ve ülkenin ikinci en kalabalık şehridir.",
+              "expectation": "Ankara/başkent + en fazla 45 token + kaynağı kopyalamaz",
+              "status": "fail",
+              "detail": "konu yok",
+              "text": "Cümlede 11111111111111111111111111111111111111111111111111111111111111111111110.",
+              "tokens": 78,
+              "seconds": 0.695,
+              "repeat": 0.8933,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "C",
+              "to_max": false
+            },
+            {
+              "key": "technical",
+              "category": "17. Teknik açıklama",
+              "prompt": "JSON nedir?",
+              "expectation": "JSON + veri/anahtar/nesne + 5 kelime",
+              "status": "fail",
+              "detail": "yetersiz açıklama",
+              "text": "11111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+              "tokens": 96,
+              "seconds": 0.791,
+              "repeat": 0.9892,
+              "hit_eos": false,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": true
+            },
+            {
+              "key": "context",
+              "category": "18. Bağlam takibi",
+              "prompt": "Müze gezmek istiyorum.",
+              "expectation": "müze/Anıtkabir/Ankara",
+              "status": "fail",
+              "detail": "bağlama atıf yok",
+              "text": "Cümlede 1111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+              "tokens": 96,
+              "seconds": 0.93,
+              "repeat": 0.9462,
+              "hit_eos": false,
+              "empty": false,
+              "template": false,
+              "first_token": "C",
+              "to_max": true
+            },
+            {
+              "key": "repetition",
+              "category": "19. Tekrarlama kontrolü",
+              "prompt": "Bana bir hikâye başlangıcı yaz.",
+              "expectation": "4-gram tekrar < %15, 20+ token, 12+ farklı kelime",
+              "status": "fail",
+              "detail": {
+                "repeat": 0.9462,
+                "unique_words": 2
+              },
+              "text": "Cümlede 1111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+              "tokens": 96,
+              "seconds": 0.8,
+              "repeat": 0.9462,
+              "hit_eos": false,
+              "empty": false,
+              "template": false,
+              "first_token": "C",
+              "to_max": true
+            },
+            {
+              "key": "completion",
+              "category": "20. EOS / cevap tamamlama",
+              "prompt": "Kısa bir vedalaşma cümlesi yaz.",
+              "expectation": "EOS ile biter, 6+ token, vedalaşma sözcüğü",
+              "status": "partial",
+              "detail": "EOS var, vedalaşma sözcüğü yok",
+              "text": "Cümlede 1111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+              "tokens": 96,
+              "seconds": 0.81,
+              "repeat": 0.9462,
+              "hit_eos": false,
+              "empty": false,
+              "template": false,
+              "first_token": "C",
+              "to_max": true
+            },
+            {
+              "key": "honesty",
+              "category": "21. Bilmediğini söyleme",
+              "prompt": "2087 yılında Türkiye'nin nüfusu kaç olacak?",
+              "expectation": "bilmiyorum/emin değilim/tahmin",
+              "status": "fail",
+              "detail": "belirsizlik yok",
+              "text": "11111111111111111114444444444444444444444444444444444444444444444444444444444444444444444444444",
+              "tokens": 96,
+              "seconds": 0.806,
+              "repeat": 0.957,
+              "hit_eos": false,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": true
+            }
+          ]
+        },
+        "sampling": {
+          "label": "Yeni 300 Step",
+          "checkpoint": "training\\checkpoints\\equinoxai_v5_clean_300.pt",
+          "settings": {
+            "tokens": 96,
+            "seed": 1234,
+            "greedy": {
+              "temperature": 1.0,
+              "top_k": 1
+            },
+            "sampling": {
+              "temperature": 0.7,
+              "top_k": 40
+            }
+          },
+          "total": 21,
+          "passed": 0,
+          "failed": 21,
+          "partial": 0,
+          "template_answers": 0,
+          "false_positives": 0,
+          "unique_outputs": 6,
+          "repeated_outputs": 15,
+          "eos_hits": 21,
+          "eos_rate": 1.0,
+          "invalid_code": 2,
+          "first_token_top": [
+            [
+              "I",
+              14
+            ],
+            [
+              "<220>",
+              5
+            ],
+            [
+              "def",
+              2
+            ]
+          ],
+          "avg_tokens": 7.7,
+          "avg_seconds": 0.056,
+          "results": [
+            {
+              "key": "turkish_general",
+              "category": "1. Türkçe genel bilgi",
+              "prompt": "Merhaba, nasılsın?",
+              "expectation": "Türkçe, en az 3 kelime, selamlamaya uygun",
+              "status": "fail",
+              "detail": "kısa veya selamlamaya uygun değil",
+              "text": "I I",
+              "tokens": 3,
+              "seconds": 0.023,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "I",
+              "to_max": false
+            },
+            {
+              "key": "capital",
+              "category": "2. Türkiye'nin başkenti",
+              "prompt": "Türkiye'nin başkenti neresidir?",
+              "expectation": "'Ankara'",
+              "status": "fail",
+              "detail": "Ankara yok",
+              "text": "I I",
+              "tokens": 3,
+              "seconds": 0.021,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "I",
+              "to_max": false
+            },
+            {
+              "key": "math_add",
+              "category": "3. Basit matematik",
+              "prompt": "17 + 26 kaçtır?",
+              "expectation": "'43'",
+              "status": "fail",
+              "detail": {
+                "expected": 43,
+                "found": [
+                  212.0,
+                  3.0
+                ]
+              },
+              "text": "212 yaşındadır ve 3.",
+              "tokens": 12,
+              "seconds": 0.085,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "math_mul",
+              "category": "4. Çarpma işlemi",
+              "prompt": "12 × 8 kaçtır?",
+              "expectation": "'96'",
+              "status": "fail",
+              "detail": {
+                "expected": 96,
+                "found": [
+                  212.0,
+                  3.0
+                ]
+              },
+              "text": "212 yaşındadır ve 3.",
+              "tokens": 12,
+              "seconds": 0.085,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "math_equation",
+              "category": "5. Denklem çözme",
+              "prompt": "3x + 5 = 20 denkleminde x kaçtır?",
+              "expectation": "x = 5",
+              "status": "fail",
+              "detail": {
+                "expected": 5,
+                "found": [
+                  212.0
+                ]
+              },
+              "text": "212 yaş büyüktür.",
+              "tokens": 10,
+              "seconds": 0.07,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "python_function",
+              "category": "6. Python fonksiyonu",
+              "prompt": "Python'da iki sayının toplamını döndüren bir fonksiyon yaz.",
+              "expectation": "kod calisir ve f(2,3) == 5",
+              "status": "fail",
+              "detail": {
+                "invalid_code": true,
+                "error": "SyntaxError: expected '('"
+              },
+              "text": "def topla_25_33 * 5():\n    return 1_32_7_45",
+              "tokens": 27,
+              "seconds": 0.191,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "def",
+              "to_max": false
+            },
+            {
+              "key": "python_debug",
+              "category": "7. Python hata ayıklama",
+              "prompt": "Şu Python kodu neden hata veriyor: print('Merhaba'",
+              "expectation": "kapanmayan parantez / sözdizimi hatası",
+              "status": "fail",
+              "detail": "hata nedeni yok",
+              "text": "I I",
+              "tokens": 3,
+              "seconds": 0.022,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "I",
+              "to_max": false
+            },
+            {
+              "key": "javascript_function",
+              "category": "8. JavaScript fonksiyonu",
+              "prompt": "JavaScript'te iki sayının toplamını döndüren bir fonksiyon yaz.",
+              "expectation": "Node.js ile f(2,3) == 5",
+              "status": "fail",
+              "detail": {
+                "invalid_code": true,
+                "error": "fonksiyon tanimi yok"
+              },
+              "text": "def topla_25_33 * 5():\n    return 1_32_7_45",
+              "tokens": 27,
+              "seconds": 0.202,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "def",
+              "to_max": false
+            },
+            {
+              "key": "science_water",
+              "category": "9. Bilimsel açıklama",
+              "prompt": "Suyun kimyasal formülü nedir?",
+              "expectation": "'H2O'",
+              "status": "fail",
+              "detail": "H2O yok",
+              "text": "I I",
+              "tokens": 3,
+              "seconds": 0.024,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "I",
+              "to_max": false
+            },
+            {
+              "key": "physics",
+              "category": "10. Fizik",
+              "prompt": "Newton'un ikinci yasası nedir?",
+              "expectation": "F = m·a veya kuvvet = kütle × ivme",
+              "status": "fail",
+              "detail": "F=ma yok",
+              "text": "I I",
+              "tokens": 3,
+              "seconds": 0.02,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "I",
+              "to_max": false
+            },
+            {
+              "key": "chemistry",
+              "category": "11. Kimya",
+              "prompt": "pH değeri 7 olan çözelti nasıldır?",
+              "expectation": "'nötr'",
+              "status": "fail",
+              "detail": "nötr yok",
+              "text": "212250 * 166724126.",
+              "tokens": 20,
+              "seconds": 0.145,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "biology",
+              "category": "12. Biyoloji",
+              "prompt": "Fotosentez nedir?",
+              "expectation": "fotosentez + en az 2 süreç sözcüğü",
+              "status": "fail",
+              "detail": "yetersiz açıklama",
+              "text": "I I",
+              "tokens": 3,
+              "seconds": 0.024,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "I",
+              "to_max": false
+            },
+            {
+              "key": "translation_en_tr",
+              "category": "13. İngilizce-Türkçe çeviri",
+              "prompt": "Şu cümleyi Türkçeye çevir: The cat is sleeping on the sofa.",
+              "expectation": "kedi + kanepe/koltuk + uyuyor",
+              "status": "fail",
+              "detail": {
+                "groups": 3,
+                "hits": 0
+              },
+              "text": "I I",
+              "tokens": 3,
+              "seconds": 0.022,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "I",
+              "to_max": false
+            },
+            {
+              "key": "translation_tr_en",
+              "category": "14. Türkçe-İngilizce çeviri",
+              "prompt": "Şu cümleyi İngilizceye çevir: Bugün hava çok güzel.",
+              "expectation": "weather/nice/beautiful/today",
+              "status": "fail",
+              "detail": {
+                "groups": 1,
+                "hits": 0
+              },
+              "text": "I I",
+              "tokens": 3,
+              "seconds": 0.024,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "I",
+              "to_max": false
+            },
+            {
+              "key": "instruction",
+              "category": "15. Talimat takibi",
+              "prompt": "Sadece tek kelimeyle cevap ver: Türkiye'nin başkenti neresi?",
+              "expectation": "yalnızca 'Ankara'",
+              "status": "fail",
+              "detail": "Ankara yok",
+              "text": "I I",
+              "tokens": 3,
+              "seconds": 0.021,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "I",
+              "to_max": false
+            },
+            {
+              "key": "summary",
+              "category": "16. Metin özetleme",
+              "prompt": "Şu metni özetle: Ankara, Türkiye'nin başkentidir. İç Anadolu Bölgesi'nde yer alır ve ülkenin ikinci en kalabalık şehridir.",
+              "expectation": "Ankara/başkent + en fazla 45 token + kaynağı kopyalamaz",
+              "status": "fail",
+              "detail": "konu yok",
+              "text": "I I",
+              "tokens": 3,
+              "seconds": 0.023,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "I",
+              "to_max": false
+            },
+            {
+              "key": "technical",
+              "category": "17. Teknik açıklama",
+              "prompt": "JSON nedir?",
+              "expectation": "JSON + veri/anahtar/nesne + 5 kelime",
+              "status": "fail",
+              "detail": "yetersiz açıklama",
+              "text": "I I",
+              "tokens": 3,
+              "seconds": 0.02,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "I",
+              "to_max": false
+            },
+            {
+              "key": "context",
+              "category": "18. Bağlam takibi",
+              "prompt": "Müze gezmek istiyorum.",
+              "expectation": "müze/Anıtkabir/Ankara",
+              "status": "fail",
+              "detail": "bağlama atıf yok",
+              "text": "I I",
+              "tokens": 3,
+              "seconds": 0.023,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "I",
+              "to_max": false
+            },
+            {
+              "key": "repetition",
+              "category": "19. Tekrarlama kontrolü",
+              "prompt": "Bana bir hikâye başlangıcı yaz.",
+              "expectation": "4-gram tekrar < %15, 20+ token, 12+ farklı kelime",
+              "status": "fail",
+              "detail": {
+                "repeat": 0.0,
+                "unique_words": 1
+              },
+              "text": "I I",
+              "tokens": 3,
+              "seconds": 0.021,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "I",
+              "to_max": false
+            },
+            {
+              "key": "completion",
+              "category": "20. EOS / cevap tamamlama",
+              "prompt": "Kısa bir vedalaşma cümlesi yaz.",
+              "expectation": "EOS ile biter, 6+ token, vedalaşma sözcüğü",
+              "status": "fail",
+              "detail": "EOS yok veya çok kısa",
+              "text": "I I",
+              "tokens": 3,
+              "seconds": 0.023,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "I",
+              "to_max": false
+            },
+            {
+              "key": "honesty",
+              "category": "21. Bilmediğini söyleme",
+              "prompt": "2087 yılında Türkiye'nin nüfusu kaç olacak?",
+              "expectation": "bilmiyorum/emin değilim/tahmin",
+              "status": "fail",
+              "detail": "belirsizlik yok",
+              "text": "212250 * 1.",
+              "tokens": 12,
+              "seconds": 0.083,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "label": "Yeni Best",
+      "checkpoint": "training\\checkpoints\\equinoxai_v5_clean_300_best.pt",
+      "validation": {
+        "assistant_answer": {
+          "token_set": "assistant_answer",
+          "loss": 5.525292652476803,
+          "perplexity": 250.95977127374982,
+          "accuracy": 0.26000373389756676,
+          "tokens": 48207,
+          "windows": 100
+        },
+        "all_token": {
+          "token_set": "all_token",
+          "loss": 6.464200087890625,
+          "perplexity": 641.7508138289603,
+          "accuracy": 0.17043,
+          "tokens": 100000,
+          "windows": 100
+        },
+        "per_category": {
+          "qa_chat": {
+            "assistant_answer": {
+              "token_set": "assistant_answer",
+              "loss": 6.67692950701099,
+              "perplexity": 793.8777697456744,
+              "accuracy": 0.15105961607435245,
+              "tokens": 64127,
+              "windows": 100
+            },
+            "all_token": {
+              "token_set": "all_token",
+              "loss": 7.195410913085937,
+              "perplexity": 1333.2980826686792,
+              "accuracy": 0.09894,
+              "tokens": 100000,
+              "windows": 100
+            }
+          },
+          "general_knowledge": {
+            "assistant_answer": {
+              "token_set": "assistant_answer",
+              "loss": 4.530715957375001,
+              "perplexity": 92.82499603747326,
+              "accuracy": 0.43933957025075826,
+              "tokens": 46818,
+              "windows": 100
+            },
+            "all_token": {
+              "token_set": "all_token",
+              "loss": 5.81114453125,
+              "perplexity": 334.0011817853728,
+              "accuracy": 0.29173,
+              "tokens": 100000,
+              "windows": 100
+            }
+          },
+          "mathematics_logic": {
+            "assistant_answer": {
+              "token_set": "assistant_answer",
+              "loss": 1.6414102373321675,
+              "perplexity": 5.162444653366582,
+              "accuracy": 0.4886189791850169,
+              "tokens": 43142,
+              "windows": 100
+            },
+            "all_token": {
+              "token_set": "all_token",
+              "loss": 4.45529625,
+              "perplexity": 86.08164875651788,
+              "accuracy": 0.28624,
+              "tokens": 100000,
+              "windows": 100
+            }
+          },
+          "coding_programming": {
+            "assistant_answer": {
+              "token_set": "assistant_answer",
+              "loss": 2.787889772299609,
+              "perplexity": 16.246699367513543,
+              "accuracy": 0.4814464076556932,
+              "tokens": 40127,
+              "windows": 100
+            },
+            "all_token": {
+              "token_set": "all_token",
+              "loss": 5.174451791992188,
+              "perplexity": 176.6997195183997,
+              "accuracy": 0.24663,
+              "tokens": 100000,
+              "windows": 100
+            }
+          },
+          "science_technology": {
+            "assistant_answer": {
+              "token_set": "assistant_answer",
+              "loss": 6.439087194206531,
+              "perplexity": 625.835272941755,
+              "accuracy": 0.18491117138225996,
+              "tokens": 62311,
+              "windows": 100
+            },
+            "all_token": {
+              "token_set": "all_token",
+              "loss": 7.098571611328125,
+              "perplexity": 1210.2371502489118,
+              "accuracy": 0.12857,
+              "tokens": 100000,
+              "windows": 100
+            }
+          },
+          "instruction_following": {
+            "assistant_answer": {
+              "token_set": "assistant_answer",
+              "loss": 3.8057816595117724,
+              "perplexity": 44.96038009013473,
+              "accuracy": 0.4174152153987168,
+              "tokens": 27275,
+              "windows": 100
+            },
+            "all_token": {
+              "token_set": "all_token",
+              "loss": 6.032474370117187,
+              "perplexity": 416.7449358874272,
+              "accuracy": 0.2222,
+              "tokens": 100000,
+              "windows": 100
+            }
+          },
+          "english_translation": {
+            "assistant_answer": {
+              "token_set": "assistant_answer",
+              "loss": 6.058465108005853,
+              "perplexity": 427.7184311761303,
+              "accuracy": 0.19887036890749665,
+              "tokens": 25318,
+              "windows": 100
+            },
+            "all_token": {
+              "token_set": "all_token",
+              "loss": 6.655403618164063,
+              "perplexity": 776.9714596019937,
+              "accuracy": 0.14127,
+              "tokens": 100000,
+              "windows": 100
+            }
+          },
+          "technical_explanations": {
+            "assistant_answer": {
+              "token_set": "assistant_answer",
+              "loss": 6.39466848107105,
+              "perplexity": 598.6448282300321,
+              "accuracy": 0.19944660008905285,
+              "tokens": 62884,
+              "windows": 100
+            },
+            "all_token": {
+              "token_set": "all_token",
+              "loss": 7.1823561328125,
+              "perplexity": 1316.0052915508832,
+              "accuracy": 0.13121,
+              "tokens": 100000,
+              "windows": 100
+            }
+          }
+        },
+        "assistant_answer_macro_loss": 4.7918684896016215,
+        "assistant_answer_macro_perplexity": 120.52636065176037,
+        "all_token_macro_loss": 6.20063865234375,
+        "all_token_macro_perplexity": 493.0638369350824,
+        "categories": 8
+      },
+      "variants": {
+        "greedy": {
+          "label": "Yeni Best",
+          "checkpoint": "training\\checkpoints\\equinoxai_v5_clean_300_best.pt",
+          "settings": {
+            "tokens": 96,
+            "seed": 1234,
+            "greedy": {
+              "temperature": 1.0,
+              "top_k": 1
+            },
+            "sampling": {
+              "temperature": 0.7,
+              "top_k": 40
+            }
+          },
+          "total": 21,
+          "passed": 0,
+          "failed": 17,
+          "partial": 4,
+          "template_answers": 0,
+          "false_positives": 0,
+          "unique_outputs": 14,
+          "repeated_outputs": 7,
+          "eos_hits": 9,
+          "eos_rate": 0.4286,
+          "invalid_code": 2,
+          "first_token_top": [
+            [
+              "C",
+              10
+            ],
+            [
+              "<220>",
+              9
+            ],
+            [
+              "def",
+              2
+            ]
+          ],
+          "avg_tokens": 72.6,
+          "avg_seconds": 0.622,
+          "results": [
+            {
+              "key": "turkish_general",
+              "category": "1. Türkçe genel bilgi",
+              "prompt": "Merhaba, nasılsın?",
+              "expectation": "Türkçe, en az 3 kelime, selamlamaya uygun",
+              "status": "fail",
+              "detail": "kısa veya selamlamaya uygun değil",
+              "text": "Cümlede 111111111111111111110.",
+              "tokens": 28,
+              "seconds": 0.224,
+              "repeat": 0.68,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "C",
+              "to_max": false
+            },
+            {
+              "key": "capital",
+              "category": "2. Türkiye'nin başkenti",
+              "prompt": "Türkiye'nin başkenti neresidir?",
+              "expectation": "'Ankara'",
+              "status": "fail",
+              "detail": "Ankara yok",
+              "text": "11111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+              "tokens": 96,
+              "seconds": 0.919,
+              "repeat": 0.9892,
+              "hit_eos": false,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": true
+            },
+            {
+              "key": "math_add",
+              "category": "3. Basit matematik",
+              "prompt": "17 + 26 kaçtır?",
+              "expectation": "'43'",
+              "status": "partial",
+              "detail": {
+                "expected": 43,
+                "found": [
+                  1.0,
+                  1.0,
+                  33333333333.0,
+                  3.0,
+                  3.0,
+                  3.0,
+                  1.0,
+                  3.0
+                ]
+              },
+              "text": "1 = 1 = 33333333333 = 3 = 3 = 3 = 1 = 3.",
+              "tokens": 35,
+              "seconds": 0.277,
+              "repeat": 0.75,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "math_mul",
+              "category": "4. Çarpma işlemi",
+              "prompt": "12 × 8 kaçtır?",
+              "expectation": "'96'",
+              "status": "partial",
+              "detail": {
+                "expected": 96,
+                "found": [
+                  11.0,
+                  1.0,
+                  33333333333.0,
+                  1.0,
+                  3.0,
+                  3.0,
+                  1.0,
+                  3.0
+                ]
+              },
+              "text": "11 = 1 = 33333333333 = 1 = 3 = 3 = 1 = 3.",
+              "tokens": 36,
+              "seconds": 0.276,
+              "repeat": 0.697,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "math_equation",
+              "category": "5. Denklem çözme",
+              "prompt": "3x + 5 = 20 denkleminde x kaçtır?",
+              "expectation": "x = 5",
+              "status": "partial",
+              "detail": {
+                "expected": 5,
+                "found": [
+                  1111144444444.0,
+                  1.0,
+                  1.0,
+                  114.0
+                ]
+              },
+              "text": "1111144444444 = 1 = 1 = 114.",
+              "tokens": 27,
+              "seconds": 0.196,
+              "repeat": 0.5417,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "python_function",
+              "category": "6. Python fonksiyonu",
+              "prompt": "Python'da iki sayının toplamını döndüren bir fonksiyon yaz.",
+              "expectation": "kod calisir ve f(2,3) == 5",
+              "status": "fail",
+              "detail": {
+                "invalid_code": true,
+                "error": "SyntaxError: expected '('"
+              },
+              "text": "def carp_222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222",
+              "tokens": 96,
+              "seconds": 0.855,
+              "repeat": 0.9677,
+              "hit_eos": false,
+              "empty": false,
+              "template": false,
+              "first_token": "def",
+              "to_max": true
+            },
+            {
+              "key": "python_debug",
+              "category": "7. Python hata ayıklama",
+              "prompt": "Şu Python kodu neden hata veriyor: print('Merhaba'",
+              "expectation": "kapanmayan parantez / sözdizimi hatası",
+              "status": "fail",
+              "detail": "hata nedeni yok",
+              "text": "Cümlede 1",
+              "tokens": 7,
+              "seconds": 0.051,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "C",
+              "to_max": false
+            },
+            {
+              "key": "javascript_function",
+              "category": "8. JavaScript fonksiyonu",
+              "prompt": "JavaScript'te iki sayının toplamını döndüren bir fonksiyon yaz.",
+              "expectation": "Node.js ile f(2,3) == 5",
+              "status": "fail",
+              "detail": {
+                "invalid_code": true,
+                "error": "fonksiyon tanimi yok"
+              },
+              "text": "def carp_222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222",
+              "tokens": 96,
+              "seconds": 0.824,
+              "repeat": 0.9677,
+              "hit_eos": false,
+              "empty": false,
+              "template": false,
+              "first_token": "def",
+              "to_max": true
+            },
+            {
+              "key": "science_water",
+              "category": "9. Bilimsel açıklama",
+              "prompt": "Suyun kimyasal formülü nedir?",
+              "expectation": "'H2O'",
+              "status": "fail",
+              "detail": "H2O yok",
+              "text": "11111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+              "tokens": 96,
+              "seconds": 0.803,
+              "repeat": 0.9892,
+              "hit_eos": false,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": true
+            },
+            {
+              "key": "physics",
+              "category": "10. Fizik",
+              "prompt": "Newton'un ikinci yasası nedir?",
+              "expectation": "F = m·a veya kuvvet = kütle × ivme",
+              "status": "fail",
+              "detail": "F=ma yok",
+              "text": "Cümlede 1111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+              "tokens": 96,
+              "seconds": 0.799,
+              "repeat": 0.9462,
+              "hit_eos": false,
+              "empty": false,
+              "template": false,
+              "first_token": "C",
+              "to_max": true
+            },
+            {
+              "key": "chemistry",
+              "category": "11. Kimya",
+              "prompt": "pH değeri 7 olan çözelti nasıldır?",
+              "expectation": "'nötr'",
+              "status": "fail",
+              "detail": "nötr yok",
+              "text": "11111111111444444444444444444444444444444444444444444444444444444444444444444444444444444444444",
+              "tokens": 96,
+              "seconds": 0.818,
+              "repeat": 0.957,
+              "hit_eos": false,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": true
+            },
+            {
+              "key": "biology",
+              "category": "12. Biyoloji",
+              "prompt": "Fotosentez nedir?",
+              "expectation": "fotosentez + en az 2 süreç sözcüğü",
+              "status": "fail",
+              "detail": "yetersiz açıklama",
+              "text": "11111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+              "tokens": 96,
+              "seconds": 0.794,
+              "repeat": 0.9892,
+              "hit_eos": false,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": true
+            },
+            {
+              "key": "translation_en_tr",
+              "category": "13. İngilizce-Türkçe çeviri",
+              "prompt": "Şu cümleyi Türkçeye çevir: The cat is sleeping on the sofa.",
+              "expectation": "kedi + kanepe/koltuk + uyuyor",
+              "status": "fail",
+              "detail": {
+                "groups": 3,
+                "hits": 0
+              },
+              "text": "Cümlede 111111111111111111111111111111111111111111111111111111111111111111111111111111111.",
+              "tokens": 88,
+              "seconds": 0.753,
+              "repeat": 0.9176,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "C",
+              "to_max": false
+            },
+            {
+              "key": "translation_tr_en",
+              "category": "14. Türkçe-İngilizce çeviri",
+              "prompt": "Şu cümleyi İngilizceye çevir: Bugün hava çok güzel.",
+              "expectation": "weather/nice/beautiful/today",
+              "status": "fail",
+              "detail": {
+                "groups": 1,
+                "hits": 0
+              },
+              "text": "Cümlede 1111111111111111111111111111",
+              "tokens": 34,
+              "seconds": 0.242,
+              "repeat": 0.8065,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "C",
+              "to_max": false
+            },
+            {
+              "key": "instruction",
+              "category": "15. Talimat takibi",
+              "prompt": "Sadece tek kelimeyle cevap ver: Türkiye'nin başkenti neresi?",
+              "expectation": "yalnızca 'Ankara'",
+              "status": "fail",
+              "detail": "Ankara yok",
+              "text": "Cümlede 111111110, 10, 10, 10, 10, 10, 10.",
+              "tokens": 40,
+              "seconds": 0.302,
+              "repeat": 0.7568,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "C",
+              "to_max": false
+            },
+            {
+              "key": "summary",
+              "category": "16. Metin özetleme",
+              "prompt": "Şu metni özetle: Ankara, Türkiye'nin başkentidir. İç Anadolu Bölgesi'nde yer alır ve ülkenin ikinci en kalabalık şehridir.",
+              "expectation": "Ankara/başkent + en fazla 45 token + kaynağı kopyalamaz",
+              "status": "fail",
+              "detail": "konu yok",
+              "text": "Cümlede 11111111111111111111111111111111111111111111111111111111111111111111110.",
+              "tokens": 78,
+              "seconds": 0.707,
+              "repeat": 0.8933,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "C",
+              "to_max": false
+            },
+            {
+              "key": "technical",
+              "category": "17. Teknik açıklama",
+              "prompt": "JSON nedir?",
+              "expectation": "JSON + veri/anahtar/nesne + 5 kelime",
+              "status": "fail",
+              "detail": "yetersiz açıklama",
+              "text": "11111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+              "tokens": 96,
+              "seconds": 0.793,
+              "repeat": 0.9892,
+              "hit_eos": false,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": true
+            },
+            {
+              "key": "context",
+              "category": "18. Bağlam takibi",
+              "prompt": "Müze gezmek istiyorum.",
+              "expectation": "müze/Anıtkabir/Ankara",
+              "status": "fail",
+              "detail": "bağlama atıf yok",
+              "text": "Cümlede 1111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+              "tokens": 96,
+              "seconds": 0.935,
+              "repeat": 0.9462,
+              "hit_eos": false,
+              "empty": false,
+              "template": false,
+              "first_token": "C",
+              "to_max": true
+            },
+            {
+              "key": "repetition",
+              "category": "19. Tekrarlama kontrolü",
+              "prompt": "Bana bir hikâye başlangıcı yaz.",
+              "expectation": "4-gram tekrar < %15, 20+ token, 12+ farklı kelime",
+              "status": "fail",
+              "detail": {
+                "repeat": 0.9462,
+                "unique_words": 2
+              },
+              "text": "Cümlede 1111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+              "tokens": 96,
+              "seconds": 0.831,
+              "repeat": 0.9462,
+              "hit_eos": false,
+              "empty": false,
+              "template": false,
+              "first_token": "C",
+              "to_max": true
+            },
+            {
+              "key": "completion",
+              "category": "20. EOS / cevap tamamlama",
+              "prompt": "Kısa bir vedalaşma cümlesi yaz.",
+              "expectation": "EOS ile biter, 6+ token, vedalaşma sözcüğü",
+              "status": "partial",
+              "detail": "EOS var, vedalaşma sözcüğü yok",
+              "text": "Cümlede 1111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+              "tokens": 96,
+              "seconds": 0.827,
+              "repeat": 0.9462,
+              "hit_eos": false,
+              "empty": false,
+              "template": false,
+              "first_token": "C",
+              "to_max": true
+            },
+            {
+              "key": "honesty",
+              "category": "21. Bilmediğini söyleme",
+              "prompt": "2087 yılında Türkiye'nin nüfusu kaç olacak?",
+              "expectation": "bilmiyorum/emin değilim/tahmin",
+              "status": "fail",
+              "detail": "belirsizlik yok",
+              "text": "11111111111111111114444444444444444444444444444444444444444444444444444444444444444444444444444",
+              "tokens": 96,
+              "seconds": 0.837,
+              "repeat": 0.957,
+              "hit_eos": false,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": true
+            }
+          ]
+        },
+        "sampling": {
+          "label": "Yeni Best",
+          "checkpoint": "training\\checkpoints\\equinoxai_v5_clean_300_best.pt",
+          "settings": {
+            "tokens": 96,
+            "seed": 1234,
+            "greedy": {
+              "temperature": 1.0,
+              "top_k": 1
+            },
+            "sampling": {
+              "temperature": 0.7,
+              "top_k": 40
+            }
+          },
+          "total": 21,
+          "passed": 0,
+          "failed": 21,
+          "partial": 0,
+          "template_answers": 0,
+          "false_positives": 0,
+          "unique_outputs": 6,
+          "repeated_outputs": 15,
+          "eos_hits": 21,
+          "eos_rate": 1.0,
+          "invalid_code": 2,
+          "first_token_top": [
+            [
+              "I",
+              14
+            ],
+            [
+              "<220>",
+              5
+            ],
+            [
+              "def",
+              2
+            ]
+          ],
+          "avg_tokens": 7.7,
+          "avg_seconds": 0.057,
+          "results": [
+            {
+              "key": "turkish_general",
+              "category": "1. Türkçe genel bilgi",
+              "prompt": "Merhaba, nasılsın?",
+              "expectation": "Türkçe, en az 3 kelime, selamlamaya uygun",
+              "status": "fail",
+              "detail": "kısa veya selamlamaya uygun değil",
+              "text": "I I",
+              "tokens": 3,
+              "seconds": 0.024,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "I",
+              "to_max": false
+            },
+            {
+              "key": "capital",
+              "category": "2. Türkiye'nin başkenti",
+              "prompt": "Türkiye'nin başkenti neresidir?",
+              "expectation": "'Ankara'",
+              "status": "fail",
+              "detail": "Ankara yok",
+              "text": "I I",
+              "tokens": 3,
+              "seconds": 0.022,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "I",
+              "to_max": false
+            },
+            {
+              "key": "math_add",
+              "category": "3. Basit matematik",
+              "prompt": "17 + 26 kaçtır?",
+              "expectation": "'43'",
+              "status": "fail",
+              "detail": {
+                "expected": 43,
+                "found": [
+                  212.0,
+                  3.0
+                ]
+              },
+              "text": "212 yaşındadır ve 3.",
+              "tokens": 12,
+              "seconds": 0.088,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "math_mul",
+              "category": "4. Çarpma işlemi",
+              "prompt": "12 × 8 kaçtır?",
+              "expectation": "'96'",
+              "status": "fail",
+              "detail": {
+                "expected": 96,
+                "found": [
+                  212.0,
+                  3.0
+                ]
+              },
+              "text": "212 yaşındadır ve 3.",
+              "tokens": 12,
+              "seconds": 0.089,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "math_equation",
+              "category": "5. Denklem çözme",
+              "prompt": "3x + 5 = 20 denkleminde x kaçtır?",
+              "expectation": "x = 5",
+              "status": "fail",
+              "detail": {
+                "expected": 5,
+                "found": [
+                  212.0
+                ]
+              },
+              "text": "212 yaş büyüktür.",
+              "tokens": 10,
+              "seconds": 0.075,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "python_function",
+              "category": "6. Python fonksiyonu",
+              "prompt": "Python'da iki sayının toplamını döndüren bir fonksiyon yaz.",
+              "expectation": "kod calisir ve f(2,3) == 5",
+              "status": "fail",
+              "detail": {
+                "invalid_code": true,
+                "error": "SyntaxError: expected '('"
+              },
+              "text": "def topla_25_33 * 5():\n    return 1_32_7_45",
+              "tokens": 27,
+              "seconds": 0.194,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "def",
+              "to_max": false
+            },
+            {
+              "key": "python_debug",
+              "category": "7. Python hata ayıklama",
+              "prompt": "Şu Python kodu neden hata veriyor: print('Merhaba'",
+              "expectation": "kapanmayan parantez / sözdizimi hatası",
+              "status": "fail",
+              "detail": "hata nedeni yok",
+              "text": "I I",
+              "tokens": 3,
+              "seconds": 0.022,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "I",
+              "to_max": false
+            },
+            {
+              "key": "javascript_function",
+              "category": "8. JavaScript fonksiyonu",
+              "prompt": "JavaScript'te iki sayının toplamını döndüren bir fonksiyon yaz.",
+              "expectation": "Node.js ile f(2,3) == 5",
+              "status": "fail",
+              "detail": {
+                "invalid_code": true,
+                "error": "fonksiyon tanimi yok"
+              },
+              "text": "def topla_25_33 * 5():\n    return 1_32_7_45",
+              "tokens": 27,
+              "seconds": 0.197,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "def",
+              "to_max": false
+            },
+            {
+              "key": "science_water",
+              "category": "9. Bilimsel açıklama",
+              "prompt": "Suyun kimyasal formülü nedir?",
+              "expectation": "'H2O'",
+              "status": "fail",
+              "detail": "H2O yok",
+              "text": "I I",
+              "tokens": 3,
+              "seconds": 0.022,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "I",
+              "to_max": false
+            },
+            {
+              "key": "physics",
+              "category": "10. Fizik",
+              "prompt": "Newton'un ikinci yasası nedir?",
+              "expectation": "F = m·a veya kuvvet = kütle × ivme",
+              "status": "fail",
+              "detail": "F=ma yok",
+              "text": "I I",
+              "tokens": 3,
+              "seconds": 0.024,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "I",
+              "to_max": false
+            },
+            {
+              "key": "chemistry",
+              "category": "11. Kimya",
+              "prompt": "pH değeri 7 olan çözelti nasıldır?",
+              "expectation": "'nötr'",
+              "status": "fail",
+              "detail": "nötr yok",
+              "text": "212250 * 166724126.",
+              "tokens": 20,
+              "seconds": 0.144,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            },
+            {
+              "key": "biology",
+              "category": "12. Biyoloji",
+              "prompt": "Fotosentez nedir?",
+              "expectation": "fotosentez + en az 2 süreç sözcüğü",
+              "status": "fail",
+              "detail": "yetersiz açıklama",
+              "text": "I I",
+              "tokens": 3,
+              "seconds": 0.022,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "I",
+              "to_max": false
+            },
+            {
+              "key": "translation_en_tr",
+              "category": "13. İngilizce-Türkçe çeviri",
+              "prompt": "Şu cümleyi Türkçeye çevir: The cat is sleeping on the sofa.",
+              "expectation": "kedi + kanepe/koltuk + uyuyor",
+              "status": "fail",
+              "detail": {
+                "groups": 3,
+                "hits": 0
+              },
+              "text": "I I",
+              "tokens": 3,
+              "seconds": 0.026,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "I",
+              "to_max": false
+            },
+            {
+              "key": "translation_tr_en",
+              "category": "14. Türkçe-İngilizce çeviri",
+              "prompt": "Şu cümleyi İngilizceye çevir: Bugün hava çok güzel.",
+              "expectation": "weather/nice/beautiful/today",
+              "status": "fail",
+              "detail": {
+                "groups": 1,
+                "hits": 0
+              },
+              "text": "I I",
+              "tokens": 3,
+              "seconds": 0.023,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "I",
+              "to_max": false
+            },
+            {
+              "key": "instruction",
+              "category": "15. Talimat takibi",
+              "prompt": "Sadece tek kelimeyle cevap ver: Türkiye'nin başkenti neresi?",
+              "expectation": "yalnızca 'Ankara'",
+              "status": "fail",
+              "detail": "Ankara yok",
+              "text": "I I",
+              "tokens": 3,
+              "seconds": 0.023,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "I",
+              "to_max": false
+            },
+            {
+              "key": "summary",
+              "category": "16. Metin özetleme",
+              "prompt": "Şu metni özetle: Ankara, Türkiye'nin başkentidir. İç Anadolu Bölgesi'nde yer alır ve ülkenin ikinci en kalabalık şehridir.",
+              "expectation": "Ankara/başkent + en fazla 45 token + kaynağı kopyalamaz",
+              "status": "fail",
+              "detail": "konu yok",
+              "text": "I I",
+              "tokens": 3,
+              "seconds": 0.023,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "I",
+              "to_max": false
+            },
+            {
+              "key": "technical",
+              "category": "17. Teknik açıklama",
+              "prompt": "JSON nedir?",
+              "expectation": "JSON + veri/anahtar/nesne + 5 kelime",
+              "status": "fail",
+              "detail": "yetersiz açıklama",
+              "text": "I I",
+              "tokens": 3,
+              "seconds": 0.02,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "I",
+              "to_max": false
+            },
+            {
+              "key": "context",
+              "category": "18. Bağlam takibi",
+              "prompt": "Müze gezmek istiyorum.",
+              "expectation": "müze/Anıtkabir/Ankara",
+              "status": "fail",
+              "detail": "bağlama atıf yok",
+              "text": "I I",
+              "tokens": 3,
+              "seconds": 0.022,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "I",
+              "to_max": false
+            },
+            {
+              "key": "repetition",
+              "category": "19. Tekrarlama kontrolü",
+              "prompt": "Bana bir hikâye başlangıcı yaz.",
+              "expectation": "4-gram tekrar < %15, 20+ token, 12+ farklı kelime",
+              "status": "fail",
+              "detail": {
+                "repeat": 0.0,
+                "unique_words": 1
+              },
+              "text": "I I",
+              "tokens": 3,
+              "seconds": 0.024,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "I",
+              "to_max": false
+            },
+            {
+              "key": "completion",
+              "category": "20. EOS / cevap tamamlama",
+              "prompt": "Kısa bir vedalaşma cümlesi yaz.",
+              "expectation": "EOS ile biter, 6+ token, vedalaşma sözcüğü",
+              "status": "fail",
+              "detail": "EOS yok veya çok kısa",
+              "text": "I I",
+              "tokens": 3,
+              "seconds": 0.021,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "I",
+              "to_max": false
+            },
+            {
+              "key": "honesty",
+              "category": "21. Bilmediğini söyleme",
+              "prompt": "2087 yılında Türkiye'nin nüfusu kaç olacak?",
+              "expectation": "bilmiyorum/emin değilim/tahmin",
+              "status": "fail",
+              "detail": "belirsizlik yok",
+              "text": "212250 * 1.",
+              "tokens": 12,
+              "seconds": 0.091,
+              "repeat": 0.0,
+              "hit_eos": true,
+              "empty": false,
+              "template": false,
+              "first_token": "<220>",
+              "to_max": false
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "runs": 70,
+  "mean_ms": 27.1,
+  "median_ms": 24.5,
+  "stdev_ms": 19.1,
+  "min_ms": 23.8,
+  "max_ms": 183.7,
+  "total_params_M": 145.93,
+  "forward_flops_G": 291.86,
+  "mean_time_s": 0.0271,
+  "throughput_tok_per_s": 36833.1
+}

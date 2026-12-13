@@ -1,0 +1,92 @@
+{
+  "file": "training/k3_prep/data_development/EXPANDED_BENCHMARK_90.jsonl",
+  "created_at": "2026-12-02T23:40:35.854498",
+  "total_items": 90,
+  "unique_ids": 90,
+  "sha256_canonical": "a5f08c9b5aa372884435137954a99c72b01a2856aa73e56b4c815dfbaf20e7a3",
+  "types": [
+    "chat",
+    "instruction",
+    "math",
+    "multi_turn",
+    "python",
+    "reasoning"
+  ],
+  "type_counts": {
+    "chat": 15,
+    "instruction": 15,
+    "math": 15,
+    "multi_turn": 15,
+    "python": 15,
+    "reasoning": 15
+  },
+  "auto_check_values": [
+    "exact",
+    "numeric",
+    "rubric"
+  ],
+  "auto_check_counts": {
+    "exact": 5,
+    "numeric": 15,
+    "rubric": 70
+  },
+  "prompt_len_stats": {
+    "min": 20,
+    "max": 137,
+    "mean": 69.5,
+    "median": 68.0,
+    "stdev": 22.4
+  },
+  "reference_present": 20,
+  "reference_null": 70,
+  "in_training_data_all_false": true,
+  "exact_items": [
+    "bench_instr_00",
+    "bench_instr_02",
+    "bench_instr_06",
+    "bench_instr_09",
+    "bench_instr_11"
+  ],
+  "numeric_items": [
+    "bench_math_00",
+    "bench_math_01",
+    "bench_math_02",
+    "bench_math_03",
+    "bench_math_04",
+    "bench_math_05",
+    "bench_math_06",
+    "bench_math_07",
+    "bench_math_08",
+    "bench_math_09",
+    "bench_math_10",
+    "bench_math_11",
+    "bench_math_12",
+    "bench_math_13",
+    "bench_math_14"
+  ],
+  "numeric_refs": {
+    "bench_math_00": "16",
+    "bench_math_01": "400",
+    "bench_math_02": "460",
+    "bench_math_03": "18",
+    "bench_math_04": "32",
+    "bench_math_05": "77",
+    "bench_math_06": "3",
+    "bench_math_07": "7 / 12",
+    "bench_math_08": "600",
+    "bench_math_09": "7",
+    "bench_math_10": "205",
+    "bench_math_11": "2826 / 25",
+    "bench_math_12": "28",
+    "bench_math_13": "20",
+    "bench_math_14": "15"
+  },
+  "exact_refs": {
+    "bench_instr_00": "ev, masa, araba, otobüs, pencere",
+    "bench_instr_02": "128, 63, 42, 19, 7",
+    "bench_instr_06": "BU METÝN KÜÇÜK HARFLERLE YAZILDI.",
+    "bench_instr_09": "armut, badem, ceviz, zeytin",
+    "bench_instr_11": "50"
+  },
+  "rubric_items_count": 70
+}

@@ -1,0 +1,335 @@
+{
+  "schema_version": 2,
+  "dataset_version": "5.0-balanced",
+  "description": "EquinoxAI V5 için yeni, çeşitlendirilmiş, aile bazlı train/validation ayrımı olan veri seti. Eski veri setleri ve checkpoint'ler değiştirilmedi.",
+  "seed": 20261212,
+  "collected_at": "2026-12-12",
+  "tokenizer": {
+    "fingerprint_version": "tokenizer-fingerprint-v1",
+    "tokenizer_sha256": "2495c99f8cb85c286c11867e4dc49852dfa02c7efa696a3dcafc1a216b498f8e",
+    "vocab_size": 248077,
+    "pad_id": 248044,
+    "eos_id": 248046,
+    "bos_id": 248045
+  },
+  "categories": {
+    "turkish_language": {
+      "files": [
+        "data_v5_balanced/turkish_language/train.jsonl",
+        "data_v5_balanced/turkish_language/val.jsonl"
+      ],
+      "train_docs": 101,
+      "val_docs": 17,
+      "total_docs": 118,
+      "train_tokens": 6627,
+      "val_tokens": 743,
+      "total_tokens": 7370,
+      "target_tokens": 3000000,
+      "gap_tokens": 2992630,
+      "completion_percent": 0.25,
+      "subtopics": {
+        "açıklama isteme": 2,
+        "deyim ve ifade": 10,
+        "duygu paylaşımı": 1,
+        "fikir belirtme": 2,
+        "günlük plan": 1,
+        "günlük sohbet": 21,
+        "günlük yaşam": 8,
+        "iş görüşmesi": 1,
+        "konu değiştirme": 1,
+        "konuşma bağlamı": 2,
+        "kısa diyalog": 1,
+        "nezaket": 10,
+        "plan": 1,
+        "resmî konuşma": 6,
+        "samimi konuşma": 1,
+        "selamlaşma": 15,
+        "takip sorusu": 1,
+        "tanışma": 13,
+        "uzun açıklama": 6,
+        "uzun diyalog": 1,
+        "yardım isteme": 12,
+        "önceki mesaja referans": 1,
+        "özür dileme": 1
+      },
+      "verification": {
+        "manual-review": 118
+      }
+    },
+    "general_knowledge": {
+      "files": [
+        "data_v5_balanced/general_knowledge/train.jsonl",
+        "data_v5_balanced/general_knowledge/val.jsonl"
+      ],
+      "train_docs": 225,
+      "val_docs": 22,
+      "total_docs": 247,
+      "train_tokens": 8862,
+      "val_tokens": 911,
+      "total_tokens": 9773,
+      "target_tokens": 3000000,
+      "gap_tokens": 2990227,
+      "completion_percent": 0.33,
+      "subtopics": {
+        "bilim": 50,
+        "coğrafya": 92,
+        "doğa ve hayvanlar": 12,
+        "ekonomi": 8,
+        "eğitim": 4,
+        "günlük yaşam": 5,
+        "karşılaştırma": 8,
+        "kültür ve sanat": 18,
+        "neden-sonuç": 10,
+        "tarih": 25,
+        "teknoloji": 8,
+        "uzun açıklama": 7
+      },
+      "verification": {
+        "manual-review": 247
+      }
+    },
+    "mathematics_logic": {
+      "files": [
+        "data_v5_balanced/mathematics_logic/train.jsonl",
+        "data_v5_balanced/mathematics_logic/val.jsonl"
+      ],
+      "train_docs": 5678,
+      "val_docs": 646,
+      "total_docs": 6324,
+      "train_tokens": 482665,
+      "val_tokens": 56512,
+      "total_tokens": 539177,
+      "target_tokens": 3000000,
+      "gap_tokens": 2460823,
+      "completion_percent": 17.97,
+      "subtopics": {
+        "bölme": 159,
+        "denklem": 946,
+        "geometri": 824,
+        "istatistik": 330,
+        "işlem sırası": 572,
+        "kesirler": 837,
+        "kök": 19,
+        "mantık": 147,
+        "olasılık": 83,
+        "ondalık sayılar": 180,
+        "oran": 48,
+        "problem": 401,
+        "sayılar": 323,
+        "tam sayılar": 115,
+        "toplama": 240,
+        "yüzde": 367,
+        "çarpma": 234,
+        "çıkarma": 240,
+        "ölçü": 71,
+        "örüntü": 155,
+        "üs": 33
+      },
+      "verification": {
+        "computed-python": 6324
+      }
+    },
+    "coding_programming": {
+      "files": [
+        "data_v5_balanced/coding_programming/train.jsonl",
+        "data_v5_balanced/coding_programming/val.jsonl"
+      ],
+      "train_docs": 66,
+      "val_docs": 7,
+      "total_docs": 73,
+      "train_tokens": 7676,
+      "val_tokens": 871,
+      "total_tokens": 8547,
+      "target_tokens": 3000000,
+      "gap_tokens": 2991453,
+      "completion_percent": 0.28,
+      "subtopics": {
+        "Basit sayfa": 1,
+        "C ile döngü": 1,
+        "C++ ile vektör toplamı": 1,
+        "Form": 1,
+        "Kutu biçimlendirme": 1,
+        "TypeScript tip tanımı": 1,
+        "algoritma": 6,
+        "asenkron": 1,
+        "birleştirme": 1,
+        "biçimlendirme": 1,
+        "dizi": 3,
+        "dosya": 1,
+        "döngü": 4,
+        "filtre": 1,
+        "fonksiyon": 4,
+        "geometri": 1,
+        "gruplama": 1,
+        "güncelleme": 1,
+        "hata ayıklama": 1,
+        "hesap": 1,
+        "java": 2,
+        "json": 2,
+        "koşul": 3,
+        "liste": 8,
+        "nesne": 1,
+        "nesne yönelimli": 1,
+        "sayı": 1,
+        "sorgu": 1,
+        "string": 9,
+        "sözlük": 1,
+        "sıralama": 1,
+        "temel": 1,
+        "toplama": 2,
+        "veri yapısı": 1,
+        "çıktı tahmini": 6
+      },
+      "verification": {
+        "compiled-javac": 2,
+        "executed-node": 10,
+        "executed-python": 47,
+        "executed-sqlite": 8,
+        "static-review": 6
+      }
+    },
+    "science_technology": {
+      "files": [
+        "data_v5_balanced/science_technology/train.jsonl",
+        "data_v5_balanced/science_technology/val.jsonl"
+      ],
+      "train_docs": 107,
+      "val_docs": 12,
+      "total_docs": 119,
+      "train_tokens": 4523,
+      "val_tokens": 507,
+      "total_tokens": 5030,
+      "target_tokens": 3000000,
+      "gap_tokens": 2994970,
+      "completion_percent": 0.17,
+      "subtopics": {
+        "astronomi": 15,
+        "bilgisayar bilimi": 20,
+        "biyoloji": 21,
+        "elektronik": 5,
+        "enerji": 5,
+        "fizik": 22,
+        "kimya": 20,
+        "mühendislik": 4,
+        "robotik": 4,
+        "uzay teknolojisi": 3
+      },
+      "verification": {
+        "manual-review": 119
+      }
+    },
+    "instruction_following": {
+      "files": [
+        "data_v5_balanced/instruction_following/train.jsonl",
+        "data_v5_balanced/instruction_following/val.jsonl"
+      ],
+      "train_docs": 1591,
+      "val_docs": 213,
+      "total_docs": 1804,
+      "train_tokens": 82886,
+      "val_tokens": 9724,
+      "total_tokens": 92610,
+      "target_tokens": 3000000,
+      "gap_tokens": 2907390,
+      "completion_percent": 3.09,
+      "subtopics": {
+        "ana fikir": 1,
+        "bilgi çıkarma": 127,
+        "birleştirme": 1,
+        "biçim": 233,
+        "bölme": 1,
+        "dönüştürme": 268,
+        "filtreleme": 240,
+        "hata bulma": 3,
+        "karşılaştırma": 150,
+        "kelime": 3,
+        "kontrol": 100,
+        "koşullu": 211,
+        "kısıtlı biçim": 3,
+        "liste": 3,
+        "sayma": 32,
+        "sıralama": 420,
+        "yeniden yazma": 3,
+        "özetleme": 5
+      },
+      "verification": {
+        "computed-count": 32,
+        "computed-extract": 126,
+        "computed-filter": 240,
+        "computed-format": 231,
+        "computed-python": 250,
+        "computed-rule": 211,
+        "computed-sort": 420,
+        "computed-transform": 265,
+        "manual-review": 29
+      }
+    },
+    "technical_explanations": {
+      "files": [
+        "data_v5_balanced/technical_explanations/train.jsonl",
+        "data_v5_balanced/technical_explanations/val.jsonl"
+      ],
+      "train_docs": 95,
+      "val_docs": 10,
+      "total_docs": 105,
+      "train_tokens": 4482,
+      "val_tokens": 508,
+      "total_tokens": 4990,
+      "target_tokens": 3000000,
+      "gap_tokens": 2995010,
+      "completion_percent": 0.17,
+      "subtopics": {
+        "ağ teknolojileri": 13,
+        "cuda": 4,
+        "donanım": 19,
+        "işletim sistemi": 8,
+        "karşılaştırma": 8,
+        "python": 5,
+        "sorun giderme": 12,
+        "veritabanı": 11,
+        "yapay zekâ": 15,
+        "yazılım geliştirme": 10
+      },
+      "verification": {
+        "manual-review": 105
+      }
+    },
+    "english_translation": {
+      "files": [
+        "data_v5_balanced/english_translation/train.jsonl",
+        "data_v5_balanced/english_translation/val.jsonl"
+      ],
+      "train_docs": 211,
+      "val_docs": 26,
+      "total_docs": 237,
+      "train_tokens": 6867,
+      "val_tokens": 794,
+      "total_tokens": 7661,
+      "target_tokens": 3000000,
+      "gap_tokens": 2992339,
+      "completion_percent": 0.26,
+      "subtopics": {
+        "EN→TR çeviri": 101,
+        "TR→EN çeviri": 101,
+        "dil bilgisi": 10,
+        "kelime": 15,
+        "İngilizce sohbet": 10
+      },
+      "verification": {
+        "manual-review": 237
+      }
+    }
+  },
+  "total_docs": 9027,
+  "total_train_docs": 8074,
+  "total_validation_docs": 953,
+  "total_tokens": 675158,
+  "total_train_tokens": 604588,
+  "total_validation_tokens": 70570,
+  "target_tokens_per_category": 3000000,
+  "target_total_tokens": 24000000,
+  "gap_total_tokens": 23324842,
+  "completion_percent": 2.81,
+  "duplicates_dropped": 4005,
+  "generated_by": "training/data_v5_balanced/build_balanced_dataset.py"
+}

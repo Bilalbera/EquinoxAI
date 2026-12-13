@@ -1,0 +1,154 @@
+{
+  "schema_version": 2,
+  "dataset_version": "4.0",
+  "total_target_documents": 10021,
+  "categories": {
+    "qa_chat": {
+      "target_score_percent": 90,
+      "documents": [
+        {
+          "path": "training/data_v4/qa_chat.jsonl",
+          "title": "V4 qa_chat",
+          "document_count": 1244,
+          "source": "EquinoxAI V4",
+          "license": "mixed",
+          "source_type": "mixed"
+        }
+      ],
+      "train_documents": 1610,
+      "validation_documents": 134,
+      "total_tokens": 142596,
+      "sha256": "7ff651266b5ba72476ddbf8f16594d47ec3af32a3c87db5f0bf6777a9810f8c9"
+    },
+    "general_knowledge": {
+      "target_score_percent": 90,
+      "documents": [
+        {
+          "path": "training/data_v4/general_knowledge.jsonl",
+          "title": "V4 general_knowledge",
+          "document_count": 3276,
+          "source": "EquinoxAI V4",
+          "license": "mixed",
+          "source_type": "mixed"
+        }
+      ],
+      "train_documents": 2976,
+      "validation_documents": 300,
+      "total_tokens": 7074656,
+      "sha256": "59528df5eecd1ade376bb582600afd617fa586133031f7fe6fa1e937c30ef2c1"
+    },
+    "mathematics_logic": {
+      "target_score_percent": 90,
+      "documents": [
+        {
+          "path": "training/data_v4/mathematics_logic.jsonl",
+          "title": "V4 mathematics_logic",
+          "document_count": 1420,
+          "source": "EquinoxAI V4",
+          "license": "mixed",
+          "source_type": "mixed"
+        }
+      ],
+      "train_documents": 1299,
+      "validation_documents": 121,
+      "total_tokens": 97783,
+      "sha256": "cc5fec51b28b8805800f1890145d4a49e37cdcf08797bc3c58e120194d0869e9"
+    },
+    "coding_programming": {
+      "target_score_percent": 90,
+      "documents": [
+        {
+          "path": "training/data_v4/coding_programming.jsonl",
+          "title": "V4 coding_programming",
+          "document_count": 181,
+          "source": "EquinoxAI V4",
+          "license": "mixed",
+          "source_type": "mixed"
+        }
+      ],
+      "train_documents": 669,
+      "validation_documents": 12,
+      "total_tokens": 38692,
+      "sha256": "22aa755913f5c99a8c92bd12478f84edbc576857bc4cd69f1b2d2ec61fb7ed3c"
+    },
+    "science_technology": {
+      "target_score_percent": 90,
+      "documents": [
+        {
+          "path": "training/data_v4/science_technology.jsonl",
+          "title": "V4 science_technology",
+          "document_count": 500,
+          "source": "EquinoxAI V4",
+          "license": "mixed",
+          "source_type": "mixed"
+        }
+      ],
+      "train_documents": 460,
+      "validation_documents": 40,
+      "total_tokens": 424870,
+      "sha256": "b8ad0f4c15dfa9df5b601b4e7f51826eeb03dd3f4693a2ba7672054e6efdad1c"
+    },
+    "instruction_following": {
+      "target_score_percent": 90,
+      "documents": [
+        {
+          "path": "training/data_v4/instruction_following.jsonl",
+          "title": "V4 instruction_following",
+          "document_count": 1630,
+          "source": "EquinoxAI V4",
+          "license": "mixed",
+          "source_type": "mixed"
+        }
+      ],
+      "train_documents": 1477,
+      "validation_documents": 153,
+      "total_tokens": 262571,
+      "sha256": "2e0834e863191043c41bbdf10758a7e277b1b7c5bb6be60321ede8b974843708"
+    },
+    "english_translation": {
+      "target_score_percent": 90,
+      "documents": [
+        {
+          "path": "training/data_v4/english_translation.jsonl",
+          "title": "V4 english_translation",
+          "document_count": 140,
+          "source": "EquinoxAI V4",
+          "license": "mixed",
+          "source_type": "mixed"
+        }
+      ],
+      "train_documents": 630,
+      "validation_documents": 10,
+      "total_tokens": 19004,
+      "sha256": "a5e3efa9caa96a8e9c5c82b13b857bb10ccc576f82bd9cd8764129a510653537"
+    },
+    "technical_explanations": {
+      "target_score_percent": 90,
+      "documents": [
+        {
+          "path": "training/data_v4/technical_explanations.jsonl",
+          "title": "V4 technical_explanations",
+          "document_count": 1630,
+          "source": "EquinoxAI V4",
+          "license": "mixed",
+          "source_type": "mixed"
+        }
+      ],
+      "train_documents": 1479,
+      "validation_documents": 151,
+      "total_tokens": 264848,
+      "sha256": "ececd78abd3967c364af35d0e6c38e47f80ed64f735a257ad4a4f232d706f89c"
+    }
+  },
+  "seed": 42,
+  "validation_fraction": 0.1,
+  "train_fraction": 0.9,
+  "source": "EquinoxAI V4",
+  "license": "mix",
+  "total_actual_documents": 10021,
+  "total_train_documents": 11521,
+  "total_validation_documents": 921,
+  "total_tokens": 8325020,
+  "total_size_bytes": 30367338,
+  "total_size_kb": 29655.6
+}

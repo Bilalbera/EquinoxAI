@@ -1,0 +1,23 @@
+{
+  "header_docs": 827,
+  "header_tokens": 36069,
+  "all_tokens": 1589975,
+  "wayback": 83,
+  "url_docs": 775,
+  "chat_in_format_tokens": 7100,
+  "chat_in_format_docs": 108,
+  "chat_narrative_tokens": 21081,
+  "chat_narrative_docs": 32,
+  "docs": 935,
+  "header_token_share": 0.022685,
+  "per_cat_header_docs": {
+    "turkish_general_knowledge": 202,
+    "coding_programming": 39,
+    "mathematics_logic": 20,
+    "science_technology": 184,
+    "qa_chat": 32,
+    "technical_explanations": 92,
+    "english_other_languages": 258
+  },
+  "chat_narrative_token_share_of_qa": 0.7481
+}

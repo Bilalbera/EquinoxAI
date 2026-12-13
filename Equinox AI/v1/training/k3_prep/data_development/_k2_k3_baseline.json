@@ -1,0 +1,173 @@
+{
+  "checkpoint": {
+    "path": "training\\checkpoints\\equinoxai_k2_v2_best.pt",
+    "sha256": "6255c79aefd684d345d25df4025899a0afef0a3731e444f1f23fb2078f505bb0",
+    "step": 200,
+    "params": 145930752,
+    "finite": true,
+    "config": {
+      "vocab_size": 248077,
+      "d_model": 512,
+      "n_layers": 6,
+      "n_heads": 8,
+      "ffn_dim": 2048,
+      "max_seq_len": 1000,
+      "dropout": 0.1,
+      "tie_embeddings": true,
+      "batch_size": 2,
+      "grad_accum_steps": 8
+    },
+    "best_macro_val_loss": 5.944766506247289,
+    "best_val_loss": 6.031441338922677,
+    "has_optimizer": true,
+    "has_scheduler": true,
+    "has_scaler": false
+  },
+  "combined": {
+    "cache_id": "c1b231511d94fc4c",
+    "cache_metadata_status": "missing",
+    "train_documents": {
+      "turkish_general_knowledge": 182,
+      "coding_programming": 34,
+      "mathematics_logic": 18,
+      "science_technology": 162,
+      "qa_chat": 272,
+      "technical_explanations": 77,
+      "english_other_languages": 233
+    },
+    "validation_documents": {
+      "turkish_general_knowledge": 20,
+      "coding_programming": 5,
+      "mathematics_logic": 2,
+      "science_technology": 22,
+      "qa_chat": 27,
+      "technical_explanations": 15,
+      "english_other_languages": 25
+    },
+    "train_tokens": {
+      "turkish_general_knowledge": 374240,
+      "coding_programming": 85565,
+      "mathematics_logic": 12790,
+      "science_technology": 321021,
+      "qa_chat": 43251,
+      "technical_explanations": 140547,
+      "english_other_languages": 362656
+    },
+    "validation_tokens": {
+      "turkish_general_knowledge": 45927,
+      "coding_programming": 11825,
+      "mathematics_logic": 1661,
+      "science_technology": 43888,
+      "qa_chat": 4593,
+      "technical_explanations": 23654,
+      "english_other_languages": 39158
+    },
+    "invalid_documents": 0,
+    "categories_without_validation": []
+  },
+  "qa_chat": {
+    "train": 272,
+    "validation": 27
+  },
+  "split_integrity": {
+    "group_overlap": 0,
+    "k3_train_in_train": 144,
+    "k3_val_in_validation": 16,
+    "k3_val_in_train": 0
+  },
+  "metrics": {
+    "overall": {
+      "loss": 6.026864036219204,
+      "perplexity": 414.4134040982955,
+      "accuracy": 0.16866731476393762,
+      "tokens": 189272,
+      "windows": 100
+    },
+    "per_category": {
+      "turkish_general_knowledge": {
+        "loss": 5.842633725585937,
+        "perplexity": 344.6859544723217,
+        "accuracy": 0.167565,
+        "tokens": 200000,
+        "windows": 100
+      },
+      "coding_programming": {
+        "loss": 6.271258798828125,
+        "perplexity": 529.1430434632803,
+        "accuracy": 0.17985,
+        "tokens": 200000,
+        "windows": 100
+      },
+      "mathematics_logic": {
+        "loss": 4.507303388671875,
+        "perplexity": 90.67696798648232,
+        "accuracy": 0.256925,
+        "tokens": 200000,
+        "windows": 100
+      },
+      "science_technology": {
+        "loss": 6.0062870703125,
+        "perplexity": 405.97316863521434,
+        "accuracy": 0.157205,
+        "tokens": 200000,
+        "windows": 100
+      },
+      "qa_chat": {
+        "loss": 5.824474236100762,
+        "perplexity": 338.48312407953307,
+        "accuracy": 0.19602475513462997,
+        "tokens": 135891,
+        "windows": 100
+      },
+      "technical_explanations": {
+        "loss": 6.258332641601562,
+        "perplexity": 522.3472735062467,
+        "accuracy": 0.15273,
+        "tokens": 200000,
+        "windows": 100
+      },
+      "english_other_languages": {
+        "loss": 6.967416206054687,
+        "perplexity": 1061.4765675520637,
+        "accuracy": 0.123025,
+        "tokens": 200000,
+        "windows": 100
+      }
+    },
+    "macro_loss": 5.953958009593635,
+    "macro_perplexity": 385.2752483376321,
+    "categories": 7
+  },
+  "eos_first_token": [
+    {
+      "prompt": "turkish_capital",
+      "eos_prob": 0.078935,
+      "eos_rank": 1,
+      "top1": 248046
+    },
+    {
+      "prompt": "turkish_water",
+      "eos_prob": 0.108742,
+      "eos_rank": 1,
+      "top1": 248046
+    },
+    {
+      "prompt": "math_product",
+      "eos_prob": 0.009642,
+      "eos_rank": 7,
+      "top1": 220
+    },
+    {
+      "prompt": "python_add",
+      "eos_prob": 0.081753,
+      "eos_rank": 1,
+      "top1": 248046
+    },
+    {
+      "prompt": "javascript_add",
+      "eos_prob": 0.043534,
+      "eos_rank": 1,
+      "top1": 248046
+    }
+  ]
+}

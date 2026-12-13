@@ -1,0 +1,143 @@
+{
+  "total_documents": 88033,
+  "exact_duplicates": 0,
+  "normalized_duplicates": 0,
+  "question_duplicates": 23,
+  "answer_duplicates": 541,
+  "question_duplicate_share": 0.0004,
+  "answer_duplicate_share": 0.008,
+  "train_val_id_overlap": 0,
+  "train_val_text_overlap": 0,
+  "train_val_masked_template_overlap": 0,
+  "train_val_split_group_leak": 0,
+  "near_duplicates": [
+    {
+      "label": "turkish_language",
+      "documents_checked": 150,
+      "near_duplicate_pairs": 0,
+      "examples": []
+    },
+    {
+      "label": "general_knowledge",
+      "documents_checked": 276,
+      "near_duplicate_pairs": 0,
+      "examples": []
+    },
+    {
+      "label": "mathematics_logic",
+      "documents_checked": 400,
+      "near_duplicate_pairs": 0,
+      "examples": []
+    },
+    {
+      "label": "coding_programming",
+      "documents_checked": 111,
+      "near_duplicate_pairs": 0,
+      "examples": []
+    },
+    {
+      "label": "science_technology",
+      "documents_checked": 141,
+      "near_duplicate_pairs": 0,
+      "examples": []
+    },
+    {
+      "label": "instruction_following",
+      "documents_checked": 400,
+      "near_duplicate_pairs": 0,
+      "examples": []
+    },
+    {
+      "label": "technical_explanations",
+      "documents_checked": 126,
+      "near_duplicate_pairs": 0,
+      "examples": []
+    },
+    {
+      "label": "english_translation",
+      "documents_checked": 400,
+      "near_duplicate_pairs": 0,
+      "examples": []
+    }
+  ],
+  "near_duplicate_pairs_total": 0,
+  "licenses_unexpected": [],
+  "license_token_totals": {
+    "CC BY 2.0 FR": 3050016,
+    "project-authored": 693275
+  },
+  "license_record_totals": {
+    "CC BY 2.0 FR": 78820,
+    "project-authored": 9213
+  },
+  "missing_provenance_fields": 0,
+  "external_records": 78820,
+  "authored_records": 9213,
+  "origin_counts": {
+    "authored": 1013,
+    "authored-static": 11,
+    "external-licensed": 78820,
+    "programmatic": 1775,
+    "programmatic-executed": 90,
+    "programmatic-verified": 6324
+  },
+  "per_category": {
+    "turkish_language": {
+      "documents": 150,
+      "tokens": 12084,
+      "val_tokens": 1169,
+      "val_share": 0.0967,
+      "split_groups": 68
+    },
+    "general_knowledge": {
+      "documents": 276,
+      "tokens": 12376,
+      "val_tokens": 1174,
+      "val_share": 0.0949,
+      "split_groups": 43
+    },
+    "mathematics_logic": {
+      "documents": 6324,
+      "tokens": 539177,
+      "val_tokens": 56512,
+      "val_share": 0.1048,
+      "split_groups": 51
+    },
+    "coding_programming": {
+      "documents": 111,
+      "tokens": 13525,
+      "val_tokens": 1342,
+      "val_share": 0.0992,
+      "split_groups": 111
+    },
+    "science_technology": {
+      "documents": 141,
+      "tokens": 6646,
+      "val_tokens": 651,
+      "val_share": 0.098,
+      "split_groups": 32
+    },
+    "instruction_following": {
+      "documents": 1826,
+      "tokens": 94099,
+      "val_tokens": 9875,
+      "val_share": 0.1049,
+      "split_groups": 55
+    },
+    "technical_explanations": {
+      "documents": 126,
+      "tokens": 6496,
+      "val_tokens": 642,
+      "val_share": 0.0988,
+      "split_groups": 49
+    },
+    "english_translation": {
+      "documents": 79079,
+      "tokens": 3058888,
+      "val_tokens": 321162,
+      "val_share": 0.105,
+      "split_groups": 78871
+    }
+  },
+  "all_pass": true
+}

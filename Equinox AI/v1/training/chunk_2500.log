@@ -1,0 +1,59 @@
+C:\Users\musab\OneDrive\Belgeler\VisualStudioCode\EquinoxAI\Equinox AI\v1\training\train_chunks.py:107: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  scheduler.step()
+=== CHUNK TRAIN ===
+source: C:\Users\musab\AppData\Local\EquinoxAI\checkpoints_final\equinoxai_v5_10k_latest.pt (step 2000)
+checkpoint dir: C:\Users\musab\AppData\Local\EquinoxAI\checkpoints_final
+start_step=2000 target=2500 chunk=500
+batch=2 grad_accum=8 amp=bf16
+step 2001/2500 loss 1.1356 grad 0.5979 lr 0.00007235 t 1.88s gpu 3.10GB
+step 2010/2500 loss 1.1670 grad 0.5906 lr 0.00007229 t 1.34s gpu 3.10GB
+step 2020/2500 loss 1.0646 grad 0.5866 lr 0.00007221 t 2.12s gpu 3.10GB
+step 2030/2500 loss 1.1270 grad 0.6072 lr 0.00007214 t 2.16s gpu 3.10GB
+step 2040/2500 loss 1.1221 grad 0.5932 lr 0.00007206 t 2.25s gpu 3.10GB
+step 2050/2500 loss 0.9863 grad 0.5996 lr 0.00007199 t 2.21s gpu 3.10GB
+step 2060/2500 loss 1.0352 grad 0.6289 lr 0.00007191 t 2.21s gpu 3.10GB
+step 2070/2500 loss 1.0138 grad 0.5834 lr 0.00007184 t 1.87s gpu 3.10GB
+step 2080/2500 loss 1.0283 grad 0.6167 lr 0.00007176 t 1.77s gpu 3.10GB
+step 2090/2500 loss 1.1522 grad 0.6091 lr 0.00007168 t 1.83s gpu 3.10GB
+step 2100/2500 loss 1.0090 grad 0.6912 lr 0.00007161 t 2.00s gpu 3.10GB
+step 2110/2500 loss 1.1126 grad 0.6397 lr 0.00007153 t 1.93s gpu 3.10GB
+step 2120/2500 loss 0.9786 grad 0.5729 lr 0.00007145 t 1.89s gpu 3.10GB
+step 2130/2500 loss 0.9860 grad 0.6004 lr 0.00007137 t 1.98s gpu 3.10GB
+step 2140/2500 loss 0.9786 grad 0.6118 lr 0.00007130 t 1.37s gpu 3.10GB
+step 2150/2500 loss 0.9842 grad 0.5796 lr 0.00007122 t 1.31s gpu 3.10GB
+step 2160/2500 loss 0.9457 grad 0.5577 lr 0.00007114 t 1.28s gpu 3.10GB
+step 2170/2500 loss 0.9856 grad 0.6145 lr 0.00007106 t 1.32s gpu 3.10GB
+step 2180/2500 loss 0.9987 grad 0.6861 lr 0.00007098 t 1.87s gpu 3.10GB
+step 2190/2500 loss 0.9983 grad 0.6177 lr 0.00007090 t 1.96s gpu 3.10GB
+step 2200/2500 loss 0.9401 grad 0.6023 lr 0.00007082 t 1.78s gpu 3.10GB
+step 2210/2500 loss 1.0955 grad 0.6340 lr 0.00007074 t 1.88s gpu 3.10GB
+step 2220/2500 loss 0.9344 grad 0.6086 lr 0.00007066 t 1.93s gpu 3.10GB
+step 2230/2500 loss 0.9643 grad 0.6220 lr 0.00007058 t 1.97s gpu 3.10GB
+step 2240/2500 loss 0.8945 grad 0.5842 lr 0.00007050 t 1.99s gpu 3.10GB
+step 2250/2500 loss 0.9357 grad 0.5982 lr 0.00007042 t 1.88s gpu 3.10GB
+step 2260/2500 loss 0.9835 grad 0.6303 lr 0.00007033 t 1.94s gpu 3.10GB
+step 2270/2500 loss 0.9066 grad 0.5931 lr 0.00007025 t 1.89s gpu 3.10GB
+step 2280/2500 loss 0.9384 grad 0.6188 lr 0.00007017 t 1.96s gpu 3.10GB
+step 2290/2500 loss 0.8328 grad 0.6188 lr 0.00007009 t 1.89s gpu 3.10GB
+step 2300/2500 loss 0.9527 grad 0.6825 lr 0.00007000 t 1.85s gpu 3.10GB
+step 2310/2500 loss 1.0193 grad 0.6828 lr 0.00006992 t 1.94s gpu 3.10GB
+step 2320/2500 loss 0.8431 grad 0.6677 lr 0.00006984 t 1.87s gpu 3.10GB
+step 2330/2500 loss 0.9295 grad 0.6546 lr 0.00006975 t 1.91s gpu 3.10GB
+step 2340/2500 loss 0.8596 grad 0.5828 lr 0.00006967 t 1.92s gpu 3.10GB
+step 2350/2500 loss 0.8958 grad 0.6233 lr 0.00006959 t 1.84s gpu 3.10GB
+step 2360/2500 loss 0.7754 grad 0.5989 lr 0.00006950 t 1.90s gpu 3.10GB
+step 2370/2500 loss 0.8528 grad 0.6753 lr 0.00006942 t 1.96s gpu 3.10GB
+step 2380/2500 loss 0.8966 grad 0.7112 lr 0.00006933 t 1.98s gpu 3.10GB
+step 2390/2500 loss 0.8408 grad 0.5842 lr 0.00006924 t 1.90s gpu 3.10GB
+step 2400/2500 loss 0.7742 grad 0.6128 lr 0.00006916 t 1.93s gpu 3.10GB
+step 2410/2500 loss 0.8852 grad 0.6257 lr 0.00006907 t 1.87s gpu 3.10GB
+step 2420/2500 loss 0.7528 grad 0.5795 lr 0.00006899 t 1.84s gpu 3.10GB
+step 2430/2500 loss 0.8378 grad 0.6426 lr 0.00006890 t 1.91s gpu 3.10GB
+step 2440/2500 loss 0.7256 grad 0.5822 lr 0.00006881 t 1.83s gpu 3.10GB
+step 2450/2500 loss 0.7489 grad 0.5976 lr 0.00006873 t 1.85s gpu 3.10GB
+step 2460/2500 loss 0.6811 grad 0.5743 lr 0.00006864 t 1.32s gpu 3.10GB
+step 2470/2500 loss 0.7310 grad 0.6462 lr 0.00006855 t 1.92s gpu 3.10GB
+step 2480/2500 loss 0.7475 grad 0.6427 lr 0.00006846 t 2.00s gpu 3.10GB
+step 2490/2500 loss 0.7766 grad 0.7670 lr 0.00006837 t 1.87s gpu 3.10GB
+step 2500/2500 loss 0.7931 grad 0.6106 lr 0.00006828 t 1.95s gpu 3.10GB
+chunk done: step 2500, saved C:\Users\musab\AppData\Local\EquinoxAI\checkpoints_final\chunk_02500.pt, 938.5s

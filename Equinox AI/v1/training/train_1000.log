@@ -1,0 +1,9 @@
+C:\Users\musab\OneDrive\Belgeler\VisualStudioCode\EquinoxAI\Equinox AI\v1\training\train_chunks.py:86: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  scheduler.step()
+=== CHUNK TRAIN ===
+source: latest chunk checkpoint (step 1300)
+start_step=1300 target=2300 chunk=1000
+batch=2 grad_accum=8 amp=bf16
+step 1301/2300 loss 2.3592 grad 0.6618 lr 0.00007671 t 45.03s gpu 3.10GB
+step 1310/2300 loss 2.4237 grad 0.6558 lr 0.00007666 t 13.88s gpu 3.10GB
+step 1320/2300 loss 2.0250 grad 0.6100 lr 0.00007661 t 1.25s gpu 3.10GB

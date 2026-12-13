@@ -1,0 +1,357 @@
+
+========== EQUINOXAI TRAINING ==========
+Device: cuda
+torch CUDA: 12.8
+GPU: NVIDIA GeForce RTX 5060 Ti
+Vocabulary: 151,669
+
+Loading dataset...
+Dataset summary: {'source_count': 24, 'duplicate_sources': 0, 'train_documents': {'turkish_general_knowledge': 182, 'coding_programming': 34, 'mathematics_logic': 18, 'science_technology': 162, 'qa_chat': 129, 'technical_explanations': 77, 'english_other_languages': 233}, 'validation_documents': {'turkish_general_knowledge': 20, 'coding_programming': 5, 'mathematics_logic': 2, 'science_technology': 22, 'qa_chat': 11, 'technical_explanations': 15, 'english_other_languages': 25}, 'train_tokens': {'turkish_general_knowledge': 407673, 'coding_programming': 82935, 'mathematics_logic': 13280, 'science_technology': 361906, 'qa_chat': 25734, 'technical_explanations': 157420, 'english_other_languages': 361241}, 'validation_tokens': {'turkish_general_knowledge': 49742, 'coding_programming': 11459, 'mathematics_logic': 1713, 'science_technology': 49550, 'qa_chat': 2587, 'technical_explanations': 26631, 'english_other_languages': 39039}, 'categories_without_validation': [], 'invalid_documents': 0, 'too_short_documents': 209, 'token_cache': 'C:\\Users\\musab\\OneDrive\\Belgeler\\VisualStudioCode\\EquinoxAI\\Equinox AI\\v1\\training\\.token_cache\\73b3721f95f96e3e'}
+Mixed precision: BF16
+Model parameters: 96,569,856
+
+Restoring checkpoint...
+Resumed from step 500
+Stage: 500 -> 2000 (1500 optimizer steps) | LR horizon: 2000
+
+========== TRAINING STARTED ==========
+
+Step 501/2000 | Loss: 2.7753 | LR: 0.00018652 | Step time: 2.80s | Elapsed: 2.8s | GPU peak: 5.03 GB
+Step 510/2000 | Loss: 3.1119 | LR: 0.00018572 | Step time: 0.94s | Elapsed: 11.2s | GPU peak: 5.03 GB
+Step 520/2000 | Loss: 3.0748 | LR: 0.00018480 | Step time: 0.91s | Elapsed: 20.5s | GPU peak: 5.03 GB
+Step 530/2000 | Loss: 2.9227 | LR: 0.00018387 | Step time: 0.92s | Elapsed: 29.9s | GPU peak: 5.03 GB
+Step 540/2000 | Loss: 2.7168 | LR: 0.00018290 | Step time: 0.91s | Elapsed: 39.2s | GPU peak: 5.03 GB
+Step 550/2000 | Loss: 3.4533 | LR: 0.00018192 | Step time: 0.93s | Elapsed: 48.6s | GPU peak: 5.03 GB
+Step 560/2000 | Loss: 2.7185 | LR: 0.00018090 | Step time: 0.99s | Elapsed: 58.1s | GPU peak: 5.03 GB
+Step 570/2000 | Loss: 2.9915 | LR: 0.00017986 | Step time: 0.92s | Elapsed: 67.8s | GPU peak: 5.03 GB
+Step 580/2000 | Loss: 2.7932 | LR: 0.00017880 | Step time: 0.95s | Elapsed: 77.3s | GPU peak: 5.03 GB
+Step 590/2000 | Loss: 3.3876 | LR: 0.00017771 | Step time: 1.02s | Elapsed: 87.2s | GPU peak: 5.03 GB
+Step 600/2000 | Loss: 2.9614 | LR: 0.00017660 | Step time: 1.02s | Elapsed: 97.4s | GPU peak: 5.03 GB
+
+[VALIDATION] Step: 600 | Train Loss: 2.9614 | Overall Validation Loss: 4.7515 | Macro Validation Loss: 4.8375
+  [turkish_general_knowledge] loss 4.0793 | ppl 59.11 | acc 27.912% | tokens 200000
+  [coding_programming] loss 5.9885 | ppl 398.8 | acc 21.459% | tokens 200000
+  [mathematics_logic] loss 4.2280 | ppl 68.58 | acc 30.433% | tokens 200000
+  [science_technology] loss 4.2263 | ppl 68.47 | acc 27.059% | tokens 200000
+  [qa_chat] loss 4.3153 | ppl 74.84 | acc 31.410% | tokens 200000
+  [technical_explanations] loss 4.5970 | ppl 99.19 | acc 25.325% | tokens 200000
+  [english_other_languages] loss 6.4283 | ppl 619.1 | acc 16.786% | tokens 200000
+[EARLY STOPPING] No macro improvement: 4/8
+Step 610/2000 | Loss: 2.9110 | LR: 0.00017547 | Step time: 0.98s | Elapsed: 147.2s | GPU peak: 5.03 GB
+Step 620/2000 | Loss: 3.3274 | LR: 0.00017431 | Step time: 0.98s | Elapsed: 157.1s | GPU peak: 5.03 GB
+Step 630/2000 | Loss: 3.3146 | LR: 0.00017314 | Step time: 0.98s | Elapsed: 166.8s | GPU peak: 5.03 GB
+Step 640/2000 | Loss: 3.4820 | LR: 0.00017193 | Step time: 0.98s | Elapsed: 176.4s | GPU peak: 5.03 GB
+Step 650/2000 | Loss: 3.2427 | LR: 0.00017071 | Step time: 0.95s | Elapsed: 186.0s | GPU peak: 5.03 GB
+Step 660/2000 | Loss: 3.0590 | LR: 0.00016947 | Step time: 0.92s | Elapsed: 195.8s | GPU peak: 5.03 GB
+Step 670/2000 | Loss: 3.0776 | LR: 0.00016820 | Step time: 0.98s | Elapsed: 205.4s | GPU peak: 5.03 GB
+Step 680/2000 | Loss: 2.7102 | LR: 0.00016691 | Step time: 0.97s | Elapsed: 215.1s | GPU peak: 5.03 GB
+Step 690/2000 | Loss: 2.5258 | LR: 0.00016561 | Step time: 1.10s | Elapsed: 225.9s | GPU peak: 5.03 GB
+Step 700/2000 | Loss: 2.7999 | LR: 0.00016428 | Step time: 1.04s | Elapsed: 236.2s | GPU peak: 5.03 GB
+
+[VALIDATION] Step: 700 | Train Loss: 2.7999 | Overall Validation Loss: 4.7454 | Macro Validation Loss: 4.8364
+  [turkish_general_knowledge] loss 4.0718 | ppl 58.66 | acc 28.086% | tokens 200000
+  [coding_programming] loss 6.0001 | ppl 403.5 | acc 21.631% | tokens 200000
+  [mathematics_logic] loss 4.2352 | ppl 69.08 | acc 30.389% | tokens 200000
+  [science_technology] loss 4.2011 | ppl 66.76 | acc 27.295% | tokens 200000
+  [qa_chat] loss 4.3046 | ppl 74.04 | acc 31.320% | tokens 200000
+  [technical_explanations] loss 4.6216 | ppl 101.7 | acc 25.314% | tokens 200000
+  [english_other_languages] loss 6.4200 | ppl 614 | acc 16.683% | tokens 200000
+[EARLY STOPPING] No macro improvement: 5/8
+Step 710/2000 | Loss: 2.5830 | LR: 0.00016293 | Step time: 0.97s | Elapsed: 285.3s | GPU peak: 5.03 GB
+Step 720/2000 | Loss: 2.8397 | LR: 0.00016157 | Step time: 1.01s | Elapsed: 295.2s | GPU peak: 5.03 GB
+Step 730/2000 | Loss: 2.8349 | LR: 0.00016018 | Step time: 0.98s | Elapsed: 305.1s | GPU peak: 5.03 GB
+Step 740/2000 | Loss: 2.8240 | LR: 0.00015878 | Step time: 1.00s | Elapsed: 315.1s | GPU peak: 5.03 GB
+Step 750/2000 | Loss: 2.8424 | LR: 0.00015736 | Step time: 0.96s | Elapsed: 325.1s | GPU peak: 5.03 GB
+Step 760/2000 | Loss: 2.7608 | LR: 0.00015592 | Step time: 0.92s | Elapsed: 334.3s | GPU peak: 5.03 GB
+Step 770/2000 | Loss: 2.6516 | LR: 0.00015446 | Step time: 0.93s | Elapsed: 343.6s | GPU peak: 5.03 GB
+Step 780/2000 | Loss: 3.1339 | LR: 0.00015299 | Step time: 0.94s | Elapsed: 353.0s | GPU peak: 5.03 GB
+Step 790/2000 | Loss: 3.1599 | LR: 0.00015150 | Step time: 0.94s | Elapsed: 362.4s | GPU peak: 5.03 GB
+Step 800/2000 | Loss: 2.7358 | LR: 0.00015000 | Step time: 0.92s | Elapsed: 371.7s | GPU peak: 5.03 GB
+
+[VALIDATION] Step: 800 | Train Loss: 2.7358 | Overall Validation Loss: 4.7576 | Macro Validation Loss: 4.8480
+  [turkish_general_knowledge] loss 4.0481 | ppl 57.29 | acc 28.368% | tokens 200000
+  [coding_programming] loss 6.0301 | ppl 415.8 | acc 21.358% | tokens 200000
+  [mathematics_logic] loss 4.2690 | ppl 71.45 | acc 30.241% | tokens 200000
+  [science_technology] loss 4.1917 | ppl 66.14 | acc 27.553% | tokens 200000
+  [qa_chat] loss 4.3315 | ppl 76.06 | acc 31.282% | tokens 200000
+  [technical_explanations] loss 4.6413 | ppl 103.7 | acc 25.270% | tokens 200000
+  [english_other_languages] loss 6.4243 | ppl 616.7 | acc 16.858% | tokens 200000
+[EARLY STOPPING] No macro improvement: 6/8
+Step 810/2000 | Loss: 2.3958 | LR: 0.00014848 | Step time: 0.98s | Elapsed: 420.2s | GPU peak: 5.03 GB
+Step 820/2000 | Loss: 2.6769 | LR: 0.00014695 | Step time: 0.98s | Elapsed: 429.9s | GPU peak: 5.03 GB
+Step 830/2000 | Loss: 2.9074 | LR: 0.00014540 | Step time: 0.98s | Elapsed: 439.6s | GPU peak: 5.03 GB
+Step 840/2000 | Loss: 2.7857 | LR: 0.00014384 | Step time: 0.97s | Elapsed: 449.3s | GPU peak: 5.03 GB
+Step 850/2000 | Loss: 2.9234 | LR: 0.00014226 | Step time: 0.97s | Elapsed: 459.1s | GPU peak: 5.03 GB
+Step 860/2000 | Loss: 2.8948 | LR: 0.00014067 | Step time: 0.92s | Elapsed: 468.7s | GPU peak: 5.03 GB
+Step 870/2000 | Loss: 2.7784 | LR: 0.00013907 | Step time: 0.96s | Elapsed: 478.4s | GPU peak: 5.03 GB
+Step 880/2000 | Loss: 2.6048 | LR: 0.00013746 | Step time: 0.93s | Elapsed: 487.9s | GPU peak: 5.03 GB
+Step 890/2000 | Loss: 2.5621 | LR: 0.00013584 | Step time: 0.92s | Elapsed: 497.2s | GPU peak: 5.03 GB
+Step 900/2000 | Loss: 2.9056 | LR: 0.00013420 | Step time: 0.92s | Elapsed: 506.5s | GPU peak: 5.03 GB
+
+[VALIDATION] Step: 900 | Train Loss: 2.9056 | Overall Validation Loss: 4.7591 | Macro Validation Loss: 4.8535
+  [turkish_general_knowledge] loss 4.0278 | ppl 56.14 | acc 28.594% | tokens 200000
+  [coding_programming] loss 6.0103 | ppl 407.6 | acc 21.640% | tokens 200000
+  [mathematics_logic] loss 4.3227 | ppl 75.39 | acc 29.913% | tokens 200000
+  [science_technology] loss 4.1892 | ppl 65.97 | acc 27.859% | tokens 200000
+  [qa_chat] loss 4.3285 | ppl 75.83 | acc 31.404% | tokens 200000
+  [technical_explanations] loss 4.6391 | ppl 103.5 | acc 25.467% | tokens 200000
+  [english_other_languages] loss 6.4571 | ppl 637.2 | acc 16.755% | tokens 200000
+[EARLY STOPPING] No macro improvement: 7/8
+Step 910/2000 | Loss: 3.1085 | LR: 0.00013256 | Step time: 0.95s | Elapsed: 554.7s | GPU peak: 5.03 GB
+Step 920/2000 | Loss: 3.0729 | LR: 0.00013090 | Step time: 0.94s | Elapsed: 564.3s | GPU peak: 5.03 GB
+Step 930/2000 | Loss: 2.9947 | LR: 0.00012924 | Step time: 0.97s | Elapsed: 573.8s | GPU peak: 5.03 GB
+Step 940/2000 | Loss: 2.8085 | LR: 0.00012756 | Step time: 0.97s | Elapsed: 583.3s | GPU peak: 5.03 GB
+Step 950/2000 | Loss: 2.5131 | LR: 0.00012588 | Step time: 0.97s | Elapsed: 592.9s | GPU peak: 5.03 GB
+Step 960/2000 | Loss: 2.4036 | LR: 0.00012419 | Step time: 0.95s | Elapsed: 602.5s | GPU peak: 5.03 GB
+Step 970/2000 | Loss: 3.2075 | LR: 0.00012250 | Step time: 0.96s | Elapsed: 612.2s | GPU peak: 5.03 GB
+Step 980/2000 | Loss: 3.1148 | LR: 0.00012079 | Step time: 0.98s | Elapsed: 622.0s | GPU peak: 5.03 GB
+Step 990/2000 | Loss: 2.7734 | LR: 0.00011908 | Step time: 1.00s | Elapsed: 631.7s | GPU peak: 5.03 GB
+Step 1000/2000 | Loss: 2.7224 | LR: 0.00011736 | Step time: 0.98s | Elapsed: 641.3s | GPU peak: 5.03 GB
+
+[VALIDATION] Step: 1000 | Train Loss: 2.7224 | Overall Validation Loss: 4.7740 | Macro Validation Loss: 4.8687
+  [turkish_general_knowledge] loss 4.0163 | ppl 55.49 | acc 28.816% | tokens 200000
+  [coding_programming] loss 6.0471 | ppl 422.9 | acc 21.444% | tokens 200000
+  [mathematics_logic] loss 4.3215 | ppl 75.3 | acc 30.164% | tokens 200000
+  [science_technology] loss 4.2018 | ppl 66.81 | acc 27.706% | tokens 200000
+  [qa_chat] loss 4.3792 | ppl 79.78 | acc 31.208% | tokens 200000
+  [technical_explanations] loss 4.6415 | ppl 103.7 | acc 25.369% | tokens 200000
+  [english_other_languages] loss 6.4732 | ppl 647.6 | acc 16.851% | tokens 200000
+[EARLY STOPPING] No macro improvement: 8/8
+[CHECKPOINT] Saved before early stop: training\checkpoints\equinoxai_k3.pt
+
+Early stopping triggered.
+
+========== STAGE SUMMARY ==========
+start_step: 500
+end_step: 1000
+completed_optimizer_steps: 500
+train_loss: 2.8642198296189307
+validation_loss: 4.774008315429687
+learning_rate: 0.00011736481776669306
+stage_time_seconds: 681.9618690013885
+avg_step_seconds: 1.363923738002777
+tokens_per_second: 11730.861157552066
+peak_gpu_gb: 5.033108234405518
+checkpoint: training\checkpoints\equinoxai_k3.pt
+{
+  "step": 1000,
+  "timestamp": "2026-11-30 10:54:15",
+  "device": "cuda",
+  "checkpoint": "training\\checkpoints\\equinoxai_k3.pt",
+  "train_loss_last_stage": 2.8642198296189307,
+  "overall_validation": {
+    "loss": 4.749498608398437,
+    "perplexity": 115.52634606379635,
+    "accuracy": 0.25905,
+    "tokens": 20000,
+    "windows": 20
+  },
+  "per_category_validation": {
+    "turkish_general_knowledge": {
+      "loss": 4.0917671875,
+      "perplexity": 59.84555663138658,
+      "accuracy": 0.2822,
+      "tokens": 10000,
+      "windows": 10
+    },
+    "coding_programming": {
+      "loss": 6.065851611328125,
+      "perplexity": 430.8894718223784,
+      "accuracy": 0.2087,
+      "tokens": 10000,
+      "windows": 10
+    },
+    "mathematics_logic": {
+      "loss": 4.2939787109375,
+      "perplexity": 73.25735928736569,
+      "accuracy": 0.3103,
+      "tokens": 10000,
+      "windows": 10
+    },
+    "science_technology": {
+      "loss": 4.372435815429688,
+      "perplexity": 79.23640207849645,
+      "accuracy": 0.2753,
+      "tokens": 10000,
+      "windows": 10
+    },
+    "qa_chat": {
+      "loss": 4.3803942626953125,
+      "perplexity": 79.86951676927345,
+      "accuracy": 0.2986,
+      "tokens": 10000,
+      "windows": 10
+    },
+    "technical_explanations": {
+      "loss": 4.498115478515625,
+      "perplexity": 89.84765182663675,
+      "accuracy": 0.266,
+      "tokens": 10000,
+      "windows": 10
+    },
+    "english_other_languages": {
+      "loss": 6.315197900390625,
+      "perplexity": 552.911471161137,
+      "accuracy": 0.1778,
+      "tokens": 10000,
+      "windows": 10
+    }
+  },
+  "validation_loss_change_vs_previous": -0.26799553222656236,
+  "finite": true,
+  "generation": [
+    {
+      "name": "turkish_capital",
+      "language": "tr",
+      "prompt": "Soru: Türkiye'nin baþkenti neresidir?\nCevap:",
+      "completion": " Ýç ve Ege, Fatih Sultan Mehmed ve Konya ve Spor Salonu ve Birleþik Krallý Hümayýp tadýna döy'e gönüllüne olmak üzere 9910-25 yýlýnda kurulmuþtur.\nMehmet:",
+      "expected": "ankara",
+      "passed": false,
+      "detail": ""
+    },
+    {
+      "name": "turkish_water",
+      "language": "tr",
+      "prompt": "Soru: Suyun kimyasal formülü nedir?\nCevap:",
+      "completion": " Hepsini önerir. Hepsini ýþýðý,98 dereceye doðrudan yaklaþýk 10 dakika daha yüklenir. Örneðin 30 dakikadýr; örneðin 25 dakikadýr. Yüzey alaný",
+      "expected": "h2o",
+      "passed": false,
+      "detail": ""
+    },
+    {
+      "name": "math_product",
+      "language": "math",
+      "prompt": "12 x 8 =",
+      "completion": " 3.\n\nProblem 3: 2x + 2 = 6 eklenir: Bir say = 7 denklemini çözün.\nÇözüm: Her iki sayý kaçtýr?\nÇözüm: 10'dir. 12 × 4 = ",
+      "expected": "96",
+      "passed": false,
+      "detail": ""
+    },
+    {
+      "name": "python_add",
+      "language": "python",
+      "prompt": "def topla(a, b):\n    return ",
+      "completion": "0):\n            print(0, 20):\n            print(f\"Y={y}\")\n        case _:\n        case _:\n            self.data.append(a)\n            print(\"There)\n            print(f\"X={y}\")\n        case _:\n        case (x = x, y):\n       ",
+      "expected": null,
+      "passed": false,
+      "detail": "unmatched ')' (<unknown>, line 2)"
+    },
+    {
+      "name": "javascript_add",
+      "language": "javascript",
+      "prompt": "function topla(a, b) {\n    return ",
+      "completion": "0.0.10.1 to 1 2166.0016 as the most of those tools of the most important form of the most common properties of syntax. For example, it is the first for inter-thread communication and many words such as well as the same",
+      "expected": null,
+      "passed": false,
+      "detail": "C:\\Users\\musab\\AppData\\Local\\Temp\\tmp5jktx589.js:2\n    return 0.0.10.1 to 1 2166.0016 as the most of those tools of the most important form of the most common properties of syntax. For example, it is the first for inter-thread communication and many words such as well as the same\n              ^^^\n\n"
+    }
+  ],
+  "generation_summary": {
+    "passed": 0,
+    "failed": 5,
+    "skipped": 0
+  },
+  "memorization": {
+    "ngram_size": 10,
+    "generated_ngrams": 97,
+    "matched_ngrams": 0,
+    "overlap": 0.0,
+    "per_prompt": [
+      {
+        "name": "turkish_capital",
+        "ngrams": 18,
+        "matched": 0
+      },
+      {
+        "name": "turkish_water",
+        "ngrams": 11,
+        "matched": 0
+      },
+      {
+        "name": "math_product",
+        "ngrams": 13,
+        "matched": 0
+      },
+      {
+        "name": "python_add",
+        "ngrams": 19,
+        "matched": 0
+      },
+      {
+        "name": "javascript_add",
+        "ngrams": 36,
+        "matched": 0
+      }
+    ],
+    "caveat": "Korpus tüm split'leri içerir; bu bir ezber göstergesidir, kesin kanýt deðildir."
+  },
+  "checkpoint_integrity": {
+    "latest": {
+      "path": "training\\checkpoints\\equinoxai_k3.pt",
+      "size_mb": 1105.265627861023,
+      "keys": [
+        "bad_evals",
+        "best_macro_val_loss",
+        "best_val_loss",
+        "config",
+        "last_val_loss",
+        "macro_val_loss",
+        "model",
+        "optimizer",
+        "optimizer_step",
+        "rng",
+        "scaler",
+        "scheduler",
+        "scheduler_total_steps",
+        "step"
+      ],
+      "step": 1000,
+      "optimizer_step": 1000,
+      "has_optimizer": true,
+      "has_scheduler": true,
+      "has_rng": true,
+      "max_seq_len": 1000,
+      "parameters": 96569856,
+      "all_weights_finite": true
+    },
+    "best": {
+      "path": "training\\checkpoints\\equinoxai_k3_best.pt",
+      "size_mb": 1105.267035484314,
+      "keys": [
+        "bad_evals",
+        "best_macro_val_loss",
+        "best_val_loss",
+        "config",
+        "last_val_loss",
+        "macro_val_loss",
+        "model",
+        "optimizer",
+        "optimizer_step",
+        "rng",
+        "scaler",
+        "scheduler",
+        "scheduler_total_steps",
+        "step"
+      ],
+      "step": 200,
+      "optimizer_step": 200,
+      "has_optimizer": true,
+      "has_scheduler": true,
+      "has_rng": true,
+      "max_seq_len": 1000,
+      "parameters": 96569856,
+      "all_weights_finite": true
+    }
+  },
+  "elapsed_seconds": 8.218144655227661
+}
+
+========== TRAINING FINISHED ==========
+Final step: 1000
+Best validation loss: 4.7342
+Training duration: 698.99 seconds
+Peak GPU memory: 5.03 GB
+Latest checkpoint: training\checkpoints\equinoxai_k3.pt
+Best checkpoint: training\checkpoints\equinoxai_k3_best.pt
+
+EquinoxAI training process completed.

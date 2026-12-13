@@ -1,0 +1,50 @@
+Device: cuda
+GPU: NVIDIA GeForce RTX 5060 Ti
+Vocab: 248077
+Loading final dataset...
+Dataset train docs: 13715
+Dataset val docs: 1606
+Dataset train tokens: 595,384
+Dataset val tokens: 69,323
+Model params: 145,930,752 (target: 145,930,752)
+C:\Users\musab\OneDrive\Belgeler\VisualStudioCode\EquinoxAI\Equinox AI\v1\training\run_final_training.py:70: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = amp.GradScaler('cuda', enabled=amp_enabled and not use_bf16)
+LR: 8e-05
+AMP: BF16
+Total scheduler steps: 1000
+
+=== STARTING 10000 OPTIMIZER STEPS TRAINING ===
+Steps: 0 -> 10000
+Batch size: 2, Grad accum: 8
+SEQ_LEN: 1000
+Every 100 steps: log; every 500: checkpoint
+
+Traceback (most recent call last):
+  File "C:\Users\musab\OneDrive\Belgeler\VisualStudioCode\EquinoxAI\Equinox AI\v1\training\run_final_training.py", line 161, in <module>
+    x, y, valid_mask = dataset.sample_batch_masked(
+                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        'train', BATCH_SIZE, device,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        eos_boundary_fraction=0.75
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\musab\OneDrive\Belgeler\VisualStudioCode\EquinoxAI\Equinox AI\v1\training\dataset.py", line 936, in sample_batch_masked
+    batch, mask_batch = self._sample_core(split, batch_size, device, category_weights,
+                        ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                          pin_memory, eos_boundary_fraction)
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\musab\OneDrive\Belgeler\VisualStudioCode\EquinoxAI\Equinox AI\v1\training\dataset.py", line 903, in _sample_core
+    window, window_mask = self._sample_window(available[category], rng,
+                          ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                              end_at_boundary=boundary,
+                                              ^^^^^^^^^^^^^^^^^^^^^^^^^
+                                              with_mask=True)
+                                              ^^^^^^^^^^^^^^^
+  File "C:\Users\musab\OneDrive\Belgeler\VisualStudioCode\EquinoxAI\Equinox AI\v1\training\dataset.py", line 813, in _sample_window
+    ids = document.tokens()
+  File "C:\Users\musab\OneDrive\Belgeler\VisualStudioCode\EquinoxAI\Equinox AI\v1\training\dataset.py", line 265, in tokens
+    return torch.from_file(str(self.path), shared=False, size=self.token_count, dtype=torch.int32)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: could not open file <training\data_v5_final\.token_cache\b984801dd5b720f9\mathematics_logic_0a6f1fa795_train_0006209.i32> in read-only mode; error code: <2>

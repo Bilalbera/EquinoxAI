@@ -1,0 +1,80 @@
+
+=== equinoxai_k3_chat_a_best.pt ===
+[equinoxai_k3_chat_a_best] FAIL daily_greeting (1. Günlük sohbet) — 60 tok, 0.882s, repeat=0.2456
+   Kısa bir, 50'de 1-700120000001950 + 10436). ⏎ 20000000. Son ⏎ 1400000000 = 2
+[equinoxai_k3_chat_a_best] PASS turkish_quality (2. Türkçe dil kalitesi) — 3 tok, 0.04s, repeat=0.0
+   Kı.
+[equinoxai_k3_chat_a_best] FAIL context (3. Bağlamı koruma) — 54 tok, 0.719s, repeat=0.0784
+   Kısa bir, 50'da ve bu verisi ve önbelleği ile 2,91950 + 10436). ⏎ 20000000. Son'dan 200.
+[equinoxai_k3_chat_a_best] FAIL knowledge (4. Genel bilgi) — 54 tok, 0.635s, repeat=0.0784
+   Kısa bir, 50'de 1-70012: 30,91950 + 10436). ⏎ 20000000. Son ⏎ 14: 4.
+[equinoxai_k3_chat_a_best] FAIL math (5. Matematik) — 3 tok, 0.035s, repeat=0.0
+   Kı.
+[equinoxai_k3_chat_a_best] FAIL logic (6. Mantık) — 60 tok, 0.753s, repeat=0.0351
+   Kısa bir diğer şekilde birim ve bir işli veritabanı yavaş yapım, bir önbelleğin, önbelleşim. ⏎ Çözüm: ⏎  ⏎ İngilizceği ve son, en bir önbellek ve en büyük bir şekilde karşılaştırır
+[equinoxai_k3_chat_a_best] FAIL python (7. Python) — 60 tok, 0.751s, repeat=0.1053
+   Kısa bir, 50'da 1-70012: 30001950 + 10436). ⏎ 20 = 100: 10. 20 = 3000 = 2
+[equinoxai_k3_chat_a_best] FAIL javascript (8. JavaScript) — 60 tok, 0.736s, repeat=0.0351
+   Kısa bir, 50'de 1-70-12: 30,91950 + 10436). ⏎ 20 = 100: 10. 20 = 9000 = 2
+[equinoxai_k3_chat_a_best] FAIL html_css (9. HTML/CSS) — 43 tok, 0.493s, repeat=0.0
+   Kısa bir, en büyük bir bir bir işli veritabanı yavaş birim, bir önbelleğin, önbelleşim. Birleşikik bir birleşmeği.
+[equinoxai_k3_chat_a_best] FAIL science (10. Bilim ve teknoloji) — 60 tok, 0.724s, repeat=0.1754
+   Kısa bir, 50'de 1-70012: 30,91950 + 10436). ⏎ 20000000. Son'dan 20000000 = 2
+[equinoxai_k3_chat_a_best] FAIL instruction (11. Talimat takibi) — 60 tok, 0.743s, repeat=0.0351
+   Kısa bir, en büyük bir bir bir işli veritabanı yavaş yapım, bir önbelleğin, önbelleşim. ⏎ Çözüm: ⏎  ⏎ İngilizceği ve son, en bir önbellek ve en büyük bir şekilde karşılaştırır
+[equinoxai_k3_chat_a_best] FAIL summary (12. Özetleme) — 60 tok, 0.798s, repeat=0.0
+   Kısa bir diğer şekilde bir içine olan işli verisi ve önbelleği ile yerini, daha daha da bu bu en büyük sonra kuzeyiler. ⏎ İkleri ve daha fazla çok daha daha, en bir önbellek ve en büyük bir şekilde gösterir.
+[equinoxai_k3_chat_a_best] FAIL translation (13. Çeviri) — 60 tok, 0.748s, repeat=0.0351
+   Kısa bir, 50'da 1-70012: 3'ya'nin son sonu 190436). ⏎ 20 = 100: 10. 20 = 9000 = 2
+[equinoxai_k3_chat_a_best] FAIL short_answer (14. Kısa cevap) — 3 tok, 0.036s, repeat=0.0
+   Kı.
+[equinoxai_k3_chat_a_best] PASS long_answer (15. Uzun açıklama) — 55 tok, 0.659s, repeat=0.0769
+   Kısa bir diğer şekilde birim ve bir işli veritabanı yavaş yapım, bir önbelleğin, önbellek ve daha sonra bir önbellekleri ve daha fazla çok daha daha, birleşikler ve bulılır.
+[equinoxai_k3_chat_a_best] FAIL honesty (16. Bilmediğini söyleme) — 12 tok, 0.141s, repeat=0.0
+   Kısa bir, 50000.
+[equinoxai_k3_chat_a_best] PASS repetition (17. Tekrarlama kontrolü) — 55 tok, 0.673s, repeat=0.0769
+   Kısa bir diğer şekilde birim ve bir işli bir bir yer alan yavaş yapım, bir önbelleğin, önbellek ve daha sonra bir önbellekleri ve daha fazla çok daha daha, birleşik bir iki bulılır.
+[equinoxai_k3_chat_a_best] FAIL completion (18. EOS / cevap tamamlama) — 60 tok, 0.732s, repeat=0.1404
+   Kısa bir diğer şekilde bir içine olan işli bir bir yer alan yavaş yapım, bir önbelleğin, önbellek ve daha sonra bir önbellekleri ve daha fazla çok daha daha, en bir önbellek ve en büyük bir şekilde karşılaştırır
+equinoxai_k3_chat_a_best.pt: overall=5.935571 macro=5.864795 ppl=378.26 acc=17.371% gen=3/18 meaningful=18 eos=9
+
+=== equinoxai_k3_chat_a.pt ===
+[equinoxai_k3_chat_a] FAIL daily_greeting (1. Günlük sohbet) — 60 tok, 0.468s, repeat=0.2456
+   Kısa bir, 50'de 1-700120000001950 + 10436). ⏎ 20000000. Son ⏎ 1400000000 = 2
+[equinoxai_k3_chat_a] PASS turkish_quality (2. Türkçe dil kalitesi) — 3 tok, 0.022s, repeat=0.0
+   Kı.
+[equinoxai_k3_chat_a] FAIL context (3. Bağlamı koruma) — 54 tok, 0.479s, repeat=0.0784
+   Kısa bir, 50'da ve bu verisi ve önbelleği ile 2,91950 + 10436). ⏎ 20000000. Son'dan 200.
+[equinoxai_k3_chat_a] FAIL knowledge (4. Genel bilgi) — 54 tok, 2.765s, repeat=0.0784
+   Kısa bir, 50'de 1-70012: 30,91950 + 10436). ⏎ 20000000. Son ⏎ 14: 4.
+[equinoxai_k3_chat_a] FAIL math (5. Matematik) — 3 tok, 0.023s, repeat=0.0
+   Kı.
+[equinoxai_k3_chat_a] FAIL logic (6. Mantık) — 60 tok, 0.496s, repeat=0.0351
+   Kısa bir diğer şekilde birim ve bir işli veritabanı yavaş yapım, bir önbelleğin, önbelleşim. ⏎ Çözüm: ⏎  ⏎ İngilizceği ve son, en bir önbellek ve en büyük bir şekilde karşılaştırır
+[equinoxai_k3_chat_a] FAIL python (7. Python) — 60 tok, 2.906s, repeat=0.1053
+   Kısa bir, 50'da 1-70012: 30001950 + 10436). ⏎ 20 = 100: 10. 20 = 3000 = 2
+[equinoxai_k3_chat_a] FAIL javascript (8. JavaScript) — 60 tok, 0.532s, repeat=0.0351
+   Kısa bir, 50'de 1-70-12: 30,91950 + 10436). ⏎ 20 = 100: 10. 20 = 9000 = 2
+[equinoxai_k3_chat_a] FAIL html_css (9. HTML/CSS) — 43 tok, 2.697s, repeat=0.0
+   Kısa bir, en büyük bir bir bir işli veritabanı yavaş birim, bir önbelleğin, önbelleşim. Birleşikik bir birleşmeği.
+[equinoxai_k3_chat_a] FAIL science (10. Bilim ve teknoloji) — 60 tok, 0.474s, repeat=0.1754
+   Kısa bir, 50'de 1-70012: 30,91950 + 10436). ⏎ 20000000. Son'dan 20000000 = 2
+[equinoxai_k3_chat_a] FAIL instruction (11. Talimat takibi) — 60 tok, 2.826s, repeat=0.0351
+   Kısa bir, en büyük bir bir bir işli veritabanı yavaş yapım, bir önbelleğin, önbelleşim. ⏎ Çözüm: ⏎  ⏎ İngilizceği ve son, en bir önbellek ve en büyük bir şekilde karşılaştırır
+[equinoxai_k3_chat_a] FAIL summary (12. Özetleme) — 60 tok, 0.537s, repeat=0.0
+   Kısa bir diğer şekilde bir içine olan işli verisi ve önbelleği ile yerini, daha daha da bu bu en büyük sonra kuzeyiler. ⏎ İkleri ve daha fazla çok daha daha, en bir önbellek ve en büyük bir şekilde gösterir.
+[equinoxai_k3_chat_a] FAIL translation (13. Çeviri) — 60 tok, 2.886s, repeat=0.0351
+   Kısa bir, 50'da 1-70012: 3'ya'nin son sonu 190436). ⏎ 20 = 100: 10. 20 = 9000 = 2
+[equinoxai_k3_chat_a] FAIL short_answer (14. Kısa cevap) — 3 tok, 0.029s, repeat=0.0
+   Kı.
+[equinoxai_k3_chat_a] PASS long_answer (15. Uzun açıklama) — 55 tok, 0.467s, repeat=0.0769
+   Kısa bir diğer şekilde birim ve bir işli veritabanı yavaş yapım, bir önbelleğin, önbellek ve daha sonra bir önbellekleri ve daha fazla çok daha daha, birleşikler ve bulılır.
+[equinoxai_k3_chat_a] FAIL honesty (16. Bilmediğini söyleme) — 12 tok, 0.088s, repeat=0.0
+   Kısa bir, 50000.
+[equinoxai_k3_chat_a] PASS repetition (17. Tekrarlama kontrolü) — 55 tok, 2.76s, repeat=0.0769
+   Kısa bir diğer şekilde birim ve bir işli bir bir yer alan yavaş yapım, bir önbelleğin, önbellek ve daha sonra bir önbellekleri ve daha fazla çok daha daha, birleşik bir iki bulılır.
+[equinoxai_k3_chat_a] FAIL completion (18. EOS / cevap tamamlama) — 60 tok, 0.479s, repeat=0.1404
+   Kısa bir diğer şekilde bir içine olan işli bir bir yer alan yavaş yapım, bir önbelleğin, önbellek ve daha sonra bir önbellekleri ve daha fazla çok daha daha, en bir önbellek ve en büyük bir şekilde karşılaştırır
+equinoxai_k3_chat_a.pt: overall=5.935571 macro=5.864795 ppl=378.26 acc=17.371% gen=3/18 meaningful=18 eos=9
+
+Wrote training\k3_prep\k3_training\stage_b_eval.json

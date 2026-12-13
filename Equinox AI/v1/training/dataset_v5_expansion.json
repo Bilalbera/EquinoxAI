@@ -1,0 +1,118 @@
+{
+  "schema_version": 2,
+  "dataset_version": "5.0-expansion-candidate",
+  "description": "EquinoxAI V5 expansion candidate dataset (separate from data_v5_clean; not yet merged; no training started)",
+  "total_target_documents": 5583,
+  "seed": 20261209,
+  "collected_at": "2026-12-09",
+  "categories": {
+    "qa_chat": {
+      "documents": [
+        {
+          "path": "data_v5_expansion/qa_chat.jsonl",
+          "title": "V5 expansion qa_chat",
+          "document_count": 335,
+          "source": "EquinoxAI V5 expansion (proje içi özgün içerik)",
+          "license": "project-authored",
+          "source_type": "authored+generated_expansion"
+        }
+      ],
+      "files": []
+    },
+    "general_knowledge": {
+      "documents": [
+        {
+          "path": "data_v5_expansion/general_knowledge.jsonl",
+          "title": "V5 expansion general_knowledge",
+          "document_count": 319,
+          "source": "EquinoxAI V5 expansion (proje içi özgün içerik)",
+          "license": "project-authored",
+          "source_type": "authored+generated_expansion"
+        }
+      ],
+      "files": []
+    },
+    "mathematics_logic": {
+      "documents": [
+        {
+          "path": "data_v5_expansion/mathematics_logic.jsonl",
+          "title": "V5 expansion mathematics_logic",
+          "document_count": 2892,
+          "source": "EquinoxAI V5 expansion (proje içi özgün içerik)",
+          "license": "project-authored",
+          "source_type": "authored+generated_expansion"
+        }
+      ],
+      "files": []
+    },
+    "coding_programming": {
+      "documents": [
+        {
+          "path": "data_v5_expansion/coding_programming.jsonl",
+          "title": "V5 expansion coding_programming",
+          "document_count": 371,
+          "source": "EquinoxAI V5 expansion (proje içi özgün içerik)",
+          "license": "project-authored",
+          "source_type": "authored+generated_expansion"
+        }
+      ],
+      "files": []
+    },
+    "science_technology": {
+      "documents": [
+        {
+          "path": "data_v5_expansion/science_technology.jsonl",
+          "title": "V5 expansion science_technology",
+          "document_count": 366,
+          "source": "EquinoxAI V5 expansion (proje içi özgün içerik)",
+          "license": "project-authored",
+          "source_type": "authored+generated_expansion"
+        }
+      ],
+      "files": []
+    },
+    "instruction_following": {
+      "documents": [
+        {
+          "path": "data_v5_expansion/instruction_following.jsonl",
+          "title": "V5 expansion instruction_following",
+          "document_count": 1110,
+          "source": "EquinoxAI V5 expansion (proje içi özgün içerik)",
+          "license": "project-authored",
+          "source_type": "authored+generated_expansion"
+        }
+      ],
+      "files": []
+    },
+    "english_translation": {
+      "documents": [
+        {
+          "path": "data_v5_expansion/english_translation.jsonl",
+          "title": "V5 expansion english_translation",
+          "document_count": 0,
+          "source": "EquinoxAI V5 expansion (proje içi özgün içerik)",
+          "license": "project-authored",
+          "source_type": "authored+generated_expansion"
+        }
+      ],
+      "files": []
+    },
+    "technical_explanations": {
+      "documents": [
+        {
+          "path": "data_v5_expansion/technical_explanations.jsonl",
+          "title": "V5 expansion technical_explanations",
+          "document_count": 190,
+          "source": "EquinoxAI V5 expansion (proje içi özgün içerik)",
+          "license": "project-authored",
+          "source_type": "authored+generated_expansion"
+        }
+      ],
+      "files": []
+    }
+  },
+  "total_actual_documents": 5583,
+  "total_train_documents": 4947,
+  "total_validation_documents": 636,
+  "total_tokens": 298136
+}

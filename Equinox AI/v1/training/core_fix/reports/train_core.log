@@ -1,0 +1,785 @@
+START Sat Dec  5 13:14:18 TSS 2026
+[core_fix] weights={'turkish_general_knowledge': 0.18, 'coding_programming': 0.16, 'mathematics_logic': 0.08, 'science_technology': 0.16, 'qa_chat': 0.2, 'technical_explanations': 0.1, 'english_other_languages': 0.12}
+[core_fix] save_every=200 benchmark_every=200 eval_every=200
+
+========== EQUINOXAI TRAINING ==========
+Device: cuda
+torch CUDA: 13.4
+GPU: NVIDIA GeForce RTX 5060 Ti
+Vocabulary: 248,077
+
+Loading dataset...
+Dataset summary: {'source_count': 34, 'duplicate_sources': 0, 'cache_id': 'c793ade1bde3e28a', 'cache_version': 'token-cache-v3', 'cache_metadata_status': 'reused', 'stale_cache_files_discarded': 0, 'tokenizer_fingerprint': {'fingerprint_version': 'tokenizer-fingerprint-v1', 'tokenizer_sha256': '2495c99f8cb85c286c11867e4dc49852dfa02c7efa696a3dcafc1a216b498f8e', 'sha256_source': 'file', 'vocab_size': 248077, 'pad_id': 248044, 'bos_id': 248045, 'eos_id': 248046, 'cache_eos_id': 248046}, 'train_documents': {'turkish_general_knowledge': 182, 'coding_programming': 85, 'mathematics_logic': 82, 'science_technology': 162, 'qa_chat': 367, 'technical_explanations': 91, 'english_other_languages': 233}, 'validation_documents': {'turkish_general_knowledge': 20, 'coding_programming': 10, 'mathematics_logic': 9, 'science_technology': 22, 'qa_chat': 37, 'technical_explanations': 16, 'english_other_languages': 25}, 'train_tokens': {'turkish_general_knowledge': 374240, 'coding_programming': 88900, 'mathematics_logic': 16224, 'science_technology': 321021, 'qa_chat': 48134, 'technical_explanations': 141404, 'english_other_languages': 362656}, 'validation_tokens': {'turkish_general_knowledge': 45927, 'coding_programming': 12145, 'mathematics_logic': 2027, 'science_technology': 43888, 'qa_chat': 5115, 'technical_explanations': 23704, 'english_other_languages': 39158}, 'categories_without_validation': [], 'invalid_documents': 0, 'too_short_documents': 618, 'token_cache': 'training\\.token_cache_core\\c793ade1bde3e28a'}
+Mixed precision: BF16
+Model parameters: 145,930,752
+
+Initializing weights from training/checkpoints/equinoxai_k3_chat_b_best.pt...
+Weights loaded from step 50; optimizer, scheduler, scaler and RNG are reset for the new stage.
+
+========== TRAINING STARTED ==========
+
+Stage: 0 -> 1000 (1000 optimizer steps) | LR horizon: 1000
+Step 1/1000 | Loss: 5.3398 | LR: 0.00000100 | Grad norm: 0.4678 | Step time: 1.81s | Tokens/s: 8,844 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 6.90 GB | Elapsed: 1.8s
+Step 10/1000 | Loss: 5.3134 | LR: 0.00000550 | Grad norm: 0.5122 | Step time: 1.13s | Tokens/s: 14,166 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 12.2s
+Step 20/1000 | Loss: 5.3117 | LR: 0.00001050 | Grad norm: 0.5031 | Step time: 1.18s | Tokens/s: 13,581 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 23.9s
+Step 30/1000 | Loss: 5.4051 | LR: 0.00001550 | Grad norm: 0.4684 | Step time: 1.12s | Tokens/s: 14,293 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 35.3s
+Step 40/1000 | Loss: 5.5728 | LR: 0.00002050 | Grad norm: 0.4935 | Step time: 1.25s | Tokens/s: 12,822 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 47.0s
+Step 50/1000 | Loss: 5.2049 | LR: 0.00002550 | Grad norm: 0.4882 | Step time: 1.17s | Tokens/s: 13,730 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 58.9s
+Step 60/1000 | Loss: 5.3377 | LR: 0.00003050 | Grad norm: 0.5007 | Step time: 1.14s | Tokens/s: 13,976 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 70.4s
+Step 70/1000 | Loss: 5.5067 | LR: 0.00003550 | Grad norm: 0.4907 | Step time: 1.18s | Tokens/s: 13,533 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 81.9s
+Step 80/1000 | Loss: 5.3039 | LR: 0.00004050 | Grad norm: 0.5265 | Step time: 1.17s | Tokens/s: 13,656 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 93.5s
+Step 90/1000 | Loss: 5.2786 | LR: 0.00004550 | Grad norm: 0.5438 | Step time: 1.16s | Tokens/s: 13,768 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 105.0s
+Step 100/1000 | Loss: 5.3230 | LR: 0.00005000 | Grad norm: 0.5988 | Step time: 1.18s | Tokens/s: 13,539 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 116.7s
+Step 110/1000 | Loss: 5.0208 | LR: 0.00004998 | Grad norm: 0.5351 | Step time: 1.14s | Tokens/s: 13,995 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 128.1s
+Step 120/1000 | Loss: 5.1000 | LR: 0.00004994 | Grad norm: 0.5175 | Step time: 1.21s | Tokens/s: 13,259 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 139.7s
+Step 130/1000 | Loss: 5.1190 | LR: 0.00004986 | Grad norm: 0.5181 | Step time: 1.17s | Tokens/s: 13,695 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 151.9s
+Step 140/1000 | Loss: 5.1136 | LR: 0.00004976 | Grad norm: 0.5887 | Step time: 1.16s | Tokens/s: 13,736 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 163.8s
+Step 150/1000 | Loss: 5.3298 | LR: 0.00004962 | Grad norm: 0.8308 | Step time: 1.18s | Tokens/s: 13,560 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 175.4s
+Step 160/1000 | Loss: 5.2622 | LR: 0.00004945 | Grad norm: 0.5696 | Step time: 1.15s | Tokens/s: 13,921 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 186.8s
+Step 170/1000 | Loss: 5.1050 | LR: 0.00004926 | Grad norm: 0.5131 | Step time: 1.14s | Tokens/s: 14,056 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 198.1s
+Step 180/1000 | Loss: 4.8890 | LR: 0.00004903 | Grad norm: 0.5223 | Step time: 1.14s | Tokens/s: 14,058 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 209.6s
+Step 190/1000 | Loss: 5.5277 | LR: 0.00004878 | Grad norm: 0.5479 | Step time: 1.16s | Tokens/s: 13,771 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 221.1s
+Step 200/1000 | Loss: 5.4555 | LR: 0.00004849 | Grad norm: 0.5702 | Step time: 1.13s | Tokens/s: 14,163 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 232.3s
+
+[VALIDATION] Step: 200 | Train Loss: 5.4555 | Overall Validation Loss: 5.7873 | Macro Validation Loss: 5.6848
+  [turkish_general_knowledge] loss 5.5488 | ppl 256.9 | acc 18.110% | tokens 200000
+  [coding_programming] loss 6.1266 | ppl 457.9 | acc 19.503% | tokens 200000
+  [mathematics_logic] loss 4.1437 | ppl 63.04 | acc 28.371% | tokens 198632
+  [science_technology] loss 5.7200 | ppl 304.9 | acc 17.207% | tokens 200000
+  [qa_chat] loss 5.3643 | ppl 213.6 | acc 22.201% | tokens 135176
+  [technical_explanations] loss 5.9924 | ppl 400.4 | acc 16.429% | tokens 200000
+  [english_other_languages] loss 6.8981 | ppl 990.4 | acc 12.710% | tokens 200000
+[BEST MODEL] Saved: training\checkpoints\equinoxai_core_chat_best.pt (macro=5.6848)
+[refined-step200] FAIL daily_greeting (1. Günlük sohbet) — 4 tok, 0.187s, repeat=0.0
+   Evet.
+[refined-step200] FAIL turkish_quality (2. Türkçe dil kalitesi) — 4 tok, 0.06s, repeat=0.0
+   Evet.
+[refined-step200] FAIL context (3. Bağlamı koruma) — 4 tok, 0.049s, repeat=0.0
+   Evet.
+[refined-step200] FAIL knowledge (4. Genel bilgi) — 4 tok, 0.048s, repeat=0.0
+   Evet.
+[refined-step200] FAIL math (5. Matematik) — 96 tok, 1.041s, repeat=1.0
+   2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 =
+[refined-step200] FAIL logic (6. Mantık) — 4 tok, 0.04s, repeat=0.0
+   Evet.
+[refined-step200] FAIL python (7. Python) — 4 tok, 0.045s, repeat=0.0
+   Evet.
+[refined-step200] FAIL javascript (8. JavaScript) — 4 tok, 0.042s, repeat=0.0
+   Evet.
+[refined-step200] FAIL html_css (9. HTML/CSS) — 4 tok, 0.037s, repeat=0.0
+   Evet.
+[refined-step200] FAIL science (10. Bilim ve teknoloji) — 4 tok, 0.043s, repeat=0.0
+   Evet.
+[refined-step200] PASS instruction (11. Talimat takibi) — 4 tok, 0.044s, repeat=0.0
+   Evet.
+[refined-step200] FAIL summary (12. Özetleme) — 96 tok, 0.995s, repeat=0.914
+   Tür. ⏎ Çözüm: ⏎  ⏎ Tür. ⏎ Çözüm: ⏎  ⏎ Problem 200000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step200] FAIL translation (13. Çeviri) — 96 tok, 0.832s, repeat=0.9785
+   Evet, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu
+[refined-step200] FAIL short_answer (14. Kısa cevap) — 96 tok, 0.839s, repeat=0.9785
+   10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step200] FAIL long_answer (15. Uzun açıklama) — 96 tok, 0.801s, repeat=0.9785
+   Evet, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu
+[refined-step200] FAIL honesty (16. Bilmediğini söyleme) — 96 tok, 0.813s, repeat=0.9785
+   20000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step200] FAIL repetition (17. Tekrarlama kontrolü) — 96 tok, 0.805s, repeat=0.9677
+   Evet, bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bi
+[refined-step200] FAIL completion (18. EOS / cevap tamamlama) — 96 tok, 0.812s, repeat=0.9677
+   Evet, bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bi
+[refined-step200] FAIL daily_greeting (1. Günlük sohbet) — 96 tok, 0.825s, repeat=0.1075
+   Kısa bir, 5 + 1) = 7: 12 = 3, 914, 3, 44 = 10 = 4 × 20 = 10. 2 × 100 = 1 + 0 = 2, 5 = 1, 4 × 14 ⏎ Çözüm: 4 = 7'dir. ⏎  ⏎  2, 1
+[refined-step200] PASS turkish_quality (2. Türkçe dil kalitesi) — 22 tok, 0.156s, repeat=0.0
+   Kısa bir, en büyük bir bir bir işli bir bir yer alan birim sistemini olabilir.
+[refined-step200] FAIL context (3. Bağlamı koruma) — 20 tok, 0.151s, repeat=0.0
+   Kısa bir, işe içine olan işli ve dinleri ve yavaş yap.
+[refined-step200] FAIL knowledge (4. Genel bilgi) — 96 tok, 0.808s, repeat=0.1075
+   Kısa bir, 5 + 3) = 7: 12 = 3, 914, 3, 44 = 10 = 4 × 20 = 10. 2 × 100 = 1 + 0 = 2, 5 = 1, 4 × 14 ⏎ Çözüm: 4 = 7'dir. ⏎  ⏎  2, 1
+[refined-step200] FAIL math (5. Matematik) — 96 tok, 0.806s, repeat=0.1075
+   Kısa bir, 5 + 3) = 7: 12 = 3 + 9145 = 1 = 4 = 10 = 4 × 20 = 10. 2 × 100 + 1 + 0 = 20 = 36 × 20 × 14 ⏎ Çözüm: 4 = 7/3 = 6 × 3 ×
+[refined-step200] FAIL logic (6. Mantık) — 19 tok, 0.139s, repeat=0.0
+   Kısa bir, işe içine olan işli bir bir yer alanları kullan.
+[refined-step200] FAIL python (7. Python) — 96 tok, 0.834s, repeat=0.043
+   Kısa bir, 5 + 3) = 7: 12: 3, 9145 = 1 = 4 = 10 = 4 × 20: 10. 7 × 100 + 1 + 0 = 20 = 36 × 20 × 14 ⏎ Çözüm: 4 = 7/3 = 6 × 3 ×
+[refined-step200] FAIL javascript (8. JavaScript) — 96 tok, 0.809s, repeat=0.0645
+   Kısa bir, 5 + 3) = 7: 12 = 3, 914, 3, 14 = 10 = 4 × 20 = 10. 2 × 100 + 1 + 0 = 2, 5 = 1, 4 × 14 ⏎ Çözüm: 4 = 7'dir. ⏎  ⏎ Problem 5/3
+[refined-step200] FAIL html_css (9. HTML/CSS) — 96 tok, 0.806s, repeat=0.1075
+   Kısa bir, 5 + 3) = 7: 12: 3, 9145 = 1 = 4 = 10 = 4 × 20 = 10. 2 × 100 + 1 + 0 = 20 = 36 × 20 × 14 ⏎ Çözüm: 4 = 7'dir. ⏎  ⏎  25/3
+[refined-step200] FAIL science (10. Bilim ve teknoloji) — 96 tok, 0.804s, repeat=0.1075
+   Kısa bir, 5 + 3) = 7: 12 = 3, 914, 3, 44 = 10 = 4 × 20 = 10. 2 × 100 = 1 + 0 = 2, 5 = 1, 4 × 14 ⏎ Çözüm: 4 = 7'dir. ⏎  ⏎  2, 1
+[refined-step200] FAIL instruction (11. Talimat takibi) — 54 tok, 0.425s, repeat=0.0
+   Kısa bir, 5 + 3) = 7: 12 = 3, 9145 = 1 = 4 = 10 = 4 × 20/3, 14: 4.
+[refined-step200] FAIL summary (12. Özetleme) — 96 tok, 0.904s, repeat=0.043
+   Kısa bir diğer işe içine olan işlerine, bir yer alanları, birim, bir önbelleğin, önbelleşiminden ölü için en azaltır. ⏎ Kışış Manço, bir önbellek ve en büyük bir şekilde gösterici de, çok da bir sonraki bir yavaş bir, evri
+[refined-step200] FAIL translation (13. Çeviri) — 96 tok, 0.829s, repeat=0.086
+   Kısa bir, 5 + 3) = 7: 12: 3, 9145 = 1 = 4 = 10 = 4 × 20: 10. 2 × 190 + 1 + 0: 2, 5 = 1, 4 × 14 ⏎ Çözüm: 4 = 7'dir. ⏎  ⏎  2, 1
+[refined-step200] FAIL short_answer (14. Kısa cevap) — 12 tok, 0.086s, repeat=0.0
+   Kısa bir, 50, 1.
+[refined-step200] FAIL long_answer (15. Uzun açıklama) — 96 tok, 0.803s, repeat=0.086
+   Kısa bir diğer işe içine olan işli ve bir yer alanları, birim, bir önbelleğin, önbellek ve daha sonra bir önbellek ve bu bir bir sonraki son, birleşim bir iki ve bu en büyük bir şekilde gösterici de, çok önemli bir seç. 
+[refined-step200] FAIL honesty (16. Bilmediğini söyleme) — 12 tok, 0.088s, repeat=0.0
+   Kısa bir, 50000.
+[refined-step200] PASS repetition (17. Tekrarlama kontrolü) — 96 tok, 0.81s, repeat=0.0645
+   Kısa bir diğer işe içine olan işli bir bir yer alanları, birim, bir önbelleğin, önbellek ve daha sonra bir önbellek ve bu bir bir sonraki bir, birleşim bir iki ve bu en büyük bir şekilde gösterici de, çok önemli bir seç.
+[refined-step200] FAIL completion (18. EOS / cevap tamamlama) — 96 tok, 0.834s, repeat=0.0645
+   Kısa bir diğer işe içine olan işli bir bir yer alanları, birim, bir önbelleğin, önbellek ve daha sonra bir önbellek ve bu bir bir sonraki bir, birleşim bir iki ve bu en büyük bir şekilde gösterici de, bir kullanımlarıyla
+[BENCHMARK] Step: 200 | raw: 1/18 (eos 10) | sampling: 1/18 (meaningful 18, eos 10, digits 0.148, repeat 0.431) | Duration: 20.0s (14.006x step) | Peak +0.000 GB | training\core_fix\benchmarks\benchmark_step0200.json
+[CHECKPOINT] Saved: training\checkpoints\equinoxai_core_chat.pt
+Step 210/1000 | Loss: 4.8787 | LR: 0.00004818 | Grad norm: 0.5528 | Step time: 1.16s | Tokens/s: 13,849 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 319.2s
+Step 220/1000 | Loss: 5.0866 | LR: 0.00004784 | Grad norm: 0.5093 | Step time: 1.16s | Tokens/s: 13,821 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 330.7s
+Step 230/1000 | Loss: 5.0433 | LR: 0.00004747 | Grad norm: 0.5426 | Step time: 1.16s | Tokens/s: 13,825 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 342.3s
+Step 240/1000 | Loss: 5.0248 | LR: 0.00004707 | Grad norm: 0.5426 | Step time: 1.16s | Tokens/s: 13,831 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 353.9s
+Step 250/1000 | Loss: 5.1411 | LR: 0.00004665 | Grad norm: 0.5379 | Step time: 1.16s | Tokens/s: 13,757 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 365.5s
+Step 260/1000 | Loss: 5.0260 | LR: 0.00004620 | Grad norm: 0.5992 | Step time: 1.17s | Tokens/s: 13,700 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 377.2s
+Step 270/1000 | Loss: 4.6030 | LR: 0.00004573 | Grad norm: 0.5558 | Step time: 1.11s | Tokens/s: 14,369 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 388.5s
+Step 280/1000 | Loss: 4.7340 | LR: 0.00004523 | Grad norm: 0.6004 | Step time: 1.11s | Tokens/s: 14,423 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 399.8s
+Step 290/1000 | Loss: 5.3209 | LR: 0.00004470 | Grad norm: 0.6051 | Step time: 1.10s | Tokens/s: 14,603 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 410.8s
+Step 300/1000 | Loss: 5.3573 | LR: 0.00004415 | Grad norm: 0.5668 | Step time: 1.19s | Tokens/s: 13,433 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 422.5s
+Step 310/1000 | Loss: 5.3080 | LR: 0.00004358 | Grad norm: 0.5785 | Step time: 1.10s | Tokens/s: 14,485 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 433.7s
+Step 320/1000 | Loss: 5.0576 | LR: 0.00004298 | Grad norm: 0.5228 | Step time: 1.10s | Tokens/s: 14,483 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 444.8s
+Step 330/1000 | Loss: 5.3657 | LR: 0.00004237 | Grad norm: 0.5261 | Step time: 1.12s | Tokens/s: 14,296 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 456.1s
+Step 340/1000 | Loss: 4.9765 | LR: 0.00004173 | Grad norm: 0.6379 | Step time: 1.12s | Tokens/s: 14,339 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 467.2s
+Step 350/1000 | Loss: 4.6821 | LR: 0.00004107 | Grad norm: 0.5437 | Step time: 1.11s | Tokens/s: 14,475 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 478.4s
+Step 360/1000 | Loss: 4.6425 | LR: 0.00004039 | Grad norm: 0.5753 | Step time: 1.13s | Tokens/s: 14,218 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 489.5s
+Step 370/1000 | Loss: 4.8352 | LR: 0.00003969 | Grad norm: 0.5710 | Step time: 1.15s | Tokens/s: 13,924 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 501.1s
+Step 380/1000 | Loss: 5.0061 | LR: 0.00003898 | Grad norm: 0.5210 | Step time: 1.20s | Tokens/s: 13,389 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 512.9s
+Step 390/1000 | Loss: 4.6439 | LR: 0.00003825 | Grad norm: 0.5821 | Step time: 1.20s | Tokens/s: 13,378 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 524.9s
+Step 400/1000 | Loss: 4.3693 | LR: 0.00003750 | Grad norm: 0.5353 | Step time: 1.19s | Tokens/s: 13,397 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 536.8s
+
+[VALIDATION] Step: 400 | Train Loss: 4.3693 | Overall Validation Loss: 5.6567 | Macro Validation Loss: 5.5565
+  [turkish_general_knowledge] loss 5.3796 | ppl 216.9 | acc 18.715% | tokens 200000
+  [coding_programming] loss 6.0556 | ppl 426.5 | acc 19.514% | tokens 200000
+  [mathematics_logic] loss 4.0025 | ppl 54.73 | acc 29.312% | tokens 198632
+  [science_technology] loss 5.5846 | ppl 266.3 | acc 17.760% | tokens 200000
+  [qa_chat] loss 5.1794 | ppl 177.6 | acc 22.632% | tokens 135176
+  [technical_explanations] loss 5.8455 | ppl 345.7 | acc 16.834% | tokens 200000
+  [english_other_languages] loss 6.8482 | ppl 942.2 | acc 12.950% | tokens 200000
+[BEST MODEL] Saved: training\checkpoints\equinoxai_core_chat_best.pt (macro=5.5565)
+[refined-step400] FAIL daily_greeting (1. Günlük sohbet) — 96 tok, 1.032s, repeat=0.9677
+   Evet, sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonr
+[refined-step400] FAIL turkish_quality (2. Türkçe dil kalitesi) — 4 tok, 0.036s, repeat=0.0
+   Evet.
+[refined-step400] FAIL context (3. Bağlamı koruma) — 96 tok, 0.931s, repeat=0.9677
+   Evet, sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonr
+[refined-step400] FAIL knowledge (4. Genel bilgi) — 96 tok, 0.773s, repeat=0.9677
+   Evet, sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonr
+[refined-step400] FAIL math (5. Matematik) — 96 tok, 0.765s, repeat=1.0
+   2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 =
+[refined-step400] FAIL logic (6. Mantık) — 4 tok, 0.027s, repeat=0.0
+   Evet.
+[refined-step400] FAIL python (7. Python) — 4 tok, 0.027s, repeat=0.0
+   Evet.
+[refined-step400] FAIL javascript (8. JavaScript) — 96 tok, 0.766s, repeat=0.9677
+   Evet, sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonr
+[refined-step400] FAIL html_css (9. HTML/CSS) — 4 tok, 0.028s, repeat=0.0
+   Evet.
+[refined-step400] FAIL science (10. Bilim ve teknoloji) — 96 tok, 0.765s, repeat=0.9677
+   Evet, sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonr
+[refined-step400] FAIL instruction (11. Talimat takibi) — 96 tok, 0.772s, repeat=0.9677
+   Evet, sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonr
+[refined-step400] FAIL summary (12. Özetleme) — 96 tok, 0.859s, repeat=0.9247
+   Birleşiksel bir kopya, bir kopya, bir kopya, bir kopya, bir kopya, bir kopya, bir kopya, bir kopya, bir kopya, bir kopya, bir kopya, bir kopya, bir kopya, bir bir kopya, bir bir bir bir bir bir bir bir bir bir bir bir bi
+[refined-step400] FAIL translation (13. Çeviri) — 96 tok, 0.807s, repeat=0.957
+   Evet, kopya, bu, bu, bu, bu, bu, bu, bu, kopya, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu
+[refined-step400] FAIL short_answer (14. Kısa cevap) — 96 tok, 0.815s, repeat=0.957
+   10 = 20 = 20 = 20 = 20 = 20 = 20 = 20 = 20 = 20 = 20 = 200000000000000000000000000000000000000000000000000
+[refined-step400] FAIL long_answer (15. Uzun açıklama) — 96 tok, 0.755s, repeat=0.9032
+   Evet, bu nedenle, kopya, kopya, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu,
+[refined-step400] FAIL honesty (16. Bilmediğini söyleme) — 96 tok, 0.76s, repeat=0.9785
+   10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step400] FAIL repetition (17. Tekrarlama kontrolü) — 96 tok, 0.767s, repeat=0.9462
+   Evet, bir kopya, bir yedektedir. ⏎ Bilim, bir yedektedir. ⏎ Bilim, bir kopya, bir yedektedir. ⏎ Bilim, bir kopya, bir kopya, bir kopya, bir kopya, bir kopya, bir bir bir kopya, bir bir bir bir bir bir bir bir bir bir bir bir b
+[refined-step400] PASS completion (18. EOS / cevap tamamlama) — 10 tok, 0.068s, repeat=0.0
+   Evet, bir yedektedir.
+[refined-step400] PASS daily_greeting (1. Günlük sohbet) — 58 tok, 0.419s, repeat=0.0
+   Kısa bir, işe içine göre işe yayı ve tuz, birim, bir işe zorun, daha en büyük bir kuz, bir önbellek ve iki iki katı daha daha, birleşik bir iki gün uzunlukla önemli.
+[refined-step400] PASS turkish_quality (2. Türkçe dil kalitesi) — 49 tok, 0.333s, repeat=0.0
+   Kısa bir, işe önemli. ⏎ Özet: Önce daha y: Birkaç sayının, daha daha da büyük bir ⏎ Mak için daha sonra, önbellek ve iki iki katıdır. Sonra.
+[refined-step400] FAIL context (3. Bağlamı koruma) — 20 tok, 0.141s, repeat=0.0
+   Kısa bir, işe içine göre işe yayıbbi yedek.
+[refined-step400] FAIL knowledge (4. Genel bilgi) — 20 tok, 0.134s, repeat=0.0
+   Kısa bir, işe içine göre işe yayı ve tuzeyi.
+[refined-step400] FAIL math (5. Matematik) — 96 tok, 0.76s, repeat=0.1075
+   Kısa birim 5 + 3) = 7: 12 = 3 + 7145 = 1 = 4 = 10 × 4 × 20 = 10. 2 × 100 + 1 + 0 = 20 = 36 × 20 × 140 = 2. ⏎ Çözüm: 5 - 6 × 3 ×
+[refined-step400] FAIL logic (6. Mantık) — 26 tok, 0.176s, repeat=0.0
+   Kısa bir, işe içine göre işe yayı ve tuz, birim, bir işlevle.
+[refined-step400] FAIL python (7. Python) — 24 tok, 0.161s, repeat=0.0
+   Kısa bir, işe içine göre işe yayı ve tuz, ama yedektedir.
+[refined-step400] FAIL javascript (8. JavaScript) — 17 tok, 0.114s, repeat=0.0
+   Kısa bir, işe içine bir işe yedektedir.
+[refined-step400] FAIL html_css (9. HTML/CSS) — 96 tok, 0.747s, repeat=0.2043
+   Kısa bir, işe önemli. ⏎ Ö 5 = 4 = 100 × 910 = 3 = 44 = 10 = 4 × 20 = 10. 7 × 100 + 1 + 0 = 20 = 36 × 20 × 140 = 2. ⏎ Çözüm: 5 - 6 × 3 ×
+[refined-step400] FAIL science (10. Bilim ve teknoloji) — 31 tok, 0.208s, repeat=0.0
+   Kısa bir, işe içine göre işe yayı ve tuz, birim, bir işe zorun, daha iyi olur.
+[refined-step400] FAIL instruction (11. Talimat takibi) — 36 tok, 0.245s, repeat=0.0
+   Kısa bir, işe içine göre işe yayı ve tuz, ama iyi bir bir işe zorunlu bulut, sonra kuzeyidir.
+[refined-step400] FAIL summary (12. Özetleme) — 49 tok, 0.41s, repeat=0.1304
+   Kısa bir diğer işe içine olan işlerine göre bir yer alanları, bir sını bir önbelleğin, önbellek ve daha fazla bir önbellek ve iki iki katıdır. Sonra.
+[refined-step400] FAIL translation (13. Çeviri) — 36 tok, 0.249s, repeat=0.0
+   Kısa bir, işe içine olan işe, bir yer alanımlar. ⏎ İngilizceğini gibi daha fazla, sonra kuzeyidir.
+[refined-step400] FAIL short_answer (14. Kısa cevap) — 96 tok, 0.799s, repeat=0.2258
+   Kısa bir, 50'dir. ⏎ Çözüm: Yüzde 30 = 10 = 3, 44 = 10 × 4 × 20 = 10. 7 × 100 + 1 + 0 = 20 = 36 × 20 × 140 = 2. ⏎ Çözüm: 5 - 6 × 3 ×
+[refined-step400] FAIL long_answer (15. Uzun açıklama) — 96 tok, 0.764s, repeat=0.0215
+   Kısa bir, işe içine olan işe, bir yer alanımlar. ⏎ İngilizce: ⏎  ⏎ Tür, sonra kuz, bir önbellek ve iki iki katıdır. Sonra. ⏎  ⏎ Kontrol: ⏎  ⏎ Türkiye'de, 0, 2, 5 = 1,20 × 1/20, 1,40 = 2, - 6 × 3 ve
+[refined-step400] FAIL honesty (16. Bilmediğini söyleme) — 96 tok, 0.776s, repeat=0.2151
+   Kısa bir sını artır. ⏎ Çözüm: Evet,2: Proje içi.1000 + 10000 cm, 6 = 500/3,0. 20 = 3000 = 60 = 20 = 06 × 20 × 100 = 20,10 = 20 = 6 × 3 ×
+[refined-step400] PASS repetition (17. Tekrarlama kontrolü) — 49 tok, 0.341s, repeat=0.0
+   Kısa bir, işe içine olan işe, bir yer alanımlar. ⏎ Bilirse, bu türleri en büyük bir kuz, bir önbellek ve iki iki katıdır. Sonra.
+[refined-step400] PASS completion (18. EOS / cevap tamamlama) — 36 tok, 0.246s, repeat=0.0
+   Kısa bir, işe içine olan işe, bir yer alanımlar. ⏎ İngilizce: ⏎  ⏎ Tür, sonra kuzeyidir.
+[BENCHMARK] Step: 400 | raw: 1/18 (eos 5) | sampling: 1/18 (meaningful 18, eos 5, digits 0.112, repeat 0.693) | Duration: 19.0s (12.897x step) | Peak +0.000 GB | training\core_fix\benchmarks\benchmark_step0400.json
+[CHECKPOINT] Saved: training\checkpoints\equinoxai_core_chat.pt
+Step 410/1000 | Loss: 4.9253 | LR: 0.00003674 | Grad norm: 0.5228 | Step time: 1.10s | Tokens/s: 14,524 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 623.0s
+Step 420/1000 | Loss: 5.1268 | LR: 0.00003596 | Grad norm: 0.5221 | Step time: 1.10s | Tokens/s: 14,591 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 634.0s
+Step 430/1000 | Loss: 5.1608 | LR: 0.00003517 | Grad norm: 0.5894 | Step time: 1.10s | Tokens/s: 14,565 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 645.0s
+Step 440/1000 | Loss: 4.1619 | LR: 0.00003437 | Grad norm: 0.5122 | Step time: 1.10s | Tokens/s: 14,516 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 656.1s
+Step 450/1000 | Loss: 5.0070 | LR: 0.00003355 | Grad norm: 0.5461 | Step time: 1.09s | Tokens/s: 14,661 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 667.1s
+Step 460/1000 | Loss: 4.9134 | LR: 0.00003273 | Grad norm: 0.5422 | Step time: 1.10s | Tokens/s: 14,565 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 678.1s
+Step 470/1000 | Loss: 4.7313 | LR: 0.00003189 | Grad norm: 0.5246 | Step time: 1.17s | Tokens/s: 13,624 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 689.2s
+Step 480/1000 | Loss: 4.8527 | LR: 0.00003105 | Grad norm: 0.5374 | Step time: 1.13s | Tokens/s: 14,098 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 700.6s
+Step 490/1000 | Loss: 4.9739 | LR: 0.00003020 | Grad norm: 0.5360 | Step time: 1.14s | Tokens/s: 14,012 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 711.9s
+Step 500/1000 | Loss: 4.6714 | LR: 0.00002934 | Grad norm: 0.5004 | Step time: 1.13s | Tokens/s: 14,195 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 723.2s
+Step 510/1000 | Loss: 5.2779 | LR: 0.00002848 | Grad norm: 0.5573 | Step time: 1.13s | Tokens/s: 14,169 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 734.6s
+Step 520/1000 | Loss: 4.4697 | LR: 0.00002761 | Grad norm: 0.4631 | Step time: 1.14s | Tokens/s: 14,049 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 745.9s
+Step 530/1000 | Loss: 5.2102 | LR: 0.00002674 | Grad norm: 0.5105 | Step time: 1.13s | Tokens/s: 14,198 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 757.2s
+Step 540/1000 | Loss: 4.8048 | LR: 0.00002587 | Grad norm: 0.5552 | Step time: 1.14s | Tokens/s: 14,080 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 768.6s
+Step 550/1000 | Loss: 4.6283 | LR: 0.00002500 | Grad norm: 0.5455 | Step time: 1.14s | Tokens/s: 14,057 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 779.9s
+Step 560/1000 | Loss: 4.5442 | LR: 0.00002413 | Grad norm: 0.5411 | Step time: 1.13s | Tokens/s: 14,197 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 791.2s
+Step 570/1000 | Loss: 5.0815 | LR: 0.00002326 | Grad norm: 0.5432 | Step time: 1.13s | Tokens/s: 14,148 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 802.6s
+Step 580/1000 | Loss: 4.7456 | LR: 0.00002239 | Grad norm: 0.5553 | Step time: 1.13s | Tokens/s: 14,198 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 813.9s
+Step 590/1000 | Loss: 4.6820 | LR: 0.00002152 | Grad norm: 0.5329 | Step time: 1.13s | Tokens/s: 14,202 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 825.2s
+Step 600/1000 | Loss: 4.9081 | LR: 0.00002066 | Grad norm: 0.5570 | Step time: 1.13s | Tokens/s: 14,105 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 836.6s
+
+[VALIDATION] Step: 600 | Train Loss: 4.9081 | Overall Validation Loss: 5.5851 | Macro Validation Loss: 5.4858
+  [turkish_general_knowledge] loss 5.2813 | ppl 196.6 | acc 19.207% | tokens 200000
+  [coding_programming] loss 5.9984 | ppl 402.8 | acc 19.902% | tokens 200000
+  [mathematics_logic] loss 3.9419 | ppl 51.52 | acc 29.683% | tokens 198632
+  [science_technology] loss 5.4962 | ppl 243.8 | acc 18.074% | tokens 200000
+  [qa_chat] loss 5.0904 | ppl 162.5 | acc 23.109% | tokens 135176
+  [technical_explanations] loss 5.7776 | ppl 323 | acc 17.261% | tokens 200000
+  [english_other_languages] loss 6.8144 | ppl 910.9 | acc 13.184% | tokens 200000
+[BEST MODEL] Saved: training\checkpoints\equinoxai_core_chat_best.pt (macro=5.4858)
+[refined-step600] FAIL daily_greeting (1. Günlük sohbet) — 96 tok, 1.035s, repeat=0.9462
+   Evet, sonra sonra sonra sonra sonra sonra sonra sonra sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra
+[refined-step600] FAIL turkish_quality (2. Türkçe dil kalitesi) — 96 tok, 0.844s, repeat=0.9677
+   Evet, sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonr
+[refined-step600] FAIL context (3. Bağlamı koruma) — 96 tok, 0.884s, repeat=0.9462
+   Evet, sonra sonra sonra sonra sonra sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, so
+[refined-step600] FAIL knowledge (4. Genel bilgi) — 96 tok, 0.779s, repeat=0.9677
+   Evet, sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonr
+[refined-step600] FAIL math (5. Matematik) — 96 tok, 0.77s, repeat=1.0
+   2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 =
+[refined-step600] FAIL logic (6. Mantık) — 4 tok, 0.029s, repeat=0.0
+   Evet.
+[refined-step600] FAIL python (7. Python) — 4 tok, 0.028s, repeat=0.0
+   Evet.
+[refined-step600] FAIL javascript (8. JavaScript) — 96 tok, 0.779s, repeat=0.9677
+   Evet, sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonr
+[refined-step600] FAIL html_css (9. HTML/CSS) — 4 tok, 0.029s, repeat=0.0
+   Evet.
+[refined-step600] FAIL science (10. Bilim ve teknoloji) — 96 tok, 0.773s, repeat=0.9462
+   Evet, sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra, sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra son
+[refined-step600] FAIL instruction (11. Talimat takibi) — 96 tok, 0.789s, repeat=0.9677
+   Evet, sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonr
+[refined-step600] FAIL summary (12. Özetleme) — 96 tok, 0.876s, repeat=0.8925
+   Birleşiksel bir kopya, bir şekilde, bir şekilde, bir şekilde, bir şekilde, bir şekilde, bir şekilde, bir bir bir bir bir bir şekilde, bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bi
+[refined-step600] FAIL translation (13. Çeviri) — 96 tok, 0.796s, repeat=0.9247
+   Evet, kopya, bu nedenle, bu nedenle, bu nedenle, bu nedenle, bu nedenle, bu nedenle, bu nedenle, bu nedenle, bu nedenle, bu nedenle, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu nedenle, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu,
+[refined-step600] FAIL short_answer (14. Kısa cevap) — 96 tok, 0.81s, repeat=0.9785
+   20000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step600] FAIL long_answer (15. Uzun açıklama) — 96 tok, 0.777s, repeat=0.9247
+   Evet, sonra, sonra, sonra, bu nedenle, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu,
+[refined-step600] FAIL honesty (16. Bilmediğini söyleme) — 96 tok, 0.79s, repeat=0.9785
+   20000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step600] FAIL repetition (17. Tekrarlama kontrolü) — 96 tok, 0.781s, repeat=0.957
+   Evet, bir şekilde, bir şekilde, bir şekilde, bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir
+[refined-step600] FAIL completion (18. EOS / cevap tamamlama) — 96 tok, 0.77s, repeat=0.957
+   Evet, bir şekilde, bir şekilde, bir şekilde, bir şekilde, bir şekilde, bir şekilde, bir şekilde, bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir
+[refined-step600] PASS daily_greeting (1. Günlük sohbet) — 11 tok, 0.076s, repeat=0.0
+   Kısa bir alışkanlık ve karıştır.
+[refined-step600] PASS turkish_quality (2. Türkçe dil kalitesi) — 8 tok, 0.054s, repeat=0.0
+   Kısa bir alışkanlık.
+[refined-step600] FAIL context (3. Bağlamı koruma) — 24 tok, 0.186s, repeat=0.0
+   Kısa bir sınıflar ve bir işe yayıbbi yedek için kullanılmaktadır.
+[refined-step600] FAIL knowledge (4. Genel bilgi) — 11 tok, 0.076s, repeat=0.0
+   Kısa bir alışkanlık ve karıştır.
+[refined-step600] FAIL math (5. Matematik) — 96 tok, 0.777s, repeat=0.1505
+   Kısa birim 5 + 3) = 7 = 12 = 3 + 7 = 5 = 1 = 4 = 10 = 4 × 20 = 10. 2 × 100 = 1 + 0 = 20 = 36 × 20 × 140 = 2. ⏎ Çözüm: 5 - 6 × 3 ×
+[refined-step600] FAIL logic (6. Mantık) — 8 tok, 0.056s, repeat=0.0
+   Kısa bir alışkanlık.
+[refined-step600] FAIL python (7. Python) — 23 tok, 0.159s, repeat=0.0
+   Kısa bir alışkanlıkdır. ⏎ Özet: İlk bak. Yüzde de karıştır.
+[refined-step600] FAIL javascript (8. JavaScript) — 20 tok, 0.138s, repeat=0.0
+   Kısa bir alışkanlık yapmak ve işe yayı ve tuz" yap.
+[refined-step600] FAIL html_css (9. HTML/CSS) — 8 tok, 0.056s, repeat=0.0
+   Kısa bir alışkanlık.
+[refined-step600] FAIL science (10. Bilim ve teknoloji) — 11 tok, 0.077s, repeat=0.0
+   Kısa bir alışkanlık ve karıştır.
+[refined-step600] PASS instruction (11. Talimat takibi) — 8 tok, 0.056s, repeat=0.0
+   Kısa bir alışkanlık.
+[refined-step600] FAIL summary (12. Özetleme) — 96 tok, 0.873s, repeat=0.0215
+   Kısa bir diğer işe, birim sistemi ve bu bir yer alanlara kullanımlanan bir önbelleğin, önbelleşiminden ölü için bir önbellekara, birimle, birleşim sistemi ve bazı bu olaylar önemli birim için de, bir öneşit bir yavaş bir
+[refined-step600] FAIL translation (13. Çeviri) — 23 tok, 0.159s, repeat=0.0
+   Kısa bir sınıflar ve makine kadar verisi ve önbelleği için karıştır.
+[refined-step600] FAIL short_answer (14. Kısa cevap) — 96 tok, 0.824s, repeat=0.2688
+   Kısa birim 50 = 10 = 2 lira olur. ⏎ Çözüm: Hoca, x = 1 = 4 = 10 = 4 × 20 = 10. 7 × 100 = 1 + 0 = 20 = 36 × 20 × 140 = 2. ⏎ Çözüm: 5 - 6 × 3 ×
+[refined-step600] PASS long_answer (15. Uzun açıklama) — 49 tok, 0.347s, repeat=0.0
+   Kısa bir sınıfların ve işe yayıbbi, yani birim, bir işlevi kullanma ve en büyük bir kâye, önbellek ve iki iki katıdır. Sonra.
+[refined-step600] FAIL honesty (16. Bilmediğini söyleme) — 18 tok, 0.125s, repeat=0.3333
+   Kısa birim 500000000 lira olur.
+[refined-step600] PASS repetition (17. Tekrarlama kontrolü) — 49 tok, 0.359s, repeat=0.0
+   Kısa bir sınıfların ve işe yayıbbi, yani birim, bir işlevi kullanma ve en büyük bir kâye, önbellek ve iki iki katıdır. Sonra.
+[refined-step600] PASS completion (18. EOS / cevap tamamlama) — 35 tok, 0.24s, repeat=0.0
+   Kısa bir sınıflarından bir işe yaygın olarak adını kullanımler ve işlevi kullanma ve en büyük bir kısıdır.
+[BENCHMARK] Step: 600 | raw: 0/18 (eos 3) | sampling: 0/18 (meaningful 18, eos 3, digits 0.139, repeat 0.796) | Duration: 18.3s (12.329x step) | Peak +0.000 GB | training\core_fix\benchmarks\benchmark_step0600.json
+[CHECKPOINT] Saved: training\checkpoints\equinoxai_core_chat.pt
+Step 610/1000 | Loss: 4.4326 | LR: 0.00001980 | Grad norm: 0.5981 | Step time: 1.13s | Tokens/s: 14,108 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 921.2s
+Step 620/1000 | Loss: 4.9375 | LR: 0.00001895 | Grad norm: 0.5845 | Step time: 1.17s | Tokens/s: 13,729 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 933.2s
+Step 630/1000 | Loss: 5.0598 | LR: 0.00001811 | Grad norm: 0.5060 | Step time: 1.15s | Tokens/s: 13,911 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 945.3s
+Step 640/1000 | Loss: 4.5877 | LR: 0.00001727 | Grad norm: 0.5481 | Step time: 1.15s | Tokens/s: 13,879 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 956.8s
+Step 650/1000 | Loss: 4.5899 | LR: 0.00001645 | Grad norm: 0.4833 | Step time: 1.20s | Tokens/s: 13,385 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 968.4s
+Step 660/1000 | Loss: 4.7396 | LR: 0.00001563 | Grad norm: 0.5698 | Step time: 1.13s | Tokens/s: 14,208 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 979.8s
+Step 670/1000 | Loss: 4.8300 | LR: 0.00001483 | Grad norm: 0.5304 | Step time: 1.10s | Tokens/s: 14,483 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 991.2s
+Step 680/1000 | Loss: 4.8244 | LR: 0.00001404 | Grad norm: 0.5446 | Step time: 1.19s | Tokens/s: 13,483 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 1002.7s
+Step 690/1000 | Loss: 4.5538 | LR: 0.00001326 | Grad norm: 0.5307 | Step time: 1.09s | Tokens/s: 14,674 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 1013.8s
+Step 700/1000 | Loss: 4.7792 | LR: 0.00001250 | Grad norm: 0.4867 | Step time: 1.09s | Tokens/s: 14,715 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 1024.7s
+Step 710/1000 | Loss: 4.3933 | LR: 0.00001175 | Grad norm: 0.5064 | Step time: 1.09s | Tokens/s: 14,707 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 1035.6s
+Step 720/1000 | Loss: 4.8542 | LR: 0.00001102 | Grad norm: 0.5008 | Step time: 1.09s | Tokens/s: 14,669 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 1046.5s
+Step 730/1000 | Loss: 4.4704 | LR: 0.00001031 | Grad norm: 0.5240 | Step time: 1.09s | Tokens/s: 14,671 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 1057.4s
+Step 740/1000 | Loss: 4.7671 | LR: 0.00000961 | Grad norm: 0.4858 | Step time: 1.26s | Tokens/s: 12,667 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 1068.8s
+Step 750/1000 | Loss: 4.7488 | LR: 0.00000893 | Grad norm: 0.5178 | Step time: 1.18s | Tokens/s: 13,542 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 1080.6s
+Step 760/1000 | Loss: 4.7952 | LR: 0.00000827 | Grad norm: 0.5083 | Step time: 1.17s | Tokens/s: 13,642 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 1092.3s
+Step 770/1000 | Loss: 4.8731 | LR: 0.00000763 | Grad norm: 0.4829 | Step time: 1.17s | Tokens/s: 13,619 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 1104.0s
+Step 780/1000 | Loss: 4.8086 | LR: 0.00000702 | Grad norm: 0.4629 | Step time: 1.17s | Tokens/s: 13,635 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 1115.8s
+Step 790/1000 | Loss: 4.8059 | LR: 0.00000642 | Grad norm: 0.5047 | Step time: 1.17s | Tokens/s: 13,725 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 1127.5s
+Step 800/1000 | Loss: 4.7223 | LR: 0.00000585 | Grad norm: 0.5185 | Step time: 1.19s | Tokens/s: 13,406 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 1139.2s
+
+[VALIDATION] Step: 800 | Train Loss: 4.7223 | Overall Validation Loss: 5.5578 | Macro Validation Loss: 5.4600
+  [turkish_general_knowledge] loss 5.2422 | ppl 189.1 | acc 19.477% | tokens 200000
+  [coding_programming] loss 5.9940 | ppl 401 | acc 20.089% | tokens 200000
+  [mathematics_logic] loss 3.9154 | ppl 50.17 | acc 29.833% | tokens 198632
+  [science_technology] loss 5.4648 | ppl 236.2 | acc 18.143% | tokens 200000
+  [qa_chat] loss 5.0528 | ppl 156.5 | acc 23.191% | tokens 135176
+  [technical_explanations] loss 5.7458 | ppl 312.9 | acc 17.337% | tokens 200000
+  [english_other_languages] loss 6.8050 | ppl 902.4 | acc 13.236% | tokens 200000
+[BEST MODEL] Saved: training\checkpoints\equinoxai_core_chat_best.pt (macro=5.4600)
+[refined-step800] FAIL daily_greeting (1. Günlük sohbet) — 96 tok, 1.05s, repeat=0.9462
+   Evet, sonra sonra sonra sonra sonra sonra sonra sonra sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra
+[refined-step800] FAIL turkish_quality (2. Türkçe dil kalitesi) — 96 tok, 0.76s, repeat=0.9677
+   Evet, sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonr
+[refined-step800] FAIL context (3. Bağlamı koruma) — 96 tok, 0.871s, repeat=0.9462
+   Evet, sonra sonra sonra sonra sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, s
+[refined-step800] FAIL knowledge (4. Genel bilgi) — 96 tok, 0.77s, repeat=0.9677
+   Evet, sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonr
+[refined-step800] FAIL math (5. Matematik) — 96 tok, 0.768s, repeat=1.0
+   2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 =
+[refined-step800] FAIL logic (6. Mantık) — 4 tok, 0.028s, repeat=0.0
+   Evet.
+[refined-step800] FAIL python (7. Python) — 4 tok, 0.029s, repeat=0.0
+   Evet.
+[refined-step800] FAIL javascript (8. JavaScript) — 96 tok, 0.791s, repeat=0.9462
+   Evet, sonra sonra sonra sonra sonra sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, so
+[refined-step800] FAIL html_css (9. HTML/CSS) — 4 tok, 0.028s, repeat=0.0
+   Evet.
+[refined-step800] FAIL science (10. Bilim ve teknoloji) — 96 tok, 0.827s, repeat=0.9462
+   Evet, sonra sonra sonra sonra sonra sonra sonra sonra sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra
+[refined-step800] FAIL instruction (11. Talimat takibi) — 96 tok, 0.815s, repeat=0.957
+   Evet, sonra sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra
+[refined-step800] FAIL summary (12. Özetleme) — 96 tok, 0.883s, repeat=0.9355
+   Birleşiksel bir kopya, bir kopya, bir kopya, bir kopya, bir kopya, bir kopya, bir kopya, bir kopya, bir şekilde, bir kopya, bir şekilde, bir kopya, bir kopya, bir kopya, bir kopya, bir bir bir bir kopya, bir bir bir bir 
+[refined-step800] FAIL translation (13. Çeviri) — 96 tok, 0.793s, repeat=0.8817
+   Evet, kopya, bu nedenle, bu nedenle, bu nedenle, bu nedenle, bu nedenle, bir kopya, bir kopya, bir kopya, bir kopya, bir kopya, bir kopya, bir kopya, bir kopya, bir kopya, bir kopya, bir şekilde, bir kopya, bir kopya, bi
+[refined-step800] FAIL short_answer (14. Kısa cevap) — 96 tok, 0.815s, repeat=0.957
+   10 = 10 = 10 = 10 = 10 = 10 = 10 = 10 = 10 = 10 = 10 = 10 = 10 = 20 = 10 = 10 = 10 = 10 = 10 = 10 = 10 = 10 = 10 = 10 =
+[refined-step800] FAIL long_answer (15. Uzun açıklama) — 96 tok, 0.78s, repeat=0.914
+   Evet, sonra, sonra, sonra, kopya, bu nedenle, bu nedenle, bu, bu, bu, bu nedenle, bu nedenle, bu nedenle, bu nedenle, bu nedenle, bu nedenle, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu nedenle, bu, bu, bu, bu, bu, bu, bu
+[refined-step800] FAIL honesty (16. Bilmediğini söyleme) — 96 tok, 0.783s, repeat=0.9785
+   10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step800] FAIL repetition (17. Tekrarlama kontrolü) — 96 tok, 0.784s, repeat=0.9032
+   Evet, bir kopya, bir şekilde, bir şekilde, bir şekilde, bir şekilde, bir şekilde, bir şekilde, bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir b
+[refined-step800] FAIL completion (18. EOS / cevap tamamlama) — 96 tok, 0.781s, repeat=0.957
+   Evet, bir şekilde, bir şekilde, bir şekilde, bir şekilde, bir şekilde, bir şekilde, bir şekilde, bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir
+[refined-step800] PASS daily_greeting (1. Günlük sohbet) — 11 tok, 0.076s, repeat=0.0
+   Kısa bir alışkanlık ve karıştır.
+[refined-step800] PASS turkish_quality (2. Türkçe dil kalitesi) — 8 tok, 0.056s, repeat=0.0
+   Kısa bir alışkanlık.
+[refined-step800] FAIL context (3. Bağlamı koruma) — 49 tok, 0.41s, repeat=0.0
+   Kısa bir sınıflar ve bir işe yayı ve tuz, birim, bir işe yavaşça daha iyi bir ürünleri daha sonra birkaç saatlerinde bir bir kısmı daha fazla bir süresi, sıcak.
+[refined-step800] FAIL knowledge (4. Genel bilgi) — 14 tok, 0.096s, repeat=0.0
+   Kısa bir alışkanlık yapmak ve işe yay.
+[refined-step800] FAIL math (5. Matematik) — 54 tok, 0.391s, repeat=0.1176
+   212 = 4 × 10 = 2 + 2 = 3 + 7145 = 10 = 36 cm ve 6 = 6 = 2. Sonra. ⏎  ⏎ Problem 4.
+[refined-step800] FAIL logic (6. Mantık) — 49 tok, 0.368s, repeat=0.0
+   Kısa bir alışkanlık yapmak ve işe yayı sağlar. Yüzde de önemli bir işlevi kullanma ve en büyük bir kâye bir önbellek ve iki iki katı daha daha uzunluk.
+[refined-step800] FAIL python (7. Python) — 23 tok, 0.159s, repeat=0.0
+   Kısa bir alışkanlıkdır. ⏎ Özet: Hayır. Yüzde de kullanılabilir.
+[refined-step800] FAIL javascript (8. JavaScript) — 20 tok, 0.139s, repeat=0.0
+   Kısa bir alışkanlık yapmak ve işe yayı ve tuz" yap.
+[refined-step800] FAIL html_css (9. HTML/CSS) — 23 tok, 0.157s, repeat=0.0
+   Kısa bir alışkanlık önemli. ⏎ Özet: Evet. Yüzde de kullanılabilir.
+[refined-step800] FAIL science (10. Bilim ve teknoloji) — 14 tok, 0.096s, repeat=0.0
+   Kısa bir alışkanlık yapmak ve işe yay.
+[refined-step800] FAIL instruction (11. Talimat takibi) — 11 tok, 0.076s, repeat=0.0
+   Kısa bir alışkanlık ve karıştır.
+[refined-step800] FAIL summary (12. Özetleme) — 49 tok, 0.411s, repeat=0.1304
+   Kısa bir diğer işe, birim sistemi ve bu nedenle yer alanlara kullanımlanan bir önbelleğin, önbellek ve daha sonra, önbellek ve iki iki katıdır. Sonra.
+[refined-step800] FAIL translation (13. Çeviri) — 49 tok, 0.364s, repeat=0.0
+   Kısa bir sınıfların ve işe yayıbbi yedek için kullanılmaktadır. ⏎ Yarıyla en büyük bir kâye, önbellek ve iki iki katıdır. Sonra.
+[refined-step800] FAIL short_answer (14. Kısa cevap) — 96 tok, 0.829s, repeat=0.2581
+   Kısa birim 50'dir. ⏎ Çözüm: Yüzde 30 lira.1000 + 10 lira olur. Yüzde 400 = 20,0000 × 10000 = 60 = 20 = 00 × 20 × 1000 = 10/10 liradır. ⏎  ⏎ Problem 200 ×
+[refined-step800] PASS long_answer (15. Uzun açıklama) — 49 tok, 0.344s, repeat=0.0
+   Kısa bir sınıfların ve işe yayıbbi, yani birim, bir işlevi kullanma ve en büyük bir kâye, önbellek ve iki iki katıdır. Sonra.
+[refined-step800] FAIL honesty (16. Bilmediğini söyleme) — 18 tok, 0.123s, repeat=0.3333
+   Kısa birim 500000000 lira olur.
+[refined-step800] PASS repetition (17. Tekrarlama kontrolü) — 49 tok, 0.353s, repeat=0.0
+   Kısa bir diğer işe, bir bir işe yayıbbi, tek birim, bir işlevi kullanma ve en büyük bir kâye bir önbellek ve iki iki katıdır. Sonra.
+[refined-step800] PASS completion (18. EOS / cevap tamamlama) — 35 tok, 0.241s, repeat=0.0
+   Kısa bir sını artarın. Kısa bir bir yer alanımlar. ⏎ Bilirse, bu türleri en büyük bir kısıdır.
+[BENCHMARK] Step: 800 | raw: 0/18 (eos 3) | sampling: 0/18 (meaningful 18, eos 3, digits 0.111, repeat 0.789) | Duration: 18.3s (12.266x step) | Peak +0.000 GB | training\core_fix\benchmarks\benchmark_step0800.json
+[CHECKPOINT] Saved: training\checkpoints\equinoxai_core_chat.pt
+Step 810/1000 | Loss: 5.0241 | LR: 0.00000530 | Grad norm: 0.5037 | Step time: 1.16s | Tokens/s: 13,773 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 1225.5s
+Step 820/1000 | Loss: 4.7925 | LR: 0.00000477 | Grad norm: 0.5607 | Step time: 1.12s | Tokens/s: 14,276 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 1237.3s
+Step 830/1000 | Loss: 4.6025 | LR: 0.00000427 | Grad norm: 0.4930 | Step time: 1.11s | Tokens/s: 14,422 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 1248.7s
+Step 840/1000 | Loss: 4.6003 | LR: 0.00000380 | Grad norm: 0.4985 | Step time: 1.15s | Tokens/s: 13,893 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 1260.6s
+Step 850/1000 | Loss: 4.6428 | LR: 0.00000335 | Grad norm: 0.4772 | Step time: 1.17s | Tokens/s: 13,717 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 1272.2s
+Step 860/1000 | Loss: 4.6457 | LR: 0.00000293 | Grad norm: 0.4994 | Step time: 1.15s | Tokens/s: 13,858 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 1283.9s
+Step 870/1000 | Loss: 4.8134 | LR: 0.00000253 | Grad norm: 0.5115 | Step time: 1.16s | Tokens/s: 13,758 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 1295.3s
+Step 880/1000 | Loss: 4.6774 | LR: 0.00000216 | Grad norm: 0.5024 | Step time: 1.13s | Tokens/s: 14,194 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 1306.7s
+Step 890/1000 | Loss: 4.9949 | LR: 0.00000182 | Grad norm: 0.4872 | Step time: 1.14s | Tokens/s: 13,979 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 1318.0s
+Step 900/1000 | Loss: 4.6494 | LR: 0.00000151 | Grad norm: 0.4536 | Step time: 1.14s | Tokens/s: 13,981 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 1329.5s
+Step 910/1000 | Loss: 4.8791 | LR: 0.00000122 | Grad norm: 0.4752 | Step time: 1.15s | Tokens/s: 13,912 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 1341.0s
+Step 920/1000 | Loss: 5.0871 | LR: 0.00000097 | Grad norm: 0.4928 | Step time: 1.17s | Tokens/s: 13,650 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 1352.6s
+Step 930/1000 | Loss: 5.0234 | LR: 0.00000074 | Grad norm: 0.5029 | Step time: 1.22s | Tokens/s: 13,076 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 1364.4s
+Step 940/1000 | Loss: 4.8145 | LR: 0.00000055 | Grad norm: 0.4973 | Step time: 1.15s | Tokens/s: 13,929 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 1376.1s
+Step 950/1000 | Loss: 4.5698 | LR: 0.00000038 | Grad norm: 0.4953 | Step time: 1.10s | Tokens/s: 14,609 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 1387.5s
+Step 960/1000 | Loss: 4.7394 | LR: 0.00000024 | Grad norm: 0.5028 | Step time: 1.22s | Tokens/s: 13,086 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 1398.8s
+Step 970/1000 | Loss: 4.7324 | LR: 0.00000014 | Grad norm: 0.4618 | Step time: 1.13s | Tokens/s: 14,191 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 1410.8s
+Step 980/1000 | Loss: 4.2888 | LR: 0.00000006 | Grad norm: 0.4753 | Step time: 1.14s | Tokens/s: 14,020 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 1422.1s
+Step 990/1000 | Loss: 4.4653 | LR: 0.00000002 | Grad norm: 0.4871 | Step time: 1.19s | Tokens/s: 13,496 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 1433.7s
+Step 1000/1000 | Loss: 4.6383 | LR: 0.00000000 | Grad norm: 0.5059 | Step time: 1.12s | Tokens/s: 14,310 | GPU util: ?% | GPU alloc: 2.56 GB | GPU peak: 8.00 GB | Elapsed: 1445.0s
+
+[VALIDATION] Step: 1000 | Train Loss: 4.6383 | Overall Validation Loss: 5.5526 | Macro Validation Loss: 5.4548
+  [turkish_general_knowledge] loss 5.2371 | ppl 188.1 | acc 19.465% | tokens 200000
+  [coding_programming] loss 5.9886 | ppl 398.8 | acc 20.046% | tokens 200000
+  [mathematics_logic] loss 3.9075 | ppl 49.77 | acc 29.839% | tokens 198632
+  [science_technology] loss 5.4595 | ppl 235 | acc 18.222% | tokens 200000
+  [qa_chat] loss 5.0488 | ppl 155.8 | acc 23.203% | tokens 135176
+  [technical_explanations] loss 5.7418 | ppl 311.6 | acc 17.439% | tokens 200000
+  [english_other_languages] loss 6.8002 | ppl 898 | acc 13.276% | tokens 200000
+[BEST MODEL] Saved: training\checkpoints\equinoxai_core_chat_best.pt (macro=5.4548)
+[refined-step1000] FAIL daily_greeting (1. Günlük sohbet) — 96 tok, 1.038s, repeat=0.9462
+   Evet, sonra sonra sonra sonra sonra sonra sonra sonra sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra
+[refined-step1000] FAIL turkish_quality (2. Türkçe dil kalitesi) — 96 tok, 0.984s, repeat=0.9462
+   Evet, sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra, sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra son
+[refined-step1000] FAIL context (3. Bağlamı koruma) — 96 tok, 0.867s, repeat=0.9462
+   Evet, sonra sonra sonra sonra sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, s
+[refined-step1000] FAIL knowledge (4. Genel bilgi) — 96 tok, 0.805s, repeat=0.9677
+   Evet, sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonr
+[refined-step1000] FAIL math (5. Matematik) — 96 tok, 0.761s, repeat=1.0
+   2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 = 2 =
+[refined-step1000] FAIL logic (6. Mantık) — 4 tok, 0.027s, repeat=0.0
+   Evet.
+[refined-step1000] FAIL python (7. Python) — 4 tok, 0.028s, repeat=0.0
+   Evet.
+[refined-step1000] FAIL javascript (8. JavaScript) — 96 tok, 0.77s, repeat=0.9462
+   Evet, sonra sonra sonra sonra sonra sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, so
+[refined-step1000] FAIL html_css (9. HTML/CSS) — 4 tok, 0.028s, repeat=0.0
+   Evet.
+[refined-step1000] FAIL science (10. Bilim ve teknoloji) — 96 tok, 0.852s, repeat=0.9462
+   Evet, sonra sonra sonra sonra sonra sonra sonra sonra sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra, sonra
+[refined-step1000] FAIL instruction (11. Talimat takibi) — 96 tok, 0.82s, repeat=0.9677
+   Evet, sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonr
+[refined-step1000] FAIL summary (12. Özetleme) — 96 tok, 0.895s, repeat=0.9247
+   Birleşiksel bir kopya, bir şekilde, bir şekilde, bir kopya, bir kopya, bir kopya, bir kopya, bir kopya, bir kopya, bir şekilde, bir kopya, bir şekilde, bir kopya, bir kopya, bir bir bir bir bir bir bir bir bir bir bir bi
+[refined-step1000] FAIL translation (13. Çeviri) — 96 tok, 0.85s, repeat=0.871
+   Evet, kopya, sonra, sonra, bu, bu, bu nedenle, bu nedenle, bu nedenle, bu nedenle, bu nedenle, bu nedenle, bu nedenle, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, b
+[refined-step1000] FAIL short_answer (14. Kısa cevap) — 96 tok, 0.868s, repeat=0.957
+   10 = 10 = 10 = 10 = 10 = 10 = 10 = 10 = 10 = 10 = 10 = 10 = 10 = 20 = 10 = 10 = 10 = 10 = 10 = 10 = 10 = 10 = 10 = 10 =
+[refined-step1000] FAIL long_answer (15. Uzun açıklama) — 96 tok, 0.816s, repeat=0.914
+   Evet, sonra, sonra, sonra, kopya, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu, bu
+[refined-step1000] FAIL honesty (16. Bilmediğini söyleme) — 96 tok, 0.788s, repeat=0.9785
+   10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step1000] FAIL repetition (17. Tekrarlama kontrolü) — 96 tok, 0.788s, repeat=0.9032
+   Evet, bir kopya, bir şekilde, bir şekilde, bir şekilde, bir şekilde, bir şekilde, bir şekilde, bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir b
+[refined-step1000] FAIL completion (18. EOS / cevap tamamlama) — 96 tok, 0.781s, repeat=0.957
+   Evet, bir şekilde, bir şekilde, bir şekilde, bir şekilde, bir şekilde, bir şekilde, bir şekilde, bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir
+[refined-step1000] PASS daily_greeting (1. Günlük sohbet) — 11 tok, 0.079s, repeat=0.0
+   Kısa bir alışkanlık ve karıştır.
+[refined-step1000] PASS turkish_quality (2. Türkçe dil kalitesi) — 8 tok, 0.055s, repeat=0.0
+   Kısa bir alışkanlık.
+[refined-step1000] FAIL context (3. Bağlamı koruma) — 25 tok, 0.189s, repeat=0.0
+   Kısa bir alışkanlık yapmak etkili. ⏎ İstanbul ve tuz, birim, bir ürünler.
+[refined-step1000] FAIL knowledge (4. Genel bilgi) — 14 tok, 0.094s, repeat=0.0
+   Kısa bir alışkanlık yapmak ve işe yay.
+[refined-step1000] FAIL math (5. Matematik) — 54 tok, 0.393s, repeat=0.1176
+   212 = 4 × 10 = 2 + 2 = 3 + 7145 = 10 = 36 cm ve 6 = 6 = 2. Sonra. ⏎  ⏎ Problem 4.
+[refined-step1000] FAIL logic (6. Mantık) — 8 tok, 0.058s, repeat=0.0
+   Kısa bir alışkanlık.
+[refined-step1000] FAIL python (7. Python) — 23 tok, 0.165s, repeat=0.0
+   Kısa bir alışkanlıkdır. ⏎ Özet: Hayır. Yüzde de kullanılabilir.
+[refined-step1000] FAIL javascript (8. JavaScript) — 33 tok, 0.237s, repeat=0.0
+   Kısa bir alışkanlık yapmak ve işe yayı sağlar. Yüzde de önemli bir işe zorunma ve en azaltır.
+[refined-step1000] FAIL html_css (9. HTML/CSS) — 8 tok, 0.058s, repeat=0.0
+   Kısa bir alışkanlık.
+[refined-step1000] FAIL science (10. Bilim ve teknoloji) — 14 tok, 0.096s, repeat=0.0
+   Kısa bir alışkanlık yapmak ve işe yay.
+[refined-step1000] PASS instruction (11. Talimat takibi) — 8 tok, 0.054s, repeat=0.0
+   Kısa bir alışkanlık.
+[refined-step1000] FAIL summary (12. Özetleme) — 49 tok, 0.408s, repeat=0.1304
+   Kısa bir diğer işe, birim sistemi ve bu nedenle daha daha sonra, bir yapılar ve her bir yapılar, önbellek ve daha sonra, önbellek ve iki iki katıdır. Sonra.
+[refined-step1000] FAIL translation (13. Çeviri) — 49 tok, 0.362s, repeat=0.0
+   Kısa bir sınıfların ve işe yayıbbi yedek için kullanılmaktadır. ⏎ Ank ve bu, sonra kâye, önbellek ve iki iki katıdır. Sonra.
+[refined-step1000] FAIL short_answer (14. Kısa cevap) — 96 tok, 0.807s, repeat=0.3548
+   Kısa birim 50'dir. ⏎ Çözüm: Yüzde 30 lira.1000 + 10 lira olur. Yüzde 400 = 20,0000 × 10000 = 60 = 20 = 00 × 20 × 100 = 20,10 = 20 = 6 × 30
+[refined-step1000] PASS long_answer (15. Uzun açıklama) — 49 tok, 0.348s, repeat=0.0
+   Kısa bir alışkanlık ve birim ve kopya ve tuz" yapım, bir işlevi kullanma ve en büyük bir kâye, önbellek ve iki iki katıdır. Sonra.
+[refined-step1000] FAIL honesty (16. Bilmediğini söyleme) — 18 tok, 0.124s, repeat=0.3333
+   Kısa birim 500000000 lira olur.
+[refined-step1000] PASS repetition (17. Tekrarlama kontrolü) — 49 tok, 0.364s, repeat=0.0
+   Kısa bir sınıfların ve işe yayıbbi, yani birim, bir işlevi kullanma ve en büyük bir kâye, önbellek ve iki iki katıdır. Sonra.
+[refined-step1000] PASS completion (18. EOS / cevap tamamlama) — 35 tok, 0.253s, repeat=0.0
+   Kısa bir alışkanlık yapmak ve işe yaygın olarak adını kullanımlerini, daha kısa birim ve en büyük bir kısıdır.
+[BENCHMARK] Step: 1000 | raw: 0/18 (eos 3) | sampling: 0/18 (meaningful 18, eos 3, digits 0.111, repeat 0.787) | Duration: 18.2s (12.152x step) | Peak +0.000 GB | training\core_fix\benchmarks\benchmark_step1000.json
+[CHECKPOINT] Saved: training\checkpoints\equinoxai_core_chat.pt
+
+========== STAGE SUMMARY ==========
+start_step: 0
+end_step: 1000
+completed_optimizer_steps: 1000
+train_loss: 4.925797681570053
+validation_loss: 5.5526430749487785
+learning_rate: 0.0
+stage_time_seconds: 1518.2365698814392
+avg_step_seconds: 1.5182365698814393
+tokens_per_second: 10538.542093772288
+peak_gpu_gb: 7.995766639709473
+benchmark_seconds_total: 93.75899999999999
+benchmark_peak_increase_gb: 0.0
+benchmark_reports: [{'step': 200, 'seconds': 19.973, 'step_time_ratio': 14.006, 'cuda_peak_increase_gb': 0.0, 'raw': {'passed': 1, 'meaningful': 18, 'eos_hits': 10, 'avg_digits': 0.1482, 'avg_repeat': 0.4313}, 'sampling': {'passed': 1, 'meaningful': 18, 'eos_hits': 10, 'avg_digits': 0.1482, 'avg_repeat': 0.4313}, 'json': 'training\\core_fix\\benchmarks\\benchmark_step0200.json'}, {'step': 400, 'seconds': 19.03, 'step_time_ratio': 12.897, 'cuda_peak_increase_gb': 0.0, 'raw': {'passed': 1, 'meaningful': 18, 'eos_hits': 5, 'avg_digits': 0.1123, 'avg_repeat': 0.6929}, 'sampling': {'passed': 1, 'meaningful': 18, 'eos_hits': 5, 'avg_digits': 0.1123, 'avg_repeat': 0.6929}, 'json': 'training\\core_fix\\benchmarks\\benchmark_step0400.json'}, {'step': 600, 'seconds': 18.267, 'step_time_ratio': 12.329, 'cuda_peak_increase_gb': 0.0, 'raw': {'passed': 0, 'meaningful': 18, 'eos_hits': 3, 'avg_digits': 0.1389, 'avg_repeat': 0.7957}, 'sampling': {'passed': 0, 'meaningful': 18, 'eos_hits': 3, 'avg_digits': 0.1389, 'avg_repeat': 0.7957}, 'json': 'training\\core_fix\\benchmarks\\benchmark_step0600.json'}, {'step': 800, 'seconds': 18.293, 'step_time_ratio': 12.266, 'cuda_peak_increase_gb': 0.0, 'raw': {'passed': 0, 'meaningful': 18, 'eos_hits': 3, 'avg_digits': 0.1111, 'avg_repeat': 0.7891}, 'sampling': {'passed': 0, 'meaningful': 18, 'eos_hits': 3, 'avg_digits': 0.1111, 'avg_repeat': 0.7891}, 'json': 'training\\core_fix\\benchmarks\\benchmark_step0800.json'}, {'step': 1000, 'seconds': 18.196, 'step_time_ratio': 12.152, 'cuda_peak_increase_gb': 0.0, 'raw': {'passed': 0, 'meaningful': 18, 'eos_hits': 3, 'avg_digits': 0.1111, 'avg_repeat': 0.7873}, 'sampling': {'passed': 0, 'meaningful': 18, 'eos_hits': 3, 'avg_digits': 0.1111, 'avg_repeat': 0.7873}, 'json': 'training\\core_fix\\benchmarks\\benchmark_step1000.json'}]
+checkpoint: training\checkpoints\equinoxai_core_chat.pt
+{
+  "step": 1000,
+  "timestamp": "2026-12-05 13:40:22",
+  "device": "cuda",
+  "checkpoint": "training\\checkpoints\\equinoxai_core_chat.pt",
+  "train_loss_last_stage": 4.925797681570053,
+  "overall_validation": {
+    "loss": 5.555530603027344,
+    "perplexity": 258.66417610982154,
+    "accuracy": 0.19685,
+    "tokens": 20000,
+    "windows": 20
+  },
+  "per_category_validation": {
+    "turkish_general_knowledge": {
+      "loss": 5.3734216796875,
+      "perplexity": 215.59931884578896,
+      "accuracy": 0.1827,
+      "tokens": 10000,
+      "windows": 10
+    },
+    "coding_programming": {
+      "loss": 6.199290625,
+      "perplexity": 492.3996211917546,
+      "accuracy": 0.1758,
+      "tokens": 10000,
+      "windows": 10
+    },
+    "mathematics_logic": {
+      "loss": 3.916113330078125,
+      "perplexity": 50.204935072261335,
+      "accuracy": 0.2998,
+      "tokens": 10000,
+      "windows": 10
+    },
+    "science_technology": {
+      "loss": 5.3440205078125,
+      "perplexity": 209.3527247806992,
+      "accuracy": 0.2066,
+      "tokens": 10000,
+      "windows": 10
+    },
+    "qa_chat": {
+      "loss": 5.35523388671875,
+      "perplexity": 211.71348753557922,
+      "accuracy": 0.2087,
+      "tokens": 10000,
+      "windows": 10
+    },
+    "technical_explanations": {
+      "loss": 5.7381078125,
+      "perplexity": 310.4763753035675,
+      "accuracy": 0.1737,
+      "tokens": 10000,
+      "windows": 10
+    },
+    "english_other_languages": {
+      "loss": 6.690976220703125,
+      "perplexity": 805.1078315655681,
+      "accuracy": 0.1375,
+      "tokens": 10000,
+      "windows": 10
+    }
+  },
+  "validation_loss_change_vs_previous": 0.5380364624023439,
+  "finite": true,
+  "generation": [
+    {
+      "name": "turkish_capital",
+      "language": "tr",
+      "prompt": "Türkiye'nin başkenti neresidir?",
+      "prompt_text": "Kullanıcı: Türkiye'nin başkenti neresidir?\nEquinoxAI:",
+      "completion": " Kısa bir alışkanlık yapmak ve işe yay.",
+      "expected": "ankara",
+      "passed": false,
+      "detail": ""
+    },
+    {
+      "name": "turkish_water",
+      "language": "tr",
+      "prompt": "Suyun kimyasal formülü nedir?",
+      "prompt_text": "Kullanıcı: Suyun kimyasal formülü nedir?\nEquinoxAI:",
+      "completion": " Kısa bir alışkanlık yapmak ve işe yay.",
+      "expected": "h2o",
+      "passed": false,
+      "detail": ""
+    },
+    {
+      "name": "math_product",
+      "language": "math",
+      "prompt": "12 x 8 =",
+      "prompt_text": "Kullanıcı: 12 x 8 =\nEquinoxAI:",
+      "completion": " 212 = 4 - 1. 7: 12: 3 2 = 45 = 14 = 36.\nÇözüm: 20: 4 = 4: 4.",
+      "expected": "96",
+      "passed": false,
+      "detail": ""
+    },
+    {
+      "name": "python_add",
+      "language": "python",
+      "prompt": "def topla(a, b):\n    return ",
+      "prompt_text": "Kullanıcı: def topla(a, b):\n    return\nEquinoxAI:",
+      "completion": " Kısa bir, 5 + 3) = 7: 12: 3, 714, 3, 4, 6.\nÇözüm: 20: , 14: 4 ve 0, 3 + ",
+      "expected": null,
+      "passed": false,
+      "detail": "unmatched ')' (<unknown>, line 2)"
+    },
+    {
+      "name": "javascript_add",
+      "language": "javascript",
+      "prompt": "function topla(a, b) {\n    return ",
+      "prompt_text": "Kullanıcı: function topla(a, b) {\n    return\nEquinoxAI:",
+      "completion": " Kısa bir, 5 + 3) = x = 4 = 1/3, 71, 2 + 4 = 3,1, 6 = 6 = 4. Sonra. 7, 1, 1, 2 =",
+      "expected": null,
+      "passed": false,
+      "detail": "C:\\Users\\musab\\AppData\\Local\\Temp\\tmpwsl8eq3k.js:2\n    return  Kısa bir, 5 + 3) = x = 4 = 1/3, 71, 2 + 4 = 3,1, 6 = 6 = 4. Sonra. 7, 1, 1, 2 =\n                 ^^^\n\nSyntaxError: Unexpected identifier 'bir'\n    at wrapSafe (node:internal/modules/cjs/loader:1861:18)\n    at checkSyntax (node:internal/m"
+    }
+  ],
+  "generation_summary": {
+    "passed": 0,
+    "failed": 5,
+    "skipped": 0
+  },
+  "memorization": {
+    "ngram_size": 10,
+    "generated_ngrams": 27,
+    "matched_ngrams": 0,
+    "overlap": 0.0,
+    "per_prompt": [
+      {
+        "name": "turkish_capital",
+        "ngrams": 0,
+        "matched": 0
+      },
+      {
+        "name": "turkish_water",
+        "ngrams": 0,
+        "matched": 0
+      },
+      {
+        "name": "math_product",
+        "ngrams": 6,
+        "matched": 0
+      },
+      {
+        "name": "python_add",
+        "ngrams": 9,
+        "matched": 0
+      },
+      {
+        "name": "javascript_add",
+        "ngrams": 12,
+        "matched": 0
+      }
+    ],
+    "caveat": "Korpus tüm split'leri içerir; bu bir ezber göstergesidir, kesin kanıt değildir."
+  },
+  "checkpoint_integrity": {
+    "latest": {
+      "path": "training\\checkpoints\\equinoxai_core_chat.pt",
+      "size_mb": 1670.1582479476929,
+      "keys": [
+        "bad_evals",
+        "best_macro_val_loss",
+        "best_val_loss",
+        "config",
+        "last_val_loss",
+        "macro_val_loss",
+        "model",
+        "optimizer",
+        "optimizer_step",
+        "rng",
+        "scaler",
+        "scheduler",
+        "scheduler_total_steps",
+        "step"
+      ],
+      "step": 1000,
+      "optimizer_step": 1000,
+      "has_optimizer": true,
+      "has_scheduler": true,
+      "has_rng": true,
+      "max_seq_len": 1000,
+      "parameters": 145930752,
+      "all_weights_finite": true
+    },
+    "best": {
+      "path": "training\\checkpoints\\equinoxai_core_chat_best.pt",
+      "size_mb": 1670.1597166061401,
+      "keys": [
+        "bad_evals",
+        "best_macro_val_loss",
+        "best_val_loss",
+        "config",
+        "last_val_loss",
+        "macro_val_loss",
+        "model",
+        "optimizer",
+        "optimizer_step",
+        "rng",
+        "scaler",
+        "scheduler",
+        "scheduler_total_steps",
+        "step"
+      ],
+      "step": 1000,
+      "optimizer_step": 1000,
+      "has_optimizer": true,
+      "has_scheduler": true,
+      "has_rng": true,
+      "max_seq_len": 1000,
+      "parameters": 145930752,
+      "all_weights_finite": true
+    }
+  },
+  "elapsed_seconds": 7.638002395629883
+}
+
+========== TRAINING FINISHED ==========
+Final step: 1000
+Best validation loss: 5.5526
+Training duration: 1542.60 seconds
+Peak GPU memory: 8.00 GB
+Latest checkpoint: training\checkpoints\equinoxai_core_chat.pt
+Best checkpoint: training\checkpoints\equinoxai_core_chat_best.pt
+
+EquinoxAI training process completed.

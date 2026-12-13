@@ -1,0 +1,2 @@
+Train cat counts: {}
+Valid cats: {'qa_chat': 1673, 'general_knowledge': 1268, 'mathematics_logic': 2432, 'coding_programming': 1259, 'science_technology': 1538, 'instruction_following': 1068, 'english_translation': 884, 'technical_explanations': 892}

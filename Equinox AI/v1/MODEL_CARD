@@ -1,0 +1,92 @@
+# EquinoxAI v1 Model Card
+
+## Model Information
+
+- **Model Name**: equinoxai_k3_chat_b_best
+- **Version**: 1.0 (Experimental Release)
+- **Model Type**: Decoder-only Transformer for Turkish language modeling
+- **Release Stage**: K3 Stage B (second-stage refinement)
+
+## Architecture
+
+- **Tokenizer**: EquinoxaiTokenizer (vocab size 248,077, PAD=248044, BOS=248045, EOS=248046)
+- **Embedding dimension (d_model)**: 512
+- **Number of layers**: 6
+- **Number of attention heads**: 8
+- **Feed-forward dimension**: 2048
+- **Maximum sequence length**: 1,000
+- **Tied embeddings**: Yes (lm_head weight tied with embedding)
+- **Activation function**: GELU
+- **Attention mechanism**: Causal self-attention with SDPA
+
+## Training Details
+
+- **Initialization**: Stage A best checkpoint (`equinoxai_k3_chat_a_best.pt`)
+- **Training duration**: 200 optimizer steps
+- **Loss function**: Cross-entropy with label smoothing
+- **Optimizer**: AdamW with weight decay 0.01
+- **Learning rate schedule**: Cosine decay from 2e-5, 10 warmup steps, horizon 200
+- **Batch size**: 2 sequences × 8 accumulation = effective batch 16
+- **Precision**: BF16 mixed precision (RTX 5060 Ti)
+- **Gradient clipping**: 1.0
+- **Training steps config**: 
+  - FIRST_STAGE_STEPS = 1000 (initial K1/K2 training)
+  - RESUME_STAGE_STEPS = 200 (Stage B refinement)
+  - SCHEDULER_TOTAL_STEPS = 1000
+
+## Performance Metrics
+
+### Validation Loss
+
+- **Best macro validation loss**: 5.8151
+- **Overall validation loss**: 5.8844
+- **Perplexity**: 359.37
+- **Token accuracy**: 17.73%
+
+### Generation Benchmark (18 prompts, T=0.8, top-k=40)
+
+- **Prompts passed**: 7/18
+- **EOS hits**: 10/18
+- **Meaningful responses**: 15/18
+- **Average tokens generated**: ~52.6
+- **Average repeat rate**: 0.0433
+
+### Per-Category Validation Loss
+
+- turkish_general_knowledge: 5.665
+- coding_programming: 6.195
+- mathematics_logic: 4.379
+- science_technology: 5.836
+- qa_chat: 5.626
+- technical_explanations: 6.106
+- english_other_languages: 6.899
+
+## Constraints
+
+- **Maximum input length**: 1,000 tokens (config.MAX_SEQ_LEN)
+- **Maximum output length**: 60 tokens (default generation)
+- **Temperature**: 0.8 (default for generation)
+- **Top-k**: 40 (default for generation)
+- **EOS token**: ID 248046
+- **Device**: CUDA-enabled GPU recommended (BF16 support), CPU fallback available
+- **Memory**: ~4GB VRAM for inference (145.93M parameters)
+
+## Ethical Considerations
+
+- Training data includes Wikipedia (CC BY-SA 4.0) and project-internal content
+- Model generates Turkish text; no explicit multilingual capability beyond English category
+- Generation may produce repetitive or nonsensical output; beam search or increased top-k can mitigate some issues
+- 7/18 prompts pass the benchmark; performance is moderate for a first experimental release
+- No safety fine-tuning applied; user discretion advised for open-ended generation
+
+## Citation
+
+```bibtex
+@misc{equinoxai2026_model,
+  title={EquinoxAI v1 Model Card: equinoxai_k3_chat_b_best},
+  author={EquinoxAI Community},
+  howpublished={\url{https://huggingface.co/EquinoxAI}},
+  year={2026},
+  note={K3 Stage B experimental release, 145.9M parameters}
+}
+```

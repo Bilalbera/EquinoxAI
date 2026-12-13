@@ -1,0 +1,1955 @@
+{
+  "generated_at": "2026-12-05 14:51:15",
+  "device": "cuda",
+  "checkpoint": {
+    "all_checkpoints": [
+      {
+        "file": "equinoxai_core_chat2.pt",
+        "size": 1751288163,
+        "mtime": "2026-12-05 14:04",
+        "sha256": "9bb2d86b6bb44226fdb0740bb8d56c17ab2ba3d655aa9133c2935c4d3be8b421",
+        "step": 400,
+        "optimizer_step": 400,
+        "scheduler_total_steps": 400,
+        "best_macro_val_loss": 5.4480357718319254,
+        "macro_val_loss": 5.4480357718319254,
+        "has_optimizer": true,
+        "has_scheduler": true,
+        "has_scaler": false,
+        "has_rng": true,
+        "config": {
+          "vocab_size": 248077,
+          "d_model": 512,
+          "n_layers": 6,
+          "n_heads": 8,
+          "ffn_dim": 2048,
+          "max_seq_len": 1000,
+          "dropout": 0.1,
+          "tie_embeddings": true,
+          "batch_size": 2,
+          "grad_accum_steps": 8
+        },
+        "embedding_shape": [
+          248077,
+          512
+        ],
+        "lm_head_is_embedding": true
+      },
+      {
+        "file": "equinoxai_core_chat2_best.pt",
+        "size": 1751289703,
+        "mtime": "2026-12-05 14:04",
+        "sha256": "e2fc772ee219239c4892a50ce27f582fb2e563be501660ff845559244c9f1638",
+        "step": 400,
+        "optimizer_step": 400,
+        "scheduler_total_steps": 400,
+        "best_macro_val_loss": 5.4480357718319254,
+        "macro_val_loss": 5.4480357718319254,
+        "has_optimizer": true,
+        "has_scheduler": true,
+        "has_scaler": false,
+        "has_rng": true,
+        "config": {
+          "vocab_size": 248077,
+          "d_model": 512,
+          "n_layers": 6,
+          "n_heads": 8,
+          "ffn_dim": 2048,
+          "max_seq_len": 1000,
+          "dropout": 0.1,
+          "tie_embeddings": true,
+          "batch_size": 2,
+          "grad_accum_steps": 8
+        },
+        "embedding_shape": [
+          248077,
+          512
+        ],
+        "lm_head_is_embedding": true
+      },
+      {
+        "file": "equinoxai_core_chat.pt",
+        "size": 1751287855,
+        "mtime": "2026-12-05 13:39",
+        "sha256": "189c47e88336384031d9cf81e509a3770c26913491efe334b5e248e2a9c5ced5",
+        "step": 1000,
+        "optimizer_step": 1000,
+        "scheduler_total_steps": 1000,
+        "best_macro_val_loss": 5.454777125635465,
+        "macro_val_loss": 5.454777125635465,
+        "has_optimizer": true,
+        "has_scheduler": true,
+        "has_scaler": false,
+        "has_rng": true,
+        "config": {
+          "vocab_size": 248077,
+          "d_model": 512,
+          "n_layers": 6,
+          "n_heads": 8,
+          "ffn_dim": 2048,
+          "max_seq_len": 1000,
+          "dropout": 0.1,
+          "tie_embeddings": true,
+          "batch_size": 2,
+          "grad_accum_steps": 8
+        },
+        "embedding_shape": [
+          248077,
+          512
+        ],
+        "lm_head_is_embedding": true
+      },
+      {
+        "file": "equinoxai_core_chat_best.pt",
+        "size": 1751289395,
+        "mtime": "2026-12-05 13:39",
+        "sha256": "db452aa643f26c5991ac99c40fe48a38d42d04e1112cef5ad19f2d55166f35bf",
+        "step": 1000,
+        "optimizer_step": 1000,
+        "scheduler_total_steps": 1000,
+        "best_macro_val_loss": 5.454777125635465,
+        "macro_val_loss": 5.454777125635465,
+        "has_optimizer": true,
+        "has_scheduler": true,
+        "has_scaler": false,
+        "has_rng": true,
+        "config": {
+          "vocab_size": 248077,
+          "d_model": 512,
+          "n_layers": 6,
+          "n_heads": 8,
+          "ffn_dim": 2048,
+          "max_seq_len": 1000,
+          "dropout": 0.1,
+          "tie_embeddings": true,
+          "batch_size": 2,
+          "grad_accum_steps": 8
+        },
+        "embedding_shape": [
+          248077,
+          512
+        ],
+        "lm_head_is_embedding": true
+      },
+      {
+        "file": "equinoxai_k3_chat_b_best.pt",
+        "size": 1751289523,
+        "mtime": "2026-12-04 20:39",
+        "sha256": "6db31d0a60e055a9da8ed592fb3e674e17c771351f7fc3a6d4d9d7ebee5734a7",
+        "step": 50,
+        "optimizer_step": 50,
+        "scheduler_total_steps": 200,
+        "best_macro_val_loss": 5.844832921262984,
+        "macro_val_loss": 5.844832921262984,
+        "has_optimizer": true,
+        "has_scheduler": true,
+        "has_scaler": false,
+        "has_rng": true,
+        "config": {
+          "vocab_size": 248077,
+          "d_model": 512,
+          "n_layers": 6,
+          "n_heads": 8,
+          "ffn_dim": 2048,
+          "max_seq_len": 1000,
+          "dropout": 0.1,
+          "tie_embeddings": true,
+          "batch_size": 2,
+          "grad_accum_steps": 8
+        },
+        "embedding_shape": [
+          248077,
+          512
+        ],
+        "lm_head_is_embedding": true
+      },
+      {
+        "file": "equinoxai_k3_chat_a.pt",
+        "size": 1751287855,
+        "mtime": "2026-12-04 18:50",
+        "sha256": "ab45694cd8da0d5d5feaa36eb712ac584977690b0fb4d7bd460c1ac40aaf15f2",
+        "step": 200,
+        "optimizer_step": 200,
+        "scheduler_total_steps": 200,
+        "best_macro_val_loss": 5.864795181473982,
+        "macro_val_loss": 5.864795181473982,
+        "has_optimizer": true,
+        "has_scheduler": true,
+        "has_scaler": false,
+        "has_rng": true,
+        "config": {
+          "vocab_size": 248077,
+          "d_model": 512,
+          "n_layers": 6,
+          "n_heads": 8,
+          "ffn_dim": 2048,
+          "max_seq_len": 1000,
+          "dropout": 0.1,
+          "tie_embeddings": true,
+          "batch_size": 2,
+          "grad_accum_steps": 8
+        },
+        "embedding_shape": [
+          248077,
+          512
+        ],
+        "lm_head_is_embedding": true
+      },
+      {
+        "file": "equinoxai_k3_chat_a_best.pt",
+        "size": 1751289395,
+        "mtime": "2026-12-04 18:50",
+        "sha256": "a6155719499ef2a4d5565108a8717a95fdc099356f081fd30bb18d41489add7b",
+        "step": 200,
+        "optimizer_step": 200,
+        "scheduler_total_steps": 200,
+        "best_macro_val_loss": 5.864795181473982,
+        "macro_val_loss": 5.864795181473982,
+        "has_optimizer": true,
+        "has_scheduler": true,
+        "has_scaler": false,
+        "has_rng": true,
+        "config": {
+          "vocab_size": 248077,
+          "d_model": 512,
+          "n_layers": 6,
+          "n_heads": 8,
+          "ffn_dim": 2048,
+          "max_seq_len": 1000,
+          "dropout": 0.1,
+          "tie_embeddings": true,
+          "batch_size": 2,
+          "grad_accum_steps": 8
+        },
+        "embedding_shape": [
+          248077,
+          512
+        ],
+        "lm_head_is_embedding": true
+      },
+      {
+        "file": "equinoxai_k2_v2.pt",
+        "size": 1751286623,
+        "mtime": "2026-12-03 20:33",
+        "sha256": "3cd45e1693875c8645f6e1c9870f34537551cb9f8c67b65ceef8740196d81a22",
+        "step": 200,
+        "optimizer_step": 200,
+        "scheduler_total_steps": 200,
+        "best_macro_val_loss": 5.944766506247289,
+        "macro_val_loss": 5.944766506247289,
+        "has_optimizer": true,
+        "has_scheduler": true,
+        "has_scaler": false,
+        "has_rng": true,
+        "config": {
+          "vocab_size": 248077,
+          "d_model": 512,
+          "n_layers": 6,
+          "n_heads": 8,
+          "ffn_dim": 2048,
+          "max_seq_len": 1000,
+          "dropout": 0.1,
+          "tie_embeddings": true,
+          "batch_size": 2,
+          "grad_accum_steps": 8
+        },
+        "embedding_shape": [
+          248077,
+          512
+        ],
+        "lm_head_is_embedding": true
+      },
+      {
+        "file": "equinoxai_k2_v2_best.pt",
+        "size": 1751288227,
+        "mtime": "2026-12-03 20:33",
+        "sha256": "6255c79aefd684d345d25df4025899a0afef0a3731e444f1f23fb2078f505bb0",
+        "step": 200,
+        "optimizer_step": 200,
+        "scheduler_total_steps": 200,
+        "best_macro_val_loss": 5.944766506247289,
+        "macro_val_loss": 5.944766506247289,
+        "has_optimizer": true,
+        "has_scheduler": true,
+        "has_scaler": false,
+        "has_rng": true,
+        "config": {
+          "vocab_size": 248077,
+          "d_model": 512,
+          "n_layers": 6,
+          "n_heads": 8,
+          "ffn_dim": 2048,
+          "max_seq_len": 1000,
+          "dropout": 0.1,
+          "tie_embeddings": true,
+          "batch_size": 2,
+          "grad_accum_steps": 8
+        },
+        "embedding_shape": [
+          248077,
+          512
+        ],
+        "lm_head_is_embedding": true
+      },
+      {
+        "file": "equinoxai_k1_v2.pt",
+        "size": 1751286559,
+        "mtime": "2026-12-03 19:36",
+        "sha256": "3d138ca01064d327f2554e0a323c41bec19272271a9da663b85afa51a0f6e237",
+        "step": 1000,
+        "optimizer_step": 1000,
+        "scheduler_total_steps": 1000,
+        "best_macro_val_loss": 6.089163752157979,
+        "macro_val_loss": 6.089163752157979,
+        "has_optimizer": true,
+        "has_scheduler": true,
+        "has_scaler": false,
+        "has_rng": true,
+        "config": {
+          "vocab_size": 248077,
+          "d_model": 512,
+          "n_layers": 6,
+          "n_heads": 8,
+          "ffn_dim": 2048,
+          "max_seq_len": 1000,
+          "dropout": 0.1,
+          "tie_embeddings": true,
+          "batch_size": 2,
+          "grad_accum_steps": 8
+        },
+        "embedding_shape": [
+          248077,
+          512
+        ],
+        "lm_head_is_embedding": true
+      },
+      {
+        "file": "equinoxai_k1_v2_best.pt",
+        "size": 1751288163,
+        "mtime": "2026-12-03 19:36",
+        "sha256": "1d0df096fad4ed303b7a90950af234bc6bd26ffed3fe682d7ad678dc5357c0d7",
+        "step": 1000,
+        "optimizer_step": 1000,
+        "scheduler_total_steps": 1000,
+        "best_macro_val_loss": 6.089163752157979,
+        "macro_val_loss": 6.089163752157979,
+        "has_optimizer": true,
+        "has_scheduler": true,
+        "has_scaler": false,
+        "has_rng": true,
+        "config": {
+          "vocab_size": 248077,
+          "d_model": 512,
+          "n_layers": 6,
+          "n_heads": 8,
+          "ffn_dim": 2048,
+          "max_seq_len": 1000,
+          "dropout": 0.1,
+          "tie_embeddings": true,
+          "batch_size": 2,
+          "grad_accum_steps": 8
+        },
+        "embedding_shape": [
+          248077,
+          512
+        ],
+        "lm_head_is_embedding": true
+      },
+      {
+        "file": "equinoxai_k3_turnstop.pt",
+        "size": 1158957847,
+        "mtime": "2026-12-02 11:27"
+      },
+      {
+        "file": "equinoxai_k3_turnstop_best.pt",
+        "size": 1158959323,
+        "mtime": "2026-12-02 11:19"
+      },
+      {
+        "file": "equinoxai_k3_repair.pt",
+        "size": 1158957103,
+        "mtime": "2026-12-01 22:07"
+      },
+      {
+        "file": "equinoxai_k3_repair_best.pt",
+        "size": 1158958643,
+        "mtime": "2026-12-01 21:51"
+      },
+      {
+        "file": "equinoxai_k3_masked.pt",
+        "size": 1158957167,
+        "mtime": "2026-12-01 18:44"
+      },
+      {
+        "file": "equinoxai_k3_masked_best.pt",
+        "size": 1158958707,
+        "mtime": "2026-12-01 18:21"
+      },
+      {
+        "file": "equinoxai_k3_refined.pt",
+        "size": 1158957475,
+        "mtime": "2026-11-30 19:10"
+      },
+      {
+        "file": "equinoxai_k3_refined_best.pt",
+        "size": 1158959015,
+        "mtime": "2026-11-30 18:44"
+      },
+      {
+        "file": "equinoxai_k3.pt",
+        "size": 1158955011,
+        "mtime": "2026-11-30 10:53"
+      },
+      {
+        "file": "equinoxai_k3_best.pt",
+        "size": 1158956487,
+        "mtime": "2026-11-30 01:10"
+      },
+      {
+        "file": "equinoxai_k2.pt",
+        "size": 1158954947,
+        "mtime": "2026-11-29 23:14"
+      },
+      {
+        "file": "equinoxai_k2_best.pt",
+        "size": 1158956551,
+        "mtime": "2026-11-29 23:02"
+      },
+      {
+        "file": "equinoxai_k1_2000.pt",
+        "size": 1158952327,
+        "mtime": "2026-11-28 16:26"
+      },
+      {
+        "file": "equinoxai_k1_best.pt",
+        "size": 1158952391,
+        "mtime": "2026-11-28 16:06"
+      },
+      {
+        "file": "equinoxai.pt",
+        "size": 1158949863,
+        "mtime": "2026-11-28 14:25"
+      },
+      {
+        "file": "equinoxai_best.pt",
+        "size": 1158951403,
+        "mtime": "2026-11-28 14:25"
+      }
+    ],
+    "chat_py_default": {
+      "path": "C:\\Users\\musab\\OneDrive\\Belgeler\\VisualStudioCode\\EquinoxAI\\Equinox AI\\v1\\training\\checkpoints\\equinoxai_core_chat_best.pt",
+      "sha256": "db452aa643f26c5991ac99c40fe48a38d42d04e1112cef5ad19f2d55166f35bf",
+      "size": 1751289395,
+      "step": 1000
+    },
+    "report_identities": {
+      "eval_core1000.json": {
+        "checkpoint": "training/checkpoints/equinoxai_core_chat.pt",
+        "sha256": "189c47e88336384031d9cf81e509a3770c26913491efe334b5e248e2a9c5ced5",
+        "step": 1000,
+        "macro": 5.454777125635465
+      },
+      "eval_corebest.json": {
+        "checkpoint": "training/checkpoints/equinoxai_core_chat_best.pt",
+        "sha256": "db452aa643f26c5991ac99c40fe48a38d42d04e1112cef5ad19f2d55166f35bf",
+        "step": 1000,
+        "macro": 5.454777125635465
+      },
+      "eval_core2.json": {
+        "checkpoint": "training/checkpoints/equinoxai_core_chat2_best.pt",
+        "sha256": "e2fc772ee219239c4892a50ce27f582fb2e563be501660ff845559244c9f1638",
+        "step": 400,
+        "macro": 5.4480357718319254
+      },
+      "eval_stageB.json": {
+        "checkpoint": "training/checkpoints/equinoxai_k3_chat_b_best.pt",
+        "sha256": "6db31d0a60e055a9da8ed592fb3e674e17c771351f7fc3a6d4d9d7ebee5734a7",
+        "step": 50,
+        "macro": 5.849410524246477
+      }
+    },
+    "report_expected_sha": {
+      "stageB_report": "8241cbcc5f1365f81adfc94794988960ae33bd760e99d245a826bf33eeec876c",
+      "stageB_disk": "6db31d0a60e055a9da8ed592fb3e674e17c771351f7fc3a6d4d9d7ebee5734a7"
+    },
+    "tokenizer_vocab": 248077,
+    "vocab_compat": [
+      {
+        "file": "equinoxai_core_chat2.pt",
+        "embedding_vocab": 248077,
+        "tokenizer_vocab": 248077,
+        "match": true
+      },
+      {
+        "file": "equinoxai_core_chat2_best.pt",
+        "embedding_vocab": 248077,
+        "tokenizer_vocab": 248077,
+        "match": true
+      },
+      {
+        "file": "equinoxai_core_chat.pt",
+        "embedding_vocab": 248077,
+        "tokenizer_vocab": 248077,
+        "match": true
+      },
+      {
+        "file": "equinoxai_core_chat_best.pt",
+        "embedding_vocab": 248077,
+        "tokenizer_vocab": 248077,
+        "match": true
+      },
+      {
+        "file": "equinoxai_k3_chat_b_best.pt",
+        "embedding_vocab": 248077,
+        "tokenizer_vocab": 248077,
+        "match": true
+      },
+      {
+        "file": "equinoxai_k3_chat_a.pt",
+        "embedding_vocab": 248077,
+        "tokenizer_vocab": 248077,
+        "match": true
+      },
+      {
+        "file": "equinoxai_k3_chat_a_best.pt",
+        "embedding_vocab": 248077,
+        "tokenizer_vocab": 248077,
+        "match": true
+      },
+      {
+        "file": "equinoxai_k2_v2.pt",
+        "embedding_vocab": 248077,
+        "tokenizer_vocab": 248077,
+        "match": true
+      },
+      {
+        "file": "equinoxai_k2_v2_best.pt",
+        "embedding_vocab": 248077,
+        "tokenizer_vocab": 248077,
+        "match": true
+      },
+      {
+        "file": "equinoxai_k1_v2.pt",
+        "embedding_vocab": 248077,
+        "tokenizer_vocab": 248077,
+        "match": true
+      },
+      {
+        "file": "equinoxai_k1_v2_best.pt",
+        "embedding_vocab": 248077,
+        "tokenizer_vocab": 248077,
+        "match": true
+      }
+    ],
+    "latest_mtime": "equinoxai_core_chat2.pt"
+  },
+  "dataset": {
+    "total": {
+      "tokens": 1524543,
+      "supervised_tokens": 1503665,
+      "chat_tokens": 337653,
+      "assistant_tokens": 38130,
+      "user_tokens": 12869,
+      "chat_documents": 546,
+      "plain_documents": 795
+    },
+    "per_category": {
+      "turkish_general_knowledge": {
+        "documents": 202,
+        "tokens": 420167,
+        "supervised_tokens": 420167,
+        "chat_documents": 0,
+        "plain_documents": 202,
+        "assistant_tokens": 0,
+        "user_tokens": 0,
+        "share_of_tokens": 0.2756,
+        "supervised_ratio": 1.0,
+        "mean_length": 2080.0,
+        "median_length": 2280.0,
+        "max_length": 3217,
+        "over_1024_tokens": 186
+      },
+      "coding_programming": {
+        "documents": 95,
+        "tokens": 101045,
+        "supervised_tokens": 99720,
+        "chat_documents": 56,
+        "plain_documents": 39,
+        "assistant_tokens": 1986,
+        "user_tokens": 822,
+        "share_of_tokens": 0.0663,
+        "supervised_ratio": 0.9869,
+        "mean_length": 1063.6,
+        "median_length": 74,
+        "max_length": 6476,
+        "over_1024_tokens": 35
+      },
+      "mathematics_logic": {
+        "documents": 91,
+        "tokens": 18251,
+        "supervised_tokens": 16334,
+        "chat_documents": 71,
+        "plain_documents": 20,
+        "assistant_tokens": 1729,
+        "user_tokens": 1254,
+        "share_of_tokens": 0.012,
+        "supervised_ratio": 0.895,
+        "mean_length": 200.6,
+        "median_length": 53,
+        "max_length": 873,
+        "over_1024_tokens": 0
+      },
+      "science_technology": {
+        "documents": 184,
+        "tokens": 364909,
+        "supervised_tokens": 364909,
+        "chat_documents": 0,
+        "plain_documents": 184,
+        "assistant_tokens": 0,
+        "user_tokens": 0,
+        "share_of_tokens": 0.2394,
+        "supervised_ratio": 1.0,
+        "mean_length": 1983.2,
+        "median_length": 2110.5,
+        "max_length": 2778,
+        "over_1024_tokens": 173
+      },
+      "qa_chat": {
+        "documents": 404,
+        "tokens": 53249,
+        "supervised_tokens": 35862,
+        "chat_documents": 404,
+        "plain_documents": 0,
+        "assistant_tokens": 33781,
+        "user_tokens": 10673,
+        "share_of_tokens": 0.0349,
+        "supervised_ratio": 0.6735,
+        "mean_length": 131.8,
+        "median_length": 77.0,
+        "max_length": 762,
+        "over_1024_tokens": 0
+      },
+      "technical_explanations": {
+        "documents": 107,
+        "tokens": 165108,
+        "supervised_tokens": 164859,
+        "chat_documents": 15,
+        "plain_documents": 92,
+        "assistant_tokens": 634,
+        "user_tokens": 120,
+        "share_of_tokens": 0.1083,
+        "supervised_ratio": 0.9985,
+        "mean_length": 1543.1,
+        "median_length": 1862,
+        "max_length": 2706,
+        "over_1024_tokens": 81
+      },
+      "english_other_languages": {
+        "documents": 258,
+        "tokens": 401814,
+        "supervised_tokens": 401814,
+        "chat_documents": 0,
+        "plain_documents": 258,
+        "assistant_tokens": 0,
+        "user_tokens": 0,
+        "share_of_tokens": 0.2636,
+        "supervised_ratio": 1.0,
+        "mean_length": 1557.4,
+        "median_length": 1615.0,
+        "max_length": 2664,
+        "over_1024_tokens": 243
+      }
+    },
+    "qa_assistant_share_of_chat_tokens": 0.7599,
+    "exact_duplicates": [],
+    "exact_duplicate_count": 0,
+    "near_duplicate_count": 4,
+    "near_duplicates": [
+      {
+        "category": "mathematics_logic",
+        "file": "core_train.jsonl",
+        "line": 18,
+        "of": "core_train.jsonl:3",
+        "jaccard": 1.0
+      },
+      {
+        "category": "mathematics_logic",
+        "file": "core_train.jsonl",
+        "line": 26,
+        "of": "core_train.jsonl:4",
+        "jaccard": 1.0
+      },
+      {
+        "category": "mathematics_logic",
+        "file": "core_validation.jsonl",
+        "line": 1,
+        "of": "core_train.jsonl:2",
+        "jaccard": 1.0
+      },
+      {
+        "category": "mathematics_logic",
+        "file": "core_validation.jsonl",
+        "line": 2,
+        "of": "core_train.jsonl:11",
+        "jaccard": 1.0
+      }
+    ],
+    "issues": {},
+    "issue_examples": [],
+    "effective_sampling": {
+      "turkish_general_knowledge": {
+        "weight": 0.18,
+        "raw_tokens": 420167,
+        "weighted_share_of_sampling": 0.18,
+        "weight_over_natural_share": 0.65
+      },
+      "coding_programming": {
+        "weight": 0.16,
+        "raw_tokens": 101045,
+        "weighted_share_of_sampling": 0.16,
+        "weight_over_natural_share": 2.41
+      },
+      "mathematics_logic": {
+        "weight": 0.08,
+        "raw_tokens": 18251,
+        "weighted_share_of_sampling": 0.08,
+        "weight_over_natural_share": 6.68
+      },
+      "science_technology": {
+        "weight": 0.16,
+        "raw_tokens": 364909,
+        "weighted_share_of_sampling": 0.16,
+        "weight_over_natural_share": 0.67
+      },
+      "qa_chat": {
+        "weight": 0.2,
+        "raw_tokens": 53249,
+        "weighted_share_of_sampling": 0.2,
+        "weight_over_natural_share": 5.73
+      },
+      "technical_explanations": {
+        "weight": 0.1,
+        "raw_tokens": 165108,
+        "weighted_share_of_sampling": 0.1,
+        "weight_over_natural_share": 0.92
+      },
+      "english_other_languages": {
+        "weight": 0.12,
+        "raw_tokens": 401814,
+        "weighted_share_of_sampling": 0.12,
+        "weight_over_natural_share": 0.46
+      }
+    }
+  },
+  "tokenizer": {
+    "fingerprint": {
+      "fingerprint_version": "tokenizer-fingerprint-v1",
+      "tokenizer_sha256": "2495c99f8cb85c286c11867e4dc49852dfa02c7efa696a3dcafc1a216b498f8e",
+      "vocab_size": 248077,
+      "pad_id": 248044,
+      "eos_id": 248046,
+      "bos_id": 248045
+    },
+    "special_ids": {
+      "<|endoftext|>": 248044,
+      "<|im_start|>": 248045,
+      "<|im_end|>": 248046
+    },
+    "samples": [
+      {
+        "text": "Selam, nasılsın?",
+        "ids": [
+          37748,
+          308,
+          11,
+          16637,
+          3649,
+          4577,
+          15642,
+          30
+        ],
+        "count": 8,
+        "pieces": [
+          "Sel",
+          "am",
+          ",",
+          " nas",
+          "ı",
+          "ls",
+          "ın",
+          "?"
+        ],
+        "decoded": "Selam, nasılsın?",
+        "roundtrip": true,
+        "has_replacement_char": false,
+        "unknown_pieces": [],
+        "bytes_per_token": 2.25
+      },
+      {
+        "text": "Türkiye'nin başkenti Ankara'dır.",
+        "ids": [
+          51,
+          5021,
+          91918,
+          42336,
+          258,
+          45000,
+          74,
+          21698,
+          67866,
+          4035,
+          28277,
+          13
+        ],
+        "count": 12,
+        "pieces": [
+          "T",
+          "ür",
+          "kiye",
+          "'n",
+          "in",
+          " baş",
+          "k",
+          "enti",
+          " Ankara",
+          "'d",
+          "ır",
+          "."
+        ],
+        "decoded": "Türkiye'nin başkenti Ankara'dır.",
+        "roundtrip": true,
+        "has_replacement_char": false,
+        "unknown_pieces": [],
+        "bytes_per_token": 2.92
+      },
+      {
+        "text": "25 × 48 = 1200",
+        "ids": [
+          17,
+          20,
+          23985,
+          220,
+          19,
+          23,
+          283,
+          220,
+          16,
+          17,
+          15,
+          15
+        ],
+        "count": 12,
+        "pieces": [
+          "2",
+          "5",
+          " ×",
+          " ",
+          "4",
+          "8",
+          " =",
+          " ",
+          "1",
+          "2",
+          "0",
+          "0"
+        ],
+        "decoded": "25 × 48 = 1200",
+        "roundtrip": true,
+        "has_replacement_char": false,
+        "unknown_pieces": [],
+        "bytes_per_token": 1.25
+      },
+      {
+        "text": "def topla(a, b): return a + b",
+        "ids": [
+          727,
+          310,
+          54644,
+          2784,
+          11,
+          292,
+          1590,
+          460,
+          264,
+          478,
+          292
+        ],
+        "count": 11,
+        "pieces": [
+          "def",
+          " to",
+          "pla",
+          "(a",
+          ",",
+          " b",
+          "):",
+          " return",
+          " a",
+          " +",
+          " b"
+        ],
+        "decoded": "def topla(a, b): return a + b",
+        "roundtrip": true,
+        "has_replacement_char": false,
+        "unknown_pieces": [],
+        "bytes_per_token": 2.64
+      },
+      {
+        "text": "Su molekülünün formülü H2O'dur.",
+        "ids": [
+          35255,
+          33504,
+          162257,
+          195509,
+          1304,
+          202874,
+          462,
+          17,
+          46,
+          4035,
+          322,
+          13
+        ],
+        "count": 12,
+        "pieces": [
+          "Su",
+          " mole",
+          "kül",
+          "ünün",
+          " form",
+          "ülü",
+          " H",
+          "2",
+          "O",
+          "'d",
+          "ur",
+          "."
+        ],
+        "decoded": "Su molekülünün formülü H2O'dur.",
+        "roundtrip": true,
+        "has_replacement_char": false,
+        "unknown_pieces": [],
+        "bytes_per_token": 3.0
+      },
+      {
+        "text": "The cat is sleeping under the table.",
+        "ids": [
+          760,
+          7993,
+          369,
+          20479,
+          1172,
+          279,
+          1898,
+          13
+        ],
+        "count": 8,
+        "pieces": [
+          "The",
+          " cat",
+          " is",
+          " sleeping",
+          " under",
+          " the",
+          " table",
+          "."
+        ],
+        "decoded": "The cat is sleeping under the table.",
+        "roundtrip": true,
+        "has_replacement_char": false,
+        "unknown_pieces": [],
+        "bytes_per_token": 4.5
+      }
+    ],
+    "turkish_vs_ascii": [
+      {
+        "turkish": "Türkiye'nin başkenti Ankara'dır.",
+        "turkish_tokens": 12,
+        "ascii": "Turkiye'nin baskenti Ankara'dir.",
+        "ascii_tokens": 11
+      },
+      {
+        "turkish": "çğıöşü ÇĞİÖŞÜ",
+        "turkish_tokens": 11,
+        "ascii": "cgiosu CGIOSU",
+        "ascii_tokens": 6
+      }
+    ]
+  },
+  "format": {
+    "training_text": "Kullanıcı: Merhaba.\nEquinoxAI: Merhaba! Nasılsın?",
+    "inference_prompt": "Kullanıcı: Merhaba.\nEquinoxAI:",
+    "inference_prefix_of_training": true,
+    "inference_ids": [
+      42,
+      39763,
+      82599,
+      25,
+      8490,
+      10259,
+      64,
+      13,
+      198,
+      23734,
+      3204,
+      14252,
+      40,
+      25
+    ],
+    "inference_decoded": "Kullanıcı: Merhaba.\nEquinoxAI:",
+    "first_ids": [
+      42,
+      39763,
+      82599,
+      25,
+      8490,
+      10259
+    ],
+    "first_tokens": [
+      "K",
+      "ullan",
+      "ıcı",
+      ":",
+      " Mer",
+      "hab"
+    ],
+    "starts_with_bos": false,
+    "starts_with_pad": false,
+    "prompt_ends_with_space": false,
+    "length": 14,
+    "training_prefix_matches": true,
+    "mask": {
+      "tokens": [
+        {
+          "id": 42,
+          "token": "K",
+          "keep": false
+        },
+        {
+          "id": 39763,
+          "token": "ullan",
+          "keep": false
+        },
+        {
+          "id": 82599,
+          "token": "ıcı",
+          "keep": false
+        },
+        {
+          "id": 25,
+          "token": ":",
+          "keep": false
+        },
+        {
+          "id": 8490,
+          "token": " Mer",
+          "keep": false
+        },
+        {
+          "id": 10259,
+          "token": "hab",
+          "keep": false
+        },
+        {
+          "id": 64,
+          "token": "a",
+          "keep": false
+        },
+        {
+          "id": 13,
+          "token": ".",
+          "keep": false
+        },
+        {
+          "id": 198,
+          "token": "\n",
+          "keep": true
+        },
+        {
+          "id": 23734,
+          "token": "Equ",
+          "keep": false
+        },
+        {
+          "id": 3204,
+          "token": "ino",
+          "keep": false
+        },
+        {
+          "id": 14252,
+          "token": "xA",
+          "keep": false
+        },
+        {
+          "id": 40,
+          "token": "I",
+          "keep": false
+        },
+        {
+          "id": 25,
+          "token": ":",
+          "keep": false
+        },
+        {
+          "id": 8490,
+          "token": " Mer",
+          "keep": true
+        },
+        {
+          "id": 10259,
+          "token": "hab",
+          "keep": true
+        },
+        {
+          "id": 64,
+          "token": "a",
+          "keep": true
+        },
+        {
+          "id": 0,
+          "token": "!",
+          "keep": true
+        },
+        {
+          "id": 36956,
+          "token": " Nas",
+          "keep": true
+        },
+        {
+          "id": 3649,
+          "token": "ı",
+          "keep": true
+        },
+        {
+          "id": 4577,
+          "token": "ls",
+          "keep": true
+        },
+        {
+          "id": 15642,
+          "token": "ın",
+          "keep": true
+        },
+        {
+          "id": 30,
+          "token": "?",
+          "keep": true
+        },
+        {
+          "id": 248046,
+          "token": "",
+          "keep": true
+        }
+      ],
+      "keep_count": 11,
+      "total": 24,
+      "kept_text": "\n Merhaba! Nasılsın?",
+      "masked_text": "Kullanıcı: Merhaba.EquinoxAI:"
+    },
+    "eos": {
+      "id": 248046,
+      "appears_in_prompt": false,
+      "target_tail_ids": [
+        15642,
+        30,
+        248046
+      ],
+      "chat_py_prompt_matches_encode_prompt": true
+    },
+    "pad_usage": "PAD (=<|endoftext|>) yalnizca padding icin; loss maskesi -100 ile devre disi."
+  },
+  "conditioning": {
+    "per_prompt": [
+      {
+        "question": "Selam",
+        "prompt_tokens": 12,
+        "entropy_nats": 6.9,
+        "max_prob": 0.040262,
+        "top10": [
+          {
+            "id": 10114,
+            "token": " Ev",
+            "prob": 0.040262
+          },
+          {
+            "id": 198,
+            "token": "\n",
+            "prob": 0.031356
+          },
+          {
+            "id": 32909,
+            "token": " Ö",
+            "prob": 0.02855
+          },
+          {
+            "id": 35599,
+            "token": " Bir",
+            "prob": 0.02442
+          },
+          {
+            "id": 783,
+            "token": " Y",
+            "prob": 0.019622
+          },
+          {
+            "id": 271,
+            "token": "\n\n",
+            "prob": 0.016267
+          },
+          {
+            "id": 220,
+            "token": " ",
+            "prob": 0.015767
+          },
+          {
+            "id": 11620,
+            "token": " Ol",
+            "prob": 0.015767
+          },
+          {
+            "id": 221113,
+            "token": " Kı",
+            "prob": 0.014812
+          },
+          {
+            "id": 710,
+            "token": " K",
+            "prob": 0.013486
+          }
+        ],
+        "eos_prob": 0.003864
+      },
+      {
+        "question": "Türkiye'nin başkenti neresidir?",
+        "prompt_tokens": 20,
+        "entropy_nats": 6.9716,
+        "max_prob": 0.064146,
+        "top10": [
+          {
+            "id": 10114,
+            "token": " Ev",
+            "prob": 0.064146
+          },
+          {
+            "id": 32909,
+            "token": " Ö",
+            "prob": 0.032255
+          },
+          {
+            "id": 783,
+            "token": " Y",
+            "prob": 0.022872
+          },
+          {
+            "id": 35599,
+            "token": " Bir",
+            "prob": 0.022872
+          },
+          {
+            "id": 11620,
+            "token": " Ol",
+            "prob": 0.022168
+          },
+          {
+            "id": 221113,
+            "token": " Kı",
+            "prob": 0.019563
+          },
+          {
+            "id": 17267,
+            "token": " Hay",
+            "prob": 0.017813
+          },
+          {
+            "id": 220,
+            "token": " ",
+            "prob": 0.014313
+          },
+          {
+            "id": 246641,
+            "token": " İyi",
+            "prob": 0.012243
+          },
+          {
+            "id": 417,
+            "token": " B",
+            "prob": 0.011866
+          }
+        ],
+        "eos_prob": 0.010149
+      },
+      {
+        "question": "Bir yılda kaç ay vardır?",
+        "prompt_tokens": 17,
+        "entropy_nats": 6.8847,
+        "max_prob": 0.060731,
+        "top10": [
+          {
+            "id": 10114,
+            "token": " Ev",
+            "prob": 0.060731
+          },
+          {
+            "id": 32909,
+            "token": " Ö",
+            "prob": 0.034604
+          },
+          {
+            "id": 35599,
+            "token": " Bir",
+            "prob": 0.027805
+          },
+          {
+            "id": 11620,
+            "token": " Ol",
+            "prob": 0.025316
+          },
+          {
+            "id": 783,
+            "token": " Y",
+            "prob": 0.024538
+          },
+          {
+            "id": 221113,
+            "token": " Kı",
+            "prob": 0.023783
+          },
+          {
+            "id": 17267,
+            "token": " Hay",
+            "prob": 0.018522
+          },
+          {
+            "id": 220,
+            "token": " ",
+            "prob": 0.013134
+          },
+          {
+            "id": 198,
+            "token": "\n",
+            "prob": 0.012338
+          },
+          {
+            "id": 246641,
+            "token": " İyi",
+            "prob": 0.012338
+          }
+        ],
+        "eos_prob": 0.011959
+      },
+      {
+        "question": "Python'da iki sayıyı toplayan fonksiyon yaz.",
+        "prompt_tokens": 26,
+        "entropy_nats": 6.9006,
+        "max_prob": 0.034942,
+        "top10": [
+          {
+            "id": 10114,
+            "token": " Ev",
+            "prob": 0.034942
+          },
+          {
+            "id": 198,
+            "token": "\n",
+            "prob": 0.032825
+          },
+          {
+            "id": 32909,
+            "token": " Ö",
+            "prob": 0.027213
+          },
+          {
+            "id": 35599,
+            "token": " Bir",
+            "prob": 0.024015
+          },
+          {
+            "id": 271,
+            "token": "\n\n",
+            "prob": 0.023276
+          },
+          {
+            "id": 783,
+            "token": " Y",
+            "prob": 0.01757
+          },
+          {
+            "id": 11620,
+            "token": " Ol",
+            "prob": 0.01757
+          },
+          {
+            "id": 220,
+            "token": " ",
+            "prob": 0.016505
+          },
+          {
+            "id": 221113,
+            "token": " Kı",
+            "prob": 0.015028
+          },
+          {
+            "id": 37146,
+            "token": " İ",
+            "prob": 0.014566
+          }
+        ],
+        "eos_prob": 0.00346
+      },
+      {
+        "question": "Su molekülünün formülü nedir?",
+        "prompt_tokens": 18,
+        "entropy_nats": 6.9805,
+        "max_prob": 0.061616,
+        "top10": [
+          {
+            "id": 10114,
+            "token": " Ev",
+            "prob": 0.061616
+          },
+          {
+            "id": 32909,
+            "token": " Ö",
+            "prob": 0.032981
+          },
+          {
+            "id": 35599,
+            "token": " Bir",
+            "prob": 0.026501
+          },
+          {
+            "id": 221113,
+            "token": " Kı",
+            "prob": 0.022667
+          },
+          {
+            "id": 11620,
+            "token": " Ol",
+            "prob": 0.022667
+          },
+          {
+            "id": 783,
+            "token": " Y",
+            "prob": 0.022667
+          },
+          {
+            "id": 17267,
+            "token": " Hay",
+            "prob": 0.018214
+          },
+          {
+            "id": 246641,
+            "token": " İyi",
+            "prob": 0.012133
+          },
+          {
+            "id": 220,
+            "token": " ",
+            "prob": 0.01176
+          },
+          {
+            "id": 417,
+            "token": " B",
+            "prob": 0.011398
+          }
+        ],
+        "eos_prob": 0.011047
+      }
+    ],
+    "cosine_matrix": [
+      [
+        1.0,
+        0.999486,
+        0.999376,
+        0.999819,
+        0.999442
+      ],
+      [
+        0.999486,
+        1.0,
+        0.999835,
+        0.999342,
+        0.9999
+      ],
+      [
+        0.999376,
+        0.999835,
+        1.0,
+        0.999248,
+        0.99995
+      ],
+      [
+        0.999819,
+        0.999342,
+        0.999248,
+        1.0,
+        0.99931
+      ],
+      [
+        0.999442,
+        0.9999,
+        0.99995,
+        0.99931,
+        1.0
+      ]
+    ],
+    "questions": [
+      "Selam",
+      "Türkiye'nin başkenti neresidir?",
+      "Bir yılda kaç ay vardır?",
+      "Python'da iki sayıyı toplayan fonksiyon yaz.",
+      "Su molekülünün formülü nedir?"
+    ],
+    "offdiag_mean": 0.999571,
+    "offdiag_min": 0.999248,
+    "offdiag_max": 0.99995
+  },
+  "parameters": {
+    "total": 145930752,
+    "groups": {
+      "embedding": 127015424,
+      "normalization": 13312,
+      "attention": 6303744,
+      "feed_forward": 12598272
+    },
+    "group_shares": {
+      "embedding": 0.8704,
+      "normalization": 0.0001,
+      "attention": 0.0432,
+      "feed_forward": 0.0863
+    },
+    "embedding_tokens": 248077.0,
+    "transformer_body": 18915328,
+    "transformer_body_share": 0.1296,
+    "tied_head": true,
+    "softmax": {
+      "vocab": 248077,
+      "d_model": 512,
+      "uniform_cross_entropy_nats": 12.4215,
+      "observed_val_loss_nats": 5.4548,
+      "note": "Her adimda 248.077 sinif uzerinde softmax; egitim sinyali vocab boyutuyla seyrelir."
+    }
+  },
+  "decoding": {
+    "variants": {
+      "current_T0.8_k40": {
+        "settings": {
+          "temperature": 0.8,
+          "top_k": 40
+        },
+        "mean_repeat4": 0.0318,
+        "mean_digit_share": 0.0353,
+        "eos_hits": 5,
+        "results": [
+          {
+            "question": "Selam",
+            "text": "Kısa bir alışkanlık yapmak ve işli ve dinleri ve yedek için kullanılmadan içi kullanma ve en büyük bir kâye de önbellekleri ve bir önbellek, en fazla önbellek ve en büyük bir şekilde gösterici de, çok önemli bir seç. Önce birim, evrimini oluşturulabilir.",
+            "tokens": 79,
+            "eos": true,
+            "repeat4": 0.0395,
+            "digit_share": 0.0,
+            "seconds": 2.955
+          },
+          {
+            "question": "Türkiye'nin başkenti neresidir?",
+            "text": "Kısa bir alışkanlık yapmak ve işe yay.",
+            "tokens": 14,
+            "eos": true,
+            "repeat4": 0.0,
+            "digit_share": 0.0,
+            "seconds": 0.636
+          },
+          {
+            "question": "Bir yılda kaç ay vardır?",
+            "text": "Kısa bir alışkanlık önemli.\nÖ 5 = 4 = x = 3 × 7 = 5 = 1 = 4 = 10 = 4 × 60 = 4 = 4: 4.",
+            "tokens": 54,
+            "eos": true,
+            "repeat4": 0.098,
+            "digit_share": 0.1765,
+            "seconds": 1.947
+          },
+          {
+            "question": "Python'da iki sayıyı toplayan fonksiyon yaz.",
+            "text": "Kısa bir sınıfla ve bir işlevi olan bir önbelleği için kullanılmadan daha kısa birim ve en büyük bir kâye bir önbellek ve iki iki katıdır. Sonra.",
+            "tokens": 49,
+            "eos": true,
+            "repeat4": 0.0217,
+            "digit_share": 0.0,
+            "seconds": 1.696
+          },
+          {
+            "question": "Su molekülünün formülü nedir?",
+            "text": "Kısa bir alışkanlık önemli.\nÖzel olur.",
+            "tokens": 14,
+            "eos": true,
+            "repeat4": 0.0,
+            "digit_share": 0.0,
+            "seconds": 0.587
+          }
+        ]
+      },
+      "greedy": {
+        "settings": {
+          "greedy": true
+        },
+        "mean_repeat4": 0.9273,
+        "mean_digit_share": 0.1268,
+        "eos_hits": 0,
+        "results": [
+          {
+            "question": "Selam",
+            "text": "Evet, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2",
+            "tokens": 80,
+            "eos": false,
+            "repeat4": 0.8961,
+            "digit_share": 0.3171,
+            "seconds": 2.239
+          },
+          {
+            "question": "Türkiye'nin başkenti neresidir?",
+            "text": "Evet, sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra",
+            "tokens": 80,
+            "eos": false,
+            "repeat4": 0.9481,
+            "digit_share": 0.0,
+            "seconds": 1.983
+          },
+          {
+            "question": "Bir yılda kaç ay vardır?",
+            "text": "Evet, sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra",
+            "tokens": 80,
+            "eos": false,
+            "repeat4": 0.9481,
+            "digit_share": 0.0,
+            "seconds": 1.892
+          },
+          {
+            "question": "Python'da iki sayıyı toplayan fonksiyon yaz.",
+            "text": "Evet, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3",
+            "tokens": 80,
+            "eos": false,
+            "repeat4": 0.9351,
+            "digit_share": 0.3171,
+            "seconds": 1.915
+          },
+          {
+            "question": "Su molekülünün formülü nedir?",
+            "text": "Evet, sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra, sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra sonra",
+            "tokens": 80,
+            "eos": false,
+            "repeat4": 0.9091,
+            "digit_share": 0.0,
+            "seconds": 1.935
+          }
+        ]
+      },
+      "T0.5_k40": {
+        "settings": {
+          "temperature": 0.5,
+          "top_k": 40
+        },
+        "mean_repeat4": 0.0,
+        "mean_digit_share": 0.0,
+        "eos_hits": 4,
+        "results": [
+          {
+            "question": "Selam",
+            "text": "Kısa birim, birim sistemi ve işe, bir şekilde önbelleği için kullanılır.",
+            "tokens": 23,
+            "eos": true,
+            "repeat4": 0.0,
+            "digit_share": 0.0,
+            "seconds": 0.685
+          },
+          {
+            "question": "Türkiye'nin başkenti neresidir?",
+            "text": "Kısa bir alışkanlık ve birim ve kopya ve tuzeyi.",
+            "tokens": 20,
+            "eos": true,
+            "repeat4": 0.0,
+            "digit_share": 0.0,
+            "seconds": 0.596
+          },
+          {
+            "question": "Bir yılda kaç ay vardır?",
+            "text": "Kısa bir alışkanlık ve birim ve kopya ve tuz, birim, bir ürünleri ve bu yüzden bir şekilde, sonra sonra sonra sonra bir önbellek ve iki iki katıdır.",
+            "tokens": 46,
+            "eos": true,
+            "repeat4": 0.0,
+            "digit_share": 0.0,
+            "seconds": 1.337
+          },
+          {
+            "question": "Python'da iki sayıyı toplayan fonksiyon yaz.",
+            "text": "Kısa bir sınıflar.\nKontrol: Önce bir yedek için kullanılmaktadır.\nYun ve bu, sonra ekle.\nÇözüm:\nBilimetre ve çözümlerin işe ve bu olaylar, bazıları, kopya da bir işe, bir alanı, evrimin bir sayı ve hayvan",
+            "tokens": 80,
+            "eos": false,
+            "repeat4": 0.0,
+            "digit_share": 0.0,
+            "seconds": 2.327
+          },
+          {
+            "question": "Su molekülünün formülü nedir?",
+            "text": "Kısa bir alışkanlık ve birim ve kopya ve tuz, birim, bir ürünleri ve bu yüzden bir şekilde, sonra kopya bir önbellek ve iki iki iki gün daha daha uzun birleşim.\nKontrol: Önce bir sayı ve bir şekilde kullan.",
+            "tokens": 65,
+            "eos": true,
+            "repeat4": 0.0,
+            "digit_share": 0.0,
+            "seconds": 1.881
+          }
+        ]
+      },
+      "T1.0_k40": {
+        "settings": {
+          "temperature": 1.0,
+          "top_k": 40
+        },
+        "mean_repeat4": 0.0082,
+        "mean_digit_share": 0.0,
+        "eos_hits": 5,
+        "results": [
+          {
+            "question": "Selam",
+            "text": "Kısa bir alışkanlık yapmak olan işlerine neden olan kütlein Hoca ile aynı bir araya de kullanılabilirim ve en büyük bir kâye de önbellekleri ve bir önbellek, en sayıda önbellek ve en büyük bir şekilde gösterici de, çok önemli bir seç. Önce biriminde ayıdır.",
+            "tokens": 76,
+            "eos": true,
+            "repeat4": 0.0411,
+            "digit_share": 0.0,
+            "seconds": 2.155
+          },
+          {
+            "question": "Türkiye'nin başkenti neresidir?",
+            "text": "Kısa bir alışkanlık önemli.\nÖzel olur.",
+            "tokens": 14,
+            "eos": true,
+            "repeat4": 0.0,
+            "digit_share": 0.0,
+            "seconds": 0.455
+          },
+          {
+            "question": "Bir yılda kaç ay vardır?",
+            "text": "Kısa bir alışkanlık önemli.\nÖzel olur.",
+            "tokens": 14,
+            "eos": true,
+            "repeat4": 0.0,
+            "digit_share": 0.0,
+            "seconds": 0.466
+          },
+          {
+            "question": "Python'da iki sayıyı toplayan fonksiyon yaz.",
+            "text": "Kısa bir alışkanlık yapmak olan işli ve dinleri ve yetersiz ile aynı bir araya de bu da bu nedenle en büyük mavililer de önbellekleri ve daha fazla çok daha son, sıcak.",
+            "tokens": 49,
+            "eos": true,
+            "repeat4": 0.0,
+            "digit_share": 0.0,
+            "seconds": 1.423
+          },
+          {
+            "question": "Su molekülünün formülü nedir?",
+            "text": "Kısa bir alışkanlık önemli.\nÖzel olur.",
+            "tokens": 14,
+            "eos": true,
+            "repeat4": 0.0,
+            "digit_share": 0.0,
+            "seconds": 0.489
+          }
+        ]
+      },
+      "T0.8_k20": {
+        "settings": {
+          "temperature": 0.8,
+          "top_k": 20
+        },
+        "mean_repeat4": 0.0043,
+        "mean_digit_share": 0.0,
+        "eos_hits": 5,
+        "results": [
+          {
+            "question": "Selam",
+            "text": "Kısa bir sınıfla ve bir işli ve bir şekilde önbelleği için kullanılmadan daha daha da bu nedenle en büyük bir kısıdır.",
+            "tokens": 35,
+            "eos": true,
+            "repeat4": 0.0,
+            "digit_share": 0.0,
+            "seconds": 1.03
+          },
+          {
+            "question": "Türkiye'nin başkenti neresidir?",
+            "text": "Kısa bir sınıflar ve bir işe yay.",
+            "tokens": 14,
+            "eos": true,
+            "repeat4": 0.0,
+            "digit_share": 0.0,
+            "seconds": 0.45
+          },
+          {
+            "question": "Bir yılda kaç ay vardır?",
+            "text": "Kısa bir alışkanlık yapmak ve işe yay.",
+            "tokens": 14,
+            "eos": true,
+            "repeat4": 0.0,
+            "digit_share": 0.0,
+            "seconds": 0.477
+          },
+          {
+            "question": "Python'da iki sayıyı toplayan fonksiyon yaz.",
+            "text": "Kısa bir sınıfla ve bir işlevi olan bir önbelleği için kullanılmadan daha daha uzunlu bir şifre ekleyici bir önbellek ve iki iki katıdır. Sonra.",
+            "tokens": 49,
+            "eos": true,
+            "repeat4": 0.0217,
+            "digit_share": 0.0,
+            "seconds": 1.397
+          },
+          {
+            "question": "Su molekülünün formülü nedir?",
+            "text": "Kısa bir alışkanlık yapmak ve işe yay.",
+            "tokens": 14,
+            "eos": true,
+            "repeat4": 0.0,
+            "digit_share": 0.0,
+            "seconds": 0.431
+          }
+        ]
+      },
+      "T0.8_k40": {
+        "settings": {
+          "temperature": 0.8,
+          "top_k": 40
+        },
+        "mean_repeat4": 0.0318,
+        "mean_digit_share": 0.0353,
+        "eos_hits": 5,
+        "results": [
+          {
+            "question": "Selam",
+            "text": "Kısa bir alışkanlık yapmak ve işli ve dinleri ve yedek için kullanılmadan içi kullanma ve en büyük bir kâye de önbellekleri ve bir önbellek, en fazla önbellek ve en büyük bir şekilde gösterici de, çok önemli bir seç. Önce birim, evrimini oluşturulabilir.",
+            "tokens": 79,
+            "eos": true,
+            "repeat4": 0.0395,
+            "digit_share": 0.0,
+            "seconds": 2.277
+          },
+          {
+            "question": "Türkiye'nin başkenti neresidir?",
+            "text": "Kısa bir alışkanlık yapmak ve işe yay.",
+            "tokens": 14,
+            "eos": true,
+            "repeat4": 0.0,
+            "digit_share": 0.0,
+            "seconds": 0.471
+          },
+          {
+            "question": "Bir yılda kaç ay vardır?",
+            "text": "Kısa bir alışkanlık önemli.\nÖ 5 = 4 = x = 3 × 7 = 5 = 1 = 4 = 10 = 4 × 60 = 4 = 4: 4.",
+            "tokens": 54,
+            "eos": true,
+            "repeat4": 0.098,
+            "digit_share": 0.1765,
+            "seconds": 1.557
+          },
+          {
+            "question": "Python'da iki sayıyı toplayan fonksiyon yaz.",
+            "text": "Kısa bir sınıfla ve bir işlevi olan bir önbelleği için kullanılmadan daha kısa birim ve en büyük bir kâye bir önbellek ve iki iki katıdır. Sonra.",
+            "tokens": 49,
+            "eos": true,
+            "repeat4": 0.0217,
+            "digit_share": 0.0,
+            "seconds": 1.423
+          },
+          {
+            "question": "Su molekülünün formülü nedir?",
+            "text": "Kısa bir alışkanlık önemli.\nÖzel olur.",
+            "tokens": 14,
+            "eos": true,
+            "repeat4": 0.0,
+            "digit_share": 0.0,
+            "seconds": 0.462
+          }
+        ]
+      },
+      "T0.8_no_topk": {
+        "settings": {
+          "temperature": 0.8,
+          "top_k": 0
+        },
+        "mean_repeat4": 0.0156,
+        "mean_digit_share": 0.044,
+        "eos_hits": 4,
+        "results": [
+          {
+            "question": "Selam",
+            "text": "Kısa bir Yapırı artında düşünlıkis'e farkı yedek için karıştır.",
+            "tokens": 23,
+            "eos": true,
+            "repeat4": 0.0,
+            "digit_share": 0.0,
+            "seconds": 0.474
+          },
+          {
+            "question": "Türkiye'nin başkenti neresidir?",
+            "text": "Kısa bir ama yaşlayabilir.\nwww.",
+            "tokens": 12,
+            "eos": true,
+            "repeat4": 0.0,
+            "digit_share": 0.0,
+            "seconds": 0.239
+          },
+          {
+            "question": "Bir yılda kaç ay vardır?",
+            "text": "Kısa bir ama yaşlayabilir.\nwww.",
+            "tokens": 12,
+            "eos": true,
+            "repeat4": 0.0,
+            "digit_share": 0.0,
+            "seconds": 0.106
+          },
+          {
+            "question": "Python'da iki sayıyı toplayan fonksiyon yaz.",
+            "text": "Kısa bir Yapırı^(200 Ekim,70012: Müelik bir Saheleri olan sonrLexalıkların.\n36). Fakat 6000000. Sonra. XMLi ve yararlanılır.000 = 60000050060'da yalnızca 14\n20",
+            "tokens": 80,
+            "eos": false,
+            "repeat4": 0.0779,
+            "digit_share": 0.2201,
+            "seconds": 0.964
+          },
+          {
+            "question": "Su molekülünün formülü nedir?",
+            "text": "Kısa bir ama yaşlayabilir.\nwww.",
+            "tokens": 12,
+            "eos": true,
+            "repeat4": 0.0,
+            "digit_share": 0.0,
+            "seconds": 0.356
+          }
+        ]
+      }
+    },
+    "cross_variant_diversity": [
+      {
+        "question": "Selam",
+        "unique_outputs": 6,
+        "of": 7
+      },
+      {
+        "question": "Türkiye'nin başkenti neresidir?",
+        "unique_outputs": 6,
+        "of": 7
+      },
+      {
+        "question": "Bir yılda kaç ay vardır?",
+        "unique_outputs": 6,
+        "of": 7
+      },
+      {
+        "question": "Python'da iki sayıyı toplayan fonksiyon yaz.",
+        "unique_outputs": 6,
+        "of": 7
+      },
+      {
+        "question": "Su molekülünün formülü nedir?",
+        "unique_outputs": 5,
+        "of": 7
+      }
+    ]
+  }
+}

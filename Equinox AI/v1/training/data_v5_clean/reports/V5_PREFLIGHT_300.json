@@ -1,0 +1,373 @@
+{
+  "generated_at": "2026-12-08T22:39:34.131549+00:00",
+  "elapsed_seconds": 17.58,
+  "manifest": "C:\\Users\\musab\\OneDrive\\Belgeler\\VisualStudioCode\\EquinoxAI\\Equinox AI\\v1\\training\\dataset_v5_clean.json",
+  "dataset_cache_id": "ede6f4c4162e99ae",
+  "summary": {
+    "source_count": 8,
+    "duplicate_sources": 0,
+    "cache_id": "ede6f4c4162e99ae",
+    "cache_version": "token-cache-v5",
+    "cache_metadata_status": "reused",
+    "cache_index": "loaded",
+    "stale_cache_files_discarded": 0,
+    "tokenizer_fingerprint": {
+      "fingerprint_version": "tokenizer-fingerprint-v1",
+      "tokenizer_sha256": "2495c99f8cb85c286c11867e4dc49852dfa02c7efa696a3dcafc1a216b498f8e",
+      "sha256_source": "file",
+      "vocab_size": 248077,
+      "pad_id": 248044,
+      "bos_id": 248045,
+      "eos_id": 248046,
+      "cache_eos_id": 248046
+    },
+    "train_documents": {
+      "qa_chat": 87,
+      "general_knowledge": 225,
+      "mathematics_logic": 7411,
+      "coding_programming": 238,
+      "science_technology": 117,
+      "instruction_following": 361,
+      "english_translation": 231,
+      "technical_explanations": 98
+    },
+    "validation_documents": {
+      "qa_chat": 9,
+      "general_knowledge": 24,
+      "mathematics_logic": 823,
+      "coding_programming": 26,
+      "science_technology": 13,
+      "instruction_following": 40,
+      "english_translation": 25,
+      "technical_explanations": 10
+    },
+    "train_tokens": {
+      "qa_chat": 4159,
+      "general_knowledge": 8456,
+      "mathematics_logic": 263891,
+      "coding_programming": 12999,
+      "science_technology": 4853,
+      "instruction_following": 17906,
+      "english_translation": 9029,
+      "technical_explanations": 3957
+    },
+    "validation_tokens": {
+      "qa_chat": 437,
+      "general_knowledge": 906,
+      "mathematics_logic": 29053,
+      "coding_programming": 1444,
+      "science_technology": 588,
+      "instruction_following": 1949,
+      "english_translation": 949,
+      "technical_explanations": 454
+    },
+    "categories_without_validation": [],
+    "invalid_documents": 0,
+    "too_short_documents": 9738,
+    "token_cache": "C:\\Users\\musab\\OneDrive\\Belgeler\\VisualStudioCode\\EquinoxAI\\Equinox AI\\v1\\training\\data_v5_clean\\.token_cache\\ede6f4c4162e99ae"
+  },
+  "checks": [
+    {
+      "check": "manifest_exists",
+      "status": "PASS",
+      "detail": "C:\\Users\\musab\\OneDrive\\Belgeler\\VisualStudioCode\\EquinoxAI\\Equinox AI\\v1\\training\\dataset_v5_clean.json"
+    },
+    {
+      "check": "manifest_version",
+      "status": "PASS",
+      "detail": "5.0-clean"
+    },
+    {
+      "check": "manifest_categories",
+      "status": "PASS",
+      "detail": {
+        "found": [
+          "coding_programming",
+          "english_translation",
+          "general_knowledge",
+          "instruction_following",
+          "mathematics_logic",
+          "qa_chat",
+          "science_technology",
+          "technical_explanations"
+        ],
+        "expected": [
+          "coding_programming",
+          "english_translation",
+          "general_knowledge",
+          "instruction_following",
+          "mathematics_logic",
+          "qa_chat",
+          "science_technology",
+          "technical_explanations"
+        ]
+      }
+    },
+    {
+      "check": "checkpoint_baseline:equinoxai_v5.pt",
+      "status": "PASS",
+      "detail": "b951375029003a3171882e2f5e26fe720e8d428cdb9e38cca33b427e6b5fd4d6"
+    },
+    {
+      "check": "checkpoint_baseline:equinoxai_v5_best.pt",
+      "status": "PASS",
+      "detail": "ccbdc70b465608ed3ddcabd46b0dbcabbca4dde13d43f8f4df6018e8035849d3"
+    },
+    {
+      "check": "tokenizer_vocab",
+      "status": "PASS",
+      "detail": {
+        "actual": 248077,
+        "config": 248077
+      }
+    },
+    {
+      "check": "special_token_ids",
+      "status": "PASS",
+      "detail": {
+        "pad": 248044,
+        "bos": 248045,
+        "eos": 248046,
+        "chat_eos": 248046
+      }
+    },
+    {
+      "check": "dataset_cache_id",
+      "status": "PASS",
+      "detail": "ede6f4c4162e99ae"
+    },
+    {
+      "check": "dataset_from_clean_dir",
+      "status": "PASS",
+      "detail": {
+        "manifest": "C:\\Users\\musab\\OneDrive\\Belgeler\\VisualStudioCode\\EquinoxAI\\Equinox AI\\v1\\training\\dataset_v5_clean.json",
+        "data_dir": "C:\\Users\\musab\\OneDrive\\Belgeler\\VisualStudioCode\\EquinoxAI\\Equinox AI\\v1\\training\\data_v5_clean"
+      }
+    },
+    {
+      "check": "dataset_token_cache",
+      "status": "PASS",
+      "detail": "C:\\Users\\musab\\OneDrive\\Belgeler\\VisualStudioCode\\EquinoxAI\\Equinox AI\\v1\\training\\data_v5_clean\\.token_cache\\ede6f4c4162e99ae"
+    },
+    {
+      "check": "train_validation_split",
+      "status": "PASS",
+      "detail": {
+        "train": {
+          "qa_chat": 4159,
+          "general_knowledge": 8456,
+          "mathematics_logic": 263891,
+          "coding_programming": 12999,
+          "science_technology": 4853,
+          "instruction_following": 17906,
+          "english_translation": 9029,
+          "technical_explanations": 3957
+        },
+        "validation": {
+          "qa_chat": 437,
+          "general_knowledge": 906,
+          "mathematics_logic": 29053,
+          "coding_programming": 1444,
+          "science_technology": 588,
+          "instruction_following": 1949,
+          "english_translation": 949,
+          "technical_explanations": 454
+        },
+        "train_documents": {
+          "qa_chat": 87,
+          "general_knowledge": 225,
+          "mathematics_logic": 7411,
+          "coding_programming": 238,
+          "science_technology": 117,
+          "instruction_following": 361,
+          "english_translation": 231,
+          "technical_explanations": 98
+        },
+        "validation_documents": {
+          "qa_chat": 9,
+          "general_knowledge": 24,
+          "mathematics_logic": 823,
+          "coding_programming": 26,
+          "science_technology": 13,
+          "instruction_following": 40,
+          "english_translation": 25,
+          "technical_explanations": 10
+        },
+        "categories_without_validation": []
+      }
+    },
+    {
+      "check": "category_weights_match_config",
+      "status": "PASS",
+      "detail": {
+        "max_abs_diff": 3.534501441526672e-10,
+        "config_sum": 1.0,
+        "computed_sum": 1.0
+      }
+    },
+    {
+      "check": "category_weights_sum_to_one",
+      "status": "PASS",
+      "detail": 1.0
+    },
+    {
+      "check": "leakage_exact",
+      "status": "PASS",
+      "detail": "0 train/validation cifti"
+    },
+    {
+      "check": "leakage_normalized",
+      "status": "PASS",
+      "detail": "0 cift"
+    },
+    {
+      "check": "leakage_same_prompt",
+      "status": "PASS",
+      "detail": "0 cift"
+    },
+    {
+      "check": "leakage_near_duplicate",
+      "status": "PASS",
+      "detail": "0 cift (5-gram Jaccard >= 0.8)"
+    },
+    {
+      "check": "leakage_cross_category",
+      "status": "PASS",
+      "detail": "0 metin birden cok kategoride"
+    },
+    {
+      "check": "mask_alignment",
+      "status": "PASS",
+      "detail": {
+        "tokens": 62,
+        "kept": 41,
+        "masked": 21
+      }
+    },
+    {
+      "check": "padding_mask_shapes",
+      "status": "PASS",
+      "detail": {
+        "x": [
+          2,
+          1000
+        ],
+        "y": [
+          2,
+          1000
+        ],
+        "mask": [
+          2,
+          1000
+        ],
+        "mask_true": 531
+      }
+    },
+    {
+      "check": "mask_shift_alignment",
+      "status": "PASS",
+      "detail": "y bir sonraki token; maske y ile hizali"
+    },
+    {
+      "check": "validation_batches",
+      "status": "PASS",
+      "detail": {
+        "x": [
+          2,
+          1000
+        ],
+        "mask_true": 1293
+      }
+    },
+    {
+      "check": "model_parameters",
+      "status": "PASS",
+      "detail": {
+        "actual": 145930752,
+        "expected": 145930752
+      }
+    },
+    {
+      "check": "checkpoint_architecture:equinoxai_v5.pt",
+      "status": "PASS",
+      "detail": {
+        "step": 1000,
+        "mismatches": {},
+        "missing": [],
+        "unexpected": []
+      }
+    },
+    {
+      "check": "checkpoint_architecture:equinoxai_v5_best.pt",
+      "status": "PASS",
+      "detail": {
+        "step": 1000,
+        "mismatches": {},
+        "missing": [],
+        "unexpected": []
+      }
+    },
+    {
+      "check": "cuda_available",
+      "status": "PASS",
+      "detail": "NVIDIA GeForce RTX 5060 Ti"
+    },
+    {
+      "check": "bf16_supported",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "check": "gpu_memory",
+      "status": "PASS",
+      "detail": {
+        "total_gb": 15.9,
+        "used_gb": 0.0
+      }
+    },
+    {
+      "check": "loss_masked_finite",
+      "status": "PASS",
+      "detail": 12.503851890563965
+    },
+    {
+      "check": "loss_all_token_finite",
+      "status": "PASS",
+      "detail": 12.503874778747559
+    },
+    {
+      "check": "loss_values_differ",
+      "status": "PASS",
+      "detail": {
+        "assistant_answer": 12.503851890563965,
+        "all_token": 12.503874778747559
+      }
+    }
+  ],
+  "passed": 31,
+  "failed": 0,
+  "leakage": {
+    "exact": 0,
+    "normalized": 0,
+    "same_prompt": 0,
+    "near_duplicate": 0,
+    "cross_category": 0,
+    "suspicious_matches": [
+      {
+        "category": "mathematics_logic",
+        "validation_id": "v5c_c53a7cb7d7bc9ed2",
+        "train_text": "Kullanıcı: 1/9 * 1/6 kaçtır?\nEquinoxAI: 1/9 * 1/6 = 1/54.",
+        "validation_text": "Kullanıcı: 1/9 - 1/6 kaçtır?\nEquinoxAI: 1/9 - 1/6 = -1/18.",
+        "jaccard": 0.8,
+        "same_answer_tail": false,
+        "reason": "ayni govde, farkli cevap/islem; sizinti degil"
+      }
+    ]
+  },
+  "special_tokens": {
+    "pad": 248044,
+    "bos": 248045,
+    "eos": 248046
+  },
+  "model_parameters": 145930752
+}

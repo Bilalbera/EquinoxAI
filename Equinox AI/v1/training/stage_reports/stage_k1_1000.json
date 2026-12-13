@@ -1,0 +1,382 @@
+{
+  "step": 1000,
+  "train_loss_at_milestone": 2.4881220757961273,
+  "overall_validation": {
+    "loss": 4.7350436889648435,
+    "perplexity": 113.86843340352364,
+    "accuracy": 0.24395,
+    "tokens": 20000,
+    "windows": 20
+  },
+  "per_category_validation": {
+    "turkish_general_knowledge": {
+      "loss": 4.385813134765625,
+      "perplexity": 80.30349423519979,
+      "accuracy": 0.2394,
+      "tokens": 10000,
+      "windows": 10
+    },
+    "coding_programming": {
+      "loss": 5.769783154296875,
+      "perplexity": 320.46823295296986,
+      "accuracy": 0.2239,
+      "tokens": 10000,
+      "windows": 10
+    },
+    "mathematics_logic": {
+      "loss": 4.0815197265625,
+      "perplexity": 59.23542312634371,
+      "accuracy": 0.3174,
+      "tokens": 10000,
+      "windows": 10
+    },
+    "science_technology": {
+      "loss": 4.596339477539063,
+      "perplexity": 99.12081677379079,
+      "accuracy": 0.2428,
+      "tokens": 10000,
+      "windows": 10
+    },
+    "qa_chat": {
+      "loss": 4.3380453125,
+      "perplexity": 76.55774651676728,
+      "accuracy": 0.2812,
+      "tokens": 10000,
+      "windows": 10
+    },
+    "technical_explanations": {
+      "loss": 4.549781982421875,
+      "perplexity": 94.6117790353056,
+      "accuracy": 0.2433,
+      "tokens": 10000,
+      "windows": 10
+    },
+    "english_other_languages": {
+      "loss": 6.2581955078125,
+      "perplexity": 522.2756469567469,
+      "accuracy": 0.1704,
+      "tokens": 10000,
+      "windows": 10
+    }
+  },
+  "prompt_sensitivity": {
+    "precision": "fp32",
+    "prompts": [
+      {
+        "name": "turkish_capital",
+        "tokens": 18,
+        "logit_std": 1.5164,
+        "entropy": 5.2665,
+        "top1_id": 10424,
+        "top1_text": " Ev",
+        "top5": [
+          " Ev",
+          " Mer",
+          " İç",
+          " Bu",
+          " Ü"
+        ]
+      },
+      {
+        "name": "water_formula",
+        "tokens": 17,
+        "logit_std": 1.4406,
+        "entropy": 5.0445,
+        "top1_id": 809,
+        "top1_text": " Y",
+        "top5": [
+          " Y",
+          " H",
+          " Ev",
+          " Bu",
+          " K"
+        ]
+      },
+      {
+        "name": "math_product",
+        "tokens": 17,
+        "logit_std": 1.4964,
+        "entropy": 2.8454,
+        "top1_id": 220,
+        "top1_text": " ",
+        "top5": [
+          " ",
+          " Bir",
+          " Top",
+          " İş",
+          " İki"
+        ]
+      },
+      {
+        "name": "python_print",
+        "tokens": 15,
+        "logit_std": 1.9507,
+        "entropy": 4.0184,
+        "top1_id": 9835,
+        "top1_text": "lu",
+        "top5": [
+          "lu",
+          " b",
+          "u",
+          " sonuç",
+          " h"
+        ]
+      },
+      {
+        "name": "javascript_definition",
+        "tokens": 10,
+        "logit_std": 1.3542,
+        "entropy": 5.5935,
+        "top1_id": 472,
+        "top1_text": " H",
+        "top5": [
+          " H",
+          " Hay",
+          " K",
+          " Ne",
+          " De"
+        ]
+      }
+    ],
+    "cosine_matrix": [
+      [
+        1.0,
+        0.992811,
+        0.98354,
+        0.975868,
+        0.984084
+      ],
+      [
+        0.992811,
+        1.0,
+        0.981022,
+        0.970823,
+        0.988322
+      ],
+      [
+        0.98354,
+        0.981022,
+        1.0,
+        0.985063,
+        0.978571
+      ],
+      [
+        0.975868,
+        0.970823,
+        0.985063,
+        1.0,
+        0.971171
+      ],
+      [
+        0.984084,
+        0.988322,
+        0.978571,
+        0.971171,
+        1.0
+      ]
+    ],
+    "maxdiff_matrix": [
+      [
+        0.0,
+        3.491834,
+        8.201569,
+        11.624526,
+        5.596691
+      ],
+      [
+        3.491834,
+        0.0,
+        7.361967,
+        13.166385,
+        5.148838
+      ],
+      [
+        8.201569,
+        7.361967,
+        0.0,
+        12.253506,
+        7.482088
+      ],
+      [
+        11.624526,
+        13.166385,
+        12.253506,
+        0.0,
+        13.62855
+      ],
+      [
+        5.596691,
+        5.148838,
+        7.482088,
+        13.62855,
+        0.0
+      ]
+    ],
+    "min_offdiag_cosine": 0.970823,
+    "max_offdiag_maxdiff": 13.62855,
+    "mean_offdiag_cosine": 0.981128,
+    "reference_before_k1": {
+      "min_offdiag_cosine": 0.999992,
+      "max_maxdiff": 0.4454
+    }
+  },
+  "deltas": {
+    "windows": 20,
+    "tokens": 20000,
+    "baseline_loss": 4.7350436889648435,
+    "shuffled_input_loss": 10.42115654296875,
+    "shuffle_delta": 5.686112854003907,
+    "zero_embedding_loss": 9.7874234375,
+    "zero_embedding_delta": 5.052379748535156,
+    "note": "shuffle-delta: giriş sırası bozulunca loss artışı; zero-embedding-delta: token embedding sıfırlanınca loss artışı. Her ikisi de aynı 20 validation penceresinde ölçülür."
+  },
+  "generation": [
+    {
+      "name": "turkish_capital",
+      "category": "qa_chat",
+      "format": "qa_chat diyalog (Name: ...)",
+      "prompt": "Elif: Türkiye'nin başkenti neresidir?\nMehmet:",
+      "completion": " Evet. İç ve Kıyı ve 12020'te 2000 = 780 kilometredir.\n\nMehmet: Yüzde 4020 kilometreyi kaç00 kilometre için kaç saatte gider?\nEce",
+      "expected_any": [
+        "ankara"
+      ],
+      "matched": [],
+      "passed": false
+    },
+    {
+      "name": "water_formula",
+      "category": "qa_chat",
+      "format": "qa_chat diyalog (Name: ...)",
+      "prompt": "Ayla: Suyun kimyasal formülü nedir?\nBurak:",
+      "completion": " Evet, su ek olarak nelereya türüyiz, sadrazamda din ve kendi kendini önler kira olur.\nBurak: Evet. Suyuğara otellemleyince kısa bir yeterli mi?\nSelin: Evet,",
+      "expected_any": [
+        "h2o",
+        "h₂o"
+      ],
+      "matched": [],
+      "passed": false
+    },
+    {
+      "name": "math_product",
+      "category": "mathematics_logic",
+      "format": "mathematics_logic (Problem N: ... / Çözüm:)",
+      "prompt": "Problem 1: 12 × 8 kaçtır?\nÇözüm:",
+      "completion": " Bir işi 10, ikinci için ikinci çözelti kümesi kaç farklı şekilde oluşturulabilir?\nÇözüm: Birinci için ikincinin harit faiz getir?\nÇözüm: Toplam hız 5 = 20 = 12 × ",
+      "expected_any": [
+        "96"
+      ],
+      "matched": [],
+      "passed": false
+    },
+    {
+      "name": "python_print",
+      "category": "coding_programming",
+      "format": "coding_programming düz metin",
+      "prompt": "Python'da ekrana yazı yazdırmak için kullanılan komut",
+      "completion": "u. Bu dönemde bu dilden göstere uyumunda, ancak bazı bazı dilişme gibi yerleştirilmiştir.\nZeynep: Fotoğraf ve yedeği olmalı?\nMert: Neden bölgenellikleyebilimi, uygul",
+      "expected_any": [
+        "print"
+      ],
+      "matched": [],
+      "passed": false
+    },
+    {
+      "name": "javascript_definition",
+      "category": "qa_chat",
+      "format": "qa_chat diyalog (Name: ...)",
+      "prompt": "Deniz: JavaScript nedir?\nSelin:",
+      "completion": " Evet. Hattin yaklaşık on to specify aₙ = 6\ntaban ve kural, tuz ve kâline getir. Örneğin çor alanı bulunur, kalan orantılık, yani, yine de de, \"hayır",
+      "expected_any": [
+        "program"
+      ],
+      "matched": [],
+      "passed": false
+    }
+  ],
+  "generation_summary": {
+    "passed": 0,
+    "failed": 5,
+    "skipped": 0
+  },
+  "finite": true,
+  "cuda_memory": {
+    "allocated_gb": 0.372,
+    "reserved_gb": 2.57,
+    "max_allocated_gb": 1.785,
+    "max_reserved_gb": 2.57
+  },
+  "prompt_format_note": "Promptlar korpustaki gerçek formatlardan alınmıştır: qa_chat diyalogları 'Ad: ...', matematik 'Problem N: ...' / 'Çözüm:', düz metin cümle başlangıçları. Korpusta 'Soru:', 'Cevap:' veya 'EquinoxAI:' geçmez.",
+  "checkpoints": {
+    "best": {
+      "path": "training\\checkpoints\\equinoxai_k1_best.pt",
+      "exists": true,
+      "size_mb": 1105.3,
+      "sha256": "899227ead55acb9201218a9fe844937f7896c703424b510537d59f797590c941",
+      "step": 1000,
+      "keys": [
+        "bad_evals",
+        "best_val_loss",
+        "config",
+        "last_val_loss",
+        "model",
+        "optimizer",
+        "optimizer_step",
+        "rng",
+        "scaler",
+        "scheduler",
+        "scheduler_total_steps",
+        "step"
+      ],
+      "model_parameters": 96569856,
+      "all_weights_finite": true,
+      "has_optimizer": true,
+      "has_scheduler": true,
+      "scheduler_total_steps": 10000,
+      "rng_streams": [
+        "cuda",
+        "dataset_train",
+        "dataset_validation",
+        "python",
+        "torch"
+      ],
+      "saved_config": {
+        "vocab_size": 151669,
+        "d_model": 512,
+        "n_layers": 6,
+        "n_heads": 8,
+        "ffn_dim": 2048,
+        "max_seq_len": 1000,
+        "dropout": 0.1,
+        "tie_embeddings": true,
+        "batch_size": 2,
+        "grad_accum_steps": 8
+      }
+    }
+  },
+  "checkpoint": "training/checkpoints/equinoxai_k1_best.pt",
+  "comparison": {
+    "previous": {
+      "step": 1000,
+      "val_loss": 7.4918433349609375,
+      "perplexity": 1793.354800510455,
+      "accuracy": 0.02095,
+      "first_generation_completion": "0 ve of.1ı,, to  = 09ı:\n the)k.ı = ve7ı k ofir:1an2 the in (.334 ol,, in. in10.ını bir ve to =.,i ve:",
+      "note": "K1 öncesi 1000 adımlık koşu (ölçeklemesiz embedding)."
+    },
+    "current": {
+      "step": 1000,
+      "val_loss": 4.7350436889648435,
+      "perplexity": 113.86843340352364,
+      "accuracy": 0.24395
+    },
+    "val_loss_change": -2.756799645996094,
+    "current_first_completion": " Evet. İç ve Kıyı ve 12020'te 2000 = 780 kilometredir.\n\nMehmet: Yüzde 4020 kilometreyi kaç00 kilometre için kaç saatte gider?\nEce"
+  },
+  "run_summary": {
+    "steps": 1000,
+    "avg_train_loss_last_100": 3.054139,
+    "elapsed_seconds": 1095.9,
+    "tokens_processed": 16000000
+  },
+  "reevaluation_note": "Delta ölçümü düzeltilmiş hook sırası ile yeniden çalıştırıldı; model yeniden eğitilmedi, yalnızca değerlendirme tekrarlandı."
+}

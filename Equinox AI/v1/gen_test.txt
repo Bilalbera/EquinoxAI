@@ -1,0 +1,6 @@
+Prompt: Selam!
+Prompt tokens: [37748, 308, 0]
+Generated tokens: [15344, 237878, 159829, 110324, 7208, 212780, 61199, 219101, 55081, 35638, 140654, 43150, 198372, 106125, 246673, 177635, 9129, 160317, 75073, 240354]
+Generated text: _initial前でskiego通过对ugh رود swallowed Celle Tah martial最想*N blanche弱势 والسيا ediciónFailedbesch ache Notfall
+EOS hit: False
+EOS token ID used: 248046

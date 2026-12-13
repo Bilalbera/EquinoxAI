@@ -1,0 +1,109 @@
+{
+  "schema_version": 2,
+  "categories": {
+    "qa_chat": {
+      "target_score_percent": 90,
+      "documents": [
+        {
+          "path": "data_v2/chat.jsonl",
+          "title": "Turkce sohbet",
+          "document_count": 20909,
+          "source": "EquinoxAI proje ici ozgun icerik (v2)",
+          "license": "Proje ici ozgun icerik",
+          "source_type": "synthetic_verified"
+        }
+      ]
+    },
+    "general_knowledge": {
+      "target_score_percent": 90,
+      "documents": [
+        {
+          "path": "data_v2/general_knowledge.jsonl",
+          "title": "Genel kultur",
+          "document_count": 15851,
+          "source": "EquinoxAI proje ici ozgun icerik (v2)",
+          "license": "Proje ici ozgun icerik",
+          "source_type": "synthetic_verified"
+        }
+      ]
+    },
+    "mathematics_logic": {
+      "target_score_percent": 90,
+      "documents": [
+        {
+          "path": "data_v2/math_logic.jsonl",
+          "title": "Matematik ve mantik",
+          "document_count": 30396,
+          "source": "EquinoxAI proje ici ozgun icerik (v2)",
+          "license": "Proje ici ozgun icerik",
+          "source_type": "synthetic_verified"
+        }
+      ]
+    },
+    "coding_programming": {
+      "target_score_percent": 90,
+      "documents": [
+        {
+          "path": "data_v2/programming.jsonl",
+          "title": "Python ve programlama",
+          "document_count": 15734,
+          "source": "EquinoxAI proje ici ozgun icerik (v2)",
+          "license": "Proje ici ozgun icerik",
+          "source_type": "synthetic_verified"
+        }
+      ]
+    },
+    "science_technology": {
+      "target_score_percent": 90,
+      "documents": [
+        {
+          "path": "data_v2/science_technology.jsonl",
+          "title": "Bilim ve teknoloji",
+          "document_count": 19223,
+          "source": "EquinoxAI proje ici ozgun icerik (v2)",
+          "license": "Proje ici ozgun icerik",
+          "source_type": "synthetic_verified"
+        }
+      ]
+    },
+    "instruction_following": {
+      "target_score_percent": 90,
+      "documents": [
+        {
+          "path": "data_v2/instruction_following.jsonl",
+          "title": "Talimat takip",
+          "document_count": 13353,
+          "source": "EquinoxAI proje ici ozgun icerik (v2)",
+          "license": "Proje ici ozgun icerik",
+          "source_type": "synthetic_verified"
+        }
+      ]
+    },
+    "english_translation": {
+      "target_score_percent": 90,
+      "documents": [
+        {
+          "path": "data_v2/english_translation.jsonl",
+          "title": "Ingilizce ve ceviri",
+          "document_count": 11049,
+          "source": "EquinoxAI proje ici ozgun icerik (v2)",
+          "license": "Proje ici ozgun icerik",
+          "source_type": "synthetic_verified"
+        }
+      ]
+    },
+    "technical_explanations": {
+      "target_score_percent": 90,
+      "documents": [
+        {
+          "path": "data_v2/technical_explanations.jsonl",
+          "title": "Teknik aciklamalar",
+          "document_count": 11145,
+          "source": "EquinoxAI proje ici ozgun icerik (v2)",
+          "license": "Proje ici ozgun icerik",
+          "source_type": "synthetic_verified"
+        }
+      ]
+    }
+  }
+}

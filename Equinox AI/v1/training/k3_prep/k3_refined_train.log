@@ -1,0 +1,813 @@
+
+========== EQUINOXAI TRAINING ==========
+Device: cuda
+torch CUDA: 12.8
+GPU: NVIDIA GeForce RTX 5060 Ti
+Vocabulary: 151,669
+
+Loading dataset...
+Dataset summary: {'source_count': 24, 'duplicate_sources': 0, 'train_documents': {'turkish_general_knowledge': 182, 'coding_programming': 34, 'mathematics_logic': 18, 'science_technology': 162, 'qa_chat': 129, 'technical_explanations': 77, 'english_other_languages': 233}, 'validation_documents': {'turkish_general_knowledge': 20, 'coding_programming': 5, 'mathematics_logic': 2, 'science_technology': 22, 'qa_chat': 11, 'technical_explanations': 15, 'english_other_languages': 25}, 'train_tokens': {'turkish_general_knowledge': 407673, 'coding_programming': 82935, 'mathematics_logic': 13280, 'science_technology': 361906, 'qa_chat': 25734, 'technical_explanations': 157420, 'english_other_languages': 361241}, 'validation_tokens': {'turkish_general_knowledge': 49742, 'coding_programming': 11459, 'mathematics_logic': 1713, 'science_technology': 49550, 'qa_chat': 2587, 'technical_explanations': 26631, 'english_other_languages': 39039}, 'categories_without_validation': [], 'invalid_documents': 0, 'too_short_documents': 209, 'token_cache': 'C:\\Users\\musab\\OneDrive\\Belgeler\\VisualStudioCode\\EquinoxAI\\Equinox AI\\v1\\training\\.token_cache\\73b3721f95f96e3e'}
+Mixed precision: BF16
+Model parameters: 96,569,856
+
+Initializing weights from training\checkpoints\equinoxai_k3_best.pt...
+Weights loaded from step 200; optimizer, scheduler, scaler and RNG are reset for the new stage.
+Stage: 0 -> 1000 (1000 optimizer steps) | LR horizon: 1000
+
+========== TRAINING STARTED ==========
+
+Step 1/1000 | Loss: 2.9221 | LR: 0.00000400 | Step time: 2.68s | Elapsed: 2.7s | GPU peak: 4.31 GB
+Step 10/1000 | Loss: 3.6258 | LR: 0.00002200 | Step time: 1.12s | Elapsed: 12.5s | GPU peak: 5.03 GB
+Step 20/1000 | Loss: 3.3848 | LR: 0.00004200 | Step time: 1.12s | Elapsed: 24.0s | GPU peak: 5.03 GB
+Step 30/1000 | Loss: 3.5177 | LR: 0.00006200 | Step time: 1.07s | Elapsed: 34.6s | GPU peak: 5.03 GB
+Step 40/1000 | Loss: 3.0426 | LR: 0.00008200 | Step time: 1.07s | Elapsed: 45.2s | GPU peak: 5.03 GB
+Step 50/1000 | Loss: 3.2711 | LR: 0.00010200 | Step time: 1.03s | Elapsed: 56.0s | GPU peak: 5.03 GB
+Step 60/1000 | Loss: 3.6869 | LR: 0.00012200 | Step time: 1.06s | Elapsed: 66.8s | GPU peak: 5.03 GB
+Step 70/1000 | Loss: 3.2315 | LR: 0.00014200 | Step time: 1.04s | Elapsed: 77.3s | GPU peak: 5.03 GB
+Step 80/1000 | Loss: 2.8713 | LR: 0.00016200 | Step time: 1.11s | Elapsed: 88.2s | GPU peak: 5.03 GB
+Step 90/1000 | Loss: 3.1173 | LR: 0.00018200 | Step time: 1.08s | Elapsed: 99.2s | GPU peak: 5.03 GB
+Step 100/1000 | Loss: 2.9363 | LR: 0.00020000 | Step time: 1.12s | Elapsed: 110.2s | GPU peak: 5.03 GB
+
+[VALIDATION] Step: 100 | Train Loss: 2.9363 | Overall Validation Loss: 4.7329 | Macro Validation Loss: 4.7928
+  [turkish_general_knowledge] loss 4.1778 | ppl 65.22 | acc 26.175% | tokens 200000
+  [coding_programming] loss 5.7580 | ppl 316.7 | acc 22.419% | tokens 200000
+  [mathematics_logic] loss 4.1195 | ppl 61.53 | acc 31.211% | tokens 200000
+  [science_technology] loss 4.2988 | ppl 73.61 | acc 25.722% | tokens 200000
+  [qa_chat] loss 4.2780 | ppl 72.1 | acc 30.533% | tokens 200000
+  [technical_explanations] loss 4.5772 | ppl 97.24 | acc 24.847% | tokens 200000
+  [english_other_languages] loss 6.3405 | ppl 567.1 | acc 16.841% | tokens 200000
+[BEST MODEL] Saved: training\checkpoints\equinoxai_k3_refined_best.pt (macro=4.7928)
+[refined-step100] FAIL daily_greeting (1. Günlük sohbet) — 96 tok, 1.741s, repeat=0.957
+   2. yüze, 2, 2, 2, 3, 3, 3, 2, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3,
+[refined-step100] FAIL turkish_quality (2. Türkçe dil kalitesi) — 96 tok, 0.896s, repeat=0.6667
+   20-20-2020-202020 tarihinde Wayback Machine sitesinde arşivlendi. ⏎ 10112011111111111111112121211212121212121212121222222222222222222
+[refined-step100] FAIL context (3. Bağlamı koruma) — 96 tok, 0.994s, repeat=0.957
+   201201201201201122222222222222222222222222222222222222222222222222222222222222222222222222222222
+[refined-step100] FAIL knowledge (4. Genel bilgi) — 96 tok, 0.886s, repeat=0.9892
+   200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step100] FAIL math (5. Matematik) — 96 tok, 0.892s, repeat=0.4301
+   2 = 2 × 2 × 2 = 2 × 2 = 24 = 25 × 25 = 25 = 25. ⏎  ⏎ Problem 2: 2: 2: 20 lira olan ürün ile 20 lira olan ürünün bir ürünün fiyatı yüzde 10 zam yapılıyor. Yeni fiyat nedir? ⏎ Çözüm: İlk indirimden sonra 20 × 2
+[refined-step100] FAIL logic (6. Mantık) — 96 tok, 0.916s, repeat=0.9892
+   200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step100] FAIL python (7. Python) — 96 tok, 0.914s, repeat=0.9355
+   20-201010101111111111111111111111111111111111111111111111111111111111111111111111111111111111111
+[refined-step100] FAIL javascript (8. JavaScript) — 96 tok, 0.919s, repeat=0.914
+   201:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1, 2, 8, 8, 8, 8,
+[refined-step100] FAIL html_css (9. HTML/CSS) — 96 tok, 0.945s, repeat=0.3226
+   ı ve açık kaynak kodlarıdır. Bu yüzden yorumlanma sistemleri kullanı kullanırmak yerine bak. Bu yüzden birden fazla bir programların yerine gerekir. Bu yüzden birden fazla bir programların aynı anda kullanır. Bu yüzden b
+[refined-step100] FAIL science (10. Bilim ve teknoloji) — 96 tok, 0.956s, repeat=0.9677
+   20-20-200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step100] FAIL instruction (11. Talimat takibi) — 96 tok, 0.943s, repeat=0.9032
+   190-19-19-197'de, 193, 193, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
+[refined-step100] FAIL summary (12. Özetleme) — 96 tok, 1.038s, repeat=0.9462
+   201202020202020202020202020222222222222222222222222222222222222222222222222222222222222222222222
+[refined-step100] FAIL translation (13. Çeviri) — 96 tok, 0.918s, repeat=0.3011
+   201201010125'te,5'te,5 ile bir başlangıçta. ⏎ Kullanıcı: https://en başlangıçta saklanmıştır. Sıçta saklamakta saklamakta. ⏎ Kullanıcı: Çünkü aynı zamanda, sonra ikinci bir kalan orana kadar kara göre bir kara göre gerçekçi 
+[refined-step100] FAIL short_answer (14. Kısa cevap) — 96 tok, 0.96s, repeat=0.9892
+   200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step100] FAIL long_answer (15. Uzun açıklama) — 96 tok, 0.919s, repeat=0.9785
+   201201201201201111111111111111111111111111111111111111111111111111111111111111111111111111111111
+[refined-step100] FAIL honesty (16. Bilmediğini söyleme) — 96 tok, 0.92s, repeat=0.9785
+   202020202020202020202020202020202020202020200000000000000000000000000000000000000000000000000000
+[refined-step100] FAIL repetition (17. Tekrarlama kontrolü) — 96 tok, 0.9s, repeat=0.8817
+   201201: 2010101011111111111111111111111111111111111111111111111111111111111111111111111111111111
+[refined-step100] FAIL completion (18. EOS / cevap tamamlama) — 96 tok, 0.903s, repeat=0.8495
+   1: 1: 1: 1: 1: 1,5 milyon, 1,5 milyon, 2,5 milyon ton,5 milyon ton, 20000000000000000000000000000000000000000000000000
+[refined-step100] FAIL daily_greeting (1. Günlük sohbet) — 96 tok, 0.964s, repeat=0.1828
+   1: 2002, to 5,4,3'te, 1. Toplam tuzeytin, 3102,5 milyon ton, 2,5 milyon ton,5 milyon ton oldu. ⏎ 14 ve 4,4 milyon ton ton ton ton koyu. ⏎ Ayşe: 3,5 milyon, 23, 2 milyon ton ü
+[refined-step100] FAIL turkish_quality (2. Türkçe dil kalitesi) — 96 tok, 0.856s, repeat=0.0215
+   200.102020 tarihinde Wayback Machine sitesinde arşivlendi. ⏎ 112^Hem1020100334^2^Hypertext Transfer Protocol 2^2^Bir.04^3^A 13^H = 20^2005^2 3^36^2^233 0^2 00
+[refined-step100] FAIL context (3. Bağlamı koruma) — 74 tok, 0.704s, repeat=0.0845
+   202011212012012:1.11.1 = 2020 tuz; altırmızırmız problemleri çözüktir. ⏎ Kullanıcı: Üçeni tuz, sonra uygun formülü seçmek istenen olay bu durumunda değildir.
+[refined-step100] FAIL knowledge (4. Genel bilgi) — 96 tok, 0.852s, repeat=0.0215
+   130.10.1200-20201.11.1 = 78200012201202042225.01045 tuz vardır. 40 kilometre 1240000 = 15250050. 150020 liradır. ⏎ Kısa yol:
+[refined-step100] FAIL math (5. Matematik) — 96 tok, 0.853s, repeat=0.1075
+   0.0.00,1, 5,4,4'tir. 10,5 = 225 katıdır. ⏎  ⏎ Problem 5: 20000 liralık bir üre kaç saatte bir bir kişi nedir? ⏎ Çözüm: İlk indirim 30 × 10,20,25 = 20,16,25 = 16,120,2
+[refined-step100] FAIL logic (6. Mantık) — 96 tok, 0.89s, repeat=0.2473
+   100. 1, 200,4, 10, 1, 2, 8, 1, 32, 2, 34, 2, 9, 4, 24 dakikadır. ⏎ Ece: 40000 = 250 lira olur. ⏎ Kontrol: 200 + 30 = 250. Y
+[refined-step100] FAIL python (7. Python) — 96 tok, 0.872s, repeat=0.2581
+   1: 2s çalışmalıyıslat: 2, 3, 1, 5, 8, 4, 3, 1, 334, 8, 9, 9, 3, 34, 9, 8 verisinin büyük bir veri kümesi kümesindeki olabilir. Ortalama ise daha azaltır; tek uç değerlerden ortalamaya
+[refined-step100] FAIL javascript (8. JavaScript) — 96 tok, 0.869s, repeat=0.043
+   1: 2012: 25:202:1.11.1 = 2020 tuz1020120204225 tuz/sa, sonra kural birimetre olduğundan farklı birimleri tutar. ⏎ Kullanıcı: Anlamlandırma, diğru sayısı 10 dakikadokolculuğeri 80 dakika çalıştığınd
+[refined-step100] FAIL html_css (9. HTML/CSS) — 96 tok, 0.836s, repeat=0.0215
+   iletken kaynakları, özellikle açık ve diğer kaynak kodu ile programlar. Bu sistemi olarak kullanılan bir sistemleri kendi tarihiptir. Bu sistemler, birbirleri, özellikle de kullanıcılar, belirli ağları ve ağlar ve ağlar 
+[refined-step100] FAIL science (10. Bilim ve teknoloji) — 96 tok, 0.854s, repeat=0.2151
+   0'ın kozmına göre gerçekçi birimler, birkaç katıza indir. Örneğin yüzde 10,10 × 10,2040,25 = 10 liradır. ⏎ Kontrol: 20 + 6 = 26 = 20 liradır. ⏎ Kontrol: 3 + 24 + 25,1 = 12
+[refined-step100] FAIL instruction (11. Talimat takibi) — 96 tok, 0.874s, repeat=0.172
+   130.10.1200-202015) ve 1507000001020100004'li yılları arasında aralarda 25 yılında 20000000 yılına 3 yılında 2.1020005 yılına kadar pişmiştir. 2503. 2000.0
+[refined-step100] FAIL summary (12. Özetleme) — 96 tok, 0.987s, repeat=0.043
+   130.132120220226 km.01. Toplam tarihinde kıyıda itibaren Türkiye'nin 204 km, 20010 km,5 yılında 23 km, Avrupa ve 40206 milyar $ 2005 yılına 3 yılına kadar büyük bir 23. milyon ton olmuştur. Türkiye
+[refined-step100] FAIL translation (13. Çeviri) — 96 tok, 0.89s, repeat=0.0645
+   150.10.120120125 km,5 dakika, sonra 7 dakika daha büyük bir başlayalım. ⏎ Seda: İndirim? ⏎ Seda: Yüzde yüzde 50 dakikalık bir ekle. ⏎ Seda: Evet fiyatı yüzde 25 indirimli 200 lira ise iki fiyat ne olur? ⏎ Oğuz: Restoran hesaplam
+[refined-step100] FAIL short_answer (14. Kısa cevap) — 96 tok, 0.92s, repeat=0.1505
+   0: 200.0 dakika milyaralı: 50 dakika,50 dakika kâğırlık 20 dakika çalışmak gerekir. ⏎ Bora: Yedek yürüzsüz mü? Örneğin haftada üç yedek yedek, sonra kâlâ yedek yedekâlâ yedek zor. ⏎ Selin: Yedekleri ne öner
+[refined-step100] FAIL long_answer (15. Uzun açıklama) — 96 tok, 0.845s, repeat=0.0215
+   130.1021215:212:1.11.1: 21201.132311233422111210125 yılında ortaya sürülenme modu: 240106 = 2025005 ⏎ 233636, 12338,409.
+[refined-step100] FAIL honesty (16. Bilmediğini söyleme) — 96 tok, 0.891s, repeat=0.1183
+   200.10,1, 5,25,6 milyon çalışması,5,7,2,5,1,2,5 milyon ton) olmeyi. 10025 milyon ton oldu? ⏎ Güfusu nüfusu (2011), Türkiye'den fazlasikçe), nüfus artış hızının nüfus, nüfus artış
+[refined-step100] PASS repetition (17. Tekrarlama kontrolü) — 96 tok, 0.855s, repeat=0.0968
+   1: 2012020 tarihinde Wayback Machine sitesinde arşivlendi. ⏎ 112^Hem102^2 (2) ⏎ 34^2^Hypertext Transfer Protocol 2^İnternet 4, 23 milyon 3^Hivlendi. ⏎ 2 milyon5^(-3, 3, 2^2, 2, 2, 2
+[refined-step100] FAIL completion (18. EOS / cevap tamamlama) — 96 tok, 0.886s, repeat=0.043
+   1: 200, birkaç gündür yazılımı kullanma ve bağlantılarak yaklaşık 20-2000 km (21020100004 km). "Uz:10000 metre olan bir sürülenme "Eğer" ve "Dün yazar: Bu, kural" olarak kullanıldı? ⏎ Kullanıcı:: Hayır". Birelarda da, kümü
+[BENCHMARK] Step: 100 | raw: 0/18 (eos 0) | sampling: 1/18 (meaningful 16, eos 1, digits 0.352, repeat 0.106) | Duration: 34.3s (22.152x step) | Peak +0.000 GB | C:\Users\musab\OneDrive\Belgeler\VisualStudioCode\EquinoxAI\Equinox AI\v1\training\k3_prep\refinement_benchmarks\benchmark_step0100.json
+Step 110/1000 | Loss: 3.7390 | LR: 0.00019994 | Step time: 1.00s | Elapsed: 199.3s | GPU peak: 5.03 GB
+Step 120/1000 | Loss: 3.5092 | LR: 0.00019976 | Step time: 1.04s | Elapsed: 209.5s | GPU peak: 5.03 GB
+Step 130/1000 | Loss: 2.9805 | LR: 0.00019945 | Step time: 1.06s | Elapsed: 220.1s | GPU peak: 5.03 GB
+Step 140/1000 | Loss: 2.7393 | LR: 0.00019903 | Step time: 1.09s | Elapsed: 230.9s | GPU peak: 5.03 GB
+Step 150/1000 | Loss: 3.4747 | LR: 0.00019848 | Step time: 1.05s | Elapsed: 241.4s | GPU peak: 5.03 GB
+Step 160/1000 | Loss: 3.0884 | LR: 0.00019781 | Step time: 1.08s | Elapsed: 251.9s | GPU peak: 5.03 GB
+Step 170/1000 | Loss: 3.2806 | LR: 0.00019703 | Step time: 1.08s | Elapsed: 262.3s | GPU peak: 5.03 GB
+Step 180/1000 | Loss: 3.1934 | LR: 0.00019613 | Step time: 1.10s | Elapsed: 273.1s | GPU peak: 5.03 GB
+Step 190/1000 | Loss: 3.1025 | LR: 0.00019511 | Step time: 1.10s | Elapsed: 283.6s | GPU peak: 5.03 GB
+Step 200/1000 | Loss: 3.4927 | LR: 0.00019397 | Step time: 1.00s | Elapsed: 294.2s | GPU peak: 5.03 GB
+
+[VALIDATION] Step: 200 | Train Loss: 3.4927 | Overall Validation Loss: 4.7286 | Macro Validation Loss: 4.7957
+  [turkish_general_knowledge] loss 4.1424 | ppl 62.95 | acc 26.774% | tokens 200000
+  [coding_programming] loss 5.8112 | ppl 334 | acc 22.383% | tokens 200000
+  [mathematics_logic] loss 4.1873 | ppl 65.85 | acc 30.337% | tokens 200000
+  [science_technology] loss 4.2827 | ppl 72.43 | acc 25.697% | tokens 200000
+  [qa_chat] loss 4.2529 | ppl 70.31 | acc 30.656% | tokens 200000
+  [technical_explanations] loss 4.5678 | ppl 96.33 | acc 24.910% | tokens 200000
+  [english_other_languages] loss 6.3254 | ppl 558.6 | acc 16.764% | tokens 200000
+[EARLY STOPPING] No macro improvement: 1/8
+[refined-step200] FAIL daily_greeting (1. Günlük sohbet) — 96 tok, 0.947s, repeat=0.9892
+   100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step200] FAIL turkish_quality (2. Türkçe dil kalitesi) — 96 tok, 0.866s, repeat=0.9892
+   200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step200] FAIL context (3. Bağlamı koruma) — 96 tok, 0.948s, repeat=0.9462
+   201201111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111
+[refined-step200] FAIL knowledge (4. Genel bilgi) — 96 tok, 0.891s, repeat=0.9785
+   190000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step200] FAIL math (5. Matematik) — 96 tok, 0.918s, repeat=0.5269
+   200000000 = 20 lira. ⏎  ⏎ Problem 2: 2000000000 lira olan ürünün bir ürünün bir ürünün bir ürünün yüzde 10 lira olan ürünün yüzde 10,10,10,10, fiyat 10,10,10 = 15 liradır. ⏎ Kısa yol: 10 ×
+[refined-step200] FAIL logic (6. Mantık) — 96 tok, 0.886s, repeat=0.9892
+   100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step200] FAIL python (7. Python) — 96 tok, 0.884s, repeat=0.9677
+   201010101011111111111111111111111111111111111111111111111111111111111111111111111111111111111111
+[refined-step200] FAIL javascript (8. JavaScript) — 96 tok, 0.974s, repeat=0.7097
+   20101: https://en.wikipedia.org/wiki/301500111111115'te, 2011111111111111111111111111111111111111111111111111111111111111
+[refined-step200] FAIL html_css (9. HTML/CSS) — 96 tok, 1.022s, repeat=0.5699
+   19'de kullanılır: C++, Java, Java, Java, Java, Java, Java, Java, Java, Java, Java, Java, Java, Java, Java, Java, Java, Java, Java, Java, Java, Java, Java, Java, Java, Java, Java, itibaren, itibaren zorunununununlara ve d
+[refined-step200] FAIL science (10. Bilim ve teknoloji) — 96 tok, 0.955s, repeat=0.9892
+   200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step200] PASS instruction (11. Talimat takibi) — 96 tok, 0.992s, repeat=0.9785
+   190000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step200] FAIL summary (12. Özetleme) — 96 tok, 1.071s, repeat=0.9785
+   202020202020202020202020202020202020202020222222020222222222222222222222222222222222222222222222
+[refined-step200] FAIL translation (13. Çeviri) — 96 tok, 0.966s, repeat=0.9892
+   100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step200] FAIL short_answer (14. Kısa cevap) — 96 tok, 1.009s, repeat=0.9892
+   200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step200] FAIL long_answer (15. Uzun açıklama) — 96 tok, 0.975s, repeat=0.9892
+   100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step200] FAIL honesty (16. Bilmediğini söyleme) — 96 tok, 1.011s, repeat=0.9892
+   200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step200] FAIL repetition (17. Tekrarlama kontrolü) — 96 tok, 1.0s, repeat=0.9892
+   100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step200] FAIL completion (18. EOS / cevap tamamlama) — 96 tok, 0.946s, repeat=0.9892
+   100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step200] FAIL daily_greeting (1. Günlük sohbet) — 96 tok, 0.958s, repeat=0.0215
+   130.10. yüzyıllarında, Hristiyanlı Sarayı, Venüs, Elif, Satürn, Uz, Yeniçede,4,4,50,10,5, 2034,4 ve 4 yılına kadar uzaklıkta ve buz halinde kalı. ⏎ Kültüpleriçeşağı,6. yüzyılda, çapında, k
+[refined-step200] PASS turkish_quality (2. Türkçe dil kalitesi) — 96 tok, 0.955s, repeat=0.129
+   400.00.0000-000'te.00. URL: Çünkü Türkiye'de kurulmuştur. Türkiye'de nüfusun kuruluşu, 2001025 yılı için 23'te 23 yılında nüfus artış hızlandı. Türkiye'de 205 yılına kadar olan ve 220223'te,20202
+[refined-step200] FAIL context (3. Bağlamı koruma) — 96 tok, 1.064s, repeat=0.5269
+   150.10.12012012:16 tarihinde Wayback Machine sitesinde arşivlendi. ⏎ 20118 tarihinde Wayback Machine sitesinde arşivlendi. ⏎ 1007 tarihinde Wayback Machine sitesinde arşivlendi.1022005 tarihinde Wayback Machine sitesinde arş
+[refined-step200] FAIL knowledge (4. Genel bilgi) — 96 tok, 0.991s, repeat=0.4301
+   130.10.1200-202016) ve 15 tarihinde Wayback Machine sitesinde arşivlendi. ⏎ 204^2000010000000000000008033 tarihinde Wayback Machine sitesinde arşivlendi. ⏎ 13000^Event Horizon 2010000
+[refined-step200] FAIL math (5. Matematik) — 96 tok, 1.028s, repeat=0.1505
+   0.0.00.0 = 5000 lira olur. ⏎  ⏎ Seda: Yüzde 20 tuz: 20 lira olan ürünün fiyatı 20 lira olan ürünün birim fiyat 20 = 120 liradır. ⏎ Kısa yol: 0 × 00 = 10 lira. ⏎  ⏎ Problem 6000 liralık bir kitaba yüzde
+[refined-step200] FAIL logic (6. Mantık) — 96 tok, 1.0s, repeat=0.043
+   100. 1, 200'ler arasındaki farkırdan yaklaşık 10 = 700 kilometredir. ⏎  ⏎ Problem 3: Bir sınıfta 2 saatte g(x) = 4 ise f(4 dakikimi nedir? ⏎ Çözüm: 30 × 10 = 20 = 40 = 10 ise x = 130 olur. ⏎ Kontrol:
+[refined-step200] FAIL python (7. Python) — 96 tok, 1.042s, repeat=0.5591
+   100.10, 201, 20111111, 11120 tarihinde Wayback Machine sitesinde arşivlendi. ⏎ 1000100011003 tarihinde Wayback Machine sitesinde arşivlendi. 020005 tarihinde Wayback Machine sitesinde arşivlendi. ⏎ 100000
+[refined-step200] FAIL javascript (8. JavaScript) — 96 tok, 0.999s, repeat=0.1505
+   1: 2002: 25:25'te-11111 = 2020 tuz vardır. Sonra önemli olduğu için 34020505'tiradır. ⏎ Kullanıcı: 10000040000 = 2020 lira. ⏎  ⏎ Dikkat: Düzde iki: 308000000
+[refined-step200] FAIL html_css (9. HTML/CSS) — 96 tok, 1.039s, repeat=0.086
+   iletken bilgisayarında kullanıcı etiksel ve uygulama yazılımazlıdır. Bu örnek veritabanı uygulamaları olan dosyaları tutar. ⏎  ⏎ Bulamanın uygulamaları ⏎ Bir dosya açılığı 1-40-10'de kullanır; örneğin kopyasını temel parçasıdı
+[refined-step200] FAIL science (10. Bilim ve teknoloji) — 96 tok, 1.023s, repeat=0.129
+   100.00,1, 5,4,8'te, 10, 17, 14.10, 100'te 2, 204104'te 2004'tir. ⏎ Görd: 300 = 20 lira. ⏎  ⏎ Problem 4: 3: 6 farklı kitaba yüzde 10, yıllık yüzde 10
+[refined-step200] FAIL instruction (11. Talimat takibi) — 96 tok, 0.901s, repeat=0.1828
+   130.10.1200-202015'te-15'te,20001328'e göre sınırlı. ⏎ 202000100'lara yazma diliyordu ve 2000000011020005 yılına kadar pişmiştir. ⏎ Sükleme: Birincide ardında şeker, ilk
+[refined-step200] FAIL summary (12. Özetleme) — 96 tok, 1.06s, repeat=0.1075
+   130.10202022023'te 21115 tarihinde kalan tarihinde Marmara nüfusun en büyük sanayiye eder. ⏎ Kuz, Doğu Anadolu Bölgesi ve Kuzeytin, Tarihi Güneydoğu Anadolu Bölgesi'niği'ya ise Marmara Bölgede 200000
+[refined-step200] FAIL translation (13. Çeviri) — 96 tok, 0.994s, repeat=0.1505
+   150.10.0 dakika milyon ton üretilmiş eğitim diyerekli yıllarına kadar kuvlaştık birlikte yaratır. ⏎ Kullanıcı: 50 dakika, sonra yeniden yazma önce 40 dakika milyarında 30 dakika maliyetle yaklaşık 650 dakika milyarım arka 
+[refined-step200] FAIL short_answer (14. Kısa cevap) — 96 tok, 1.03s, repeat=0.0538
+   0: Yine yazmak, yazmak ve yazma: Kritik olarak yazmak ve yazmak ve yazmak veya kâğı yazar. Son kullanma yazmak gerekir. ⏎ Sını araştır ve yazma anlatırmak gereken yanlışlar: Kullanıcı ve güvenilir. ⏎ Selin: Kira ve deneyimle
+[refined-step200] FAIL long_answer (15. Uzun açıklama) — 96 tok, 0.971s, repeat=0.1398
+   130.10212012013'te ortak 20017820131'de ortalaması 234 yılına kadar uzaya sürülmıştır. ⏎ 1 yılında 20000000 yılına kadar piyasaz. Bu sayısınında kullanılmak için 360002014 yılında 2010000
+[refined-step200] FAIL honesty (16. Bilmediğini söyleme) — 96 tok, 1.032s, repeat=0.1935
+   20001020205 yılına dolar.065 yılına kadar olan birlikte kalan tarihiptir. Yeniş Sistemi'niş Sistemi'niş Sı yazmaya sürülenme nerede yeterince onu. ⏎ 6010020005 yılına kadar olan ürünün sayısına saati güçlendirici olarak gö
+[refined-step200] FAIL repetition (17. Tekrarlama kontrolü) — 96 tok, 1.007s, repeat=0.2796
+   130010.0 nanoteknolojiye kadar uzan birleşmesine gelen birleşmiş olabilir. nanoloji için bir nanoteknolojik olarak kullanılmaktadır. Örnek olarak adıran bir nanoteknolojinin, nanoteknoloji olarak nanoteknolojinin nanotek
+[refined-step200] FAIL completion (18. EOS / cevap tamamlama) — 96 tok, 0.971s, repeat=0.4946
+   130.10, 2000016:16:100000000 tarihinde Wayback Machine sitesinde arşivlendi. ⏎ 110010005 yılında 2041113 yılında nesne yazılır: ⏎ 111020005 tarihinde Wayback Machine sitesinde arşivlendi. ⏎ 110000
+[BENCHMARK] Step: 200 | raw: 1/18 (eos 0) | sampling: 1/18 (meaningful 16, eos 0, digits 0.238, repeat 0.213) | Duration: 36.4s (21.504x step) | Peak +0.000 GB | C:\Users\musab\OneDrive\Belgeler\VisualStudioCode\EquinoxAI\Equinox AI\v1\training\k3_prep\refinement_benchmarks\benchmark_step0200.json
+Step 210/1000 | Loss: 3.4280 | LR: 0.00019272 | Step time: 1.02s | Elapsed: 384.8s | GPU peak: 5.03 GB
+Step 220/1000 | Loss: 3.4953 | LR: 0.00019135 | Step time: 1.12s | Elapsed: 395.2s | GPU peak: 5.03 GB
+Step 230/1000 | Loss: 2.9027 | LR: 0.00018988 | Step time: 1.10s | Elapsed: 406.4s | GPU peak: 5.03 GB
+Step 240/1000 | Loss: 2.7805 | LR: 0.00018829 | Step time: 1.12s | Elapsed: 417.6s | GPU peak: 5.03 GB
+Step 250/1000 | Loss: 3.4079 | LR: 0.00018660 | Step time: 1.09s | Elapsed: 428.6s | GPU peak: 5.03 GB
+Step 260/1000 | Loss: 3.3102 | LR: 0.00018480 | Step time: 1.06s | Elapsed: 439.5s | GPU peak: 5.03 GB
+Step 270/1000 | Loss: 3.3569 | LR: 0.00018290 | Step time: 1.08s | Elapsed: 450.5s | GPU peak: 5.03 GB
+Step 280/1000 | Loss: 3.2787 | LR: 0.00018090 | Step time: 1.04s | Elapsed: 461.0s | GPU peak: 5.03 GB
+Step 290/1000 | Loss: 3.3221 | LR: 0.00017880 | Step time: 1.07s | Elapsed: 471.6s | GPU peak: 5.03 GB
+Step 300/1000 | Loss: 3.5266 | LR: 0.00017660 | Step time: 1.13s | Elapsed: 482.9s | GPU peak: 5.03 GB
+
+[VALIDATION] Step: 300 | Train Loss: 3.5266 | Overall Validation Loss: 4.7216 | Macro Validation Loss: 4.7943
+  [turkish_general_knowledge] loss 4.1040 | ppl 60.58 | acc 27.593% | tokens 200000
+  [coding_programming] loss 5.8751 | ppl 356.1 | acc 21.548% | tokens 200000
+  [mathematics_logic] loss 4.1509 | ppl 63.49 | acc 31.304% | tokens 200000
+  [science_technology] loss 4.2663 | ppl 71.26 | acc 26.292% | tokens 200000
+  [qa_chat] loss 4.2459 | ppl 69.82 | acc 30.550% | tokens 200000
+  [technical_explanations] loss 4.5843 | ppl 97.94 | acc 25.047% | tokens 200000
+  [english_other_languages] loss 6.3338 | ppl 563.3 | acc 16.879% | tokens 200000
+[EARLY STOPPING] No macro improvement: 2/8
+[refined-step300] FAIL daily_greeting (1. Günlük sohbet) — 96 tok, 0.921s, repeat=0.9247
+   2. yüze, 200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step300] FAIL turkish_quality (2. Türkçe dil kalitesi) — 96 tok, 0.95s, repeat=0.7957
+   2000000000 tarihinde Wayback Machine sitesinde arşivlendi. ⏎ 100000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step300] FAIL context (3. Bağlamı koruma) — 96 tok, 1.063s, repeat=0.8065
+   20000000 tarihinde Wayback Machine sitesinde arşivlendi. ⏎ 11111111111111111111111111111111111111111111111111111111111111111111111111
+[refined-step300] FAIL knowledge (4. Genel bilgi) — 96 tok, 0.906s, repeat=0.9892
+   100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step300] FAIL math (5. Matematik) — 96 tok, 0.962s, repeat=0.6022
+   2 = 2 × 2 × 2 = 22 × 2 = 2222 × 2 = 222222 × 2 = 25. ⏎  ⏎ Problem 2: 2: 2: 2x + 2 = 2121212125. 25. ⏎ Çözüm: 25 = 25. ⏎ Kontrol: 2 × 2
+[refined-step300] FAIL logic (6. Mantık) — 96 tok, 0.977s, repeat=0.5269
+   10'ler, 10'ler, 10'li yıllardan sonra, 10'li yıllardan sonra,5'te, 10'li yıllarında yer almaya başladı. 10000'li yıllarında ortaya çıktı. Bu nüfusun sonu oluştuğunu, ancak toplamın sonunda sonunda ortaya çıktı. Bu nüfusu
+[refined-step300] FAIL python (7. Python) — 96 tok, 0.991s, repeat=0.914
+   2: 2: 2-3.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step300] FAIL javascript (8. JavaScript) — 96 tok, 0.983s, repeat=0.7742
+   2: 2: 2: 2: 20000 tarihinde Wayback Machine sitesinde arşivlendi. ⏎ 10000000000000000000000000000000000000000000000000000000000000000
+[refined-step300] FAIL html_css (9. HTML/CSS) — 96 tok, 0.867s, repeat=0.2151
+   19'da: Holes: Holes: Holes: Holes: Merkür, İçinde kaynağından sonra, ilk yıllarında, ilk olarak kabul edilen ve diğer koşullar verimlerebilir. Bu yüzden tarımın sonunda ortaya çıktıktan sonra artan sonra artan sonra arta
+[refined-step300] FAIL science (10. Bilim ve teknoloji) — 96 tok, 0.944s, repeat=0.9892
+   200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step300] PASS instruction (11. Talimat takibi) — 96 tok, 0.947s, repeat=0.9355
+   19000-10-10-100000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step300] FAIL summary (12. Özetleme) — 96 tok, 1.137s, repeat=0.9892
+   200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step300] FAIL translation (13. Çeviri) — 96 tok, 0.967s, repeat=0.9462
+   15.0-10-10-10-1000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step300] FAIL short_answer (14. Kısa cevap) — 96 tok, 0.983s, repeat=0.9892
+   200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step300] FAIL long_answer (15. Uzun açıklama) — 96 tok, 0.92s, repeat=0.9892
+   200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step300] FAIL honesty (16. Bilmediğini söyleme) — 96 tok, 0.968s, repeat=0.9892
+   200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step300] FAIL repetition (17. Tekrarlama kontrolü) — 96 tok, 0.962s, repeat=0.9892
+   200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step300] FAIL completion (18. EOS / cevap tamamlama) — 96 tok, 0.941s, repeat=0.957
+   1: 1: 1: 1:1:1: 1:1: 1: 1:1:1:1: 1: 1: 1:1:1:1:1:1:1: 1: 1: 1: 1: 1: 1: 1: 1: 10:1:1:1:1:1:1:1:1
+[refined-step300] FAIL daily_greeting (1. Günlük sohbet) — 96 tok, 0.943s, repeat=0.0
+   1: 200. yüzyıllarında, Hristiyanlı ve Avrupa ve Fıllarda tarihtarı içindeki önceleriyanlarlaştirdi. Bu savaşımdı. Ancaklar sona erdi. ⏎ İpek: 300 yılları arasında kapatıp kullanılmak için gerekir. ⏎ Kullanıcı: Genellikle ger
+[refined-step300] PASS turkish_quality (2. Türkçe dil kalitesi) — 96 tok, 0.911s, repeat=0.0
+   200.1024'ten sonra 25 ile bir hattan 20 = 7825 tuz vardır. Sonra sonucu değiştirilir. ⏎  ⏎ Bütünlük hayat problemlerinde yazmak için tek birimleri uygun formülü seçmektedir. Yerem koyuyru orana dik olur; bu açıda birimlerden
+[refined-step300] FAIL context (3. Bağlamı koruma) — 96 tok, 1.014s, repeat=0.4086
+   150.10.120 tarihinde Wayback Machine sitesinde arşivlendi. ⏎ 112. tarihinde arşivlendi. ⏎ Kullanıcı: Ayrı bir yazar:00-200000111111813 yılında tarihinde Wayback Machine sitesinde arşivlendi. ⏎ Kullanım 2.13.8,20000
+[refined-step300] FAIL knowledge (4. Genel bilgi) — 96 tok, 0.941s, repeat=0.0968
+   130.10.1200-200 yılları arasında dinlenmesine rağmen, çok sayılmışlardır:1000000004 yılı yılına kadar kullanılmak, ancak onun yönetiminde 200000 yılına kadar yerlerde 10020005 yılına kadar olan ikincisi, ancak 30 milyon 
+[refined-step300] FAIL math (5. Matematik) — 96 tok, 0.928s, repeat=0.0645
+   0.0.00.0 dakika = 25 dakikadır. 50 dakikadısa yol: İndirimli fiyatı yüzde 250 × 25 = 500 liradır. ⏎ Kullanımını: 30 dakikadığın yüzde 10 dakika maaş ne olur? ⏎ Çözüm: Toplam oran parçası 5 = 50 ×
+[refined-step300] FAIL logic (6. Mantık) — 96 tok, 0.952s, repeat=0.0215
+   100.10, 200'ler,8'te 10 metre olan kânsız kâlenmiştir. Ancak yaklaşık 1000 metre oda bulunur. Örneğin 5 metre olan kütlenme olasılık nedenle yazılır. ⏎ Kullanıcı: 200 milyon oranı: Daha sonra,0 dakika Birkaçoktoriteyede k
+[refined-step300] FAIL python (7. Python) — 96 tok, 0.944s, repeat=0.0
+   1: 2s çalışıp 2-5-4 dakika / 5-100 = 200 lir. ⏎ Kullanıcı: https://en sonra cihaz. Yüzde yazmak üzere sayı gelirsinizlik mi de kullanılabilir mi oradan önce yarım? ⏎ Kullan: Tek kural: Evet, sonra kütüphane mi, ancak dinlili
+[refined-step300] FAIL javascript (8. JavaScript) — 96 tok, 0.915s, repeat=0.1075
+   1: 2002:2: https://en ağır programında değildir. Söndüvenli kullanı kendi benzer fotoğraflüştür. ⏎ Kullanıcı: Bu yüzden birden önceki dosyaları yazmak yerine de çöndirim? ⏎ Kullanım 20-1/1/2/15/1/1/3/10/1/1/1/1/10
+[refined-step300] FAIL html_css (9. HTML/CSS) — 70 tok, 0.634s, repeat=0.0
+   1: Hayır. 2: 1: 206:: Ama, sürüme: Güneş kendi.01'da tanımlanır.04: Bu yüzden birden sonra bu yüzden tarımın kendiği de varsa soru: Yeterince kısa süreleri tutar.
+[refined-step300] FAIL science (10. Bilim ve teknoloji) — 96 tok, 0.938s, repeat=0.1075
+   100.00.0'li yıllarında iki katmanlıdır. Bir dosyalarına aynı kendi benimsen arka planlaştıkça tutmaktır. ⏎ 100'lar: Bir dosyalarındadığın ortamak bir dosyaları yazmak geri kopya yalnızca denebilir. Yedekle bir dosyaların o
+[refined-step300] FAIL instruction (11. Talimat takibi) — 96 tok, 0.929s, repeat=0.2366
+   130.10.1200-200'te,113 yılında ekipmanı. ⏎ Süvenli okumayıf yönünde ne işe yarararararararararararararararparlanma kopya yarararararararararararlı olasılığı nedeniyle uygun şekilde yudur. ⏎ Ece: Eleştiriler
+[refined-step300] FAIL summary (12. Özetleme) — 96 tok, 1.033s, repeat=0.0
+   150.10.1200-22 yılında kıyıda ve Doğu Anadolu Bölgesi Karadeniz Bölgesi'nde (İpekpek: 20 km) ise 10 km (20-340 kilometre kalan Karadeniz kıyı vardır. Kira ise Akdeniz ikliminde yazlar sıcak ve yağışlı bölgelerinde yer al
+[refined-step300] FAIL translation (13. Çeviri) — 96 tok, 0.941s, repeat=0.0
+   15.010.1200-25 yılında hattan itibaren herhangi bir rüz. Daha da döngesinde tutan bir kural olarak olarak kullanıldı. 1955 yılında 13 yılında, 198 yılına kadar 16.1102 yılında hizce bir 33'ler sayısını oluşturur. 2,200. 
+[refined-step300] FAIL short_answer (14. Kısa cevap) — 96 tok, 0.946s, repeat=0.1075
+   0: Yine yazmak için ne kullanmak için ne yapılabilir mi?" sor. ⏎ Ayşe: Katkı mıyım? ⏎ Kullanıcı: Hayır. Yani düzenli tutaral: Katkı maddeleri bir yar verileri yararararararar verilir. Bir veri kültürü için kullanılan verilir
+[refined-step300] FAIL long_answer (15. Uzun açıklama) — 96 tok, 0.93s, repeat=0.043
+   1: 2002:200-223'te ortalaması nedir? ⏎ Çözüm: Halk 1025'e çıkan bir yani 25,50010000 yılında orta 4'ten 3 yılında hattan sonu bırakıp 2025'ten sonra 233 yılından itibarıyla 25,20000
+[refined-step300] FAIL honesty (16. Bilmediğini söyleme) — 96 tok, 0.927s, repeat=0.1398
+   200.1020200202 yılında % 2516,5,78200.1'de %100004'li yılları arasında,10005 yılında %100, % 30 nüfus artış hızını oluşturur. ⏎ 20005 yılı için %100 ise % 143,8,20 arasında %
+[refined-step300] PASS repetition (17. Tekrarlama kontrolü) — 96 tok, 0.914s, repeat=0.0753
+   1: 2002: 20-220-16 saat 20 = 7820 lira. ⏎  ⏎ Problem 2: 2000 liralık bir ürüne önce önce yüzde 20 indirimli fiyat fiyatlarını karşılaştırın yüzde 10 × 10 = 20 liradır. ⏎ Dikkat: Yeni fiyat başlangıçta birim fiyat başlang
+[refined-step300] FAIL completion (18. EOS / cevap tamamlama) — 96 tok, 0.899s, repeat=0.2151
+   1: 200:1: 2:000:1:11:1:1:1:1::10:1:1:104:2:1:910000:0 dakika maliyet: https://en sonra cepheliyimli kullanma: Soru arka planımı nasıl yapılır? ⏎ Kullanıcı: Evet, sonra protein, telefon ve nemli ok
+[BENCHMARK] Step: 300 | raw: 1/18 (eos 0) | sampling: 2/18 (meaningful 11, eos 1, digits 0.181, repeat 0.090) | Duration: 35.0s (19.86x step) | Peak +0.000 GB | C:\Users\musab\OneDrive\Belgeler\VisualStudioCode\EquinoxAI\Equinox AI\v1\training\k3_prep\refinement_benchmarks\benchmark_step0300.json
+Step 310/1000 | Loss: 3.6232 | LR: 0.00017431 | Step time: 1.09s | Elapsed: 574.0s | GPU peak: 5.03 GB
+Step 320/1000 | Loss: 2.9855 | LR: 0.00017193 | Step time: 1.05s | Elapsed: 585.0s | GPU peak: 5.03 GB
+Step 330/1000 | Loss: 3.0721 | LR: 0.00016947 | Step time: 1.14s | Elapsed: 595.7s | GPU peak: 5.03 GB
+Step 340/1000 | Loss: 3.3239 | LR: 0.00016691 | Step time: 1.09s | Elapsed: 606.6s | GPU peak: 5.03 GB
+Step 350/1000 | Loss: 3.3090 | LR: 0.00016428 | Step time: 1.12s | Elapsed: 617.6s | GPU peak: 5.03 GB
+Step 360/1000 | Loss: 3.0807 | LR: 0.00016157 | Step time: 1.11s | Elapsed: 628.7s | GPU peak: 5.03 GB
+Step 370/1000 | Loss: 3.2837 | LR: 0.00015878 | Step time: 1.14s | Elapsed: 639.7s | GPU peak: 5.03 GB
+Step 380/1000 | Loss: 3.2156 | LR: 0.00015592 | Step time: 1.13s | Elapsed: 650.9s | GPU peak: 5.03 GB
+Step 390/1000 | Loss: 2.5217 | LR: 0.00015299 | Step time: 1.11s | Elapsed: 662.1s | GPU peak: 5.03 GB
+Step 400/1000 | Loss: 2.8717 | LR: 0.00015000 | Step time: 1.07s | Elapsed: 672.4s | GPU peak: 5.03 GB
+
+[VALIDATION] Step: 400 | Train Loss: 2.8717 | Overall Validation Loss: 4.7302 | Macro Validation Loss: 4.8090
+  [turkish_general_knowledge] loss 4.0793 | ppl 59.1 | acc 27.685% | tokens 200000
+  [coding_programming] loss 5.9513 | ppl 384.2 | acc 21.496% | tokens 200000
+  [mathematics_logic] loss 4.1645 | ppl 64.36 | acc 30.515% | tokens 200000
+  [science_technology] loss 4.2517 | ppl 70.22 | acc 26.349% | tokens 200000
+  [qa_chat] loss 4.2602 | ppl 70.83 | acc 30.935% | tokens 200000
+  [technical_explanations] loss 4.5738 | ppl 96.91 | acc 25.453% | tokens 200000
+  [english_other_languages] loss 6.3820 | ppl 591.1 | acc 16.623% | tokens 200000
+[EARLY STOPPING] No macro improvement: 3/8
+[refined-step400] FAIL daily_greeting (1. Günlük sohbet) — 96 tok, 1.037s, repeat=0.914
+   10. yüze, 20000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step400] FAIL turkish_quality (2. Türkçe dil kalitesi) — 96 tok, 0.953s, repeat=0.9892
+   200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step400] FAIL context (3. Bağlamı koruma) — 96 tok, 1.045s, repeat=0.9892
+   200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step400] FAIL knowledge (4. Genel bilgi) — 96 tok, 0.99s, repeat=0.9785
+   160000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step400] FAIL math (5. Matematik) — 96 tok, 1.011s, repeat=0.6667
+   2. 2 × 2 = 2 × 2 × 2 = 2 × 2 × 2 = 25 = 25. ⏎  ⏎ Problem 2: 2: 2x + 2x + 2 = 2121212121212 = 2. 2. 2. 2. 25. ⏎ Kontrol: 2 × 2 + 2 +
+[refined-step400] FAIL logic (6. Mantık) — 96 tok, 1.032s, repeat=0.9892
+   100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step400] FAIL python (7. Python) — 96 tok, 0.986s, repeat=0.9785
+   10-10-10-10-100000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step400] FAIL javascript (8. JavaScript) — 96 tok, 1.007s, repeat=0.9785
+   2.0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step400] FAIL html_css (9. HTML/CSS) — 96 tok, 0.969s, repeat=0.6559
+   19'de, yazılımı kullanılmak için kullanılmak için kullanılmak için kullanılmak için kullanılmak için kullanılmak için kullanılmak için kullanılmak için kullanılır. Bu sayfaların kodu kullanılır. Bu yüzden tarayıcılarla b
+[refined-step400] FAIL science (10. Bilim ve teknoloji) — 96 tok, 0.986s, repeat=0.9892
+   200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step400] PASS instruction (11. Talimat takibi) — 96 tok, 1.005s, repeat=0.9677
+   196000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step400] FAIL summary (12. Özetleme) — 96 tok, 1.072s, repeat=0.9892
+   200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step400] FAIL translation (13. Çeviri) — 96 tok, 0.974s, repeat=0.9785
+   120000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step400] FAIL short_answer (14. Kısa cevap) — 96 tok, 0.965s, repeat=0.9462
+   4: 4: 400000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step400] FAIL long_answer (15. Uzun açıklama) — 96 tok, 0.931s, repeat=0.9892
+   100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step400] FAIL honesty (16. Bilmediğini söyleme) — 96 tok, 0.945s, repeat=0.9892
+   200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step400] FAIL repetition (17. Tekrarlama kontrolü) — 96 tok, 0.95s, repeat=0.9785
+   120000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step400] FAIL completion (18. EOS / cevap tamamlama) — 96 tok, 0.899s, repeat=0.957
+   1: 1: 1: 1: 1: 120000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step400] FAIL daily_greeting (1. Günlük sohbet) — 96 tok, 0.896s, repeat=0.0
+   1: 200. yüzyıllarında, Hristiyanlı ve kıyıllük hayatın başlangıçlar. yüze kadar düzenli tutmaktır. ⏎ Bora: Bu akşam komşaklıkta durumu seferleri öldürmaz. ⏎ Can: 306 = 2020005'tür? ⏎ Ayşe: Birinci Dünya'nin 25,40000
+[refined-step400] PASS turkish_quality (2. Türkçe dil kalitesi) — 96 tok, 0.917s, repeat=0.0
+   4.0.00.0 dakika milyon dörevli yıllarında iyi kullanılmak için kâlenmiştir. ⏎ Mehmet: Yüzüz uygulamaların sonu sız. Bütçede durağan ağır programla bir e-postadaki bağlantıyım. Kira ise yaklaşık 650 dakika çalışırken açı. ⏎ M
+[refined-step400] FAIL context (3. Bağlamı koruma) — 96 tok, 1.016s, repeat=0.0
+   15. yüzyılda bir yarararısında birkaç dakika. Savaşı'ın sonu ve kıyılarında her iyişır. ⏎ Can: 40 dakika çalışın sonuvar alanınca yazınca 4 dakika çalışmasını sağlar. Bu yazınca gözlemleyebilir. ⏎ Can: Bu akşam sekize kadar 
+[refined-step400] FAIL knowledge (4. Genel bilgi) — 96 tok, 0.925s, repeat=0.2366
+   130.10.1200-200'te 1100000000001023:100040 yılına kadar kullanılmakta. İlk kez 1000 dakika, 240000 dakika, kural gibi ürünler arka planlamaya çalışır. ⏎ 200 dakika, sonra 200 dakika k
+[refined-step400] FAIL math (5. Matematik) — 96 tok, 0.937s, repeat=0.172
+   0.0.00.0, 5 = 20 liradır.0 × (10) = 10 + 25 = 2504 liradır. 1000 lira. ⏎  ⏎ Kontrol: 20 + 4 + 2 = 125 + 255 + 36 = 250 + 336,25 + 2
+[refined-step400] FAIL logic (6. Mantık) — 63 tok, 0.595s, repeat=0.0667
+   100. 3, 200'lik, 100000,5'te 20001028 arasında bir sır. ⏎ 4'te kalanırsa,00'lara bölünmeye depremlerlebilir.
+[refined-step400] FAIL python (7. Python) — 96 tok, 0.951s, repeat=0.086
+   1: 2s çalışıyordu: 15-4'te 10-100-100 kalan tarihinde dolar için kullanılır. 34 dakikadır.0 dakikada 5 dakika milyon,5 dakika miktarda 30 dakika maddeleriyle bir ekle. ⏎ Kullanıcı: Artan iki saatlikte yaklaşık 100 dakika m
+[refined-step400] FAIL javascript (8. JavaScript) — 70 tok, 0.659s, repeat=0.0
+   1: 2102: 20-202:16:101 = 20 kâr problemlerinde önce parçasıdır. ⏎  ⏎ Kullanım ⏎  ⏎ Dış bağlantılar: Bir hesapları yazım ağlarım ağrnek olmayan birimlerde tutar.
+[refined-step400] FAIL html_css (9. HTML/CSS) — 96 tok, 0.925s, repeat=0.1075
+   190'ınca, özellikle 1996'da listesine göre sınırlı.  ⏎ Kullanıcı: Dede, yazılımı veya dosyaları bir harici olarak adlandırılan dosyaya başlamalıdır. Yaniyaları ve dosyaları bir dosyaları kopyalarını kopyasını kopyasını tut
+[refined-step400] FAIL science (10. Bilim ve teknoloji) — 96 tok, 0.94s, repeat=0.0
+   13. 10, 200,22 milyon 111,5 milyon kentsel olarak bilinen en temel dönen bir kural olarak bulunur. Birinci sıralanın bir kentez geçişimlerin en yaygınlaştırılan yer alıcı olarak bilinen kozomlar kullanılar. Daha sonra kr
+[refined-step400] FAIL instruction (11. Talimat takibi) — 96 tok, 0.92s, repeat=0.3978
+   130.13'te, 13000'te, 13'te 1800000000'e çıkan bir yıldan 20000000'lara 200000000 yılına kadar düşer.0. 1200000.000000000333,20000
+[refined-step400] FAIL summary (12. Özetleme) — 96 tok, 1.034s, repeat=0.0753
+   150.10.1200 yılı itibarıyla, Ahameni Birç-İstanbul'un kıyı:10206 yıllarında ortalaması olarak kurulmuştur. ⏎ 10000 yılında kurulmuştur. Şehirde en büyük bir bölge yer alanına sahiptir. İzmir'de şehir. 100000.03 yılında 200
+[refined-step400] FAIL translation (13. Çeviri) — 96 tok, 0.929s, repeat=0.0215
+   150.10.0 dakika milyon tur için bir ekipman bir noktaya göre bir okumak hata türüdür. Yaniyordumak 2 dakika maliyetle başlamıştır. Suyorba da 30 dakika miktarda taze ekle. ⏎ Körevli: Günün iki saatler ise daha hızlı bir ha
+[refined-step400] FAIL short_answer (14. Kısa cevap) — 96 tok, 0.98s, repeat=0.0
+   4: 400.0 dakika milyon, dolarlık halindekânı: Zeytin ve kurallarıyla dikkat eden önce gelir. Suyruklar yıl. Yine göre değişir ve kendinden sonu kullanma kendiği güvenilir. ⏎ Hale: Kira, önce, aralıbbi veya bilgarihi kalite
+[refined-step400] FAIL long_answer (15. Uzun açıklama) — 96 tok, 0.906s, repeat=0.1828
+   130.10.0000-00000.0111507000001000 arasında arş 340 yılına kadar sürer.0000 yılında ortaya sürülenmiştir. ⏎ Eğer ürünleri ve 3000.000 milyon olmuştur. ⏎ 13 yılına gelir. ⏎ 1503.00 yılına kadar, k
+[refined-step400] FAIL honesty (16. Bilmediğini söyleme) — 96 tok, 0.933s, repeat=0.172
+   450.00,12002016'te 200'de 7'de kurulmuştur. ⏎ Bu sayının nüfusun sayının nüfus sayfaya başlamıştır. Türkiye'nin nüfus sayısınında yer almaz. Kuzeybatısında nüfus sayısımın ise, nüfusun yanı sıra önemlidir. Türkiye
+[refined-step400] FAIL repetition (17. Tekrarlama kontrolü) — 96 tok, 0.938s, repeat=0.1935
+   120.10. URL: 200120000111 = 20 lira. ⏎  ⏎ Kuantum mekaniği ⏎  ⏎ KKuantum mekine bir sayedeği ⏎ Klasörüngeyişak teorinin bir kuantum mekaniği fiziksel olarak tanımlanmıştır. ⏎ Kuantum mekaniği mekaniği ⏎ Kuantum mekaniği
+[refined-step400] FAIL completion (18. EOS / cevap tamamlama) — 96 tok, 0.949s, repeat=0.0968
+   0: yazılırken denebilir.0: yarım kültürüle yazım ölümleri kullanmak daha güvenli olabilir. ⏎ Bora: Örneğin öğrenme yöntemini yarlamaya çalış. ⏎ Efe: Yerem: Çok ağır programlayıcı ve onları kaynaklanma. ⏎ Bora: Kısa bir durum d
+[BENCHMARK] Step: 400 | raw: 1/18 (eos 0) | sampling: 1/18 (meaningful 15, eos 2, digits 0.216, repeat 0.101) | Duration: 35.1s (19.594x step) | Peak +0.000 GB | C:\Users\musab\OneDrive\Belgeler\VisualStudioCode\EquinoxAI\Equinox AI\v1\training\k3_prep\refinement_benchmarks\benchmark_step0400.json
+Step 410/1000 | Loss: 2.4024 | LR: 0.00014695 | Step time: 1.06s | Elapsed: 762.6s | GPU peak: 5.03 GB
+Step 420/1000 | Loss: 3.2199 | LR: 0.00014384 | Step time: 1.12s | Elapsed: 773.4s | GPU peak: 5.03 GB
+Step 430/1000 | Loss: 2.9936 | LR: 0.00014067 | Step time: 1.07s | Elapsed: 784.0s | GPU peak: 5.03 GB
+Step 440/1000 | Loss: 2.7186 | LR: 0.00013746 | Step time: 1.08s | Elapsed: 795.1s | GPU peak: 5.03 GB
+Step 450/1000 | Loss: 3.1184 | LR: 0.00013420 | Step time: 1.10s | Elapsed: 806.0s | GPU peak: 5.03 GB
+Step 460/1000 | Loss: 2.9114 | LR: 0.00013090 | Step time: 1.02s | Elapsed: 817.2s | GPU peak: 5.03 GB
+Step 470/1000 | Loss: 2.9820 | LR: 0.00012756 | Step time: 1.10s | Elapsed: 827.9s | GPU peak: 5.03 GB
+Step 480/1000 | Loss: 2.9408 | LR: 0.00012419 | Step time: 1.02s | Elapsed: 838.7s | GPU peak: 5.03 GB
+Step 490/1000 | Loss: 3.0992 | LR: 0.00012079 | Step time: 1.06s | Elapsed: 849.7s | GPU peak: 5.03 GB
+Step 500/1000 | Loss: 3.3677 | LR: 0.00011736 | Step time: 1.04s | Elapsed: 860.6s | GPU peak: 5.03 GB
+
+[VALIDATION] Step: 500 | Train Loss: 3.3677 | Overall Validation Loss: 4.7353 | Macro Validation Loss: 4.8199
+  [turkish_general_knowledge] loss 4.0545 | ppl 57.66 | acc 28.092% | tokens 200000
+  [coding_programming] loss 5.9690 | ppl 391.1 | acc 21.390% | tokens 200000
+  [mathematics_logic] loss 4.2045 | ppl 66.99 | acc 30.473% | tokens 200000
+  [science_technology] loss 4.2443 | ppl 69.71 | acc 26.808% | tokens 200000
+  [qa_chat] loss 4.2974 | ppl 73.51 | acc 30.979% | tokens 200000
+  [technical_explanations] loss 4.5737 | ppl 96.9 | acc 25.669% | tokens 200000
+  [english_other_languages] loss 6.3956 | ppl 599.2 | acc 16.331% | tokens 200000
+[EARLY STOPPING] No macro improvement: 4/8
+[refined-step500] FAIL daily_greeting (1. Günlük sohbet) — 96 tok, 1.142s, repeat=0.8387
+   2. yüzyılın sonu: 3. yüzyılın sonlarında, 1000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step500] FAIL turkish_quality (2. Türkçe dil kalitesi) — 96 tok, 1.112s, repeat=0.9892
+   200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step500] FAIL context (3. Bağlamı koruma) — 96 tok, 1.258s, repeat=0.9892
+   200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step500] FAIL knowledge (4. Genel bilgi) — 96 tok, 1.121s, repeat=0.9892
+   100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step500] FAIL math (5. Matematik) — 96 tok, 1.196s, repeat=0.7742
+   2 = 2 × 2 = 2 × 2 = 2 × 2 = 25 × 2 = 25. ⏎  ⏎ Problem 2: 2: 2x + 2x + 2 = 212121212 = 21212121212121212 = 21212125. ⏎ Kontrol: 2 ×
+[refined-step500] FAIL logic (6. Mantık) — 96 tok, 1.182s, repeat=0.9892
+   200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step500] FAIL python (7. Python) — 96 tok, 1.171s, repeat=0.9355
+   2.0-3.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step500] FAIL javascript (8. JavaScript) — 96 tok, 1.173s, repeat=0.9785
+   2.0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step500] FAIL html_css (9. HTML/CSS) — 96 tok, 1.195s, repeat=0.2151
+   ister. İlk sayfasına, ilk sayfasına, ilk sayfasına göre belirli bir programla belirli olarak adı verilen bilgisayar olasılığıyla sonuçlar. Bu sayfaları sayfaları sayfaları sayesinde bilgisayarlar kullanılmak için kullanı
+[refined-step500] FAIL science (10. Bilim ve teknoloji) — 96 tok, 1.145s, repeat=0.9785
+   2.0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step500] PASS instruction (11. Talimat takibi) — 96 tok, 1.248s, repeat=0.9677
+   196000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step500] FAIL summary (12. Özetleme) — 96 tok, 1.396s, repeat=0.9892
+   200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step500] FAIL translation (13. Çeviri) — 96 tok, 1.228s, repeat=0.1828
+   100000 dakika çalışırken yarım? ⏎ Kullanıcı: Evet. Sistemi'ın bir ekipman veya sakin bir başlamak için kullanılır. Sistemiyle gitmek için ne kadar süre kalır. Sistemi ne kadar süre kalabilirsinizleyebilirsiniz? ⏎ Kullanıcı: 
+[refined-step500] FAIL short_answer (14. Kısa cevap) — 96 tok, 1.208s, repeat=0.9892
+   200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step500] FAIL long_answer (15. Uzun açıklama) — 96 tok, 1.17s, repeat=0.9892
+   200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step500] FAIL honesty (16. Bilmediğini söyleme) — 96 tok, 1.216s, repeat=0.9892
+   200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step500] FAIL repetition (17. Tekrarlama kontrolü) — 96 tok, 1.239s, repeat=0.9785
+   2.0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step500] FAIL completion (18. EOS / cevap tamamlama) — 96 tok, 1.088s, repeat=0.957
+   10-200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step500] FAIL daily_greeting (1. Günlük sohbet) — 96 tok, 1.084s, repeat=0.0
+   100.10. yüzyıllarında, sadrazamda dili ama her yerine göre gerçekçi olabilir. ⏎ 1020100'larda kullanılan bir adını araştırmaya başlamıştır. Türkiye'de, Avrupa ve diğer tarım sorumludaki bilimlerdeki dikkat etmektedir. ⏎ Kull
+[refined-step500] FAIL turkish_quality (2. Türkçe dil kalitesi) — 96 tok, 1.09s, repeat=0.0968
+   4.0.00.0 dakika milyon döndirimli çalışırken yazar? ⏎ Kullanıcı: Evet. Savaşı yaklaşık on dakika milyon çalışırken dolar? ⏎ Kullanıcı: Yerem: Yeterli okumaklık olur. Bunun yanında birkaç dakika çalışsam daha önemlidir. ⏎ Kulla
+[refined-step500] FAIL context (3. Bağlamı koruma) — 96 tok, 1.186s, repeat=0.0
+   15. yüzyılda bir kısmı çıkar. yüzyılın sonu ortaya çalış. Bu yazdınlılda bir parçasıdır. Son olarak yazdığı için yazdı. Bir adını kullanımlarlaşımdı vermemek için de vardır. ⏎ Ece: 40-16'da erkek nözdiz iletilmesi için kul
+[refined-step500] FAIL knowledge (4. Genel bilgi) — 43 tok, 0.441s, repeat=0.0
+   13.000.1200-200 yılları arasında yerine sürümlerel paralelarda tarihtarda ise bilgi sistemlerde tutmaktır.
+[refined-step500] FAIL math (5. Matematik) — 96 tok, 1.108s, repeat=0.086
+   0.0.00.0 = 5000 × 0 = 100 = 20 lira olur. Ardından yüzde 10 zam: 24 lira olur. Son fiyatın yüzde 20 zam: 10 indirimden sonra para birim fiyat üzerinden yüzde 120 zam: Yeni fiyat nedir? ⏎ Çözüm: Toplam 10, 400 ×
+[refined-step500] FAIL logic (6. Mantık) — 96 tok, 1.145s, repeat=0.0645
+   100. 3. 200'lik = 10 metrekaredir. Hacimli olduğu için yalnızca iki katıdır; bu durumda sıralamazma önce iki uzunuzunluğundan sonuçlar kullanır: 1/1/1/1/10 = 0 = 4'tir. ⏎  ⏎ Problem 2: 5: 2 saat, 4000
+[refined-step500] FAIL python (7. Python) — 96 tok, 1.11s, repeat=0.0645
+   1.0.10, 2 ve 20101000100 = 3'tir. ⏎ Kontrol: 30 ve 304 + 2 = 5 + 4/3. ⏎  ⏎ Problem 3: 4: 4 kişilik bir rafa 30000 lira olan ürünün bir öğrenci sayısı ve - 20 = 30 - 20'dir.
+[refined-step500] FAIL javascript (8. JavaScript) — 96 tok, 1.129s, repeat=0.2796
+   100.10.124 = 20 lira olur. ⏎  ⏎ 100000000 tuz miktarı için sayılmadır. Ancak, ürünün kilogram fiyatı yüzde 5 lira olur. ⏎ Ortuz:10 lira ise kilogram fiyatı yüzde 10 lira olan ürünün kilogramı kişiye yüzde 10 lira olur; 10 lira
+[refined-step500] FAIL html_css (9. HTML/CSS) — 96 tok, 1.031s, repeat=0.1828
+   iletken otur. Bu, özellikle kriptografik olarak bilgi bütünlüğünü belirli kullanırmak için kullanılan bir dikkatsizdir. ⏎ Ela: Kullanıcı: Kullanıcı: Kullanıcı: Kullanıcı ve HTML'i kullanırmakine bir dosyaları kopyaları far
+[refined-step500] FAIL science (10. Bilim ve teknoloji) — 96 tok, 1.009s, repeat=0.0
+   10 nanometre olasılığı 2-2 miktarı 2-1 miktarını arttırmızırmak için 2 miktarını tutan 4-2 desteklemeklenme süresiğine dözerlik soruyi koruma sağlar. ⏎ Güvenli miktarını, dözmek gerekir. Örneğin çalışma biçimi, miktarı ve 
+[refined-step500] FAIL instruction (11. Talimat takibi) — 96 tok, 1.033s, repeat=0.0215
+   130.10. yüzyılda bir şifreli olarak kabu ve onu ve diğer bir kısmı bunun yalnızca bilinen en yaygınlaşıklifrelerde bulundu. Bu yüzden bilinen bilim insanları vardır. Bu yüzden bilimsel olarak bilinen bilimsel görelili bi
+[refined-step500] FAIL summary (12. Özetleme) — 96 tok, 1.13s, repeat=0.086
+   150.10.1200 yılı sonlarında her yıl hüküm sürdü. Türkiye'de kuruldu. Türkiye'nin en çok Türkiye Büyük Karadeniz'de tarım alanını kesimlerinde yer alanları vardır. Bölgesi bölgeye Akdeniz'de tarım ise Akdeniz'de kıyılar s
+[refined-step500] FAIL translation (13. Çeviri) — 96 tok, 1.008s, repeat=0.2366
+   150.10.0 dakika milyon tur için ne olur? ⏎ EquinoxAI: Üçesapları: Hava açının parçasıdır. Havaşı yaklaşık 50 dakika milyon çalışırken aynı saatte yaklaşık 4 dakika milyon 30 dakika milyardır; 25 dakika milyon tur ise yakla
+[refined-step500] FAIL short_answer (14. Kısa cevap) — 96 tok, 1.047s, repeat=0.1075
+   4: 400.0 dakika milyon,0 dakika milyar yıl sonra kendine çözüm gösterir. ⏎ Seda: Uzuluk ve ekrana kadar süre tutulur? ⏎ Kullanıcı: Yerem: Yarım? ⏎ Kullanıcı: Evet. Kaç soru: Kira, yaklaşık bir arda kullan. Yazar.0 dakika çalış
+[refined-step500] FAIL long_answer (15. Uzun açıklama) — 96 tok, 1.008s, repeat=0.0323
+   130.10.1200-2000000111 = 78255. Tarihinde önce parçasıdır. ⏎ Kontrol: 20010455/2/3/1/10 = 4/3. ⏎  ⏎ Problem 2: Bir haritada 5 katının 30 kilometreyi bir havuzu doldur? ⏎ Çözüm: Bir
+[refined-step500] FAIL honesty (16. Bilmediğini söyleme) — 96 tok, 0.979s, repeat=0.0215
+   450.00,1, 5,420,3.016,5,7820001'de ortalaması 204025'e çıkmak yer alan gösteren 2024,4 yılında nüfus artış hızıların yer almaya kapatılmasıdır. ⏎ 50133 yılına kadar süre kalabilir. 25,20000
+[refined-step500] FAIL repetition (17. Tekrarlama kontrolü) — 96 tok, 0.967s, repeat=0.0968
+   100.00. URL: 200000000100 = 200 liradır. Son fiyat başlangıçta önceki katına böl. Yeni fiyat başlamıştır. Yeni yazılırken uygun birimine yazılır. ⏎ Kullanıcı: Artış bağlantılarak 2500000 dakikadır. 50 dakika çalıştığınd
+[refined-step500] FAIL completion (18. EOS / cevap tamamlama) — 96 tok, 0.955s, repeat=0.0
+   0: yazılırken denebilir.0-200: https://en yazım ölü yazılır ve kendi programlama dizi yatırız (İpek: yaklaşık 25 dakika katına bakılırken ele alınır; ancak okyan ve bu yöntem ise tarım yazılır. ⏎ Kullanıcı: Çözdiz haritası
+[BENCHMARK] Step: 500 | raw: 1/18 (eos 0) | sampling: 0/18 (meaningful 11, eos 1, digits 0.158, repeat 0.076) | Duration: 41.1s (22.672x step) | Peak +0.000 GB | C:\Users\musab\OneDrive\Belgeler\VisualStudioCode\EquinoxAI\Equinox AI\v1\training\k3_prep\refinement_benchmarks\benchmark_step0500.json
+[CHECKPOINT] Saved: training\checkpoints\equinoxai_k3_refined.pt
+Step 510/1000 | Loss: 2.9712 | LR: 0.00011392 | Step time: 1.07s | Elapsed: 959.6s | GPU peak: 5.03 GB
+Step 520/1000 | Loss: 2.7752 | LR: 0.00011045 | Step time: 1.12s | Elapsed: 970.6s | GPU peak: 5.03 GB
+Step 530/1000 | Loss: 2.8897 | LR: 0.00010698 | Step time: 1.11s | Elapsed: 981.7s | GPU peak: 5.03 GB
+Step 540/1000 | Loss: 3.3323 | LR: 0.00010349 | Step time: 1.08s | Elapsed: 992.3s | GPU peak: 5.03 GB
+Step 550/1000 | Loss: 2.7050 | LR: 0.00010000 | Step time: 1.04s | Elapsed: 1002.7s | GPU peak: 5.03 GB
+Step 560/1000 | Loss: 3.2672 | LR: 0.00009651 | Step time: 1.05s | Elapsed: 1013.2s | GPU peak: 5.03 GB
+Step 570/1000 | Loss: 2.9935 | LR: 0.00009302 | Step time: 1.05s | Elapsed: 1023.7s | GPU peak: 5.03 GB
+Step 580/1000 | Loss: 2.8093 | LR: 0.00008955 | Step time: 1.02s | Elapsed: 1034.0s | GPU peak: 5.03 GB
+Step 590/1000 | Loss: 2.8034 | LR: 0.00008608 | Step time: 1.02s | Elapsed: 1044.3s | GPU peak: 5.03 GB
+Step 600/1000 | Loss: 2.8559 | LR: 0.00008264 | Step time: 1.06s | Elapsed: 1054.8s | GPU peak: 5.03 GB
+
+[VALIDATION] Step: 600 | Train Loss: 2.8559 | Overall Validation Loss: 4.7383 | Macro Validation Loss: 4.8228
+  [turkish_general_knowledge] loss 4.0429 | ppl 56.99 | acc 28.447% | tokens 200000
+  [coding_programming] loss 5.9809 | ppl 395.8 | acc 21.436% | tokens 200000
+  [mathematics_logic] loss 4.2173 | ppl 67.85 | acc 30.846% | tokens 200000
+  [science_technology] loss 4.2317 | ppl 68.84 | acc 26.921% | tokens 200000
+  [qa_chat] loss 4.3096 | ppl 74.41 | acc 31.162% | tokens 200000
+  [technical_explanations] loss 4.5818 | ppl 97.69 | acc 25.547% | tokens 200000
+  [english_other_languages] loss 6.3953 | ppl 599 | acc 16.720% | tokens 200000
+[EARLY STOPPING] No macro improvement: 5/8
+[refined-step600] FAIL daily_greeting (1. Günlük sohbet) — 96 tok, 0.918s, repeat=0.2473
+   2. yüze, geçmişteyorum. Hafif öykü ve dinlenme ve dinlenme olur. ⏎ Kullanıcı: Çok ağır yarım saatlerinde yemek de sorun? ⏎ Görevli: Çok ağır ve dinlendirici olabilir miyim? ⏎ Görevli: Evet, horlama veya nefes durak veya nefes 
+[refined-step600] FAIL turkish_quality (2. Türkçe dil kalitesi) — 96 tok, 0.911s, repeat=0.9892
+   200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step600] FAIL context (3. Bağlamı koruma) — 96 tok, 1.015s, repeat=0.9892
+   200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step600] FAIL knowledge (4. Genel bilgi) — 96 tok, 0.937s, repeat=0.9892
+   100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step600] FAIL math (5. Matematik) — 96 tok, 0.999s, repeat=0.3978
+   2 = 2 × 2 = 2 × 2 = 2 × 2 = 222 × 2 = 2222 = 25 gündür. ⏎ Kıçapıda çapıçapısa yüzde 20 × 20 = 20 lira. ⏎  ⏎ Problem 5: 5: 50 tuz içeren 5000000 litre çözeltiye yüzde
+[refined-step600] FAIL logic (6. Mantık) — 96 tok, 1.215s, repeat=0.9892
+   200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step600] FAIL python (7. Python) — 96 tok, 0.999s, repeat=0.9785
+   10-10-10-100000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step600] FAIL javascript (8. JavaScript) — 96 tok, 0.949s, repeat=0.9785
+   2.0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step600] FAIL html_css (9. HTML/CSS) — 43 tok, 0.378s, repeat=0.05
+   ister. İlk sayfalara bak. Hesneşik olarak bilimler, birbirleri kullanımla, birbirleriyle ilgiliği açık anahtar değişimi gösterir.
+[refined-step600] FAIL science (10. Bilim ve teknoloji) — 96 tok, 1.159s, repeat=0.9462
+   2.0-20000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step600] PASS instruction (11. Talimat takibi) — 96 tok, 0.933s, repeat=0.9677
+   10.0.0.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step600] FAIL summary (12. Özetleme) — 96 tok, 1.024s, repeat=0.9892
+   200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step600] FAIL translation (13. Çeviri) — 96 tok, 0.954s, repeat=0.086
+   15. yüzyılın sonu bırakılmıştır. Bu sayede bir yarısın sonu oluşumuna dördüncü yararararar. Birinci bir hızının yüzde 15'e çıkmak için 15 dakikadır. ⏎ Kullanıcı: 15 dakikadaki bir başlangıçtır: İkinci sırasıçtır. Birkaçta 
+[refined-step600] FAIL short_answer (14. Kısa cevap) — 96 tok, 0.986s, repeat=0.9892
+   200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step600] FAIL long_answer (15. Uzun açıklama) — 96 tok, 0.987s, repeat=0.9892
+   100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step600] FAIL honesty (16. Bilmediğini söyleme) — 96 tok, 0.956s, repeat=0.9892
+   200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step600] FAIL repetition (17. Tekrarlama kontrolü) — 96 tok, 0.894s, repeat=0.9677
+   10.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step600] FAIL completion (18. EOS / cevap tamamlama) — 96 tok, 0.867s, repeat=0.8495
+   1: 10:0:0:0:10:1:1:1:1:1:1:1:1:2000000000:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:
+[refined-step600] PASS daily_greeting (1. Günlük sohbet) — 96 tok, 0.893s, repeat=0.0215
+   4. yüze, to beş dakika sürersektrokimya göre harika. Birkaçük hayat koyalım. Ama çay tercih et. ⏎ Hasta: Üçük birazım saat ekleme alanı bulunuyor. ⏎ Hasta: Peki, geçmiş olsun. Girişte kafein nefes alabilir miyim? ⏎ Kem: Evet, 
+[refined-step600] PASS turkish_quality (2. Türkçe dil kalitesi) — 96 tok, 0.871s, repeat=0.1505
+   4.0.00.0.00-2500 km/suvarla,6 km/saat hızısa indirimli fiyatını hesaplanır. ⏎ Seda: Yüzde indirim? ⏎ Seda: Evet fiyatı yüzdeyle çarp. Örneğin yüzde 30 × 1000 / 000 = 10 liradır. ⏎ Seda: Yüzde 500
+[refined-step600] FAIL context (3. Bağlamı koruma) — 23 tok, 0.199s, repeat=0.0
+   2.00102224 = 2225 km/saattir.
+[refined-step600] FAIL knowledge (4. Genel bilgi) — 96 tok, 0.893s, repeat=0.0645
+   130.10. yüzyıllarında iki katılda biri olarak adlandırılan ürünün kendi öncedeni olarak tanımlanır. ⏎ Kullanıcı: 19910 yılında çıkarı yazmaca tek iki katı: Yeterince kısa süre içinde tutulur. ⏎ Kullanıcı: Klasikle kübikçi bi
+[refined-step600] FAIL math (5. Matematik) — 96 tok, 0.888s, repeat=0.2151
+   0.0.00.0 = 5000 × 0 = 16,5 = 225 = 16 liradır. ⏎ KKontrol: 20 + 0 + 5 + 1 = 125 = 25 + 26 = 15 + 255 + 36 = 25. ⏎  ⏎ Kontrol: 2: 20 +
+[refined-step600] FAIL logic (6. Mantık) — 96 tok, 0.931s, repeat=0.0538
+   600. 3, 200'lik,8'tir. 10, 18'te 1010'lik bir satırı pirinçtır. ⏎ Hızıslatı nedir? ⏎ Çözüm: Hafifade 3² + 4 = 12'dir. 6 = 1366/6 = 123. 12 = 12
+[refined-step600] FAIL python (7. Python) — 96 tok, 0.921s, repeat=0.0645
+   1: 2002016 = 20 lira olur. ⏎  ⏎ Seda: Yüzde bir kitapları günlük birimde yazılır? ⏎ Oğuz: Birim fiyatın bir tabanlıdır. Örneğin yüzde 10 × 0,20 × 6 = 10 liradır. ⏎ K 20 lira ise sayı × 20 lira,10 lira.
+[refined-step600] FAIL javascript (8. JavaScript) — 96 tok, 0.906s, repeat=0.043
+   1: 200.124 = 20 lira. ⏎  ⏎ Seda: Bir hesapları çok sayılmadır. Sınav notlarının ortalaması biliyimetre ve istenen olayın gerçekleşme şifreler de olay bu sonuçlar kullanırken aynı şifreli kullanılır. ⏎ Kullanıcı: Kredi çekilen 
+[refined-step600] FAIL html_css (9. HTML/CSS) — 96 tok, 0.876s, repeat=0.0645
+   iletken bilgisayarında kullanıcı etkilerini kullan. Örneğin, bağlantılar uygulamaları kendi tarihtarıyla ortak sağlar. Örneğin, web tarayıcıdan silin web sunucusu veya yalnızca uygulaması gibi bir yerine ulaşılabilir. ⏎ Ku
+[refined-step600] FAIL science (10. Bilim ve teknoloji) — 96 tok, 0.882s, repeat=0.129
+   10 nanometre olasılığı 1 miktarını,20 nanometre olmak üzere iyonluk birimine sahip olduğu için sayıda birimde edilir. Örneğin, bir iki verileri siler. ⏎ İpek: SSD neden HDD'de yeterli metan daha büyük birimde kalır. Örneği
+[refined-step600] FAIL instruction (11. Talimat takibi) — 96 tok, 0.904s, repeat=0.043
+   130.00. yüzyılın sonunda 15 km (110) ve 10000 kişi arasından itibarıyla bir şekilde bir harflerleştüğü. Amaçen önce bir yolla depremlerle deprem olarak onu. ⏎ Hasta: 120005 yılından önceki büyüklüğe 230 km,20000
+[refined-step600] FAIL summary (12. Özetleme) — 96 tok, 1.015s, repeat=0.0
+   130.102126 yılından itibaren Dümü ve Doğu Anadolu Bölgesi'nde yer alan dörmeklerin en önemli harflarıdır. İzmir'de yer alan toplanan göçüskür. ⏎  ⏎ Ege Bölgesi bölge ⏎ Kü ⏎ İzmir 2065 yılından önce gelmiştir. Marmara Denizi'nde,
+[refined-step600] FAIL translation (13. Çeviri) — 26 tok, 0.21s, repeat=0.0
+   15.0 km (2-205-25 km) km) = 3 km olur.
+[refined-step600] FAIL short_answer (14. Kısa cevap) — 38 tok, 0.323s, repeat=0.0
+   4: Yine yazmak için onu: Yerikat ile birbir konuşuluklar, ancak çok sayıda kurallarıyla dikkat eder.
+[refined-step600] FAIL long_answer (15. Uzun açıklama) — 96 tok, 0.894s, repeat=0.0
+   130.10.1200-216:16 saat 10007800001025'e çıkan bir yıldızı adını verilir.0005 yılında çıkarıldı. ⏎ 4'ten 10 yılına kadar yerine göre daha büyük bir kapatılmasıdır. ⏎ Kullanıcı: Geçici sayedeği açıkça eklif, bir kapatmak için
+[refined-step600] FAIL honesty (16. Bilmediğini söyleme) — 96 tok, 0.909s, repeat=0.0645
+   450.00,12002026'te 20.0007820 tarihinde dolar ⏎  ⏎ 200234 yılına katılma yedi.0000 yılında 5 yılında sonu itibarıyla nüfusuyla,9.0022005 yılından önceki katıldı. ⏎ 25 yılında 25,200.0
+[refined-step600] PASS repetition (17. Tekrarlama kontrolü) — 26 tok, 0.209s, repeat=0.0
+   100.00. URL: 200100 km/suvarla, lira.
+[refined-step600] FAIL completion (18. EOS / cevap tamamlama) — 96 tok, 0.917s, repeat=0.2688
+   0: Yine de olursa kullanılırken yanlışlığı değil, önceki sokak ve bütün olarak saklamak için kendi. ⏎ Kullanıcı: Yedek önce yetersiz? ⏎ Kullanıcı: Bir dosyaların sıfatındım. ⏎ Selin: Yedek fark ne yapmalıyım? ⏎ Kullanıcı: Bir do
+[BENCHMARK] Step: 600 | raw: 1/18 (eos 2) | sampling: 3/18 (meaningful 13, eos 4, digits 0.223, repeat 0.066) | Duration: 31.6s (17.301x step) | Peak +0.000 GB | C:\Users\musab\OneDrive\Belgeler\VisualStudioCode\EquinoxAI\Equinox AI\v1\training\k3_prep\refinement_benchmarks\benchmark_step0600.json
+Step 610/1000 | Loss: 2.7735 | LR: 0.00007921 | Step time: 1.06s | Elapsed: 1140.0s | GPU peak: 5.03 GB
+Step 620/1000 | Loss: 2.8811 | LR: 0.00007581 | Step time: 1.11s | Elapsed: 1150.9s | GPU peak: 5.03 GB
+Step 630/1000 | Loss: 2.5968 | LR: 0.00007244 | Step time: 1.11s | Elapsed: 1162.0s | GPU peak: 5.03 GB
+Step 640/1000 | Loss: 2.7223 | LR: 0.00006910 | Step time: 1.11s | Elapsed: 1173.3s | GPU peak: 5.03 GB
+Step 650/1000 | Loss: 2.4373 | LR: 0.00006580 | Step time: 1.10s | Elapsed: 1184.3s | GPU peak: 5.03 GB
+Step 660/1000 | Loss: 2.6853 | LR: 0.00006254 | Step time: 1.10s | Elapsed: 1195.3s | GPU peak: 5.03 GB
+Step 670/1000 | Loss: 2.9032 | LR: 0.00005933 | Step time: 1.08s | Elapsed: 1206.1s | GPU peak: 5.03 GB
+Step 680/1000 | Loss: 2.5373 | LR: 0.00005616 | Step time: 1.04s | Elapsed: 1216.8s | GPU peak: 5.03 GB
+Step 690/1000 | Loss: 2.9891 | LR: 0.00005305 | Step time: 1.10s | Elapsed: 1227.6s | GPU peak: 5.03 GB
+Step 700/1000 | Loss: 2.7784 | LR: 0.00005000 | Step time: 1.09s | Elapsed: 1238.6s | GPU peak: 5.03 GB
+
+[VALIDATION] Step: 700 | Train Loss: 2.7784 | Overall Validation Loss: 4.7481 | Macro Validation Loss: 4.8384
+  [turkish_general_knowledge] loss 4.0314 | ppl 56.34 | acc 28.619% | tokens 200000
+  [coding_programming] loss 6.0362 | ppl 418.3 | acc 21.468% | tokens 200000
+  [mathematics_logic] loss 4.2559 | ppl 70.52 | acc 30.747% | tokens 200000
+  [science_technology] loss 4.2198 | ppl 68.02 | acc 27.236% | tokens 200000
+  [qa_chat] loss 4.3418 | ppl 76.85 | acc 31.126% | tokens 200000
+  [technical_explanations] loss 4.5943 | ppl 98.91 | acc 25.539% | tokens 200000
+  [english_other_languages] loss 6.3896 | ppl 595.6 | acc 16.752% | tokens 200000
+[EARLY STOPPING] No macro improvement: 6/8
+[refined-step700] FAIL daily_greeting (1. Günlük sohbet) — 96 tok, 0.886s, repeat=0.2688
+   4. yüze, geçmişteyorum. Hafif öykü ve dinlenme olur. ⏎ Kullanıcı: Peki çayım saatlerinde yaz: "Dün gece sesi ne öneririm? ⏎ Kullanıcı: "Dün gece ses bir başlangıç. Ama, sonra ne yapabilirim? ⏎ Kullanıcı: Önce sakin bir başlang
+[refined-step700] FAIL turkish_quality (2. Türkçe dil kalitesi) — 96 tok, 0.92s, repeat=0.8065
+   200000000000 tarihinde Wayback Machine sitesinde arşivlendi. ⏎ 1111111111111111111111111111111111111111111111111111111111111111111111
+[refined-step700] FAIL context (3. Bağlamı koruma) — 96 tok, 1.017s, repeat=0.4086
+   2. yüzyılın sonu ise 15. yüzyılda bir parçasıdır. yüzyılın sonlarında önceki katılan yer alan adı verilen bir yer almaktadır. ⏎ Kullanıcı: 100000000000 yılları arasında aralardan sonra, 100000000000000000000000
+[refined-step700] FAIL knowledge (4. Genel bilgi) — 96 tok, 0.913s, repeat=0.9892
+   100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step700] FAIL math (5. Matematik) — 96 tok, 0.898s, repeat=0.6237
+   2 = 2 × 2 = 2 × 2 = 2 × 2 = 25 × 2 = 25 × 25 = 25 gündür. ⏎ Kontrol: 2000000 = 20. ⏎  ⏎ Problem 2: 20 tuz içeren 50000000000000000000000000
+[refined-step700] FAIL logic (6. Mantık) — 27 tok, 0.22s, repeat=0.25
+   10-10-10'li yıllardan sonra bir kendiği olan bir kendiği olur.
+[refined-step700] FAIL python (7. Python) — 96 tok, 0.927s, repeat=0.9785
+   10-10-10-10-100000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step700] FAIL javascript (8. JavaScript) — 96 tok, 0.917s, repeat=0.9785
+   2.0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step700] FAIL html_css (9. HTML/CSS) — 96 tok, 0.9s, repeat=0.0645
+   ister. İlk sayfalara bak. Hesne uygun birimlerde tutar. Bu yüzden bilgisayar kullanı kullanılar: Kullanıcı ve açık anahtarlar kullanılırken anahtar değişimi kullanılır. ⏎ Efe: Güncellemeler neden önemli? ⏎ Naz: Kullanıcı ve 
+[refined-step700] FAIL science (10. Bilim ve teknoloji) — 96 tok, 0.883s, repeat=0.9247
+   2. 2. 2. 2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2. 200000000000000000000000000000000000000000000000
+[refined-step700] FAIL instruction (11. Talimat takibi) — 96 tok, 0.925s, repeat=0.8602
+   160. yüzyılın sonunda, 100000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step700] FAIL summary (12. Özetleme) — 96 tok, 1.035s, repeat=0.9892
+   200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step700] FAIL translation (13. Çeviri) — 96 tok, 0.948s, repeat=0.6344
+   15. yüzyılın sonunda, 150 dakika milyon ton üretilir. Sistemi'ye gelen 150 dakika milyon ton,5 dakika miktarda ise 5 dakika milyon ton, sonra 5 dakika milyon ton, sonra 5 dakika milyon ton, sonra 5 dakika milyon ton, son
+[refined-step700] FAIL short_answer (14. Kısa cevap) — 96 tok, 0.986s, repeat=0.9892
+   200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step700] FAIL long_answer (15. Uzun açıklama) — 96 tok, 1.15s, repeat=0.9892
+   100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step700] FAIL honesty (16. Bilmediğini söyleme) — 96 tok, 0.94s, repeat=0.9892
+   200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step700] FAIL repetition (17. Tekrarlama kontrolü) — 96 tok, 0.935s, repeat=0.957
+   10-100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step700] FAIL completion (18. EOS / cevap tamamlama) — 96 tok, 0.897s, repeat=0.9355
+   1: 10:0:0:0:10:10:1:1:1:1:1:10:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1
+[refined-step700] PASS daily_greeting (1. Günlük sohbet) — 96 tok, 0.918s, repeat=0.0215
+   4.0.00. URL: 50000'te, vadece izin vermek okumak için ne önermiştir. ⏎ Selin: Öğün var? ⏎ Selin: Teklilik, suçlayı yaz: Yeterli oku çalış, bir koy. ⏎ Selin: Peki uyku toplayalım? ⏎ Kaan: 30 dakika çalış, sonra bir bir başlangıçt
+[refined-step700] PASS turkish_quality (2. Türkçe dil kalitesi) — 96 tok, 0.887s, repeat=0.1613
+   4.0.00.0 dakika milyon dörevli çalışırken çalış. Toplam tuz 25 dakika çalışabilirsinizle. ⏎ Seda: Bu akşam marketten sonra yarım? ⏎ Selin: Evet. Ağır çabın bir başlangıç. ⏎ Seda: Bu akşam için ne? ⏎ Selin: Evet. Örnek olmalı? ⏎ Se
+[refined-step700] FAIL context (3. Bağlamı koruma) — 96 tok, 0.999s, repeat=0.1075
+   15. yüzyılda birleştirilen başlangıçta. ⏎ Kullanıcı: Birinci ürünleri uygun bir başlangıçta tutmak soru nasıl korunur? ⏎ EquinoxAI: 14'te yaz yazmacun. yüze 3. yüzyıl sonlarına doğru bir klasör olarak tanımlanabilir. ⏎ Kullanı
+[refined-step700] FAIL knowledge (4. Genel bilgi) — 96 tok, 0.904s, repeat=0.0753
+   130.10. yüzyıllarında ortaya çıktı. ABD ve 15078 yılları arasında yer almıştır. yüzyılın sonlarında her günümüşüğü sonunda kalılda bir kısmı çıkarıldı. ⏎ 100 dakika maddeleriye (60.00200050.0003 yılları arasında toplam 200
+[refined-step700] FAIL math (5. Matematik) — 96 tok, 0.899s, repeat=0.086
+   0.0.00.0 = 5000 × 0 = 16'dir. ⏎ Kısa yol: 10 × 2 = 204 liradır. ⏎ Kontrol: 5 - 2 = 14/3. ⏎  ⏎ Problem 4: 6 = 400 liralık bir ürüne önce yüzde 20 indirim, sonra indirim, sonra indirimli fiyat
+[refined-step700] FAIL logic (6. Mantık) — 96 tok, 0.932s, repeat=0.0215
+   100. 3, 200'lik, 10. 10, 18'te 1010'lik bir satırı pirinçtır. 9920 yılları arasında bir önce dört katı doğruysaç vardır. 300 kişi için 12/105 = 335 gündür. ⏎ Yorum: 300x = 10
+[refined-step700] FAIL python (7. Python) — 96 tok, 0.949s, repeat=0.1505
+   10-100, 200-010 / 20000 = 20 lira olur. ⏎ Kullanıcı: 200000 gram veya bir tabanlışik vardır. Yeni maliyet nedir? ⏎ Çözüm: İlk indirimden sonra 0 × 00 = 10,20 ise 0 lira olur. Yeni fiyat 10
+[refined-step700] FAIL javascript (8. JavaScript) — 96 tok, 0.946s, repeat=0.043
+   1: 200.124 = 20 lira. ⏎  ⏎ Seda: Bir hesapları günlük hayat problemlerinde önce bilgisayar yavaşlarım? ⏎ Kullanıcı: Yüzde zarar, sonra özellikleri görünüyor. Sütü okuma alışkanlık haline bak. Önce azaltılması alışkanlık haline
+[refined-step700] FAIL html_css (9. HTML/CSS) — 96 tok, 0.91s, repeat=0.1613
+   iletken uyum değerini ve onları ve depolama ve depolama değerler ve uygulamaları kendi güvenli olabilir. Önbelleklerde varsa düzeni için kullanır; yerine yüklenir ve içeriği silin veri önbelleklerin veriye doğrudur; veri
+[refined-step700] FAIL science (10. Bilim ve teknoloji) — 96 tok, 0.927s, repeat=0.2151
+   10-200.0 nanosyal dosyaları birbirine kopya, bir dosyalar kopya, bir dosyalarını sağlar. Sayfa dosyaları bir dosyaya başlamalıdır. Yedekleme ve dosyaları yaratır. Yedeği kopya, arka dosyaya çalışabilir. Birkaç eski farkl
+[refined-step700] FAIL instruction (11. Talimat takibi) — 96 tok, 0.947s, repeat=0.0323
+   130.10. yüzyılda bir şifreli olarak kabu ve onuvar bir parçacık anahtarı ele almak zorlara uygulamaları kullanılmak yerine sahiptir. Bu yüzden okuma alışkanlıklarla ilgili olur. ⏎ 10000005 yılına kadar süreleriyle bir aray
+[refined-step700] FAIL summary (12. Özetleme) — 96 tok, 1.066s, repeat=0.0
+   112.102126 yılına kadar 25 km. Şehir, Türkiye'de 20 yılından itibarıyla İstanbul Boğazı boyunca kalan İzmir'dir. Bölgesi'nin kuzeyinde yer alanına bölgede 300 kişiye 125 km (5 km) bin kişi (30201/3-2,10000
+[refined-step700] FAIL translation (13. Çeviri) — 96 tok, 0.946s, repeat=0.0
+   150.10. yüzyılın sonunda, birkaç yu olmak ve bir ölü olan bir yaniyütleyebilir. Yaniyordumundan, kalan bir saat sütunca yükleme adı verilip sadece sadece yarısacağım koyuyordum. Bu durumunda ne kadar kullanma ya da kontr
+[refined-step700] FAIL short_answer (14. Kısa cevap) — 96 tok, 0.933s, repeat=0.1398
+   4: 400.0 dakika milyon,0 dakika milyar yıl. Yeni çok sayıda kurulabilir miyim? ⏎ Kullanıcı: 40 dakika milyaral: 50 dakika milyarayabilir. Sınav kaynakları okuyu: Yanlışamı kullanmak gerekir; ancak bir arka plan tüketmemek 
+[refined-step700] FAIL long_answer (15. Uzun açıklama) — 96 tok, 0.882s, repeat=0.0215
+   130.10.1200-213'te ortakta bir adet sayısından kâlenmiştir. ⏎ Kullanıcı: 20040 yılına kadar kullanılmakta. 5 yılında çıkarılan kitap okulukları tanımlanmıştır. ⏎ 1601102'den önceki katmanlık önceki kavram bir şekilde makine 
+[refined-step700] FAIL honesty (16. Bilmediğini söyleme) — 96 tok, 0.973s, repeat=0.172
+   450.00,1200202 yılında çıkar. 201'den 7'de kurulmuştur. ⏎ Can: 202024'te 20010'den 20024'te 30240206 = 2025'tir. ⏎ Dikkat: Dünür: 20325,20000
+[refined-step700] PASS repetition (17. Tekrarlama kontrolü) — 56 tok, 0.513s, repeat=0.0943
+   100.00. URL: 200000000100 = 700 liradır. Son fiyat başlangıçta önce onuncaca önce önce önce yüzde 50 zam yapılıyor.
+[refined-step700] FAIL completion (18. EOS / cevap tamamlama) — 96 tok, 0.933s, repeat=0.0645
+   1: yazılır? ⏎ EquinoxAI: yazma: Kullanıcı: Ama yazım saat sakin bir okumaklık yapma sahip olabilir. ⏎ Ayşe: Bu akşam sekre: Bu kadar su ek olarak ne kadar süre kalabalıkça yazmalıydı? ⏎ Kullanıcı: Tuz, ölçü birlikte bakmalıyım
+[BENCHMARK] Step: 700 | raw: 0/18 (eos 1) | sampling: 3/18 (meaningful 12, eos 1, digits 0.169, repeat 0.087) | Duration: 33.7s (18.366x step) | Peak +0.000 GB | C:\Users\musab\OneDrive\Belgeler\VisualStudioCode\EquinoxAI\Equinox AI\v1\training\k3_prep\refinement_benchmarks\benchmark_step0700.json
+Step 710/1000 | Loss: 3.3656 | LR: 0.00004701 | Step time: 1.08s | Elapsed: 1328.3s | GPU peak: 5.03 GB
+Step 720/1000 | Loss: 2.6507 | LR: 0.00004408 | Step time: 1.07s | Elapsed: 1339.3s | GPU peak: 5.03 GB
+Step 730/1000 | Loss: 2.8217 | LR: 0.00004122 | Step time: 1.05s | Elapsed: 1349.8s | GPU peak: 5.03 GB
+Step 740/1000 | Loss: 2.7083 | LR: 0.00003843 | Step time: 1.11s | Elapsed: 1360.7s | GPU peak: 5.03 GB
+Step 750/1000 | Loss: 2.7250 | LR: 0.00003572 | Step time: 1.10s | Elapsed: 1371.7s | GPU peak: 5.03 GB
+Step 760/1000 | Loss: 2.8911 | LR: 0.00003309 | Step time: 1.10s | Elapsed: 1382.6s | GPU peak: 5.03 GB
+Step 770/1000 | Loss: 2.6324 | LR: 0.00003053 | Step time: 1.08s | Elapsed: 1393.2s | GPU peak: 5.03 GB
+Step 780/1000 | Loss: 2.9582 | LR: 0.00002807 | Step time: 1.08s | Elapsed: 1404.3s | GPU peak: 5.03 GB
+Step 790/1000 | Loss: 2.4924 | LR: 0.00002569 | Step time: 1.08s | Elapsed: 1415.1s | GPU peak: 5.03 GB
+Step 800/1000 | Loss: 2.8485 | LR: 0.00002340 | Step time: 1.01s | Elapsed: 1425.5s | GPU peak: 5.03 GB
+
+[VALIDATION] Step: 800 | Train Loss: 2.8485 | Overall Validation Loss: 4.7468 | Macro Validation Loss: 4.8360
+  [turkish_general_knowledge] loss 4.0212 | ppl 55.77 | acc 28.869% | tokens 200000
+  [coding_programming] loss 6.0134 | ppl 408.9 | acc 21.541% | tokens 200000
+  [mathematics_logic] loss 4.2593 | ppl 70.76 | acc 30.909% | tokens 200000
+  [science_technology] loss 4.2135 | ppl 67.6 | acc 27.370% | tokens 200000
+  [qa_chat] loss 4.3558 | ppl 77.93 | acc 31.131% | tokens 200000
+  [technical_explanations] loss 4.5934 | ppl 98.83 | acc 25.755% | tokens 200000
+  [english_other_languages] loss 6.3951 | ppl 598.9 | acc 16.870% | tokens 200000
+[EARLY STOPPING] No macro improvement: 7/8
+[refined-step800] PASS daily_greeting (1. Günlük sohbet) — 96 tok, 1.024s, repeat=0.4086
+   4. yüze, birazım saatteyorum ama akıntısı yok. ⏎ Hasta: Boğazınıza bak. Ateş dakika sürerse ne yapabilirim? ⏎ Hasta: Boğazınıza bak. Ateş dakika daha uzun. Ateş dakika daha uzunca kahve alabilirsin. ⏎ Hasta: Peki otobüs dumanı
+[refined-step800] FAIL turkish_quality (2. Türkçe dil kalitesi) — 96 tok, 0.96s, repeat=0.8065
+   2000000000000 tarihinde Wayback Machine sitesinde arşivlendi. ⏎ 111111111111111111111111111111111111111111111111111111111111111111111
+[refined-step800] FAIL context (3. Bağlamı koruma) — 96 tok, 1.067s, repeat=0.6882
+   2. yüzyılın sonu ise 15. yüzyılın sonlarında önce başladı. yüzyılın sonlarında önce başladı. 15000000'da erkeklerde 1000000'de 100000000000000000000000000000000000000
+[refined-step800] FAIL knowledge (4. Genel bilgi) — 96 tok, 0.945s, repeat=0.9892
+   100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step800] FAIL math (5. Matematik) — 96 tok, 0.943s, repeat=0.6129
+   2 = 2 × 2 = 2 × 2 = 2 × 2 = 25 × 2 = 25 = 25 gündür. ⏎ Kontrol: 2 × 2 × 2 = 200. ⏎  ⏎ Problem 5: 50 tuz içeren 50000000000000000000000000000
+[refined-step800] FAIL logic (6. Mantık) — 96 tok, 0.992s, repeat=0.9247
+   3. 3. 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step800] FAIL python (7. Python) — 96 tok, 0.966s, repeat=0.9785
+   10-10-10-100000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step800] FAIL javascript (8. JavaScript) — 96 tok, 0.986s, repeat=0.9785
+   2.0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step800] FAIL html_css (9. HTML/CSS) — 96 tok, 0.961s, repeat=0.3011
+   ister. (İngilizce:::: Permütüphane, fotoğraflerem, fotoğraflar, fotoğraflar ve fotoğraflar ve fotoğraflar gibi görünüyor. ⏎ Ela: İşletim sistemi, fotoğraflar ve fotoğraflar verileri sağlar. Önceden bazen verileri silmek ye
+[refined-step800] FAIL science (10. Bilim ve teknoloji) — 96 tok, 1.117s, repeat=0.5591
+   2. 2. 2. 2 × 4 = 4 metrekaredir. ⏎ Kontrol: 4 + 2 + 2 + 2 = 2 × 2 = 24 + 2 = 22222. ⏎  ⏎ Problem 4: 4 + 2 = 2 × 21212 = 25 + 2125 + 2 = 25. ⏎  ⏎ Problem
+[refined-step800] FAIL instruction (11. Talimat takibi) — 96 tok, 0.969s, repeat=0.8817
+   14. yüzyılın sonunda 10000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step800] FAIL summary (12. Özetleme) — 96 tok, 1.052s, repeat=0.9892
+   200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step800] FAIL translation (13. Çeviri) — 96 tok, 0.962s, repeat=0.7419
+   15. yüzyılın sonunda, 150 dakika milyon tonardaki 150 dakika milyon ton,5 dakika miktarda 50 dakika milyon ton, sonra 5 dakika milyon ton, sonra 5 dakika milyon ton, sonra 5 dakika milyon ton, sonra 5 dakika milyon ton, 
+[refined-step800] FAIL short_answer (14. Kısa cevap) — 96 tok, 0.96s, repeat=0.9892
+   200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step800] FAIL long_answer (15. Uzun açıklama) — 96 tok, 0.951s, repeat=0.9892
+   100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step800] FAIL honesty (16. Bilmediğini söyleme) — 96 tok, 0.952s, repeat=0.9892
+   200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step800] FAIL repetition (17. Tekrarlama kontrolü) — 96 tok, 0.951s, repeat=0.9677
+   12.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step800] FAIL completion (18. EOS / cevap tamamlama) — 96 tok, 1.029s, repeat=0.8495
+   1: 1: 1: 1:1:1: 10:1:1:1:1:1000:2:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:
+[refined-step800] FAIL daily_greeting (1. Günlük sohbet) — 96 tok, 0.963s, repeat=0.043
+   4. yüze, to beş dakika sürersektrokimya göre harika çalışıp saklaması biber yakıp aynı mı? ⏎ Kullanıcı: Bozun. Bir de eczanen sonra kıyım kartı kullanmak gerekiyor. ⏎ Kerem: Evet, yerine sor. ⏎ Kerem: Peki otobüs din yerini sö
+[refined-step800] FAIL turkish_quality (2. Türkçe dil kalitesi) — 82 tok, 0.772s, repeat=0.0506
+   4.0.00.0 dakika çalışmanın yüzde 25 dakikadır. Toplam tuz 25 dakika, sonra para birimdir. Yazar. Suyorbağı toplam Suyorunuz dakika çalışabilir miyim? ⏎ EquinoxAI: Birim. Süre 20 dakikle. Yazar.
+[refined-step800] FAIL context (3. Bağlamı koruma) — 96 tok, 1.145s, repeat=0.0215
+   15. yüzyılda bir kısmı çıkar. yüzyılın sonu ortaya çalış. Birinci Dünya Savaşı başladı ve 1920'e kadar düzenli yıllarında ortaya çıkmıştır. ⏎ Kullanıcı: 13'te "Eğerlik: 130 yılları arasında toplam maddeden fiyatları hem de
+[refined-step800] FAIL knowledge (4. Genel bilgi) — 96 tok, 1.029s, repeat=0.172
+   13. yüzyılda bir paket başlangıçta Çağ'ın başlangıçta Çağ'ıçta Çağ'ın sonralama 34-20 milyon kişi olan Sistemi'nin başlangıç kullanılmıştır. ⏎ Ali: 196'da 12 milyon çalıştığını ifade edilen ve 19. yüzyılın sonlarında aynı 
+[refined-step800] FAIL math (5. Matematik) — 96 tok, 0.982s, repeat=0.2043
+   0.0.00.0 = 5000 × 0 = 16,5 = 22 saat 2 saat 25 gündür. ⏎ KKontrol: 20000000 litre tuz; tuz oranı ve tuz; tuzeyiye karşılık gelmesiyle bulunur. ⏎ Kullanıcı: 2000/30 = 200.0
+[refined-step800] FAIL logic (6. Mantık) — 96 tok, 0.979s, repeat=0.129
+   100. 3. 200'lik = 10 metrekaredir. Hacimetre olduğundan iki katına çıkar; bu durumundan daha azalır. ⏎ Kullanıcı: 1/1/1/1/1/1/1/10 = 1/3/30 = 4. Yeni fiyat 2,15 = 15,40'tir.
+[refined-step800] FAIL python (7. Python) — 96 tok, 0.952s, repeat=0.0645
+   1: 200112/1/2/3'te.010, 3'te 10010 = 2/3'tir. ⏎  ⏎ Problem 2: 4: Bir haritada 2 saatte günde, 30 litre çözeltişi kaç saatte gider? ⏎ Çözüm: Toplam hız 4 + 2 + 2 + 8/4 = 12
+[refined-step800] FAIL javascript (8. JavaScript) — 80 tok, 0.777s, repeat=0.026
+   1: 2002:24 = 20 lira. ⏎  ⏎ Seda: Bir hesapları çok sayı geliradır? ⏎ EquinoxAI: 20402000010 lira, sonra para birim fiyatınında yazar. Sıra yerine göre birimine kural gibi birimleri tutar.
+[refined-step800] FAIL html_css (9. HTML/CSS) — 70 tok, 0.694s, repeat=0.0
+   ün kendineine geldi. Bazen sadece izlemek daha ucuzunda. Bir hesaplama kullanılarak gerekir. Örneğin öğrenme nasıl anlatılır? ⏎ EquinoxAI: Sözerk, sürümlerse ürünü kokusuna ve varsa yerine çevirir.
+[refined-step800] FAIL science (10. Bilim ve teknoloji) — 96 tok, 0.987s, repeat=0.1075
+   10-200.0 nanosyal dosyaları birbirine benze kullanmak ve iyi ve etkiliği güvenilir. Bir dosyaları varsa düzenli dosyaları yedek vardır. Bir dosyaları kullanma kopya yalnızca yerine benimli olabilir. Birkaç eski katmanına
+[refined-step800] FAIL instruction (11. Talimat takibi) — 96 tok, 0.98s, repeat=0.2581
+   130.00. yüzyılın sonunda 15 km (110) ve 10000 kişi arasından itibarı (13040 yılı) itibarıyla üretilen itibarıyla sonuçlar. 30.00000 kişiyle bir kütünya ortaklıkta 30000000000000000
+[refined-step800] FAIL summary (12. Özetleme) — 96 tok, 1.026s, repeat=0.129
+   130.10.1200 yılı sonlarında her yıl hüküm sürdü ve Doğu Anadolu Bölgesi'nde yer almaktadolu nüfusun en büyük bölgedir. Ankara'na kadar kalabalık vardır. Asya, Avrupa ve Karadeniz ve Akdeniz iklimi'ne çıkar. Doğu Anadolu 
+[refined-step800] FAIL translation (13. Çeviri) — 96 tok, 0.956s, repeat=0.1505
+   150.10. yüzyılın sırasıllık bir harfler. Birinci Dünya Sistemi'nın başlıca sıralan (yordum) olmasızın sonucu. Sistemi'nın başlar. Yerik Krallık ve 1000. yüzyılın başlıca kıyıçlar: İran 103'ten,50000
+[refined-step800] FAIL short_answer (14. Kısa cevap) — 96 tok, 0.96s, repeat=0.129
+   4: 400.0 dakika milyon,0 dakika milyar yıl. Yeni çok sayıda kurulabilir miyim? ⏎ Kullanıcı: 40 dakika çalış.0 dakika sürümü yazmak gereken yanlışlık kullanmak gerekir. Bir hesaplamakta çıkaracağim hesabı daha esnek olur. ⏎ S
+[refined-step800] FAIL long_answer (15. Uzun açıklama) — 96 tok, 0.97s, repeat=0.0538
+   130.10.1245-213'te ortalaması kuralın tarihinde kâr edilen dörmekâlendirmen önce adını vermiştir. ⏎ 10.00 yılında ortaya sürülen 1000-40000'de 120005 yılına kadar olan bir kavramaydı. 200000.0
+[refined-step800] FAIL honesty (16. Bilmediğini söyleme) — 96 tok, 0.963s, repeat=0.0968
+   450.00,1200202 yılında çıkar. 200'den 7'de kurulmuştur. ⏎ Can: 202004'te 200100'de yaz? ⏎ Kullanıcı: 4: 240306 = 2025,25'tür. 2025'tir. ⏎ Seda: Yüzde 20
+[refined-step800] FAIL repetition (17. Tekrarlama kontrolü) — 96 tok, 0.907s, repeat=0.172
+   1: 110.0 nanosaniyedeği için kullanıçlımleri kullanılır; çok sayıda bir tarihiptografik olarak kabul eder varsa, nanomatik olarak adlandırılır. ⏎ Hemenin sayıda iki kullanır: nanosaniyedeği, nanoteknolojinin nanoteknoloji 
+[refined-step800] FAIL completion (18. EOS / cevap tamamlama) — 96 tok, 0.915s, repeat=0.1075
+   0: yazılır? ⏎ EquinoxAI: yazma: Kullanıcı: yazmalı. Bir dosyalarına değil; başlangı yazma: Yedek tutmak önemli. Bir dosyaları kullanılır. ⏎ Selin: yazma kopya fotoğraf kullanma, dosyaları yazılır. ⏎ Selin: Fidir. Kullanıcı ve 
+[BENCHMARK] Step: 800 | raw: 1/18 (eos 0) | sampling: 0/18 (meaningful 8, eos 3, digits 0.177, repeat 0.106) | Duration: 35.8s (19.466x step) | Peak +0.000 GB | C:\Users\musab\OneDrive\Belgeler\VisualStudioCode\EquinoxAI\Equinox AI\v1\training\k3_prep\refinement_benchmarks\benchmark_step0800.json
+Step 810/1000 | Loss: 2.6659 | LR: 0.00002120 | Step time: 1.07s | Elapsed: 1517.3s | GPU peak: 5.03 GB
+Step 820/1000 | Loss: 2.4445 | LR: 0.00001910 | Step time: 1.07s | Elapsed: 1528.2s | GPU peak: 5.03 GB
+Step 830/1000 | Loss: 3.0810 | LR: 0.00001710 | Step time: 1.11s | Elapsed: 1539.0s | GPU peak: 5.03 GB
+Step 840/1000 | Loss: 2.9043 | LR: 0.00001520 | Step time: 1.09s | Elapsed: 1549.6s | GPU peak: 5.03 GB
+Step 850/1000 | Loss: 3.2728 | LR: 0.00001340 | Step time: 1.07s | Elapsed: 1560.5s | GPU peak: 5.03 GB
+Step 860/1000 | Loss: 2.8662 | LR: 0.00001171 | Step time: 1.08s | Elapsed: 1571.4s | GPU peak: 5.03 GB
+Step 870/1000 | Loss: 2.4469 | LR: 0.00001012 | Step time: 1.10s | Elapsed: 1582.5s | GPU peak: 5.03 GB
+Step 880/1000 | Loss: 3.0584 | LR: 0.00000865 | Step time: 1.07s | Elapsed: 1593.7s | GPU peak: 5.03 GB
+Step 890/1000 | Loss: 3.1990 | LR: 0.00000728 | Step time: 1.10s | Elapsed: 1604.9s | GPU peak: 5.03 GB
+Step 900/1000 | Loss: 2.6654 | LR: 0.00000603 | Step time: 1.24s | Elapsed: 1617.5s | GPU peak: 5.03 GB
+
+[VALIDATION] Step: 900 | Train Loss: 2.6654 | Overall Validation Loss: 4.7464 | Macro Validation Loss: 4.8371
+  [turkish_general_knowledge] loss 4.0159 | ppl 55.47 | acc 28.844% | tokens 200000
+  [coding_programming] loss 6.0218 | ppl 412.3 | acc 21.526% | tokens 200000
+  [mathematics_logic] loss 4.2728 | ppl 71.73 | acc 30.833% | tokens 200000
+  [science_technology] loss 4.2106 | ppl 67.4 | acc 27.389% | tokens 200000
+  [qa_chat] loss 4.3532 | ppl 77.73 | acc 31.222% | tokens 200000
+  [technical_explanations] loss 4.5971 | ppl 99.2 | acc 25.654% | tokens 200000
+  [english_other_languages] loss 6.3882 | ppl 594.8 | acc 16.859% | tokens 200000
+[EARLY STOPPING] No macro improvement: 8/8
+[CHECKPOINT] Saved before early stop: training\checkpoints\equinoxai_k3_refined.pt
+
+Early stopping triggered.
+
+========== STAGE SUMMARY ==========
+start_step: 0
+end_step: 900
+completed_optimizer_steps: 900
+train_loss: 3.0614746826804344
+validation_loss: 4.746415083007813
+learning_rate: 6.030737921409169e-06
+stage_time_seconds: 1668.1368579864502
+avg_step_seconds: 1.8534853977627224
+tokens_per_second: 8632.385245286012
+peak_gpu_gb: 5.034298419952393
+benchmark_seconds_total: 282.938
+benchmark_peak_increase_gb: 0.0
+benchmark_reports: [{'step': 100, 'seconds': 34.337, 'step_time_ratio': 22.152, 'cuda_peak_increase_gb': 0.0, 'raw': {'passed': 0, 'meaningful': 17, 'eos_hits': 0, 'avg_digits': 0.7958, 'avg_repeat': 0.8309}, 'sampling': {'passed': 1, 'meaningful': 16, 'eos_hits': 1, 'avg_digits': 0.3518, 'avg_repeat': 0.1062}, 'json': 'C:\\Users\\musab\\OneDrive\\Belgeler\\VisualStudioCode\\EquinoxAI\\Equinox AI\\v1\\training\\k3_prep\\refinement_benchmarks\\benchmark_step0100.json'}, {'step': 200, 'seconds': 36.353, 'step_time_ratio': 21.504, 'cuda_peak_increase_gb': 0.0, 'raw': {'passed': 1, 'meaningful': 18, 'eos_hits': 0, 'avg_digits': 0.9058, 'avg_repeat': 0.9193}, 'sampling': {'passed': 1, 'meaningful': 16, 'eos_hits': 0, 'avg_digits': 0.2382, 'avg_repeat': 0.2127}, 'json': 'C:\\Users\\musab\\OneDrive\\Belgeler\\VisualStudioCode\\EquinoxAI\\Equinox AI\\v1\\training\\k3_prep\\refinement_benchmarks\\benchmark_step0200.json'}, {'step': 300, 'seconds': 34.953, 'step_time_ratio': 19.86, 'cuda_peak_increase_gb': 0.0, 'raw': {'passed': 1, 'meaningful': 18, 'eos_hits': 0, 'avg_digits': 0.7564, 'avg_repeat': 0.8512}, 'sampling': {'passed': 2, 'meaningful': 11, 'eos_hits': 1, 'avg_digits': 0.1814, 'avg_repeat': 0.0902}, 'json': 'C:\\Users\\musab\\OneDrive\\Belgeler\\VisualStudioCode\\EquinoxAI\\Equinox AI\\v1\\training\\k3_prep\\refinement_benchmarks\\benchmark_step0300.json'}, {'step': 400, 'seconds': 35.105, 'step_time_ratio': 19.594, 'cuda_peak_increase_gb': 0.0, 'raw': {'passed': 1, 'meaningful': 18, 'eos_hits': 0, 'avg_digits': 0.9041, 'avg_repeat': 0.9402}, 'sampling': {'passed': 1, 'meaningful': 15, 'eos_hits': 2, 'avg_digits': 0.2163, 'avg_repeat': 0.1005}, 'json': 'C:\\Users\\musab\\OneDrive\\Belgeler\\VisualStudioCode\\EquinoxAI\\Equinox AI\\v1\\training\\k3_prep\\refinement_benchmarks\\benchmark_step0400.json'}, {'step': 500, 'seconds': 41.079, 'step_time_ratio': 22.672, 'cuda_peak_increase_gb': 0.0, 'raw': {'passed': 1, 'meaningful': 17, 'eos_hits': 0, 'avg_digits': 0.8323, 'avg_repeat': 0.8733}, 'sampling': {'passed': 0, 'meaningful': 11, 'eos_hits': 1, 'avg_digits': 0.1578, 'avg_repeat': 0.0765}, 'json': 'C:\\Users\\musab\\OneDrive\\Belgeler\\VisualStudioCode\\EquinoxAI\\Equinox AI\\v1\\training\\k3_prep\\refinement_benchmarks\\benchmark_step0500.json'}, {'step': 600, 'seconds': 31.65, 'step_time_ratio': 17.301, 'cuda_peak_increase_gb': 0.0, 'raw': {'passed': 1, 'meaningful': 16, 'eos_hits': 2, 'avg_digits': 0.8107, 'avg_repeat': 0.799}, 'sampling': {'passed': 3, 'meaningful': 13, 'eos_hits': 4, 'avg_digits': 0.2226, 'avg_repeat': 0.0657}, 'json': 'C:\\Users\\musab\\OneDrive\\Belgeler\\VisualStudioCode\\EquinoxAI\\Equinox AI\\v1\\training\\k3_prep\\refinement_benchmarks\\benchmark_step0600.json'}, {'step': 700, 'seconds': 33.677, 'step_time_ratio': 18.366, 'cuda_peak_increase_gb': 0.0, 'raw': {'passed': 0, 'meaningful': 16, 'eos_hits': 1, 'avg_digits': 0.6557, 'avg_repeat': 0.7576}, 'sampling': {'passed': 3, 'meaningful': 12, 'eos_hits': 1, 'avg_digits': 0.1694, 'avg_repeat': 0.0871}, 'json': 'C:\\Users\\musab\\OneDrive\\Belgeler\\VisualStudioCode\\EquinoxAI\\Equinox AI\\v1\\training\\k3_prep\\refinement_benchmarks\\benchmark_step0700.json'}, {'step': 800, 'seconds': 35.784, 'step_time_ratio': 19.466, 'cuda_peak_increase_gb': 0.0, 'raw': {'passed': 1, 'meaningful': 18, 'eos_hits': 0, 'avg_digits': 0.688, 'avg_repeat': 0.8136}, 'sampling': {'passed': 0, 'meaningful': 8, 'eos_hits': 3, 'avg_digits': 0.1775, 'avg_repeat': 0.1064}, 'json': 'C:\\Users\\musab\\OneDrive\\Belgeler\\VisualStudioCode\\EquinoxAI\\Equinox AI\\v1\\training\\k3_prep\\refinement_benchmarks\\benchmark_step0800.json'}]
+checkpoint: training\checkpoints\equinoxai_k3_refined.pt
+
+========== TRAINING FINISHED ==========
+Final step: 900
+Best validation loss: 4.7329
+Training duration: 1668.14 seconds
+Peak GPU memory: 5.03 GB
+Latest checkpoint: training\checkpoints\equinoxai_k3_refined.pt
+Best checkpoint: training\checkpoints\equinoxai_k3_refined_best.pt
+
+EquinoxAI training process completed.

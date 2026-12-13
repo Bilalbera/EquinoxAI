@@ -1,0 +1,260 @@
+{
+  "k2_sha256": "6255c79aefd684d345d25df4025899a0afef0a3731e444f1f23fb2078f505bb0",
+  "tokenizer": {
+    "sha256": "2495c99f8cb85c286c11867e4dc49852dfa02c7efa696a3dcafc1a216b498f8e",
+    "vocab_size": 248077,
+    "eos": 248046,
+    "pad": 248044,
+    "bos": 248045
+  },
+  "checkpoint": {
+    "step": 200,
+    "params": 145930752,
+    "finite": true,
+    "best_val_loss": 6.031441338922677,
+    "best_macro_val_loss": 5.944766506247289,
+    "has_optimizer": true,
+    "has_scheduler": true,
+    "config": {
+      "vocab_size": 248077,
+      "d_model": 512,
+      "n_layers": 6,
+      "n_heads": 8,
+      "ffn_dim": 2048,
+      "max_seq_len": 1000
+    }
+  },
+  "k2_file": {
+    "size": 1751288227,
+    "mtime": 1796319192.2094355
+  },
+  "old_cache": {
+    "files": 9173,
+    "bytes": 48861017
+  },
+  "dataset": {
+    "total": 1094,
+    "train": 978,
+    "validation": 116,
+    "qa_chat": [
+      272,
+      27
+    ],
+    "train_documents": {
+      "turkish_general_knowledge": 182,
+      "coding_programming": 34,
+      "mathematics_logic": 18,
+      "science_technology": 162,
+      "qa_chat": 272,
+      "technical_explanations": 77,
+      "english_other_languages": 233
+    },
+    "validation_documents": {
+      "turkish_general_knowledge": 20,
+      "coding_programming": 5,
+      "mathematics_logic": 2,
+      "science_technology": 22,
+      "qa_chat": 27,
+      "technical_explanations": 15,
+      "english_other_languages": 25
+    },
+    "train_tokens": {
+      "turkish_general_knowledge": 374240,
+      "coding_programming": 85565,
+      "mathematics_logic": 12790,
+      "science_technology": 321021,
+      "qa_chat": 43251,
+      "technical_explanations": 140547,
+      "english_other_languages": 362656
+    },
+    "validation_tokens": {
+      "turkish_general_knowledge": 45927,
+      "coding_programming": 11825,
+      "mathematics_logic": 1661,
+      "science_technology": 43888,
+      "qa_chat": 4593,
+      "technical_explanations": 23654,
+      "english_other_languages": 39158
+    },
+    "cache_id": "1ea5ad6e8cb6ce7b",
+    "cache_version": "token-cache-v3",
+    "cache_root": "C:\\Users\\musab\\OneDrive\\Belgeler\\VisualStudioCode\\EquinoxAI\\Equinox AI\\v1\\training\\.token_cache_k3\\1ea5ad6e8cb6ce7b",
+    "cache_metadata_status": "reused",
+    "invalid_documents": 0,
+    "duplicate_sources": 0,
+    "too_short_documents": 371,
+    "source_count": 26,
+    "k3_train_in_train": 144,
+    "k3_val_in_validation": 16,
+    "k3_val_in_train": 0,
+    "k3_train_in_validation": 0,
+    "text_leak": 0
+  },
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "free_gb": 145.8,
+  "checks": [
+    {
+      "check": "K2 best SHA-256",
+      "status": "PASS",
+      "detail": "6255c79aefd684d345d25df4025899a0afef0a3731e444f1f23fb2078f505bb0 (baseline kaydı: 6255c79aefd684d345d25df4025899a0afef0a3731e444f1f23fb2078f505bb0)"
+    },
+    {
+      "check": "K2 best step",
+      "status": "PASS",
+      "detail": 200
+    },
+    {
+      "check": "Tokenizer SHA-256",
+      "status": "PASS",
+      "detail": "2495c99f8cb85c286c11867e4dc49852dfa02c7efa696a3dcafc1a216b498f8e"
+    },
+    {
+      "check": "Tokenizer vocab",
+      "status": "PASS",
+      "detail": 248077
+    },
+    {
+      "check": "EOS/PAD/BOS id",
+      "status": "PASS",
+      "detail": [
+        248046,
+        248044,
+        248045
+      ]
+    },
+    {
+      "check": "Checkpoint config = config.py",
+      "status": "PASS",
+      "detail": {
+        "vocab_size": 248077,
+        "d_model": 512,
+        "n_layers": 6,
+        "n_heads": 8,
+        "ffn_dim": 2048,
+        "max_seq_len": 1000
+      }
+    },
+    {
+      "check": "Checkpoint step = 200",
+      "status": "PASS",
+      "detail": 200
+    },
+    {
+      "check": "Model parameters = 145,930,752",
+      "status": "PASS",
+      "detail": 145930752
+    },
+    {
+      "check": "K2 weights finite",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "check": "Yeni checkpoint adları boş",
+      "status": "PASS",
+      "detail": "7 ad kontrol edildi"
+    },
+    {
+      "check": "K3 split dosya sayısı",
+      "status": "PASS",
+      "detail": "train 144 / validation 16"
+    },
+    {
+      "check": "Manifest K3 kaynakları (qa_chat)",
+      "status": "PASS",
+      "detail": [
+        "k3_prep/data_development/k3_generated/k3_split/train.jsonl",
+        "k3_prep/data_development/k3_generated/k3_split/validation.jsonl"
+      ]
+    },
+    {
+      "check": "Eski dataset.json değişmedi (K3 referansı yok)",
+      "status": "PASS",
+      "detail": "dataset.json içinde k3_split yok"
+    },
+    {
+      "check": "Manifest 1.094 / 978 / 116",
+      "status": "PASS",
+      "detail": "1094 / 978 / 116"
+    },
+    {
+      "check": "Loader invalid_documents = 0",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "duplicate_sources = 0",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "qa_chat 272 / 27",
+      "status": "PASS",
+      "detail": [
+        272,
+        27
+      ]
+    },
+    {
+      "check": "Cache sürümü token-cache-v3",
+      "status": "PASS",
+      "detail": "token-cache-v3"
+    },
+    {
+      "check": "Cache ID = 1ea5ad6e8cb6ce7b",
+      "status": "PASS",
+      "detail": "1ea5ad6e8cb6ce7b"
+    },
+    {
+      "check": "Cache metadata (miss/reuse)",
+      "status": "PASS",
+      "detail": "reused"
+    },
+    {
+      "check": "K3 train 144/144 train havuzunda",
+      "status": "PASS",
+      "detail": "144/144 (gruplu: 144)"
+    },
+    {
+      "check": "K3 validation 16/16 validation havuzunda",
+      "status": "PASS",
+      "detail": "16/16"
+    },
+    {
+      "check": "K3 validation → train sızıntısı 0",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "K3 train → validation sızıntısı 0",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "Metin düzeyi validation sızıntısı",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "Boş disk >= 12 GB",
+      "status": "PASS",
+      "detail": "145.8 GB"
+    },
+    {
+      "check": "CUDA mevcut",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "check": "BF16 destekli",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "check": "Eski .token_cache korundu",
+      "status": "PASS",
+      "detail": "9173 dosya / 48861017 bayt"
+    }
+  ],
+  "fails": []
+}

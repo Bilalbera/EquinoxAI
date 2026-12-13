@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-12-02T23:19:32.895490",
+  "dataset": "equinoxai_k3_new_sft_staging",
+  "validation_fraction_target": 0.05,
+  "group_sensitive_split": true,
+  "group_overlap": [],
+  "quarantined": 7,
+  "eos_token_id": 248046,
+  "chat_format": "Kullanıcı:/EquinoxAI: (chat_format.render_messages_preserving)",
+  "split": "train",
+  "totals": {
+    "documents": 1188,
+    "tokens": 146564,
+    "supervised_tokens": 87600
+  },
+  "categories": {
+    "chat_single": {
+      "train": {
+        "documents": 46,
+        "tokens": 6040,
+        "supervised_tokens": 4807
+      },
+      "validation": {
+        "documents": 3,
+        "tokens": 408,
+        "supervised_tokens": 328
+      },
+      "files": [
+        "chat_single.jsonl"
+      ]
+    },
+    "chat_multi": {
+      "train": {
+        "documents": 15,
+        "tokens": 4944,
+        "supervised_tokens": 3752
+      },
+      "validation": {
+        "documents": 1,
+        "tokens": 288,
+        "supervised_tokens": 215
+      },
+      "files": [
+        "chat_multi.jsonl"
+      ]
+    },
+    "instruction_following": {
+      "train": {
+        "documents": 55,
+        "tokens": 3567,
+        "supervised_tokens": 945
+      },
+      "validation": {
+        "documents": 6,
+        "tokens": 642,
+        "supervised_tokens": 400
+      },
+      "files": [
+        "instruction_following.jsonl"
+      ]
+    },
+    "turkish_explanations": {
+      "train": {
+        "documents": 18,
+        "tokens": 3717,
+        "supervised_tokens": 3270
+      },
+      "validation": {
+        "documents": 1,
+        "tokens": 193,
+        "supervised_tokens": 172
+      },
+      "files": [
+        "turkish_explanations.jsonl"
+      ]
+    },
+    "math_qa": {
+      "train": {
+        "documents": 423,
+        "tokens": 42666,
+        "supervised_tokens": 24056
+      },
+      "validation": {
+        "documents": 44,
+        "tokens": 3857,
+        "supervised_tokens": 1645
+      },
+      "files": [
+        "math_qa.jsonl"
+      ]
+    },
+    "math_reasoning": {
+      "train": {
+        "documents": 401,
+        "tokens": 46122,
+        "supervised_tokens": 28328
+      },
+      "validation": {
+        "documents": 32,
+        "tokens": 3526,
+        "supervised_tokens": 2036
+      },
+      "files": [
+        "math_reasoning.jsonl"
+      ]
+    },
+    "python_coding": {
+      "train": {
+        "documents": 126,
+        "tokens": 24498,
+        "supervised_tokens": 15024
+      },
+      "validation": {
+        "documents": 12,
+        "tokens": 2436,
+        "supervised_tokens": 1569
+      },
+      "files": [
+        "python_coding.jsonl"
+      ]
+    },
+    "python_debugging": {
+      "train": {
+        "documents": 37,
+        "tokens": 6696,
+        "supervised_tokens": 2842
+      },
+      "validation": {
+        "documents": 4,
+        "tokens": 758,
+        "supervised_tokens": 328
+      },
+      "files": [
+        "python_debugging.jsonl"
+      ]
+    },
+    "code_explanation": {
+      "train": {
+        "documents": 17,
+        "tokens": 4591,
+        "supervised_tokens": 3209
+      },
+      "validation": {
+        "documents": 1,
+        "tokens": 315,
+        "supervised_tokens": 231
+      },
+      "files": [
+        "code_explanation.jsonl"
+      ]
+    },
+    "general_reasoning": {
+      "train": {
+        "documents": 50,
+        "tokens": 3723,
+        "supervised_tokens": 1367
+      },
+      "validation": {
+        "documents": 14,
+        "tokens": 1638,
+        "supervised_tokens": 689
+      },
+      "files": [
+        "general_reasoning.jsonl"
+      ]
+    }
+  }
+}

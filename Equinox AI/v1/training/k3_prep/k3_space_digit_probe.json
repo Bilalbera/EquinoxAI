@@ -1,0 +1,102 @@
+{
+  "tokenizer_probe": {
+    "space": [
+      220
+    ],
+    "space_1": [
+      220,
+      16
+    ],
+    "space_25": [
+      220,
+      17,
+      20
+    ],
+    "space_2026": [
+      220,
+      17,
+      15,
+      17,
+      21
+    ],
+    "1": [
+      16
+    ],
+    "25": [
+      17,
+      20
+    ]
+  },
+  "space_digit_transitions_by_category": {
+    "turkish_general_knowledge": 6111,
+    "coding_programming": 1449,
+    "mathematics_logic": 1234,
+    "science_technology": 2908,
+    "qa_chat": 223,
+    "technical_explanations": 1444,
+    "english_other_languages": 4893
+  },
+  "total": 18262,
+  "examples": [
+    {
+      "category": "turkish_general_knowledge",
+      "left": " Lisans: CC BY-SA",
+      "right": " 4.0. URL"
+    },
+    {
+      "category": "turkish_general_knowledge",
+      "left": "Ã§uklu TÃ¼rklerinin",
+      "right": " 1071 yÄ±lÄ±nda"
+    },
+    {
+      "category": "turkish_general_knowledge",
+      "left": "Ã§uklu SultanlÄ±ÄŁÄ±,",
+      "right": " 1243 yÄ±lÄ±"
+    },
+    {
+      "category": "turkish_general_knowledge",
+      "left": "lÄ±k kazanan OsmanlÄ±lar,",
+      "right": " 14. yÃ¼zy"
+    },
+    {
+      "category": "turkish_general_knowledge",
+      "left": ". OsmanlÄ± Devleti,",
+      "right": " 1453 yÄ±lÄ±nda"
+    },
+    {
+      "category": "turkish_general_knowledge",
+      "left": "uk, zirvesini",
+      "right": " 16. yÃ¼zy"
+    },
+    {
+      "category": "turkish_general_knowledge",
+      "left": "leyman dÃ¶neminde yaÅŁadÄ±.",
+      "right": " 1683 yÄ±lÄ±"
+    },
+    {
+      "category": "turkish_general_knowledge",
+      "left": " gelen bozgun ve",
+      "right": " 15 sene sÃ¼"
+    },
+    {
+      "category": "turkish_general_knowledge",
+      "left": " sÃ¼recine girdi.",
+      "right": " 1876 yÄ±lÄ±nda"
+    },
+    {
+      "category": "turkish_general_knowledge",
+      "left": "rutiyet devri,",
+      "right": " 1878 yÄ±lÄ±"
+    },
+    {
+      "category": "turkish_general_knowledge",
+      "left": "na kadar sÃ¼rse de,",
+      "right": " 1908 yÄ±lÄ±nda"
+    },
+    {
+      "category": "turkish_general_knowledge",
+      "left": " engelleyemedi.",
+      "right": " 1914 yÄ±lÄ±nda"
+    }
+  ]
+}

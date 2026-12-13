@@ -1,0 +1,61 @@
+{
+  "vocabulary_size": 248077,
+  "config_vocab_size": 248077,
+  "special_token_names": {
+    "pad": "<|endoftext|>",
+    "bos": "<|im_start|>",
+    "eos": "<|im_end|>"
+  },
+  "special_token_ids": {
+    "<|endoftext|>": 248044,
+    "<|im_start|>": 248045,
+    "<|im_end|>": 248046
+  },
+  "chat_eos_token_id": 248046,
+  "tokenizer_fingerprint": {
+    "fingerprint_version": "tokenizer-fingerprint-v1",
+    "tokenizer_sha256": "2495c99f8cb85c286c11867e4dc49852dfa02c7efa696a3dcafc1a216b498f8e",
+    "sha256_source": "file",
+    "vocab_size": 248077,
+    "pad_id": 248044,
+    "bos_id": 248045,
+    "eos_id": 248046,
+    "cache_eos_id": 248046
+  },
+  "decode": {
+    "pad": "",
+    "bos": "",
+    "eos": "",
+    "id_0": "!"
+  },
+  "id_zero": {
+    "id": 0,
+    "is_valid_token": true,
+    "token": "!",
+    "equals_pad": false
+  },
+  "encode_special_text": {
+    "<|endoftext|>": [
+      248044
+    ],
+    "<|im_start|>": [
+      248045
+    ],
+    "<|im_end|>": [
+      248046
+    ]
+  },
+  "real_dataset": {
+    "documents": 9027,
+    "tokens_on_disk": 684242,
+    "pad_tokens": 0,
+    "bos_tokens": 0,
+    "eos_tokens": 9084,
+    "pad_tokens_inside_supervised_targets": 0,
+    "sample_batch_shape": [
+      2,
+      1000
+    ]
+  },
+  "eos_boundary_fraction": 0.75
+}

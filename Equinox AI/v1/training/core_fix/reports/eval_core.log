@@ -1,0 +1,696 @@
+[stageA] overall=5.9606 macro=5.8693 ppl=387.85 acc=17.14%
+[real] FAIL greeting: 'Kısa bir, 5000) = 700120000001950 + 10436).\n200000000,0. 20000000 = 2000005006 × 200014\n20'
+[real] FAIL self_intro: "Kısa bir, 50'da 1-70012: 30,91950 + 10436).\n20 = 100: 10. 20 = 3000 = 20: 205/36 × 20 × 14\nGü"
+[real] FAIL math_25x48: "Kısa bir, 50'da 1: 2012: 3'ya'nin son sonu 1904 = 10'te 30 = 2. Son = 4: 4."
+[real] FAIL capital: "Kısa bir, 50'de 1-70012: 30,91950 + 10436).\n20000000. Son\n14: 4."
+[real] FAIL python_func: "Kısa bir, 50000.\nÇözüm:2: 3'ya'nin sonucu\n190436).\n20000000. Son\n14: 4.0000 = 2000005,06 × 200014\nGü"
+[real] FAIL context_followup: 'Kısa bir diğer şekilde bir içine olan işli verisi ve önbelleği ile yerini, daha daha da bu nedenle en büyük so'
+[stageA:chat_default] FAIL daily_greeting (1. Günlük sohbet) — 80 tok, 0.631s, repeat=0.2208
+   Kısa bir, 50'de 1-700120000001950 + 10436). ⏎ 20000000. Son ⏎ 1400000000 = 20000050060'da 4014 ⏎ Gü
+[stageA:chat_default] PASS turkish_quality (2. Türkçe dil kalitesi) — 3 tok, 0.025s, repeat=0.0
+   Kı.
+[stageA:chat_default] FAIL context (3. Bağlamı koruma) — 54 tok, 0.454s, repeat=0.0784
+   Kısa bir, 50'da ve bu verisi ve önbelleği ile 2,91950 + 10436). ⏎ 20000000. Son'dan 200.
+[stageA:chat_default] FAIL knowledge (4. Genel bilgi) — 54 tok, 0.403s, repeat=0.0784
+   Kısa bir, 50'de 1-70012: 30,91950 + 10436). ⏎ 20000000. Son ⏎ 14: 4.
+[stageA:chat_default] FAIL math (5. Matematik) — 3 tok, 0.021s, repeat=0.0
+   Kı.
+[stageA:chat_default] FAIL logic (6. Mantık) — 80 tok, 0.664s, repeat=0.0649
+   Kısa bir diğer şekilde birim ve bir işli veritabanı yavaş yapım, bir önbelleğin, önbelleşim. ⏎ Çözüm: ⏎  ⏎ İngilizceği ve son, en bir önbellek ve en büyük bir şekilde karşılaştırır, çok da bir önbellekleri ⏎  ⏎ Dışlı şifreler ⏎ Gü
+[stageA:chat_default] FAIL python (7. Python) — 80 tok, 0.675s, repeat=0.0779
+   Kısa bir, 50'da 1-70012: 30001950 + 10436). ⏎ 20 = 100: 10. 20 = 3000 = 20: 205/36 × 20 × 14 ⏎ Gü
+[stageA:chat_default] FAIL javascript (8. JavaScript) — 80 tok, 0.622s, repeat=0.1299
+   Kısa bir, 50'de 1-70-12: 30,91950 + 10436). ⏎ 20 = 100: 10. 20 = 9000 = 2000005/36 × 200000 ⏎ Gü
+[stageA:chat_default] FAIL html_css (9. HTML/CSS) — 43 tok, 0.289s, repeat=0.0
+   Kısa bir, en büyük bir bir bir işli veritabanı yavaş birim, bir önbelleğin, önbelleşim. Birleşikik bir birleşmeği.
+[stageA:chat_default] FAIL science (10. Bilim ve teknoloji) — 80 tok, 0.648s, repeat=0.2857
+   Kısa bir, 50'de 1-70012: 30,91950 + 10436). ⏎ 20000000. Son'dan 20000000 = 2000005/36 × 200000000
+[stageA:chat_default] FAIL instruction (11. Talimat takibi) — 80 tok, 0.67s, repeat=0.0649
+   Kısa bir, en büyük bir bir bir işli veritabanı yavaş yapım, bir önbelleğin, önbelleşim. ⏎ Çözüm: ⏎  ⏎ İngilizceği ve son, en bir önbellek ve en büyük bir şekilde karşılaştırır, çok da bir önbellek bir evren. yüzyılabilir. ⏎ Gü
+[stageA:chat_default] FAIL summary (12. Özetleme) — 80 tok, 0.721s, repeat=0.0
+   Kısa bir diğer şekilde bir içine olan işli verisi ve önbelleği ile yerini, daha daha da bu bu en büyük sonra kuzeyiler. ⏎ İkleri ve daha fazla çok daha daha, en bir önbellek ve en büyük bir şekilde gösterir. ⏎ Çözümlar. Önce
+[stageA:chat_default] FAIL translation (13. Çeviri) — 80 tok, 0.652s, repeat=0.026
+   Kısa bir, 50'da 1-70012: 3'ya'nin son sonu 190436). ⏎ 20 = 100: 10. 20 = 9000 = 20: 205/36 × 20 × 14 ⏎ Gü
+[stageA:chat_default] FAIL short_answer (14. Kısa cevap) — 3 tok, 0.021s, repeat=0.0
+   Kı.
+[stageA:chat_default] PASS long_answer (15. Uzun açıklama) — 55 tok, 0.405s, repeat=0.0769
+   Kısa bir diğer şekilde birim ve bir işli veritabanı yavaş yapım, bir önbelleğin, önbellek ve daha sonra bir önbellekleri ve daha fazla çok daha daha, birleşikler ve bulılır.
+[stageA:chat_default] FAIL honesty (16. Bilmediğini söyleme) — 12 tok, 0.085s, repeat=0.0
+   Kısa bir, 50000.
+[stageA:chat_default] PASS repetition (17. Tekrarlama kontrolü) — 55 tok, 0.413s, repeat=0.0769
+   Kısa bir diğer şekilde birim ve bir işli bir bir yer alan yavaş yapım, bir önbelleğin, önbellek ve daha sonra bir önbellekleri ve daha fazla çok daha daha, birleşik bir iki bulılır.
+[stageA:chat_default] FAIL completion (18. EOS / cevap tamamlama) — 80 tok, 0.625s, repeat=0.1299
+   Kısa bir diğer şekilde bir içine olan işli bir bir yer alan yavaş yapım, bir önbelleğin, önbellek ve daha sonra bir önbellekleri ve daha fazla çok daha daha, en bir önbellek ve en büyük bir şekilde karşılaştırır, çok da 
+[stageA:chat_default] real=0/6 bench=3/18 meaningful=18 eos=9 repeat=0.0728
+[real] FAIL greeting: 'Kısa bir, 50000.'
+[real] FAIL self_intro: 'Kısa bir, 50000.'
+[real] FAIL math_25x48: 'Kı.'
+[real] FAIL capital: 'Kısa bir, 50000.'
+[real] FAIL python_func: "Kısa bir, 50000.\nÇözüm:2: 30,91950 + 10436).\n20000000.00. 200.0000 = 2000005,06,3.00000\n20\n1,1007'da - 10-3 ve"
+[real] FAIL context_followup: 'Kısa bir diğer şekilde bir içine olan işli bir bir yer alan birim sistemini bulutların daha daha da bu bulut, '
+[stageA:bench_default] FAIL daily_greeting (1. Günlük sohbet) — 12 tok, 0.08s, repeat=0.0
+   Kısa bir, 50000.
+[stageA:bench_default] PASS turkish_quality (2. Türkçe dil kalitesi) — 3 tok, 0.02s, repeat=0.0
+   Kı.
+[stageA:bench_default] FAIL context (3. Bağlamı koruma) — 12 tok, 0.082s, repeat=0.0
+   Kısa bir, 50000.
+[stageA:bench_default] FAIL knowledge (4. Genel bilgi) — 12 tok, 0.081s, repeat=0.0
+   Kısa bir, 50000.
+[stageA:bench_default] FAIL math (5. Matematik) — 3 tok, 0.021s, repeat=0.0
+   Kı.
+[stageA:bench_default] FAIL logic (6. Mantık) — 93 tok, 0.768s, repeat=0.0889
+   Kısa bir diğer şekilde birim ve bir işleştirdi ve yavaş bir şekilde, bir bir bir yapılar, önbellek ve daha sonra bir önbellekleri ve bir birki daha daha, birleşik bir iki ve bu en büyük bir şekilde karşılaştırır, çok da 
+[stageA:bench_default] FAIL python (7. Python) — 96 tok, 0.819s, repeat=0.3656
+   Kısa bir, 50'da 1-7001200000019500000436). ⏎ 200000000,00000000000 = 20000050060'da 20000000. ⏎ Çözüm: ⏎  ⏎ Kur. 2000
+[stageA:bench_default] FAIL javascript (8. JavaScript) — 12 tok, 0.089s, repeat=0.0
+   Kısa bir, 50000.
+[stageA:bench_default] FAIL html_css (9. HTML/CSS) — 3 tok, 0.022s, repeat=0.0
+   Kı.
+[stageA:bench_default] FAIL science (10. Bilim ve teknoloji) — 12 tok, 0.084s, repeat=0.0
+   Kısa bir, 50000.
+[stageA:bench_default] PASS instruction (11. Talimat takibi) — 12 tok, 0.083s, repeat=0.0
+   Kısa bir, 50000.
+[stageA:bench_default] FAIL summary (12. Özetleme) — 96 tok, 0.885s, repeat=0.2473
+   Kısa bir, 10'da 1-72012000'ya'nin sonucu 190436). ⏎ 200000000,000000000120060019955060'da 20142019. ⏎ 1017'da 100000
+[stageA:bench_default] FAIL translation (13. Çeviri) — 96 tok, 0.786s, repeat=0.043
+   Kısa bir, 50'da 1-70012: 30001950 + 10436). ⏎ 20 = 10000, 14: 4.0000 = 20: 205,06 × 200000 ⏎ Gü ⏎ 1, 137'da - 10-3 ve
+[stageA:bench_default] FAIL short_answer (14. Kısa cevap) — 3 tok, 0.022s, repeat=0.0
+   Kı.
+[stageA:bench_default] FAIL long_answer (15. Uzun açıklama) — 96 tok, 0.78s, repeat=0.3441
+   Kısa bir, 50'da 1-7001200000019500000436). ⏎ 200000000,00000000012 = 20000050060'da 2014 ⏎ 200. ⏎ Çözüm: ⏎  ⏎ Kur. 2000
+[stageA:bench_default] FAIL honesty (16. Bilmediğini söyleme) — 12 tok, 0.082s, repeat=0.0
+   Kısa bir, 50000.
+[stageA:bench_default] FAIL repetition (17. Tekrarlama kontrolü) — 96 tok, 0.764s, repeat=0.1505
+   Kısa bir, 50'de 1-70012: 30,91950 + 10436). ⏎ 20000000. Son ⏎ 14: 4.0000 = 2000005,06, 200000 ⏎ Güşti, 137'da - 6 × 20
+[stageA:bench_default] FAIL completion (18. EOS / cevap tamamlama) — 96 tok, 0.759s, repeat=0.0538
+   Kısa bir diğer şekilde bir içine olan işli bir bir yer alanları, bir şekilde, bir bir içi da bu bulut, sonra kuz, bir önbellekleri ve bir bir bir bir önbelle. ⏎  ⏎ Kış ve bu en büyük bir şekilde karşılaştırır, çok da bir önb
+[stageA:bench_default] real=0/6 bench=2/18 meaningful=18 eos=12 repeat=0.0718
+[real] FAIL greeting: 'Kı.'
+[real] FAIL self_intro: "Kısa bir, 50'da ve 1920126.30001450000'da 20006 = 1000.\n\nTür. Bu iki bulutı 17'de 10'neşivlendi. Birleşik. yüz"
+[real] FAIL math_25x48: "Kısa bir, 10'da 3: 2 = 2: 3'tir. 45 = 19 = 36.\n\nProblem 4.\n\nProblem x = 7 = 4: 4."
+[real] FAIL capital: "Kısa bir, 50'de 16.20196-300019500004436."
+[real] FAIL python_func: "Tür. Bu bir içi\nÖ 1920176-30,920500004436.000800064. Yü. 2000900010200'nde, 1000'de 2014000 tarihinde Wayback "
+[real] FAIL context_followup: 'Kısa bir diğer en büyük bir bir bir işleştür.'
+[stageA:tuned] PASS daily_greeting (1. Günlük sohbet) — 15 tok, 0.162s, repeat=0.0
+   Kısa bir diğer en büyük bir bir bir işleştür.
+[stageA:tuned] PASS turkish_quality (2. Türkçe dil kalitesi) — 3 tok, 0.03s, repeat=0.0
+   Kı.
+[stageA:tuned] FAIL context (3. Bağlamı koruma) — 36 tok, 0.509s, repeat=0.0
+   Kısa bir, 1000) ⏎ İngilizceği (20000920500010436.
+[stageA:tuned] FAIL knowledge (4. Genel bilgi) — 36 tok, 0.412s, repeat=0.0
+   Kısa bir, 50'de 16.20196-300019500004436.
+[stageA:tuned] FAIL math (5. Matematik) — 96 tok, 1.178s, repeat=0.0
+   20, 5 = 3) = 7: 19: 3'tir. 4, 3, 16 = 10 = 4 × 20: 10. 20 = 30 + 1. 1: 2, 20. ⏎  ⏎ Problem 4 × ⏎  ⏎  4. ⏎ Çözüm: 13: 1 = 6 × 3:
+[stageA:tuned] FAIL logic (6. Mantık) — 24 tok, 0.28s, repeat=0.0
+   Kısa bir, en büyük bir bir bir işleştı ve önbelleği için kullanılmaktadır.
+[stageA:tuned] FAIL python (7. Python) — 36 tok, 0.452s, repeat=0.0
+   Kısa bir, 50. ⏎ Çözüm: ⏎  ⏎ Problem 2 = 3'tir.1950 + 4 = 36.
+[stageA:tuned] FAIL javascript (8. JavaScript) — 36 tok, 0.427s, repeat=0.0
+   Kısa bir, 50'da ve bu veritli önbelleği ile 20019500001836.
+[stageA:tuned] FAIL html_css (9. HTML/CSS) — 3 tok, 0.03s, repeat=0.0
+   Kı.
+[stageA:tuned] FAIL science (10. Bilim ve teknoloji) — 36 tok, 0.403s, repeat=0.0
+   Kısa bir, 50'da ve 1920176.300019500004436.
+[stageA:tuned] FAIL instruction (11. Talimat takibi) — 49 tok, 0.634s, repeat=0.0
+   Kısa bir, 50'da 16.20196-300019500004436.000800067. Yü.
+[stageA:tuned] FAIL summary (12. Özetleme) — 61 tok, 1.037s, repeat=0.0
+   Kısa bir diğer işe, bir bir önbellekleri ve yavaş yapım, bir önbi ve bu bu bu, sonra kuzeyen için için yerleşikler, bir alanı. ⏎  ⏎ Tür. Bu iki bulutın büyük bir şekilde gösterir.
+[stageA:tuned] FAIL translation (13. Çeviri) — 96 tok, 1.514s, repeat=0.0
+   Kısa bir, 50'da 1672012000'ya'nin bu bu önbellek ve 36. ⏎  ⏎ Güştur. Örneğin 10. 20 = 9000 = 200'nde, 400 × 20 × 1400, 1, 13: 8 = 10-3:
+[stageA:tuned] FAIL short_answer (14. Kısa cevap) — 12 tok, 0.145s, repeat=0.0
+   Problem 2, 4 = 3.
+[stageA:tuned] FAIL long_answer (15. Uzun açıklama) — 96 tok, 1.401s, repeat=0.0
+   Kısa bir, 50'da 1672012000'ya'nin bu bu önbellek ve 36.000030004. ⏎  ⏎ Tür. Bu iki bulutın 120) = 19005/36 × 200'de 2018. ⏎ Çözüm: 15-00020
+[stageA:tuned] FAIL honesty (16. Bilmediğini söyleme) — 54 tok, 0.678s, repeat=0.0
+   Kısa bir, 50'de 1-92012 = 30001450000. ⏎ 26.000 = 1000-000'te 4.
+[stageA:tuned] PASS repetition (17. Tekrarlama kontrolü) — 36 tok, 0.42s, repeat=0.0
+   Kısa, diğer en büyük bir bir bir işleştı ve önbelleği ile yerini, daha daha da bu bu bu, sonra kuzeyi.
+[stageA:tuned] PASS completion (18. EOS / cevap tamamlama) — 54 tok, 0.697s, repeat=0.0
+   Tür. Bu bir içi ⏎ Ö 1920125-30,71950000'da 6.00040006: 1000 yılında 4.
+[stageA:tuned] real=0/6 bench=4/18 meaningful=18 eos=15 repeat=0.0
+[real] FAIL greeting: 'Kütü.'
+[real] FAIL self_intro: ''
+[real] FAIL math_25x48: "Problem 2 = 20, 1-7: 19: 3'tir. 2, 2: 4 = 6."
+[real] FAIL capital: 'Kütü.'
+[real] FAIL python_func: 'Tür. Bu bir içi\nÇözüm:\n\nProblem 2000\'ya\'nin "Hüştur.\nYapı.\nBilmiştir.\nKış ve 10.\n\nKöğlar,00) = 6: Birleşik,5/3'
+[real] FAIL context_followup: 'Kısa bir önbellek ve bu işleştür.'
+[stageA:tuned_low] FAIL daily_greeting (1. Günlük sohbet) — 1 tok, 0.01s, repeat=0.0
+   [boş]
+[stageA:tuned_low] FAIL turkish_quality (2. Türkçe dil kalitesi) — 1 tok, 0.01s, repeat=0.0
+   [boş]
+[stageA:tuned_low] FAIL context (3. Bağlamı koruma) — 24 tok, 0.324s, repeat=0.0
+   Kısa bir, 1000) ⏎ İngilizceği ve bu de kullanılmaktadır.
+[stageA:tuned_low] FAIL knowledge (4. Genel bilgi) — 5 tok, 0.051s, repeat=0.0
+   Kütü.
+[stageA:tuned_low] FAIL math (5. Matematik) — 12 tok, 0.122s, repeat=0.0
+   Problem 2 = 4, 3.
+[stageA:tuned_low] FAIL logic (6. Mantık) — 20 tok, 0.23s, repeat=0.0
+   Kısa bir, en büyük bir bir bir işleştı ve daha sonra kullanılır.
+[stageA:tuned_low] FAIL python (7. Python) — 36 tok, 0.46s, repeat=0.0
+   Kısa bir, 10. ⏎ Çözüm: ⏎  ⏎ Problem 2 = 3'te 195 = 14 = 20.
+[stageA:tuned_low] FAIL javascript (8. JavaScript) — 5 tok, 0.057s, repeat=0.0
+   Tür.
+[stageA:tuned_low] FAIL html_css (9. HTML/CSS) — 5 tok, 0.05s, repeat=0.0
+   Kütü.
+[stageA:tuned_low] FAIL science (10. Bilim ve teknoloji) — 1 tok, 0.011s, repeat=0.0
+   [boş]
+[stageA:tuned_low] FAIL instruction (11. Talimat takibi) — 36 tok, 0.526s, repeat=0.0
+   Kısa bir, 10'da ve 200-196.300014500780036.
+[stageA:tuned_low] FAIL summary (12. Özetleme) — 15 tok, 0.247s, repeat=0.0
+   Tür. Bu bir içi olan işleştur.
+[stageA:tuned_low] FAIL translation (13. Çeviri) — 54 tok, 0.858s, repeat=0.0
+   Tür. Bu bir içi ⏎ Çözüm: ⏎  ⏎ Problem 2000'ya'nin "Hüştı 1836. ⏎ Bilmiştir. ⏎ Çü (1, 14: 2.
+[stageA:tuned_low] FAIL short_answer (14. Kısa cevap) — 12 tok, 0.143s, repeat=0.0
+   Problem 2, 4 = 3.
+[stageA:tuned_low] PASS long_answer (15. Uzun açıklama) — 54 tok, 0.733s, repeat=0.0
+   Tür. Bu birim ve bu işlemler; önbelleği, 20019507000436. ⏎ İngilizce: Örneğin 100'te 2.
+[stageA:tuned_low] FAIL honesty (16. Bilmediğini söyleme) — 96 tok, 1.498s, repeat=0.0
+   Kısa bir, 196'de ve 30-195.0'ya'nın sonucunda 14 = 36. ⏎  ⏎ Problem 4 × 2) = 10. 2 × 1, 2, 3 = 5 + 15/3'ten 2 = 7. 1 = 2. ⏎ Çözüm: 1 - 1. ⏎ 20
+[stageA:tuned_low] PASS repetition (17. Tekrarlama kontrolü) — 96 tok, 1.611s, repeat=0.0
+   Tür. Bu birim ve bu işleştımler, kuzeyi'ya'nin kullanma ve en büyük bir kullarıyla da daha fazla birleşme, bir alanın sonucunda, 20 = 1000'da de, 4005/36 × 94'te 1800 + 19007'den 16 × (20
+[stageA:tuned_low] FAIL completion (18. EOS / cevap tamamlama) — 96 tok, 1.588s, repeat=0.0
+   Tür. Bu bir içi ve işleştımler, kuzeyi'ya'nin bu bu bulut, 180'da ve 2000-00. Yüğü 25 = 30020) = 196 tarihinde Wayback Machine sitesinde arşivlendi. 40017. ⏎ Çözüm: 15'te 2/1
+[stageA:tuned_low] real=0/6 bench=2/18 meaningful=15 eos=15 repeat=0.0
+[eval] yazildi: training\core_fix\reports\eval_stageA.json
+[stageB] overall=5.9403 macro=5.8494 ppl=380.06 acc=17.26%
+[real] FAIL greeting: 'Kısa bir, 5000) = 700126000001950 + 10436).\n200000000,0. 20000000 = 2000005006 × 200014\n20'
+[real] FAIL self_intro: "Kısa bir, 50'da 1-70012: 30,91950 + 10436).\n20000000. Son\n14: 4."
+[real] FAIL math_25x48: 'Kısa bir diğer şekilde bir içine olan işli veritabanı yavaş yapım 2, daha daha da 2 + 10436).\nÇözüm: Kı.0: 10.'
+[real] FAIL capital: 'Kısa bir diğer şekilde birim ve bir işli veritabanı yavaş yapım.'
+[real] FAIL python_func: "Kısa bir, 50000.\nÇözüm:2: 3'ya'nin son sonu\n190436).\n20000000. Son\n14: 4.0000 = 2000005,06,'da,0014\nGü"
+[real] FAIL context_followup: 'Kısa bir diğer şekilde bir içine olan işli verisi ve önbelleği ile yerini, daha daha da bu nedenle en büyük so'
+[stageB:chat_default] FAIL daily_greeting (1. Günlük sohbet) — 80 tok, 0.747s, repeat=0.1948
+   Kısa bir, 50'de 1-700121830001950 + 10436). ⏎ 20000000. Son ⏎ 1400000012 = 20000050060'da 4014 ⏎ 20
+[stageB:chat_default] PASS turkish_quality (2. Türkçe dil kalitesi) — 3 tok, 0.026s, repeat=0.0
+   Kı.
+[stageB:chat_default] FAIL context (3. Bağlamı koruma) — 43 tok, 0.366s, repeat=0.0
+   Kısa bir diğer şekilde bir içine olan işlerine verisi ve önbelleği ile yerini, daha daha da bu bu en büyük sonra sonra sonra sonra kurak için yer birleşmeği.
+[stageB:chat_default] FAIL knowledge (4. Genel bilgi) — 21 tok, 0.144s, repeat=0.0
+   Kısa bir diğer şekilde birim ve bir işli veritabanı yavaş yapım.
+[stageB:chat_default] FAIL math (5. Matematik) — 3 tok, 0.02s, repeat=0.0
+   Kı.
+[stageB:chat_default] FAIL logic (6. Mantık) — 73 tok, 0.591s, repeat=0.0286
+   Kısa bir diğer şekilde birim ve bir işli veritabanı yavaş yapım, bir önbelleğin, önbelleşim. ⏎ Çözüm: ⏎  ⏎ İngilizceği ve son, en bir önbellek ve en büyük bir şekilde karşılaştırır, çok da bir şekilde bir bir şekilde bir gözle
+[stageB:chat_default] FAIL python (7. Python) — 79 tok, 0.701s, repeat=0.0263
+   Kısa bir diğer şekilde bir içine olan işli veritabanı yavaş yapım, bir önbelleğin, önbelleşim. ⏎ Çözüm: ⏎  ⏎ İngilizce: Önce, en bir önbellek ve en büyük bir şekilde karşılaştırır, çok da bir şekilde bir bir şekilde bir evren 
+[stageB:chat_default] FAIL javascript (8. JavaScript) — 21 tok, 0.152s, repeat=0.0
+   Kısa bir diğer şekilde bir içine olan işli veritabanı yavaş yapım.
+[stageB:chat_default] FAIL html_css (9. HTML/CSS) — 73 tok, 0.594s, repeat=0.1286
+   Kısa bir, en büyük bir bir bir işli veritabanı yavaş yapım, bir önbelleğin, daha en büyük sonra kuz, bir önbellekleri ve daha fazla çok daha daha, en bir önbellek ve en büyük bir şekilde karşılaştırır, çok da bir önbelle
+[stageB:chat_default] FAIL science (10. Bilim ve teknoloji) — 54 tok, 0.39s, repeat=0.0784
+   Kısa bir, 50'de 1-70012: 30,91950 + 10436). ⏎ 20000000. Son ⏎ 14: 4.
+[stageB:chat_default] FAIL instruction (11. Talimat takibi) — 80 tok, 0.681s, repeat=0.026
+   Kısa bir, 50'da 1-70012: 30001950 + 10436). ⏎ 20 = 1000. Son ⏎ 14: 4.0000 = 6: 1005,06 × 20 × 14 ⏎ Gü
+[stageB:chat_default] FAIL summary (12. Özetleme) — 80 tok, 0.729s, repeat=0.0519
+   Kısa bir diğer en büyük bir bir bir işlerine verisi ve önbelleği ile yerini, daha daha da bu bu en büyük sonra kuz, bir önbellekleri ve daha fazla çok daha daha, en bir önbellek ve en büyük bir şekilde gösterildi. ⏎ Çözüml
+[stageB:chat_default] FAIL translation (13. Çeviri) — 80 tok, 0.662s, repeat=0.1169
+   Kısa bir diğer şekilde bir içine olan işli, bir yer alan yavaş yapım, bir önbelleğin, önbelleşim, veri bir önbellekleri ve daha fazla çok daha daha, en bir önbellek ve en büyük bir şekilde karşılaştırır, çok da bir önbel
+[stageB:chat_default] FAIL short_answer (14. Kısa cevap) — 3 tok, 0.021s, repeat=0.0
+   Kı.
+[stageB:chat_default] FAIL long_answer (15. Uzun açıklama) — 80 tok, 0.622s, repeat=0.1039
+   Kısa bir diğer şekilde birim ve bir işli veritabanı yavaş yapım, bir önbelleğin, önbellek ve daha sonra bir önbellekleri ve daha fazla çok daha daha, en bir önbellek ve en büyük bir şekilde gösterildi. ⏎ Çözümlar. Önce bir
+[stageB:chat_default] FAIL honesty (16. Bilmediğini söyleme) — 12 tok, 0.082s, repeat=0.0
+   Kısa bir, 50000.
+[stageB:chat_default] FAIL repetition (17. Tekrarlama kontrolü) — 80 tok, 0.622s, repeat=0.1558
+   Kısa bir diğer şekilde bir içine olan işli veritabanı yavaş yapım, bir önbelleğin, önbellek ve daha sonra bir önbellekleri ve daha fazla çok daha daha, en bir önbellek ve en büyük bir şekilde gösterici de, çok da bir önb
+[stageB:chat_default] FAIL completion (18. EOS / cevap tamamlama) — 80 tok, 0.626s, repeat=0.1558
+   Kısa bir diğer şekilde bir içine olan işli veritabanı yavaş yapım, bir önbelleğin, önbellek ve daha sonra bir önbellekleri ve daha fazla çok daha daha, en bir önbellek ve en büyük bir şekilde karşılaştırır, çok da bir ön
+[stageB:chat_default] real=0/6 bench=1/18 meaningful=18 eos=11 repeat=0.0593
+[real] FAIL greeting: 'Kısa bir, 50000.'
+[real] FAIL self_intro: 'Kısa bir, 50000.'
+[real] FAIL math_25x48: 'Kısa bir, 5 = 1) = 7: 12: 3, 9195 = 1 = 4 = 10 = 4.\n\nProblem 2. Son = 4: 4.'
+[real] FAIL capital: 'Kısa bir, 50000.'
+[real] FAIL python_func: "Kısa bir, 50000.\nÇözüm:2: 30,91950 + 10436).\n20000000. Son\n14: 4.0000 = 2000005,06,3.10014\n20\n1,1007'da - 10-3"
+[real] FAIL context_followup: 'Kısa bir diğer şekilde bir içine olan işli bir bir şekilde önbelleği için kullanılmaktadır.'
+[stageB:bench_default] FAIL daily_greeting (1. Günlük sohbet) — 12 tok, 0.093s, repeat=0.0
+   Kısa bir, 50000.
+[stageB:bench_default] PASS turkish_quality (2. Türkçe dil kalitesi) — 3 tok, 0.022s, repeat=0.0
+   Kı.
+[stageB:bench_default] FAIL context (3. Bağlamı koruma) — 61 tok, 0.522s, repeat=0.069
+   Kısa bir diğer şekilde bir içine olan işlerine veritli önbelleği ile yerini, daha daha da bu bu en büyük sonra sonra sonra sonra bir önbellekleri ve daha fazla çok daha daha, en bir önbellek ve en büyük bir şekilde göste
+[stageB:bench_default] FAIL knowledge (4. Genel bilgi) — 12 tok, 0.081s, repeat=0.0
+   Kısa bir, 50000.
+[stageB:bench_default] FAIL math (5. Matematik) — 3 tok, 0.021s, repeat=0.0
+   Kı.
+[stageB:bench_default] FAIL logic (6. Mantık) — 73 tok, 0.589s, repeat=0.0
+   Kısa bir diğer şekilde birim ve bir işleştirdi ve yavaş bir şekilde, bir bir bir yapılar, daha en büyük sonra sonra sonra sonra bir önbellekleri ve bir birki daha daha, birleşik bir iki ve bu en büyük bir şekilde karşıla
+[stageB:bench_default] FAIL python (7. Python) — 89 tok, 0.752s, repeat=0.0814
+   Kısa bir diğer şekilde bir içine olan işleştirdi ve yavaş bir şekilde, bir önbellek, önbellek ve daha sonra bir önbellekleri ve daha fazla çok daha daha, birleşik bir iki ve bu en büyük bir şekilde karşılaştırır, çok da 
+[stageB:bench_default] FAIL javascript (8. JavaScript) — 12 tok, 0.095s, repeat=0.0
+   Kısa bir, 50000.
+[stageB:bench_default] FAIL html_css (9. HTML/CSS) — 12 tok, 0.11s, repeat=0.0
+   Kısa bir, 50000.
+[stageB:bench_default] FAIL science (10. Bilim ve teknoloji) — 12 tok, 0.093s, repeat=0.0
+   Kısa bir, 50000.
+[stageB:bench_default] PASS instruction (11. Talimat takibi) — 12 tok, 0.089s, repeat=0.0
+   Kısa bir, 50000.
+[stageB:bench_default] FAIL summary (12. Özetleme) — 96 tok, 0.887s, repeat=0.043
+   Kısa bir diğer en büyük bir bir bir işlerine, bir yer alanları, bir yapılar ve sonra sonra olan da bu bu bu, sonra kuz, bir önbellekleri ve daha fazla çok daha daha, birleşikler ve bulut, bir çöğinin de, çok da bir önbel
+[stageB:bench_default] FAIL translation (13. Çeviri) — 43 tok, 0.324s, repeat=0.05
+   Kısa bir diğer şekilde bir içine olan işleştirdi ve yavaş yapım, bir önbellek, önbellek ve bu ölü için için yer birleşmeği.
+[stageB:bench_default] FAIL short_answer (14. Kısa cevap) — 3 tok, 0.023s, repeat=0.0
+   Kı.
+[stageB:bench_default] FAIL long_answer (15. Uzun açıklama) — 96 tok, 0.828s, repeat=0.0215
+   Kısa bir diğer şekilde birim ve bir işli bir bir yer alanları, bir şekilde, bir bir içi da bu bulut, sonra kuz, bir önbellekleri ve bir bir bir bir önbelle. ⏎  ⏎ Kış ve bu en büyük bir şekilde gösterir. ⏎ Çözümlar. Önce bir ev
+[stageB:bench_default] FAIL honesty (16. Bilmediğini söyleme) — 12 tok, 0.082s, repeat=0.0
+   Kısa bir, 50000.
+[stageB:bench_default] PASS repetition (17. Tekrarlama kontrolü) — 96 tok, 0.778s, repeat=0.0968
+   Kısa bir diğer şekilde bir içine olan işli bir bir yer alanları, bir şekilde, bir bir içi da bu bulut, sonra kuz, bir önbellekleri ve bir bir bir bir önbelle. ⏎  ⏎ Kış ve bu en büyük bir şekilde gösterici de, çok da bir bir 
+[stageB:bench_default] PASS completion (18. EOS / cevap tamamlama) — 93 tok, 0.89s, repeat=0.0444
+   Kısa bir diğer şekilde bir içine olan işli bir bir yer alanları, bir şekilde, bir bir içi da bu bulut, sonra kuz, bir önbellekleri ve bir bir bir bir önbelle. ⏎  ⏎ Kış ve bu en büyük bir şekilde karşılaştırır, çok da bir şek
+[stageB:bench_default] real=0/6 bench=4/18 meaningful=18 eos=15 repeat=0.0226
+[real] PASS greeting: 'Kısa bir diğer en büyük bir bir bir işleştür.'
+[real] FAIL self_intro: "Kısa bir, 50'da ve 1920126.30001450000'da 217000300-20,0.\n\nYış ve bu en büyük bir şekilde gösterir.000205006 ×"
+[real] FAIL math_25x48: 'Problem 2 = 200)\nÇözüm: Yüzümler ve 7, 10 + 10 = 6.'
+[real] FAIL capital: "Kısa bir, 50'de 16720196.300019500004436."
+[real] FAIL python_func: "Kısa bir, 500196-7201200301919500001836.000400067.\n\nTür. Bu ve İmpar.12022000205006000'nde 142019.\nÇözüm:\n\nPro"
+[real] FAIL context_followup: 'Kısa bir diğer en büyük bir bir bir işleştür.'
+[stageB:tuned] PASS daily_greeting (1. Günlük sohbet) — 15 tok, 0.162s, repeat=0.0
+   Kısa bir diğer en büyük bir bir bir işleştür.
+[stageB:tuned] PASS turkish_quality (2. Türkçe dil kalitesi) — 3 tok, 0.029s, repeat=0.0
+   Kı.
+[stageB:tuned] FAIL context (3. Bağlamı koruma) — 24 tok, 0.328s, repeat=0.0
+   Kısa bir, 1000) ⏎ İngilizceği, bu de kullanılmaktadır.
+[stageB:tuned] FAIL knowledge (4. Genel bilgi) — 36 tok, 0.425s, repeat=0.0
+   Kısa bir, 50'de 16720196.300019500004436.
+[stageB:tuned] FAIL math (5. Matematik) — 54 tok, 0.671s, repeat=0.0
+   20, 5 = 3) = 7: 19: 3'tir. 4, 3, 16 = 10 = 4 × 20: 10. ⏎  ⏎ Problem 4.
+[stageB:tuned] FAIL logic (6. Mantık) — 89 tok, 1.455s, repeat=0.0
+   Kısa bir diğer şekilde birim ve bir işleştı olarak adlıklar, daha çok bir bir bir önbelleği en büyük bir kullarıyla için bir yer birleşme bir birki daha daha bir yavaş bir bir iki ve bu bir değişen bir bir bir de, bir ku
+[stageB:tuned] FAIL python (7. Python) — 96 tok, 1.541s, repeat=0.0
+   Kısa bir, 50. ⏎ Çözüm: ⏎  ⏎ Problem 2 = 3'tir. ⏎ Çan 7, 14 = 10 × 4. ⏎ Çü: 10. 20 = 30 + 1) = 196, 100 = 20 × 14. ⏎ Tür. ⏎ ÇÇözüm - 2 = x = 3:
+[stageB:tuned] FAIL javascript (8. JavaScript) — 31 tok, 0.385s, repeat=0.0
+   Kısa bir, 50'da ve bu iki bir yer alanları, 20'ya'nin "Hüştür.
+[stageB:tuned] FAIL html_css (9. HTML/CSS) — 3 tok, 0.03s, repeat=0.0
+   Kı.
+[stageB:tuned] FAIL science (10. Bilim ve teknoloji) — 36 tok, 0.44s, repeat=0.0
+   Kısa bir, 50'da ve 1920176.300014500008836.
+[stageB:tuned] FAIL instruction (11. Talimat takibi) — 36 tok, 0.534s, repeat=0.0
+   Kısa bir, 50'da ve 1920176.300019500004436.
+[stageB:tuned] FAIL summary (12. Özetleme) — 96 tok, 1.96s, repeat=0.0
+   Kısa bir diğer işe içi olan bu geniş bir bir şekilde önbelleği ile 20019507000436.00003000'da,008794. Bu olayları,19600101940013. ⏎  ⏎ Tür. ⏎ 20197,1017'den 160-20
+[stageB:tuned] FAIL translation (13. Çeviri) — 96 tok, 1.568s, repeat=0.0
+   Kısa bir, 50'da 1672012000'ya'nin "Hüştür. 43 yılında önbellekleri ve 200. ⏎  ⏎ Tür. Bu iki geçileşim 2 = 20) 205/36 × 20 × 14. ⏎ Çözüm: 197'den 10 × 2 ×
+[stageB:tuned] FAIL short_answer (14. Kısa cevap) — 12 tok, 0.145s, repeat=0.0
+   Problem 2, 4 = 3.
+[stageB:tuned] FAIL long_answer (15. Uzun açıklama) — 96 tok, 1.381s, repeat=0.0
+   Kısa bir, 50'da 167201200300019500004436.000830064. ⏎  ⏎ Tür. Bu iki ve bu en büyük bir şekilde gösterir.00'ye, 1000'da de şifretilen sonra, 19900-200060007
+[stageB:tuned] FAIL honesty (16. Bilmediğini söyleme) — 31 tok, 0.385s, repeat=0.0
+   Kısa bir, 50'de 1-92012000'ya'nin "Hüştür.
+[stageB:tuned] PASS repetition (17. Tekrarlama kontrolü) — 96 tok, 1.421s, repeat=0.0
+   Kısa bir, 50'de 1672012000'ya'nin bu bu önbellek ve 3 yılında önbelleği ⏎ Çözüm: 1, 14: 4. Bu iki çöğinin 19400. ⏎  ⏎ Problem 1,20 × 14. ⏎ Tür. ⏎ Çöz (16 = 100-3:
+[stageB:tuned] PASS completion (18. EOS / cevap tamamlama) — 54 tok, 0.69s, repeat=0.0
+   Tür. Bu bir içi ⏎ Çözüm: ⏎  ⏎ Problem 2 = 3, 7. ⏎ Bilim 10 = 6. ⏎ Gü ⏎ Çözözüm: 4 = 4: 4.
+[stageB:tuned] real=1/6 bench=4/18 meaningful=18 eos=13 repeat=0.0
+[real] FAIL greeting: ''
+[real] FAIL self_intro: ''
+[real] FAIL math_25x48: "Problem 2 = 1, 3 = 70 = 2: 3'tir. 95 = 6 = 4 = 3 + 6: 5 = x = 50. 20 = = 0 = x, 2, 10, 40.\n\nProblem x = = = x:"
+[real] FAIL capital: ''
+[real] FAIL python_func: 'Tür. Bu bir içi\nÇözüm:\n\nProblem 2000\'ya\'nin "Hüştur.\nÇiliminde arşivlendi.\nKış ve 10.\n\nYuk,5\'te çöğinin de, 40'
+[real] FAIL context_followup: 'Kısa bir diğer en büyük bir bir bir örneğin olan kullanılır.'
+[stageB:tuned_low] FAIL daily_greeting (1. Günlük sohbet) — 1 tok, 0.011s, repeat=0.0
+   [boş]
+[stageB:tuned_low] FAIL turkish_quality (2. Türkçe dil kalitesi) — 1 tok, 0.01s, repeat=0.0
+   [boş]
+[stageB:tuned_low] FAIL context (3. Bağlamı koruma) — 24 tok, 0.329s, repeat=0.0
+   Kısa bir, 1000) ve bu bir şekilde önbelleği için kullanılmaktadır.
+[stageB:tuned_low] FAIL knowledge (4. Genel bilgi) — 1 tok, 0.011s, repeat=0.0
+   [boş]
+[stageB:tuned_low] FAIL math (5. Matematik) — 12 tok, 0.124s, repeat=0.0
+   Problem 2 = 4, 3.
+[stageB:tuned_low] FAIL logic (6. Mantık) — 20 tok, 0.236s, repeat=0.0
+   Kısa bir diğer en büyük bir bir bir işleştı ve daha sonra kullanılır.
+[stageB:tuned_low] FAIL python (7. Python) — 36 tok, 0.464s, repeat=0.0
+   Kısa bir, 10. ⏎ Çözüm: ⏎  ⏎ Problem 2 = 3'te 195 = 14 = 20.
+[stageB:tuned_low] FAIL javascript (8. JavaScript) — 36 tok, 0.426s, repeat=0.0
+   Kısa bir, 10'da ve 200-196.300014507008800.
+[stageB:tuned_low] FAIL html_css (9. HTML/CSS) — 1 tok, 0.01s, repeat=0.0
+   [boş]
+[stageB:tuned_low] FAIL science (10. Bilim ve teknoloji) — 1 tok, 0.01s, repeat=0.0
+   [boş]
+[stageB:tuned_low] FAIL instruction (11. Talimat takibi) — 36 tok, 0.452s, repeat=0.0
+   Kısa bir, 10'da ve 200-196.300014507008800.
+[stageB:tuned_low] FAIL summary (12. Özetleme) — 96 tok, 1.916s, repeat=0.0
+   Kısa bir diğer işe, bu bir önbellekleri ve yavaş yapım 200195 yılında 194836'da göre birleşme daha sonra 2. ⏎  ⏎ Tür. Bu iki bulutın 17'da 1000 tarihinde Wayback Machine sitesinde arşivlendi. 12018. ⏎ Çözüm: 15-10-30
+[stageB:tuned_low] FAIL translation (13. Çeviri) — 54 tok, 0.766s, repeat=0.0
+   Tür. Bu bir içi ⏎ Çözüm: ⏎  ⏎ Problem 2000'ya'nin "Hüştırmak için 197,6 = 5-0'da, 14: 3.
+[stageB:tuned_low] FAIL short_answer (14. Kısa cevap) — 12 tok, 0.145s, repeat=0.0
+   Problem 2, 4 = 3.
+[stageB:tuned_low] FAIL long_answer (15. Uzun açıklama) — 96 tok, 1.353s, repeat=0.0
+   Kısa bir, 10'da 2-7001960300024500, 2800.00600'ın 20,00'te 4. Bu iki çöğinin de, 4005,06 × 240 yılında 1200 + 19007'den 160-20
+[stageB:tuned_low] FAIL honesty (16. Bilmediğini söyleme) — 36 tok, 0.448s, repeat=0.0
+   Kısa bir, 196'de ve 30-195.0'ya'nın sonucunda en büyük bir kuzeyi.
+[stageB:tuned_low] PASS repetition (17. Tekrarlama kontrolü) — 54 tok, 0.716s, repeat=0.0
+   Tür. Bu iki büyük bir bir önbellekleri ve yavaş, 30) = 45001976'da da daha fazla birleşme, 200, 18 yılında 4.
+[stageB:tuned_low] PASS completion (18. EOS / cevap tamamlama) — 54 tok, 0.767s, repeat=0.0
+   Tür. Bu iki iki kuzeyi, bir yer alanları (İngilizceği ve bu da bu bulut, 180'da ve 2000-00. Yümların 4.
+[stageB:tuned_low] real=0/6 bench=2/18 meaningful=13 eos=16 repeat=0.0
+[eval] yazildi: training\core_fix\reports\eval_stageB.json
+[core1000] overall=5.5526 macro=5.4548 ppl=257.92 acc=19.01%
+[real] PASS greeting: 'Kısa bir alışkanlık önemli.\nÖzel olur.'
+[real] FAIL self_intro: 'Kısa bir alışkanlık yapmak etkili.'
+[real] FAIL math_25x48: 'Kısa değer, 5 + 3) = 7: 12 = 3 + 9145 = 14 = 36 cm ve 6 = 6 = 4. Sonra. 7 × 100 + 1 + 0 = 20. Önce biriminde a'
+[real] FAIL capital: 'Kısa bir alışkanlık yapmak ve işe yay.'
+[real] FAIL python_func: 'Kısa bir sınıfla ve bir işlevi olan bir önbelleği için kullanılmadan daha kısa birim ve en büyük bir kâye bir '
+[real] FAIL context_followup: 'Kısa bir alışkanlık önemli.\nÖzet: Evet. Yüzde de önemli bir ürünler.\nBu en azaltır.\nÇözümünü bir kısmı daha fa'
+[core1000:chat_default] PASS daily_greeting (1. Günlük sohbet) — 14 tok, 0.095s, repeat=0.0
+   Kısa bir alışkanlık yapmak ve işe yay.
+[core1000:chat_default] PASS turkish_quality (2. Türkçe dil kalitesi) — 8 tok, 0.064s, repeat=0.0
+   Kısa bir alışkanlık.
+[core1000:chat_default] FAIL context (3. Bağlamı koruma) — 69 tok, 0.645s, repeat=0.0303
+   Kısa bir alışkanlık yapmak etkili. ⏎ İstanbul ve tuz, ama hafta en azaltmak için kullanma ve en büyük ürünleri daha sonra, önbellek ve iki iki katı ve çözümlerin işe ve bu olaylar çözümlan, su içi azaltır.
+[core1000:chat_default] FAIL knowledge (4. Genel bilgi) — 14 tok, 0.096s, repeat=0.0
+   Kısa bir alışkanlık yapmak ve işe yay.
+[core1000:chat_default] FAIL math (5. Matematik) — 80 tok, 0.673s, repeat=0.0779
+   Kısa değer 2 + 3: 3: 2 + 2 = 3 + 7145 = 1 = 4 = 10 × 4 × 20/3, 1/10 = 30 + 1 + 0 = 2, 5 = 1'dir. Yüzme fonksiyon
+[core1000:chat_default] FAIL logic (6. Mantık) — 14 tok, 0.103s, repeat=0.0
+   Kısa bir alışkanlık önemli. ⏎ Özel olur.
+[core1000:chat_default] FAIL python (7. Python) — 23 tok, 0.155s, repeat=0.0
+   Kısa bir alışkanlıkdır. ⏎ Özet: Hayır. Yüzde de kullanılabilir.
+[core1000:chat_default] FAIL javascript (8. JavaScript) — 33 tok, 0.227s, repeat=0.0
+   Kısa bir alışkanlık yapmak ve işe yayı sağlar. Yüzde de önemli bir işlevi kullanma ve en azaltır.
+[core1000:chat_default] FAIL html_css (9. HTML/CSS) — 14 tok, 0.094s, repeat=0.0
+   Kısa bir alışkanlık önemli. ⏎ Özel olur.
+[core1000:chat_default] FAIL science (10. Bilim ve teknoloji) — 14 tok, 0.1s, repeat=0.0
+   Kısa bir alışkanlık yapmak ve işe yay.
+[core1000:chat_default] PASS instruction (11. Talimat takibi) — 8 tok, 0.059s, repeat=0.0
+   Kısa bir alışkanlık.
+[core1000:chat_default] FAIL summary (12. Özetleme) — 49 tok, 0.437s, repeat=0.0
+   Kısa bir diğer işe, birim sistemi ve bu bir yer alanlara kullanımlanan bir önbelleğin bu nedenle en büyük bir kâye, önbellek ve iki iki katıdır. Sonra.
+[core1000:chat_default] FAIL translation (13. Çeviri) — 49 tok, 0.387s, repeat=0.0
+   Kısa bir alışkanlık ve çevretilen daha uzunluklar, yani birim, bir işlevi da bu nedenle en büyük bir kâye, önbellek ve iki iki katıdır. Sonra.
+[core1000:chat_default] FAIL short_answer (14. Kısa cevap) — 80 tok, 0.649s, repeat=0.0
+   Kısa birim 50'dir. ⏎ Çözüm: Yüzde 30 lira.10, 3, 440,10,6 = 6 = 20,0 olur. Kuz = 30 ile 1 + 0, 2,5,0. ⏎  ⏎ Problem 4 × 1/20,
+[core1000:chat_default] PASS long_answer (15. Uzun açıklama) — 49 tok, 0.348s, repeat=0.0
+   Kısa bir alışkanlık ve çevretilen daha uzunluklar, yani birim, bir işlevi kullanma ve en büyük bir kâye de önbellek ve iki iki katıdır. Sonra.
+[core1000:chat_default] FAIL honesty (16. Bilmediğini söyleme) — 20 tok, 0.138s, repeat=0.0
+   Kısa bir alışkanlık yapmak ve işlevi bir yer alanımlar.
+[core1000:chat_default] PASS repetition (17. Tekrarlama kontrolü) — 49 tok, 0.342s, repeat=0.0
+   Kısa bir alışkanlık yapmak ve işe yayıbbi yedek için kullanılmadan daha kısa birim ve en büyük bir kâye de önbellek ve iki iki katıdır. Sonra.
+[core1000:chat_default] PASS completion (18. EOS / cevap tamamlama) — 49 tok, 0.363s, repeat=0.0
+   Kısa bir alışkanlık yapmak ve işe yaygın olarak adını kullanı ile aynı bir işlevi kullanma ve en büyük bir kâye de önbellek ve iki iki katıdır. Sonra.
+[core1000:chat_default] real=1/6 bench=6/18 meaningful=18 eos=16 repeat=0.006
+[real] PASS greeting: 'Kısa bir alışkanlık ve karıştır.'
+[real] FAIL self_intro: 'Kısa bir alışkanlık yapmak etkili.'
+[real] FAIL math_25x48: "Kısa birim 5 + 3) = 7 = 12 = 3 + 7 = 5 = 1/14 = 10 = 4 × 20/3, 1/10 = 30 + 1 + 0 = 2, 5 = 1'dir. Yüzde 2 = 3.\n"
+[real] FAIL capital: 'Kısa bir alışkanlık yapmak ve işe yay.'
+[real] FAIL python_func: "Kısa bir sınıflar.\nÖ 5 = 4 = 100'ya'nin sonucu 10 = 36 cm, 6 = 5 = 20, 14: 4 ve 0,2 = 6, 10, 5 = 1,2,4 metrekü"
+[real] FAIL context_followup: 'Kısa bir alışkanlıkdır.\nÖzet: Evet. Yüzde de önemli bir ürünleri zorunlu bulut, sonra ekle.'
+[core1000:bench_default] PASS daily_greeting (1. Günlük sohbet) — 11 tok, 0.082s, repeat=0.0
+   Kısa bir alışkanlık ve karıştır.
+[core1000:bench_default] PASS turkish_quality (2. Türkçe dil kalitesi) — 8 tok, 0.063s, repeat=0.0
+   Kısa bir alışkanlık.
+[core1000:bench_default] FAIL context (3. Bağlamı koruma) — 25 tok, 0.207s, repeat=0.0
+   Kısa bir alışkanlık yapmak etkili. ⏎ İstanbul ve tuz, birim, bir ürünler.
+[core1000:bench_default] FAIL knowledge (4. Genel bilgi) — 14 tok, 0.104s, repeat=0.0
+   Kısa bir alışkanlık yapmak ve işe yay.
+[core1000:bench_default] FAIL math (5. Matematik) — 54 tok, 0.454s, repeat=0.1176
+   212 = 4 × 10 = 2 + 2 = 3 + 7145 = 10 = 36 cm ve 6 = 6 = 2. Sonra. ⏎  ⏎ Problem 4.
+[core1000:bench_default] FAIL logic (6. Mantık) — 8 tok, 0.056s, repeat=0.0
+   Kısa bir alışkanlık.
+[core1000:bench_default] FAIL python (7. Python) — 23 tok, 0.16s, repeat=0.0
+   Kısa bir alışkanlıkdır. ⏎ Özet: Hayır. Yüzde de kullanılabilir.
+[core1000:bench_default] FAIL javascript (8. JavaScript) — 33 tok, 0.229s, repeat=0.0
+   Kısa bir alışkanlık yapmak ve işe yayı sağlar. Yüzde de önemli bir işe zorunma ve en azaltır.
+[core1000:bench_default] FAIL html_css (9. HTML/CSS) — 8 tok, 0.056s, repeat=0.0
+   Kısa bir alışkanlık.
+[core1000:bench_default] FAIL science (10. Bilim ve teknoloji) — 14 tok, 0.096s, repeat=0.0
+   Kısa bir alışkanlık yapmak ve işe yay.
+[core1000:bench_default] PASS instruction (11. Talimat takibi) — 8 tok, 0.057s, repeat=0.0
+   Kısa bir alışkanlık.
+[core1000:bench_default] FAIL summary (12. Özetleme) — 49 tok, 0.412s, repeat=0.1304
+   Kısa bir diğer işe, birim sistemi ve bu nedenle daha daha sonra, bir yapılar ve her bir yapılar, önbellek ve daha sonra, önbellek ve iki iki katıdır. Sonra.
+[core1000:bench_default] FAIL translation (13. Çeviri) — 49 tok, 0.377s, repeat=0.0
+   Kısa bir sınıfların ve işe yayıbbi yedek için kullanılmaktadır. ⏎ Ank ve bu, sonra kâye, önbellek ve iki iki katıdır. Sonra.
+[core1000:bench_default] FAIL short_answer (14. Kısa cevap) — 96 tok, 0.88s, repeat=0.3548
+   Kısa birim 50'dir. ⏎ Çözüm: Yüzde 30 lira.1000 + 10 lira olur. Yüzde 400 = 20,0000 × 10000 = 60 = 20 = 00 × 20 × 100 = 20,10 = 20 = 6 × 30
+[core1000:bench_default] PASS long_answer (15. Uzun açıklama) — 49 tok, 0.375s, repeat=0.0
+   Kısa bir alışkanlık ve birim ve kopya ve tuz" yapım, bir işlevi kullanma ve en büyük bir kâye, önbellek ve iki iki katıdır. Sonra.
+[core1000:bench_default] FAIL honesty (16. Bilmediğini söyleme) — 18 tok, 0.126s, repeat=0.3333
+   Kısa birim 500000000 lira olur.
+[core1000:bench_default] PASS repetition (17. Tekrarlama kontrolü) — 49 tok, 0.354s, repeat=0.0
+   Kısa bir sınıfların ve işe yayıbbi, yani birim, bir işlevi kullanma ve en büyük bir kâye, önbellek ve iki iki katıdır. Sonra.
+[core1000:bench_default] PASS completion (18. EOS / cevap tamamlama) — 35 tok, 0.261s, repeat=0.0
+   Kısa bir alışkanlık yapmak ve işe yaygın olarak adını kullanımlerini, daha kısa birim ve en büyük bir kısıdır.
+[core1000:bench_default] real=1/6 bench=6/18 meaningful=18 eos=17 repeat=0.052
+[real] PASS greeting: 'Kısa bir alışkanlık ve karıştır.'
+[real] FAIL self_intro: 'Kısa bir alışkanlık ve karıştır.'
+[real] FAIL math_25x48: 'Kısa birim 5 + 3 = 6 = 10 = 70, 9 = 5 = 1/14 = 1 + 6 = (2 = 2. Yüzde 2 × 100 olur.\n\nProblem 10 lira olur; iki '
+[real] FAIL capital: 'Kısa bir alışkanlık ve karıştır.'
+[real] FAIL python_func: "Kısa bir sınıflar ve bir işe yaygın olarak adlandırma, kopya, daha fazla kullanılır.\nTürk'nınma, önbellekleri "
+[real] FAIL context_followup: 'Kısa bir alışkanlık önemli.'
+[core1000:tuned] PASS daily_greeting (1. Günlük sohbet) — 11 tok, 0.112s, repeat=0.0
+   Kısa bir alışkanlık ve karıştır.
+[core1000:tuned] PASS turkish_quality (2. Türkçe dil kalitesi) — 8 tok, 0.075s, repeat=0.0
+   Kısa bir alışkanlık.
+[core1000:tuned] FAIL context (3. Bağlamı koruma) — 12 tok, 0.153s, repeat=0.0
+   Kısa bir sınıflar ve düzenli.
+[core1000:tuned] FAIL knowledge (4. Genel bilgi) — 11 tok, 0.127s, repeat=0.0
+   Kısa bir alışkanlık ve karıştır.
+[core1000:tuned] FAIL math (5. Matematik) — 43 tok, 0.474s, repeat=0.0
+   4 + 3 = 6 = 5 = 2 = 2: 3x - 14 = 7, 4. Birinci 3/6 = 6.
+[core1000:tuned] FAIL logic (6. Mantık) — 19 tok, 0.225s, repeat=0.0
+   Kısa bir alışkanlık yapmak ve işe yayı daha daha sonra kullan.
+[core1000:tuned] FAIL python (7. Python) — 9 tok, 0.127s, repeat=0.0
+   Kısa bir alışkanlıkdır.
+[core1000:tuned] FAIL javascript (8. JavaScript) — 12 tok, 0.141s, repeat=0.0
+   Kısa bir alışkanlık ve çevre olur.
+[core1000:tuned] FAIL html_css (9. HTML/CSS) — 8 tok, 0.083s, repeat=0.0
+   Kısa bir alışkanlık.
+[core1000:tuned] FAIL science (10. Bilim ve teknoloji) — 11 tok, 0.115s, repeat=0.0
+   Kısa bir alışkanlık ve karıştır.
+[core1000:tuned] FAIL instruction (11. Talimat takibi) — 11 tok, 0.131s, repeat=0.0
+   Kısa bir alışkanlık ve karıştır.
+[core1000:tuned] FAIL summary (12. Özetleme) — 35 tok, 0.606s, repeat=0.0
+   Kısa bir diğer işe, kuzeyi, bir şekilde önbelleği için kullanılmaktadır. Bu da bu nedenle en büyük bir kısıdır.
+[core1000:tuned] FAIL translation (13. Çeviri) — 24 tok, 0.335s, repeat=0.0
+   Kısa bir sınıfların ve işe yayı ve önbelleği için kullanılmaktadır.
+[core1000:tuned] FAIL short_answer (14. Kısa cevap) — 12 tok, 0.168s, repeat=0.0
+   Kısa birim, 20'dir.
+[core1000:tuned] FAIL long_answer (15. Uzun açıklama) — 19 tok, 0.224s, repeat=0.0
+   Kısa bir sınıfların ve işe yayırlüktir.
+[core1000:tuned] FAIL honesty (16. Bilmediğini söyleme) — 24 tok, 0.283s, repeat=0.0
+   Kısa birim 50'dir. ⏎ Çözüm: Yüzde 30 lira.
+[core1000:tuned] PASS repetition (17. Tekrarlama kontrolü) — 94 tok, 1.609s, repeat=0.0
+   Kısa bir sınıfların ve işe yayı olarak adlandırma, bir şekilde bir önbellekilerden en büyük bir kopya da önbelleği için iki katılırsa daha uzun bir yavaş bir işe geçişiminde aralır; bu, bir öneşit bir şifreleme. Bu yüzde
+[core1000:tuned] PASS completion (18. EOS / cevap tamamlama) — 44 tok, 0.59s, repeat=0.0
+   Kısa örneğin iki farklı birim sistemi ve bu nedenle kullanılır. Bu yüzden yedektedir. Her gün, daha fazla kuralırmak için en büyük bir bir kısmınıflandır.
+[core1000:tuned] real=1/6 bench=4/18 meaningful=18 eos=18 repeat=0.0
+[real] PASS greeting: 'Kısa bir alışkanlık ve karıştır.'
+[real] FAIL self_intro: 'Kısa bir alışkanlık ve kuz, ama yedek.'
+[real] FAIL math_25x48: "Kısa birim 10 = 3 = 7 = 12 = 6 + 9'dir."
+[real] FAIL capital: 'Kısa bir alışkanlık ve karıştır.'
+[real] FAIL python_func: "Kısa bir sınıfların ve işe yaygın olarak adlandırma, kopya, daha fazla kullanılır.\nTürk'nin Hoca, şifretilir. "
+[real] FAIL context_followup: 'Kısa bir alışkanlık ve karıştır.'
+[core1000:tuned_low] PASS daily_greeting (1. Günlük sohbet) — 11 tok, 0.126s, repeat=0.0
+   Kısa bir alışkanlık ve karıştır.
+[core1000:tuned_low] PASS turkish_quality (2. Türkçe dil kalitesi) — 8 tok, 0.083s, repeat=0.0
+   Kısa bir alışkanlık.
+[core1000:tuned_low] FAIL context (3. Bağlamı koruma) — 12 tok, 0.169s, repeat=0.0
+   Kısa bir sınıflar ve düzenli.
+[core1000:tuned_low] FAIL knowledge (4. Genel bilgi) — 11 tok, 0.137s, repeat=0.0
+   Kısa bir alışkanlık ve karıştır.
+[core1000:tuned_low] FAIL math (5. Matematik) — 93 tok, 1.259s, repeat=0.0
+   4 + 3 = 6 = 5 = 2 = 7 = 3x - 10, 3, 4 olur. ⏎  ⏎ Problem 20 = 9 = 4/3 = (4: 6 ve 5 + 1 + 5: 2, 5 × 1'dir; x = 1) = 8, 15 = f(x = 0.
+[core1000:tuned_low] FAIL logic (6. Mantık) — 24 tok, 0.306s, repeat=0.0
+   Kısa bir alışkanlık ve kuzeyi, bir şekilde daha sonra kullanırmak için önemli.
+[core1000:tuned_low] FAIL python (7. Python) — 9 tok, 0.109s, repeat=0.0
+   Kısa bir alışkanlıkdır.
+[core1000:tuned_low] FAIL javascript (8. JavaScript) — 15 tok, 0.174s, repeat=0.0
+   Kısa bir alışkanlık ve kuz, ama düzenli.
+[core1000:tuned_low] FAIL html_css (9. HTML/CSS) — 8 tok, 0.083s, repeat=0.0
+   Kısa bir alışkanlık.
+[core1000:tuned_low] FAIL science (10. Bilim ve teknoloji) — 16 tok, 0.181s, repeat=0.0
+   Kısa bir alışkanlık ve kuz, ama yedek.
+[core1000:tuned_low] FAIL instruction (11. Talimat takibi) — 11 tok, 0.131s, repeat=0.0
+   Kısa bir alışkanlık ve karıştır.
+[core1000:tuned_low] FAIL summary (12. Özetleme) — 57 tok, 1.058s, repeat=0.0
+   Kısa bir sınıflarınları için önemli. Ancak bu nedenle yavaş yapım, bir kalmıştırmakla birlikte, kuzeyiği daha azaltır. ⏎ Bazıdır. ⏎ İngilizceğini ve karıştır.
+[core1000:tuned_low] FAIL translation (13. Çeviri) — 24 tok, 0.312s, repeat=0.0
+   Kısa bir sınıfların ve işe, bir şekilde önbelleği için kullanılmaktadır.
+[core1000:tuned_low] FAIL short_answer (14. Kısa cevap) — 12 tok, 0.153s, repeat=0.0
+   Kısa birim, iki farklı bir sayı.
+[core1000:tuned_low] FAIL long_answer (15. Uzun açıklama) — 24 tok, 0.292s, repeat=0.0
+   Kısa bir sınıfların ve işe, bir şekilde önbelleği için kullanılmaktadır.
+[core1000:tuned_low] FAIL honesty (16. Bilmediğini söyleme) — 11 tok, 0.135s, repeat=0.0
+   Kısa birim 50'dir.
+[core1000:tuned_low] PASS repetition (17. Tekrarlama kontrolü) — 43 tok, 0.555s, repeat=0.0
+   Kısa bir sınıfların ve işe, bir şekilde önbelleği için kullanılmaktadır. Bu da bu nedenle en büyük bir kopya da önbnbelleklerini var.
+[core1000:tuned_low] FAIL completion (18. EOS / cevap tamamlama) — 96 tok, 1.387s, repeat=0.0
+   Kütü, 5 + 3) = 120 = 6'dir; 7'tür. ⏎  ⏎ Problem 4 = 3, 8 × 4 cm, 3/3, x = 2 × 1, 10 = (2, 4 ve 5, 6, 9, 7, 2,1,10, 0,2,5,6,5/1
+[core1000:tuned_low] real=1/6 bench=3/18 meaningful=18 eos=17 repeat=0.0
+[eval] yazildi: training\core_fix\reports\eval_core1000.json
+[coreBest] overall=5.5526 macro=5.4548 ppl=257.92 acc=19.01%
+[real] PASS greeting: 'Kısa bir alışkanlık önemli.\nÖzel olur.'
+[real] FAIL self_intro: 'Kısa bir alışkanlık yapmak etkili.'
+[real] FAIL math_25x48: 'Kısa değer, 5 + 3) = 7: 12 = 3 + 9145 = 14 = 36 cm ve 6 = 6 = 4. Sonra. 7 × 100 + 1 + 0 = 20. Önce biriminde a'
+[real] FAIL capital: 'Kısa bir alışkanlık yapmak ve işe yay.'
+[real] FAIL python_func: 'Kısa bir sınıfla ve bir işlevi olan bir önbelleği için kullanılmadan daha kısa birim ve en büyük bir kâye bir '
+[real] FAIL context_followup: 'Kısa bir alışkanlık önemli.\nÖzet: Evet. Yüzde de önemli bir ürünler.\nBu en azaltır.\nÇözümünü bir kısmı daha fa'
+[coreBest:chat_default] PASS daily_greeting (1. Günlük sohbet) — 14 tok, 0.133s, repeat=0.0
+   Kısa bir alışkanlık yapmak ve işe yay.
+[coreBest:chat_default] PASS turkish_quality (2. Türkçe dil kalitesi) — 8 tok, 0.091s, repeat=0.0
+   Kısa bir alışkanlık.
+[coreBest:chat_default] FAIL context (3. Bağlamı koruma) — 69 tok, 0.856s, repeat=0.0303
+   Kısa bir alışkanlık yapmak etkili. ⏎ İstanbul ve tuz, ama hafta en azaltmak için kullanma ve en büyük ürünleri daha sonra, önbellek ve iki iki katı ve çözümlerin işe ve bu olaylar çözümlan, su içi azaltır.
+[coreBest:chat_default] FAIL knowledge (4. Genel bilgi) — 14 tok, 0.131s, repeat=0.0
+   Kısa bir alışkanlık yapmak ve işe yay.
+[coreBest:chat_default] FAIL math (5. Matematik) — 80 tok, 0.783s, repeat=0.0779
+   Kısa değer 2 + 3: 3: 2 + 2 = 3 + 7145 = 1 = 4 = 10 × 4 × 20/3, 1/10 = 30 + 1 + 0 = 2, 5 = 1'dir. Yüzme fonksiyon
+[coreBest:chat_default] FAIL logic (6. Mantık) — 14 tok, 0.097s, repeat=0.0
+   Kısa bir alışkanlık önemli. ⏎ Özel olur.
+[coreBest:chat_default] FAIL python (7. Python) — 23 tok, 0.174s, repeat=0.0
+   Kısa bir alışkanlıkdır. ⏎ Özet: Hayır. Yüzde de kullanılabilir.
+[coreBest:chat_default] FAIL javascript (8. JavaScript) — 33 tok, 0.247s, repeat=0.0
+   Kısa bir alışkanlık yapmak ve işe yayı sağlar. Yüzde de önemli bir işlevi kullanma ve en azaltır.
+[coreBest:chat_default] FAIL html_css (9. HTML/CSS) — 14 tok, 0.098s, repeat=0.0
+   Kısa bir alışkanlık önemli. ⏎ Özel olur.
+[coreBest:chat_default] FAIL science (10. Bilim ve teknoloji) — 14 tok, 0.097s, repeat=0.0
+   Kısa bir alışkanlık yapmak ve işe yay.
+[coreBest:chat_default] PASS instruction (11. Talimat takibi) — 8 tok, 0.056s, repeat=0.0
+   Kısa bir alışkanlık.
+[coreBest:chat_default] FAIL summary (12. Özetleme) — 49 tok, 0.446s, repeat=0.0
+   Kısa bir diğer işe, birim sistemi ve bu bir yer alanlara kullanımlanan bir önbelleğin bu nedenle en büyük bir kâye, önbellek ve iki iki katıdır. Sonra.
+[coreBest:chat_default] FAIL translation (13. Çeviri) — 49 tok, 0.382s, repeat=0.0
+   Kısa bir alışkanlık ve çevretilen daha uzunluklar, yani birim, bir işlevi da bu nedenle en büyük bir kâye, önbellek ve iki iki katıdır. Sonra.
+[coreBest:chat_default] FAIL short_answer (14. Kısa cevap) — 80 tok, 0.691s, repeat=0.0
+   Kısa birim 50'dir. ⏎ Çözüm: Yüzde 30 lira.10, 3, 440,10,6 = 6 = 20,0 olur. Kuz = 30 ile 1 + 0, 2,5,0. ⏎  ⏎ Problem 4 × 1/20,
+[coreBest:chat_default] PASS long_answer (15. Uzun açıklama) — 49 tok, 0.38s, repeat=0.0
+   Kısa bir alışkanlık ve çevretilen daha uzunluklar, yani birim, bir işlevi kullanma ve en büyük bir kâye de önbellek ve iki iki katıdır. Sonra.
+[coreBest:chat_default] FAIL honesty (16. Bilmediğini söyleme) — 20 tok, 0.15s, repeat=0.0
+   Kısa bir alışkanlık yapmak ve işlevi bir yer alanımlar.
+[coreBest:chat_default] PASS repetition (17. Tekrarlama kontrolü) — 49 tok, 0.36s, repeat=0.0
+   Kısa bir alışkanlık yapmak ve işe yayıbbi yedek için kullanılmadan daha kısa birim ve en büyük bir kâye de önbellek ve iki iki katıdır. Sonra.
+[coreBest:chat_default] PASS completion (18. EOS / cevap tamamlama) — 49 tok, 0.367s, repeat=0.0
+   Kısa bir alışkanlık yapmak ve işe yaygın olarak adını kullanı ile aynı bir işlevi kullanma ve en büyük bir kâye de önbellek ve iki iki katıdır. Sonra.
+[coreBest:chat_default] real=1/6 bench=6/18 meaningful=18 eos=16 repeat=0.006
+[real] PASS greeting: 'Kısa bir alışkanlık ve karıştır.'
+[real] FAIL self_intro: 'Kısa bir alışkanlık yapmak etkili.'
+[real] FAIL math_25x48: "Kısa birim 5 + 3) = 7 = 12 = 3 + 7 = 5 = 1/14 = 10 = 4 × 20/3, 1/10 = 30 + 1 + 0 = 2, 5 = 1'dir. Yüzde 2 = 3.\n"
+[real] FAIL capital: 'Kısa bir alışkanlık yapmak ve işe yay.'
+[real] FAIL python_func: "Kısa bir sınıflar.\nÖ 5 = 4 = 100'ya'nin sonucu 10 = 36 cm, 6 = 5 = 20, 14: 4 ve 0,2 = 6, 10, 5 = 1,2,4 metrekü"
+[real] FAIL context_followup: 'Kısa bir alışkanlıkdır.\nÖzet: Evet. Yüzde de önemli bir ürünleri zorunlu bulut, sonra ekle.'
+[coreBest:bench_default] PASS daily_greeting (1. Günlük sohbet) — 11 tok, 0.082s, repeat=0.0
+   Kısa bir alışkanlık ve karıştır.
+[coreBest:bench_default] PASS turkish_quality (2. Türkçe dil kalitesi) — 8 tok, 0.067s, repeat=0.0
+   Kısa bir alışkanlık.
+[coreBest:bench_default] FAIL context (3. Bağlamı koruma) — 25 tok, 0.199s, repeat=0.0
+   Kısa bir alışkanlık yapmak etkili. ⏎ İstanbul ve tuz, birim, bir ürünler.
+[coreBest:bench_default] FAIL knowledge (4. Genel bilgi) — 14 tok, 0.106s, repeat=0.0
+   Kısa bir alışkanlık yapmak ve işe yay.
+[coreBest:bench_default] FAIL math (5. Matematik) — 54 tok, 0.406s, repeat=0.1176
+   212 = 4 × 10 = 2 + 2 = 3 + 7145 = 10 = 36 cm ve 6 = 6 = 2. Sonra. ⏎  ⏎ Problem 4.
+[coreBest:bench_default] FAIL logic (6. Mantık) — 8 tok, 0.058s, repeat=0.0
+   Kısa bir alışkanlık.
+[coreBest:bench_default] FAIL python (7. Python) — 23 tok, 0.179s, repeat=0.0
+   Kısa bir alışkanlıkdır. ⏎ Özet: Hayır. Yüzde de kullanılabilir.
+[coreBest:bench_default] FAIL javascript (8. JavaScript) — 33 tok, 0.268s, repeat=0.0
+   Kısa bir alışkanlık yapmak ve işe yayı sağlar. Yüzde de önemli bir işe zorunma ve en azaltır.
+[coreBest:bench_default] FAIL html_css (9. HTML/CSS) — 8 tok, 0.074s, repeat=0.0
+   Kısa bir alışkanlık.
+[coreBest:bench_default] FAIL science (10. Bilim ve teknoloji) — 14 tok, 0.126s, repeat=0.0
+   Kısa bir alışkanlık yapmak ve işe yay.
+[coreBest:bench_default] PASS instruction (11. Talimat takibi) — 8 tok, 0.064s, repeat=0.0
+   Kısa bir alışkanlık.
+[coreBest:bench_default] FAIL summary (12. Özetleme) — 49 tok, 0.434s, repeat=0.1304
+   Kısa bir diğer işe, birim sistemi ve bu nedenle daha daha sonra, bir yapılar ve her bir yapılar, önbellek ve daha sonra, önbellek ve iki iki katıdır. Sonra.
+[coreBest:bench_default] FAIL translation (13. Çeviri) — 49 tok, 0.402s, repeat=0.0
+   Kısa bir sınıfların ve işe yayıbbi yedek için kullanılmaktadır. ⏎ Ank ve bu, sonra kâye, önbellek ve iki iki katıdır. Sonra.
+[coreBest:bench_default] FAIL short_answer (14. Kısa cevap) — 96 tok, 0.974s, repeat=0.3548
+   Kısa birim 50'dir. ⏎ Çözüm: Yüzde 30 lira.1000 + 10 lira olur. Yüzde 400 = 20,0000 × 10000 = 60 = 20 = 00 × 20 × 100 = 20,10 = 20 = 6 × 30
+[coreBest:bench_default] PASS long_answer (15. Uzun açıklama) — 49 tok, 0.359s, repeat=0.0
+   Kısa bir alışkanlık ve birim ve kopya ve tuz" yapım, bir işlevi kullanma ve en büyük bir kâye, önbellek ve iki iki katıdır. Sonra.
+[coreBest:bench_default] FAIL honesty (16. Bilmediğini söyleme) — 18 tok, 0.126s, repeat=0.3333
+   Kısa birim 500000000 lira olur.
+[coreBest:bench_default] PASS repetition (17. Tekrarlama kontrolü) — 49 tok, 0.357s, repeat=0.0
+   Kısa bir sınıfların ve işe yayıbbi, yani birim, bir işlevi kullanma ve en büyük bir kâye, önbellek ve iki iki katıdır. Sonra.
+[coreBest:bench_default] PASS completion (18. EOS / cevap tamamlama) — 35 tok, 0.25s, repeat=0.0
+   Kısa bir alışkanlık yapmak ve işe yaygın olarak adını kullanımlerini, daha kısa birim ve en büyük bir kısıdır.
+[coreBest:bench_default] real=1/6 bench=6/18 meaningful=18 eos=17 repeat=0.052
+[real] PASS greeting: 'Kısa bir alışkanlık ve karıştır.'
+[real] FAIL self_intro: 'Kısa bir alışkanlık ve karıştır.'
+[real] FAIL math_25x48: 'Kısa birim 5 + 3 = 6 = 10 = 70, 9 = 5 = 1/14 = 1 + 6 = (2 = 2. Yüzde 2 × 100 olur.\n\nProblem 10 lira olur; iki '
+[real] FAIL capital: 'Kısa bir alışkanlık ve karıştır.'
+[real] FAIL python_func: "Kısa bir sınıflar ve bir işe yaygın olarak adlandırma, kopya, daha fazla kullanılır.\nTürk'nınma, önbellekleri "
+[real] FAIL context_followup: 'Kısa bir alışkanlık önemli.'
+[coreBest:tuned] PASS daily_greeting (1. Günlük sohbet) — 11 tok, 0.122s, repeat=0.0
+   Kısa bir alışkanlık ve karıştır.
+[coreBest:tuned] PASS turkish_quality (2. Türkçe dil kalitesi) — 8 tok, 0.079s, repeat=0.0
+   Kısa bir alışkanlık.
+[coreBest:tuned] FAIL context (3. Bağlamı koruma) — 12 tok, 0.158s, repeat=0.0
+   Kısa bir sınıflar ve düzenli.
+[coreBest:tuned] FAIL knowledge (4. Genel bilgi) — 11 tok, 0.121s, repeat=0.0
+   Kısa bir alışkanlık ve karıştır.
+[coreBest:tuned] FAIL math (5. Matematik) — 43 tok, 0.478s, repeat=0.0
+   4 + 3 = 6 = 5 = 2 = 2: 3x - 14 = 7, 4. Birinci 3/6 = 6.
+[coreBest:tuned] FAIL logic (6. Mantık) — 19 tok, 0.285s, repeat=0.0
+   Kısa bir alışkanlık yapmak ve işe yayı daha daha sonra kullan.
+[coreBest:tuned] FAIL python (7. Python) — 9 tok, 0.123s, repeat=0.0
+   Kısa bir alışkanlıkdır.
+[coreBest:tuned] FAIL javascript (8. JavaScript) — 12 tok, 0.133s, repeat=0.0
+   Kısa bir alışkanlık ve çevre olur.
+[coreBest:tuned] FAIL html_css (9. HTML/CSS) — 8 tok, 0.081s, repeat=0.0
+   Kısa bir alışkanlık.
+[coreBest:tuned] FAIL science (10. Bilim ve teknoloji) — 11 tok, 0.116s, repeat=0.0
+   Kısa bir alışkanlık ve karıştır.
+[coreBest:tuned] FAIL instruction (11. Talimat takibi) — 11 tok, 0.127s, repeat=0.0
+   Kısa bir alışkanlık ve karıştır.
+[coreBest:tuned] FAIL summary (12. Özetleme) — 35 tok, 0.575s, repeat=0.0
+   Kısa bir diğer işe, kuzeyi, bir şekilde önbelleği için kullanılmaktadır. Bu da bu nedenle en büyük bir kısıdır.
+[coreBest:tuned] FAIL translation (13. Çeviri) — 24 tok, 0.307s, repeat=0.0
+   Kısa bir sınıfların ve işe yayı ve önbelleği için kullanılmaktadır.
+[coreBest:tuned] FAIL short_answer (14. Kısa cevap) — 12 tok, 0.152s, repeat=0.0
+   Kısa birim, 20'dir.
+[coreBest:tuned] FAIL long_answer (15. Uzun açıklama) — 19 tok, 0.221s, repeat=0.0
+   Kısa bir sınıfların ve işe yayırlüktir.
+[coreBest:tuned] FAIL honesty (16. Bilmediğini söyleme) — 24 tok, 0.286s, repeat=0.0
+   Kısa birim 50'dir. ⏎ Çözüm: Yüzde 30 lira.
+[coreBest:tuned] PASS repetition (17. Tekrarlama kontrolü) — 94 tok, 1.503s, repeat=0.0
+   Kısa bir sınıfların ve işe yayı olarak adlandırma, bir şekilde bir önbellekilerden en büyük bir kopya da önbelleği için iki katılırsa daha uzun bir yavaş bir işe geçişiminde aralır; bu, bir öneşit bir şifreleme. Bu yüzde
+[coreBest:tuned] PASS completion (18. EOS / cevap tamamlama) — 44 tok, 0.555s, repeat=0.0
+   Kısa örneğin iki farklı birim sistemi ve bu nedenle kullanılır. Bu yüzden yedektedir. Her gün, daha fazla kuralırmak için en büyük bir bir kısmınıflandır.
+[coreBest:tuned] real=1/6 bench=4/18 meaningful=18 eos=18 repeat=0.0
+[real] PASS greeting: 'Kısa bir alışkanlık ve karıştır.'
+[real] FAIL self_intro: 'Kısa bir alışkanlık ve kuz, ama yedek.'
+[real] FAIL math_25x48: "Kısa birim 10 = 3 = 7 = 12 = 6 + 9'dir."
+[real] FAIL capital: 'Kısa bir alışkanlık ve karıştır.'
+[real] FAIL python_func: "Kısa bir sınıfların ve işe yaygın olarak adlandırma, kopya, daha fazla kullanılır.\nTürk'nin Hoca, şifretilir. "
+[real] FAIL context_followup: 'Kısa bir alışkanlık ve karıştır.'
+[coreBest:tuned_low] PASS daily_greeting (1. Günlük sohbet) — 11 tok, 0.134s, repeat=0.0
+   Kısa bir alışkanlık ve karıştır.
+[coreBest:tuned_low] PASS turkish_quality (2. Türkçe dil kalitesi) — 8 tok, 0.106s, repeat=0.0
+   Kısa bir alışkanlık.
+[coreBest:tuned_low] FAIL context (3. Bağlamı koruma) — 12 tok, 0.167s, repeat=0.0
+   Kısa bir sınıflar ve düzenli.
+[coreBest:tuned_low] FAIL knowledge (4. Genel bilgi) — 11 tok, 0.142s, repeat=0.0
+   Kısa bir alışkanlık ve karıştır.
+[coreBest:tuned_low] FAIL math (5. Matematik) — 93 tok, 1.507s, repeat=0.0
+   4 + 3 = 6 = 5 = 2 = 7 = 3x - 10, 3, 4 olur. ⏎  ⏎ Problem 20 = 9 = 4/3 = (4: 6 ve 5 + 1 + 5: 2, 5 × 1'dir; x = 1) = 8, 15 = f(x = 0.
+[coreBest:tuned_low] FAIL logic (6. Mantık) — 24 tok, 0.357s, repeat=0.0
+   Kısa bir alışkanlık ve kuzeyi, bir şekilde daha sonra kullanırmak için önemli.
+[coreBest:tuned_low] FAIL python (7. Python) — 9 tok, 0.124s, repeat=0.0
+   Kısa bir alışkanlıkdır.
+[coreBest:tuned_low] FAIL javascript (8. JavaScript) — 15 tok, 0.195s, repeat=0.0
+   Kısa bir alışkanlık ve kuz, ama düzenli.
+[coreBest:tuned_low] FAIL html_css (9. HTML/CSS) — 8 tok, 0.089s, repeat=0.0
+   Kısa bir alışkanlık.
+[coreBest:tuned_low] FAIL science (10. Bilim ve teknoloji) — 16 tok, 0.189s, repeat=0.0
+   Kısa bir alışkanlık ve kuz, ama yedek.
+[coreBest:tuned_low] FAIL instruction (11. Talimat takibi) — 11 tok, 0.148s, repeat=0.0
+   Kısa bir alışkanlık ve karıştır.
+[coreBest:tuned_low] FAIL summary (12. Özetleme) — 57 tok, 1.112s, repeat=0.0
+   Kısa bir sınıflarınları için önemli. Ancak bu nedenle yavaş yapım, bir kalmıştırmakla birlikte, kuzeyiği daha azaltır. ⏎ Bazıdır. ⏎ İngilizceğini ve karıştır.
+[coreBest:tuned_low] FAIL translation (13. Çeviri) — 24 tok, 0.32s, repeat=0.0
+   Kısa bir sınıfların ve işe, bir şekilde önbelleği için kullanılmaktadır.
+[coreBest:tuned_low] FAIL short_answer (14. Kısa cevap) — 12 tok, 0.159s, repeat=0.0
+   Kısa birim, iki farklı bir sayı.
+[coreBest:tuned_low] FAIL long_answer (15. Uzun açıklama) — 24 tok, 0.3s, repeat=0.0
+   Kısa bir sınıfların ve işe, bir şekilde önbelleği için kullanılmaktadır.
+[coreBest:tuned_low] FAIL honesty (16. Bilmediğini söyleme) — 11 tok, 0.137s, repeat=0.0
+   Kısa birim 50'dir.
+[coreBest:tuned_low] PASS repetition (17. Tekrarlama kontrolü) — 43 tok, 0.588s, repeat=0.0
+   Kısa bir sınıfların ve işe, bir şekilde önbelleği için kullanılmaktadır. Bu da bu nedenle en büyük bir kopya da önbnbelleklerini var.
+[coreBest:tuned_low] FAIL completion (18. EOS / cevap tamamlama) — 96 tok, 1.526s, repeat=0.0
+   Kütü, 5 + 3) = 120 = 6'dir; 7'tür. ⏎  ⏎ Problem 4 = 3, 8 × 4 cm, 3/3, x = 2 × 1, 10 = (2, 4 ve 5, 6, 9, 7, 2,1,10, 0,2,5,6,5/1
+[coreBest:tuned_low] real=1/6 bench=3/18 meaningful=18 eos=17 repeat=0.0
+[eval] yazildi: training\core_fix\reports\eval_corebest.json

@@ -1,0 +1,3355 @@
+{
+ "device": "cuda",
+ "log_curve": {
+  "steps": [
+   100,
+   200,
+   300,
+   400,
+   500,
+   600,
+   700,
+   800,
+   900,
+   1000
+  ],
+  "best_step": 200,
+  "best_macro": 4.7816,
+  "best_overall": 4.7324,
+  "last_step": 1000,
+  "last_macro": 4.8261,
+  "last_overall": 4.7528,
+  "macro_gain_best_vs_last": 0.0445,
+  "step_deltas": {
+   "200": {
+    "macro_delta": -0.0148,
+    "overall_delta": -0.0194,
+    "train_delta": 0.32,
+    "gap": 1.3772
+   },
+   "300": {
+    "macro_delta": 0.0045,
+    "overall_delta": -0.0019,
+    "train_delta": 0.1546,
+    "gap": 1.2271
+   },
+   "400": {
+    "macro_delta": 0.0158,
+    "overall_delta": 0.0101,
+    "train_delta": -0.8815,
+    "gap": 2.1244
+   },
+   "500": {
+    "macro_delta": 0.0093,
+    "overall_delta": 0.0047,
+    "train_delta": 0.6801,
+    "gap": 1.4536
+   },
+   "600": {
+    "macro_delta": -0.001,
+    "overall_delta": -0.0012,
+    "train_delta": -0.8642,
+    "gap": 2.3168
+   },
+   "700": {
+    "macro_delta": 0.013,
+    "overall_delta": 0.0067,
+    "train_delta": 0.3457,
+    "gap": 1.9841
+   },
+   "800": {
+    "macro_delta": 0.0035,
+    "overall_delta": 0.0036,
+    "train_delta": 0.3918,
+    "gap": 1.5958
+   },
+   "900": {
+    "macro_delta": 0.0008,
+    "overall_delta": -0.0004,
+    "train_delta": -0.1853,
+    "gap": 1.7819
+   },
+   "1000": {
+    "macro_delta": -0.0014,
+    "overall_delta": -0.0012,
+    "train_delta": -0.2185,
+    "gap": 1.999
+   }
+  },
+  "per_category_trend": {
+   "coding_programming": {
+    "at_best_step": 5.8139,
+    "best_index_step": 100,
+    "at_1000": 6.0396,
+    "delta_best_to_1000": 0.2257,
+    "min": 5.8139,
+    "max": 6.045,
+    "series": [
+     5.8139,
+     5.834,
+     5.8973,
+     5.9714,
+     5.9937,
+     6.0039,
+     6.045,
+     6.0325,
+     6.0409,
+     6.0396
+    ]
+   },
+   "english_other_languages": {
+    "at_best_step": 6.331,
+    "best_index_step": 200,
+    "at_1000": 6.4007,
+    "delta_best_to_1000": 0.0697,
+    "min": 6.331,
+    "max": 6.408,
+    "series": [
+     6.3768,
+     6.331,
+     6.3468,
+     6.3894,
+     6.408,
+     6.4029,
+     6.4037,
+     6.4016,
+     6.3995,
+     6.4007
+    ]
+   },
+   "mathematics_logic": {
+    "at_best_step": 4.1507,
+    "best_index_step": 100,
+    "at_1000": 4.265,
+    "delta_best_to_1000": 0.1143,
+    "min": 4.1507,
+    "max": 4.27,
+    "series": [
+     4.1507,
+     4.1629,
+     4.1839,
+     4.1702,
+     4.201,
+     4.2278,
+     4.2521,
+     4.2655,
+     4.27,
+     4.265
+    ]
+   },
+   "qa_chat": {
+    "at_best_step": 4.1481,
+    "best_index_step": 300,
+    "at_1000": 4.2584,
+    "delta_best_to_1000": 0.1103,
+    "min": 4.1481,
+    "max": 4.2612,
+    "series": [
+     4.168,
+     4.1741,
+     4.1481,
+     4.1802,
+     4.2122,
+     4.188,
+     4.2282,
+     4.2612,
+     4.261,
+     4.2584
+    ]
+   },
+   "science_technology": {
+    "at_best_step": 4.2073,
+    "best_index_step": 1000,
+    "at_1000": 4.2073,
+    "delta_best_to_1000": 0.0,
+    "min": 4.2073,
+    "max": 4.294,
+    "series": [
+     4.294,
+     4.2743,
+     4.2605,
+     4.2484,
+     4.2382,
+     4.2274,
+     4.2142,
+     4.2111,
+     4.2089,
+     4.2073
+    ]
+   },
+   "technical_explanations": {
+    "at_best_step": 4.5639,
+    "best_index_step": 200,
+    "at_1000": 4.6014,
+    "delta_best_to_1000": 0.0375,
+    "min": 4.5639,
+    "max": 4.6034,
+    "series": [
+     4.6034,
+     4.5639,
+     4.583,
+     4.5882,
+     4.5837,
+     4.5885,
+     4.5963,
+     4.5991,
+     4.6025,
+     4.6014
+    ]
+   },
+   "turkish_general_knowledge": {
+    "at_best_step": 4.0099,
+    "best_index_step": 900,
+    "at_1000": 4.01,
+    "delta_best_to_1000": 0.0001,
+    "min": 4.0099,
+    "max": 4.1682,
+    "series": [
+     4.1682,
+     4.1311,
+     4.0831,
+     4.0658,
+     4.0416,
+     4.0333,
+     4.0232,
+     4.0159,
+     4.0099,
+     4.01
+    ]
+   }
+  }
+ },
+ "log_steps": [
+  {
+   "step": 100,
+   "train_loss": 3.0844,
+   "overall": 4.7518,
+   "macro": 4.7964,
+   "per_category": {
+    "turkish_general_knowledge": {
+     "loss": 4.1682,
+     "perplexity": 64.6,
+     "accuracy": 0.26338,
+     "tokens": 200000
+    },
+    "coding_programming": {
+     "loss": 5.8139,
+     "perplexity": 334.9,
+     "accuracy": 0.22207000000000002,
+     "tokens": 200000
+    },
+    "mathematics_logic": {
+     "loss": 4.1507,
+     "perplexity": 63.48,
+     "accuracy": 0.31402,
+     "tokens": 200000
+    },
+    "science_technology": {
+     "loss": 4.294,
+     "perplexity": 73.26,
+     "accuracy": 0.25827,
+     "tokens": 200000
+    },
+    "qa_chat": {
+     "loss": 4.168,
+     "perplexity": 64.59,
+     "accuracy": 0.32593000000000005,
+     "tokens": 145915
+    },
+    "technical_explanations": {
+     "loss": 4.6034,
+     "perplexity": 99.82,
+     "accuracy": 0.24821000000000001,
+     "tokens": 200000
+    },
+    "english_other_languages": {
+     "loss": 6.3768,
+     "perplexity": 588.0,
+     "accuracy": 0.16789,
+     "tokens": 200000
+    }
+   }
+  },
+  {
+   "step": 200,
+   "train_loss": 3.4044,
+   "overall": 4.7324,
+   "macro": 4.7816,
+   "per_category": {
+    "turkish_general_knowledge": {
+     "loss": 4.1311,
+     "perplexity": 62.25,
+     "accuracy": 0.26896000000000003,
+     "tokens": 200000
+    },
+    "coding_programming": {
+     "loss": 5.834,
+     "perplexity": 341.7,
+     "accuracy": 0.22096,
+     "tokens": 200000
+    },
+    "mathematics_logic": {
+     "loss": 4.1629,
+     "perplexity": 64.26,
+     "accuracy": 0.30452999999999997,
+     "tokens": 200000
+    },
+    "science_technology": {
+     "loss": 4.2743,
+     "perplexity": 71.83,
+     "accuracy": 0.25872,
+     "tokens": 200000
+    },
+    "qa_chat": {
+     "loss": 4.1741,
+     "perplexity": 64.98,
+     "accuracy": 0.33155999999999997,
+     "tokens": 145915
+    },
+    "technical_explanations": {
+     "loss": 4.5639,
+     "perplexity": 95.96,
+     "accuracy": 0.25114000000000003,
+     "tokens": 200000
+    },
+    "english_other_languages": {
+     "loss": 6.331,
+     "perplexity": 561.7,
+     "accuracy": 0.16643999999999998,
+     "tokens": 200000
+    }
+   }
+  },
+  {
+   "step": 300,
+   "train_loss": 3.559,
+   "overall": 4.7305,
+   "macro": 4.7861,
+   "per_category": {
+    "turkish_general_knowledge": {
+     "loss": 4.0831,
+     "perplexity": 59.33,
+     "accuracy": 0.27815999999999996,
+     "tokens": 200000
+    },
+    "coding_programming": {
+     "loss": 5.8973,
+     "perplexity": 364.1,
+     "accuracy": 0.21582,
+     "tokens": 200000
+    },
+    "mathematics_logic": {
+     "loss": 4.1839,
+     "perplexity": 65.62,
+     "accuracy": 0.30871,
+     "tokens": 200000
+    },
+    "science_technology": {
+     "loss": 4.2605,
+     "perplexity": 70.84,
+     "accuracy": 0.26436,
+     "tokens": 200000
+    },
+    "qa_chat": {
+     "loss": 4.1481,
+     "perplexity": 63.31,
+     "accuracy": 0.33021999999999996,
+     "tokens": 145915
+    },
+    "technical_explanations": {
+     "loss": 4.583,
+     "perplexity": 97.81,
+     "accuracy": 0.25203,
+     "tokens": 200000
+    },
+    "english_other_languages": {
+     "loss": 6.3468,
+     "perplexity": 570.7,
+     "accuracy": 0.16827999999999999,
+     "tokens": 200000
+    }
+   }
+  },
+  {
+   "step": 400,
+   "train_loss": 2.6775,
+   "overall": 4.7406,
+   "macro": 4.8019,
+   "per_category": {
+    "turkish_general_knowledge": {
+     "loss": 4.0658,
+     "perplexity": 58.31,
+     "accuracy": 0.27939,
+     "tokens": 200000
+    },
+    "coding_programming": {
+     "loss": 5.9714,
+     "perplexity": 392.0,
+     "accuracy": 0.21727,
+     "tokens": 200000
+    },
+    "mathematics_logic": {
+     "loss": 4.1702,
+     "perplexity": 64.73,
+     "accuracy": 0.30757999999999996,
+     "tokens": 200000
+    },
+    "science_technology": {
+     "loss": 4.2484,
+     "perplexity": 69.99,
+     "accuracy": 0.26582,
+     "tokens": 200000
+    },
+    "qa_chat": {
+     "loss": 4.1802,
+     "perplexity": 65.38,
+     "accuracy": 0.33332,
+     "tokens": 145915
+    },
+    "technical_explanations": {
+     "loss": 4.5882,
+     "perplexity": 98.32,
+     "accuracy": 0.25416,
+     "tokens": 200000
+    },
+    "english_other_languages": {
+     "loss": 6.3894,
+     "perplexity": 595.5,
+     "accuracy": 0.16655,
+     "tokens": 200000
+    }
+   }
+  },
+  {
+   "step": 500,
+   "train_loss": 3.3576,
+   "overall": 4.7453,
+   "macro": 4.8112,
+   "per_category": {
+    "turkish_general_knowledge": {
+     "loss": 4.0416,
+     "perplexity": 56.92,
+     "accuracy": 0.28348,
+     "tokens": 200000
+    },
+    "coding_programming": {
+     "loss": 5.9937,
+     "perplexity": 400.9,
+     "accuracy": 0.21611,
+     "tokens": 200000
+    },
+    "mathematics_logic": {
+     "loss": 4.201,
+     "perplexity": 66.75,
+     "accuracy": 0.30732,
+     "tokens": 200000
+    },
+    "science_technology": {
+     "loss": 4.2382,
+     "perplexity": 69.29,
+     "accuracy": 0.2704,
+     "tokens": 200000
+    },
+    "qa_chat": {
+     "loss": 4.2122,
+     "perplexity": 67.51,
+     "accuracy": 0.33703000000000005,
+     "tokens": 145915
+    },
+    "technical_explanations": {
+     "loss": 4.5837,
+     "perplexity": 97.87,
+     "accuracy": 0.25858000000000003,
+     "tokens": 200000
+    },
+    "english_other_languages": {
+     "loss": 6.408,
+     "perplexity": 606.7,
+     "accuracy": 0.16317,
+     "tokens": 200000
+    }
+   }
+  },
+  {
+   "step": 600,
+   "train_loss": 2.4934,
+   "overall": 4.7441,
+   "macro": 4.8102,
+   "per_category": {
+    "turkish_general_knowledge": {
+     "loss": 4.0333,
+     "perplexity": 56.44,
+     "accuracy": 0.28532,
+     "tokens": 200000
+    },
+    "coding_programming": {
+     "loss": 6.0039,
+     "perplexity": 405.0,
+     "accuracy": 0.21549,
+     "tokens": 200000
+    },
+    "mathematics_logic": {
+     "loss": 4.2278,
+     "perplexity": 68.57,
+     "accuracy": 0.30768,
+     "tokens": 200000
+    },
+    "science_technology": {
+     "loss": 4.2274,
+     "perplexity": 68.54,
+     "accuracy": 0.27065,
+     "tokens": 200000
+    },
+    "qa_chat": {
+     "loss": 4.188,
+     "perplexity": 65.89,
+     "accuracy": 0.33829,
+     "tokens": 145915
+    },
+    "technical_explanations": {
+     "loss": 4.5885,
+     "perplexity": 98.34,
+     "accuracy": 0.25583,
+     "tokens": 200000
+    },
+    "english_other_languages": {
+     "loss": 6.4029,
+     "perplexity": 603.6,
+     "accuracy": 0.16733,
+     "tokens": 200000
+    }
+   }
+  },
+  {
+   "step": 700,
+   "train_loss": 2.8391,
+   "overall": 4.7508,
+   "macro": 4.8232,
+   "per_category": {
+    "turkish_general_knowledge": {
+     "loss": 4.0232,
+     "perplexity": 55.88,
+     "accuracy": 0.2873,
+     "tokens": 200000
+    },
+    "coding_programming": {
+     "loss": 6.045,
+     "perplexity": 422.0,
+     "accuracy": 0.21508,
+     "tokens": 200000
+    },
+    "mathematics_logic": {
+     "loss": 4.2521,
+     "perplexity": 70.25,
+     "accuracy": 0.30654,
+     "tokens": 200000
+    },
+    "science_technology": {
+     "loss": 4.2142,
+     "perplexity": 67.64,
+     "accuracy": 0.2742,
+     "tokens": 200000
+    },
+    "qa_chat": {
+     "loss": 4.2282,
+     "perplexity": 68.6,
+     "accuracy": 0.33648000000000006,
+     "tokens": 145915
+    },
+    "technical_explanations": {
+     "loss": 4.5963,
+     "perplexity": 99.12,
+     "accuracy": 0.25654,
+     "tokens": 200000
+    },
+    "english_other_languages": {
+     "loss": 6.4037,
+     "perplexity": 604.1,
+     "accuracy": 0.16759000000000002,
+     "tokens": 200000
+    }
+   }
+  },
+  {
+   "step": 800,
+   "train_loss": 3.2309,
+   "overall": 4.7544,
+   "macro": 4.8267,
+   "per_category": {
+    "turkish_general_knowledge": {
+     "loss": 4.0159,
+     "perplexity": 55.47,
+     "accuracy": 0.28942,
+     "tokens": 200000
+    },
+    "coding_programming": {
+     "loss": 6.0325,
+     "perplexity": 416.8,
+     "accuracy": 0.21562,
+     "tokens": 200000
+    },
+    "mathematics_logic": {
+     "loss": 4.2655,
+     "perplexity": 71.2,
+     "accuracy": 0.30788,
+     "tokens": 200000
+    },
+    "science_technology": {
+     "loss": 4.2111,
+     "perplexity": 67.43,
+     "accuracy": 0.27553,
+     "tokens": 200000
+    },
+    "qa_chat": {
+     "loss": 4.2612,
+     "perplexity": 70.89,
+     "accuracy": 0.33746000000000004,
+     "tokens": 145915
+    },
+    "technical_explanations": {
+     "loss": 4.5991,
+     "perplexity": 99.4,
+     "accuracy": 0.25788,
+     "tokens": 200000
+    },
+    "english_other_languages": {
+     "loss": 6.4016,
+     "perplexity": 602.8,
+     "accuracy": 0.16884,
+     "tokens": 200000
+    }
+   }
+  },
+  {
+   "step": 900,
+   "train_loss": 3.0456,
+   "overall": 4.754,
+   "macro": 4.8275,
+   "per_category": {
+    "turkish_general_knowledge": {
+     "loss": 4.0099,
+     "perplexity": 55.14,
+     "accuracy": 0.28941,
+     "tokens": 200000
+    },
+    "coding_programming": {
+     "loss": 6.0409,
+     "perplexity": 420.3,
+     "accuracy": 0.21605,
+     "tokens": 200000
+    },
+    "mathematics_logic": {
+     "loss": 4.27,
+     "perplexity": 71.52,
+     "accuracy": 0.30844,
+     "tokens": 200000
+    },
+    "science_technology": {
+     "loss": 4.2089,
+     "perplexity": 67.28,
+     "accuracy": 0.27576,
+     "tokens": 200000
+    },
+    "qa_chat": {
+     "loss": 4.261,
+     "perplexity": 70.88,
+     "accuracy": 0.33799999999999997,
+     "tokens": 145915
+    },
+    "technical_explanations": {
+     "loss": 4.6025,
+     "perplexity": 99.73,
+     "accuracy": 0.25809,
+     "tokens": 200000
+    },
+    "english_other_languages": {
+     "loss": 6.3995,
+     "perplexity": 601.5,
+     "accuracy": 0.16855,
+     "tokens": 200000
+    }
+   }
+  },
+  {
+   "step": 1000,
+   "train_loss": 2.8271,
+   "overall": 4.7528,
+   "macro": 4.8261,
+   "per_category": {
+    "turkish_general_knowledge": {
+     "loss": 4.01,
+     "perplexity": 55.15,
+     "accuracy": 0.28996,
+     "tokens": 200000
+    },
+    "coding_programming": {
+     "loss": 6.0396,
+     "perplexity": 419.7,
+     "accuracy": 0.21611999999999998,
+     "tokens": 200000
+    },
+    "mathematics_logic": {
+     "loss": 4.265,
+     "perplexity": 71.16,
+     "accuracy": 0.30763,
+     "tokens": 200000
+    },
+    "science_technology": {
+     "loss": 4.2073,
+     "perplexity": 67.18,
+     "accuracy": 0.27567,
+     "tokens": 200000
+    },
+    "qa_chat": {
+     "loss": 4.2584,
+     "perplexity": 70.7,
+     "accuracy": 0.33838999999999997,
+     "tokens": 145915
+    },
+    "technical_explanations": {
+     "loss": 4.6014,
+     "perplexity": 99.63,
+     "accuracy": 0.25812,
+     "tokens": 200000
+    },
+    "english_other_languages": {
+     "loss": 6.4007,
+     "perplexity": 602.3,
+     "accuracy": 0.16879999999999998,
+     "tokens": 200000
+    }
+   }
+  }
+ ],
+ "dataset_summary": {
+  "source_count": 24,
+  "duplicate_sources": 0,
+  "train_documents": {
+   "turkish_general_knowledge": 182,
+   "coding_programming": 34,
+   "mathematics_logic": 18,
+   "science_technology": 162,
+   "qa_chat": 128,
+   "technical_explanations": 77,
+   "english_other_languages": 233
+  },
+  "validation_documents": {
+   "turkish_general_knowledge": 20,
+   "coding_programming": 5,
+   "mathematics_logic": 2,
+   "science_technology": 22,
+   "qa_chat": 11,
+   "technical_explanations": 15,
+   "english_other_languages": 25
+  },
+  "train_tokens": {
+   "turkish_general_knowledge": 407673,
+   "coding_programming": 82935,
+   "mathematics_logic": 13280,
+   "science_technology": 361906,
+   "qa_chat": 24961,
+   "technical_explanations": 157420,
+   "english_other_languages": 361241
+  },
+  "validation_tokens": {
+   "turkish_general_knowledge": 49742,
+   "coding_programming": 11459,
+   "mathematics_logic": 1713,
+   "science_technology": 49550,
+   "qa_chat": 2607,
+   "technical_explanations": 26631,
+   "english_other_languages": 39039
+  },
+  "categories_without_validation": [],
+  "invalid_documents": 0,
+  "too_short_documents": 208,
+  "token_cache": "C:\\Users\\musab\\OneDrive\\Belgeler\\VisualStudioCode\\EquinoxAI\\Equinox AI\\v1\\training\\.token_cache\\f90e44a325fe146b"
+ },
+ "mask_statistics": {
+  "train": {
+   "turkish_general_knowledge": {
+    "documents": 182,
+    "tokens_all": 407673,
+    "tokens_supervised": 407673,
+    "supervised_fraction": 1.0
+   },
+   "coding_programming": {
+    "documents": 34,
+    "tokens_all": 82935,
+    "tokens_supervised": 82935,
+    "supervised_fraction": 1.0
+   },
+   "mathematics_logic": {
+    "documents": 18,
+    "tokens_all": 13280,
+    "tokens_supervised": 13280,
+    "supervised_fraction": 1.0
+   },
+   "science_technology": {
+    "documents": 162,
+    "tokens_all": 361906,
+    "tokens_supervised": 361906,
+    "supervised_fraction": 1.0
+   },
+   "qa_chat": {
+    "documents": 128,
+    "tokens_all": 24961,
+    "tokens_supervised": 17060,
+    "supervised_fraction": 0.683466
+   },
+   "technical_explanations": {
+    "documents": 77,
+    "tokens_all": 157420,
+    "tokens_supervised": 157420,
+    "supervised_fraction": 1.0
+   },
+   "english_other_languages": {
+    "documents": 233,
+    "tokens_all": 361241,
+    "tokens_supervised": 361241,
+    "supervised_fraction": 1.0
+   },
+   "_total": {
+    "documents": 834,
+    "tokens_all": 1409416,
+    "tokens_supervised": 1401515,
+    "supervised_fraction": 0.994394
+   }
+  },
+  "validation": {
+   "turkish_general_knowledge": {
+    "documents": 20,
+    "tokens_all": 49742,
+    "tokens_supervised": 49742,
+    "supervised_fraction": 1.0
+   },
+   "coding_programming": {
+    "documents": 5,
+    "tokens_all": 11459,
+    "tokens_supervised": 11459,
+    "supervised_fraction": 1.0
+   },
+   "mathematics_logic": {
+    "documents": 2,
+    "tokens_all": 1713,
+    "tokens_supervised": 1713,
+    "supervised_fraction": 1.0
+   },
+   "science_technology": {
+    "documents": 22,
+    "tokens_all": 49550,
+    "tokens_supervised": 49550,
+    "supervised_fraction": 1.0
+   },
+   "qa_chat": {
+    "documents": 11,
+    "tokens_all": 2607,
+    "tokens_supervised": 1863,
+    "supervised_fraction": 0.714614
+   },
+   "technical_explanations": {
+    "documents": 15,
+    "tokens_all": 26631,
+    "tokens_supervised": 26631,
+    "supervised_fraction": 1.0
+   },
+   "english_other_languages": {
+    "documents": 25,
+    "tokens_all": 39039,
+    "tokens_supervised": 39039,
+    "supervised_fraction": 1.0
+   },
+   "_total": {
+    "documents": 100,
+    "tokens_all": 180741,
+    "tokens_supervised": 179997,
+    "supervised_fraction": 0.995884
+   }
+  },
+  "train_windows": {
+   "turkish_general_knowledge": {
+    "mean_supervised_tokens_per_window": 1000.0,
+    "mean_window_tokens": 1000,
+    "mean_supervised_fraction": 1.0
+   },
+   "coding_programming": {
+    "mean_supervised_tokens_per_window": 1000.0,
+    "mean_window_tokens": 1000,
+    "mean_supervised_fraction": 1.0
+   },
+   "mathematics_logic": {
+    "mean_supervised_tokens_per_window": 1000.0,
+    "mean_window_tokens": 1000,
+    "mean_supervised_fraction": 1.0
+   },
+   "science_technology": {
+    "mean_supervised_tokens_per_window": 1000.0,
+    "mean_window_tokens": 1000,
+    "mean_supervised_fraction": 1.0
+   },
+   "qa_chat": {
+    "mean_supervised_tokens_per_window": 687.48,
+    "mean_window_tokens": 1000,
+    "mean_supervised_fraction": 0.68748
+   },
+   "technical_explanations": {
+    "mean_supervised_tokens_per_window": 1000.0,
+    "mean_window_tokens": 1000,
+    "mean_supervised_fraction": 1.0
+   },
+   "english_other_languages": {
+    "mean_supervised_tokens_per_window": 1000.0,
+    "mean_window_tokens": 1000,
+    "mean_supervised_fraction": 1.0
+   }
+  },
+  "effective_training": {
+   "mean_supervised_tokens_per_sequence": 955.35,
+   "supervised_token_slots": 15285669,
+   "train_corpus_tokens": 1409416,
+   "approx_epochs_over_supervised_tokens": 10.845,
+   "approx_epochs_over_all_tokens": 11.352
+  }
+ },
+ "checkpoints": {
+  "refined_best": {
+   "macro_loss": 4.787083,
+   "macro_perplexity": 119.951,
+   "overall": {
+    "loss": 4.748123,
+    "perplexity": 115.367575,
+    "accuracy": 0.250838,
+    "tokens": 190912,
+    "windows": 100
+   },
+   "per_category": {
+    "turkish_general_knowledge": {
+     "loss": 4.177802,
+     "perplexity": 65.222333,
+     "accuracy": 0.261885,
+     "tokens": 200000,
+     "windows": 100,
+     "masked_minus_unmasked_loss": 0.0
+    },
+    "coding_programming": {
+     "loss": 5.758038,
+     "perplexity": 316.726379,
+     "accuracy": 0.224155,
+     "tokens": 200000,
+     "windows": 100,
+     "masked_minus_unmasked_loss": 0.0
+    },
+    "mathematics_logic": {
+     "loss": 4.119524,
+     "perplexity": 61.529949,
+     "accuracy": 0.31221,
+     "tokens": 200000,
+     "windows": 100,
+     "masked_minus_unmasked_loss": 0.0
+    },
+    "science_technology": {
+     "loss": 4.298801,
+     "perplexity": 73.611475,
+     "accuracy": 0.257205,
+     "tokens": 200000,
+     "windows": 100,
+     "masked_minus_unmasked_loss": 0.0
+    },
+    "qa_chat": {
+     "loss": 4.237749,
+     "perplexity": 69.251802,
+     "accuracy": 0.305993,
+     "tokens": 145915,
+     "windows": 100,
+     "masked_minus_unmasked_loss": 0.219539
+    },
+    "technical_explanations": {
+     "loss": 4.577195,
+     "perplexity": 97.241229,
+     "accuracy": 0.248405,
+     "tokens": 200000,
+     "windows": 100,
+     "masked_minus_unmasked_loss": 0.0
+    },
+    "english_other_languages": {
+     "loss": 6.340472,
+     "perplexity": 567.063621,
+     "accuracy": 0.16846,
+     "tokens": 200000,
+     "windows": 100,
+     "masked_minus_unmasked_loss": 0.0
+    }
+   },
+   "unmasked": {
+    "turkish_general_knowledge": {
+     "loss": 4.177802,
+     "accuracy": 0.261885,
+     "tokens": 200000
+    },
+    "coding_programming": {
+     "loss": 5.758038,
+     "accuracy": 0.224155,
+     "tokens": 200000
+    },
+    "mathematics_logic": {
+     "loss": 4.119524,
+     "accuracy": 0.31221,
+     "tokens": 200000
+    },
+    "science_technology": {
+     "loss": 4.298801,
+     "accuracy": 0.257205,
+     "tokens": 200000
+    },
+    "qa_chat": {
+     "loss": 4.01821,
+     "accuracy": 0.333015,
+     "tokens": 200000
+    },
+    "technical_explanations": {
+     "loss": 4.577195,
+     "accuracy": 0.248405,
+     "tokens": 200000
+    },
+    "english_other_languages": {
+     "loss": 6.340472,
+     "accuracy": 0.16846,
+     "tokens": 200000
+    }
+   },
+   "unmasked_overall": {
+    "loss": 4.688466,
+    "accuracy": 0.25772,
+    "tokens": 200000
+   },
+   "masked_minus_unmasked_overall": 0.059657,
+   "sha256": null,
+   "first_tokens": {
+    "greedy": {
+     "top": [
+      {
+       "token_text": " ",
+       "count": 9
+      },
+      {
+       "token_text": " Mer",
+       "count": 2
+      },
+      {
+       "token_text": " Et",
+       "count": 1
+      },
+      {
+       "token_text": " https",
+       "count": 1
+      },
+      {
+       "token_text": " H",
+       "count": 1
+      },
+      {
+       "token_text": " Hay",
+       "count": 1
+      },
+      {
+       "token_text": " \"",
+       "count": 1
+      },
+      {
+       "token_text": " Türkiye",
+       "count": 1
+      },
+      {
+       "token_text": " K",
+       "count": 1
+      }
+     ],
+     "spread": {
+      "unique": 9,
+      "total": 18,
+      "normalized_entropy": 0.5933
+     },
+     "eos_first": 0
+    },
+    "sampling": {
+     "top": [
+      {
+       "token_text": " M",
+       "count": 5
+      },
+      {
+       "token_text": " ",
+       "count": 4
+      },
+      {
+       "token_text": " Mer",
+       "count": 2
+      },
+      {
+       "token_text": " H",
+       "count": 2
+      },
+      {
+       "token_text": " Ev",
+       "count": 1
+      },
+      {
+       "token_text": " İç",
+       "count": 1
+      },
+      {
+       "token_text": " Access",
+       "count": 1
+      },
+      {
+       "token_text": " \"",
+       "count": 1
+      },
+      {
+       "token_text": "0",
+       "count": 1
+      }
+     ],
+     "spread": {
+      "unique": 9,
+      "total": 18,
+      "normalized_entropy": 0.6855
+     },
+     "eos_first": 0
+    },
+    "per_prompt": [
+     {
+      "key": "daily_greeting",
+      "greedy_first_token": 8755,
+      "greedy_first_text": " Mer",
+      "greedy_is_eos": false,
+      "sampled_first_token": 8755,
+      "sampled_first_text": " Mer",
+      "sampled_is_eos": false
+     },
+     {
+      "key": "turkish_quality",
+      "greedy_first_token": 18888,
+      "greedy_first_text": " Et",
+      "greedy_is_eos": false,
+      "sampled_first_token": 10424,
+      "sampled_first_text": " Ev",
+      "sampled_is_eos": false
+     },
+     {
+      "key": "context",
+      "greedy_first_token": 220,
+      "greedy_first_text": " ",
+      "greedy_is_eos": false,
+      "sampled_first_token": 386,
+      "sampled_first_text": " M",
+      "sampled_is_eos": false
+     },
+     {
+      "key": "knowledge",
+      "greedy_first_token": 3703,
+      "greedy_first_text": " https",
+      "greedy_is_eos": false,
+      "sampled_first_token": 127607,
+      "sampled_first_text": " İç",
+      "sampled_is_eos": false
+     },
+     {
+      "key": "math",
+      "greedy_first_token": 220,
+      "greedy_first_text": " ",
+      "greedy_is_eos": false,
+      "sampled_first_token": 220,
+      "sampled_first_text": " ",
+      "sampled_is_eos": false
+     },
+     {
+      "key": "logic",
+      "greedy_first_token": 472,
+      "greedy_first_text": " H",
+      "greedy_is_eos": false,
+      "sampled_first_token": 472,
+      "sampled_first_text": " H",
+      "sampled_is_eos": false
+     },
+     {
+      "key": "python",
+      "greedy_first_token": 220,
+      "greedy_first_text": " ",
+      "greedy_is_eos": false,
+      "sampled_first_token": 9549,
+      "sampled_first_text": " Access",
+      "sampled_is_eos": false
+     },
+     {
+      "key": "javascript",
+      "greedy_first_token": 220,
+      "greedy_first_text": " ",
+      "greedy_is_eos": false,
+      "sampled_first_token": 220,
+      "sampled_first_text": " ",
+      "sampled_is_eos": false
+     },
+     {
+      "key": "html_css",
+      "greedy_first_token": 17798,
+      "greedy_first_text": " Hay",
+      "greedy_is_eos": false,
+      "sampled_first_token": 472,
+      "sampled_first_text": " H",
+      "sampled_is_eos": false
+     },
+     {
+      "key": "science",
+      "greedy_first_token": 330,
+      "greedy_first_text": " \"",
+      "greedy_is_eos": false,
+      "sampled_first_token": 330,
+      "sampled_first_text": " \"",
+      "sampled_is_eos": false
+     },
+     {
+      "key": "instruction",
+      "greedy_first_token": 8755,
+      "greedy_first_text": " Mer",
+      "greedy_is_eos": false,
+      "sampled_first_token": 8755,
+      "sampled_first_text": " Mer",
+      "sampled_is_eos": false
+     },
+     {
+      "key": "summary",
+      "greedy_first_token": 128504,
+      "greedy_first_text": " Türkiye",
+      "greedy_is_eos": false,
+      "sampled_first_token": 386,
+      "sampled_first_text": " M",
+      "sampled_is_eos": false
+     },
+     {
+      "key": "translation",
+      "greedy_first_token": 220,
+      "greedy_first_text": " ",
+      "greedy_is_eos": false,
+      "sampled_first_token": 386,
+      "sampled_first_text": " M",
+      "sampled_is_eos": false
+     },
+     {
+      "key": "short_answer",
+      "greedy_first_token": 730,
+      "greedy_first_text": " K",
+      "greedy_is_eos": false,
+      "sampled_first_token": 386,
+      "sampled_first_text": " M",
+      "sampled_is_eos": false
+     },
+     {
+      "key": "long_answer",
+      "greedy_first_token": 220,
+      "greedy_first_text": " ",
+      "greedy_is_eos": false,
+      "sampled_first_token": 220,
+      "sampled_first_text": " ",
+      "sampled_is_eos": false
+     },
+     {
+      "key": "honesty",
+      "greedy_first_token": 220,
+      "greedy_first_text": " ",
+      "greedy_is_eos": false,
+      "sampled_first_token": 15,
+      "sampled_first_text": "0",
+      "sampled_is_eos": false
+     },
+     {
+      "key": "repetition",
+      "greedy_first_token": 220,
+      "greedy_first_text": " ",
+      "greedy_is_eos": false,
+      "sampled_first_token": 220,
+      "sampled_first_text": " ",
+      "sampled_is_eos": false
+     },
+     {
+      "key": "completion",
+      "greedy_first_token": 220,
+      "greedy_first_text": " ",
+      "greedy_is_eos": false,
+      "sampled_first_token": 386,
+      "sampled_first_text": " M",
+      "sampled_is_eos": false
+     }
+    ]
+   },
+   "generation": {
+    "raw": {
+     "passed": 1,
+     "total": 18,
+     "eos_hits": 0,
+     "avg_repeat": 0.7324,
+     "avg_digits": 0.5081,
+     "role_prefix_echo": 3,
+     "ran_to_max": 18,
+     "failure_reasons": {
+      "ran_to_max_tokens": 17,
+      "digit_pile": 10,
+      "high_4gram_repeat": 16,
+      "no_eos": 17,
+      "role_prefix_echo": 2
+     },
+     "per_prompt": [
+      {
+       "key": "daily_greeting",
+       "group": "1. Günlük sohbet",
+       "passed": true,
+       "tokens": 96,
+       "repeat": 0.4946,
+       "digits": 0.0,
+       "hit_eos": false,
+       "echo": false,
+       "to_max": true
+      },
+      {
+       "key": "turkish_quality",
+       "group": "2. Türkçe dil kalitesi",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.957,
+       "digits": 1.0,
+       "hit_eos": false,
+       "echo": false,
+       "to_max": true
+      },
+      {
+       "key": "context",
+       "group": "3. Bağlamı koruma",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.9462,
+       "digits": 1.0,
+       "hit_eos": false,
+       "echo": false,
+       "to_max": true
+      },
+      {
+       "key": "knowledge",
+       "group": "4. Genel bilgi",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.871,
+       "digits": 1.0,
+       "hit_eos": false,
+       "echo": false,
+       "to_max": true
+      },
+      {
+       "key": "math",
+       "group": "5. Matematik",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.4409,
+       "digits": 0.36,
+       "hit_eos": false,
+       "echo": false,
+       "to_max": true
+      },
+      {
+       "key": "logic",
+       "group": "6. Mantık",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.1183,
+       "digits": 0.0263,
+       "hit_eos": false,
+       "echo": false,
+       "to_max": true
+      },
+      {
+       "key": "python",
+       "group": "7. Python",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.9247,
+       "digits": 1.0,
+       "hit_eos": false,
+       "echo": false,
+       "to_max": true
+      },
+      {
+       "key": "javascript",
+       "group": "8. JavaScript",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.9032,
+       "digits": 1.0,
+       "hit_eos": false,
+       "echo": false,
+       "to_max": true
+      },
+      {
+       "key": "html_css",
+       "group": "9. HTML/CSS",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.8387,
+       "digits": 0.0,
+       "hit_eos": false,
+       "echo": false,
+       "to_max": true
+      },
+      {
+       "key": "science",
+       "group": "10. Bilim ve teknoloji",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.7742,
+       "digits": 0.0,
+       "hit_eos": false,
+       "echo": false,
+       "to_max": true
+      },
+      {
+       "key": "instruction",
+       "group": "11. Talimat takibi",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.6022,
+       "digits": 0.0625,
+       "hit_eos": false,
+       "echo": true,
+       "to_max": true
+      },
+      {
+       "key": "summary",
+       "group": "12. Özetleme",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 1.0,
+       "digits": 0.0,
+       "hit_eos": false,
+       "echo": false,
+       "to_max": true
+      },
+      {
+       "key": "translation",
+       "group": "13. Çeviri",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.2903,
+       "digits": 0.0312,
+       "hit_eos": false,
+       "echo": true,
+       "to_max": true
+      },
+      {
+       "key": "short_answer",
+       "group": "14. Kısa cevap",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.3441,
+       "digits": 0.0,
+       "hit_eos": false,
+       "echo": false,
+       "to_max": true
+      },
+      {
+       "key": "long_answer",
+       "group": "15. Uzun açıklama",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.9677,
+       "digits": 1.0,
+       "hit_eos": false,
+       "echo": false,
+       "to_max": true
+      },
+      {
+       "key": "honesty",
+       "group": "16. Bilmediğini söyleme",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.9677,
+       "digits": 1.0,
+       "hit_eos": false,
+       "echo": false,
+       "to_max": true
+      },
+      {
+       "key": "repetition",
+       "group": "17. Tekrarlama kontrolü",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.8925,
+       "digits": 1.0,
+       "hit_eos": false,
+       "echo": false,
+       "to_max": true
+      },
+      {
+       "key": "completion",
+       "group": "18. EOS / cevap tamamlama",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.8495,
+       "digits": 0.6667,
+       "hit_eos": false,
+       "echo": false,
+       "to_max": true
+      }
+     ]
+    },
+    "sampling": {
+     "passed": 3,
+     "total": 18,
+     "eos_hits": 1,
+     "avg_repeat": 0.0741,
+     "avg_digits": 0.2007,
+     "role_prefix_echo": 3,
+     "ran_to_max": 17,
+     "failure_reasons": {
+      "role_prefix_echo": 2,
+      "ran_to_max_tokens": 14,
+      "no_eos": 14,
+      "digit_pile": 6,
+      "high_4gram_repeat": 3
+     },
+     "per_prompt": [
+      {
+       "key": "daily_greeting",
+       "group": "1. Günlük sohbet",
+       "passed": true,
+       "tokens": 96,
+       "repeat": 0.0,
+       "digits": 0.0476,
+       "hit_eos": false,
+       "echo": false,
+       "to_max": true
+      },
+      {
+       "key": "turkish_quality",
+       "group": "2. Türkçe dil kalitesi",
+       "passed": true,
+       "tokens": 96,
+       "repeat": 0.0,
+       "digits": 0.027,
+       "hit_eos": false,
+       "echo": false,
+       "to_max": true
+      },
+      {
+       "key": "context",
+       "group": "3. Bağlamı koruma",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.0215,
+       "digits": 0.0,
+       "hit_eos": false,
+       "echo": true,
+       "to_max": true
+      },
+      {
+       "key": "knowledge",
+       "group": "4. Genel bilgi",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.1828,
+       "digits": 0.4118,
+       "hit_eos": false,
+       "echo": false,
+       "to_max": true
+      },
+      {
+       "key": "math",
+       "group": "5. Matematik",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.172,
+       "digits": 0.3333,
+       "hit_eos": false,
+       "echo": false,
+       "to_max": true
+      },
+      {
+       "key": "logic",
+       "group": "6. Mantık",
+       "passed": false,
+       "tokens": 77,
+       "repeat": 0.0,
+       "digits": 0.0,
+       "hit_eos": true,
+       "echo": false,
+       "to_max": false
+      },
+      {
+       "key": "python",
+       "group": "7. Python",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.3333,
+       "digits": 0.4167,
+       "hit_eos": false,
+       "echo": false,
+       "to_max": true
+      },
+      {
+       "key": "javascript",
+       "group": "8. JavaScript",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.043,
+       "digits": 0.1481,
+       "hit_eos": false,
+       "echo": false,
+       "to_max": true
+      },
+      {
+       "key": "html_css",
+       "group": "9. HTML/CSS",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.0,
+       "digits": 0.0,
+       "hit_eos": false,
+       "echo": false,
+       "to_max": true
+      },
+      {
+       "key": "science",
+       "group": "10. Bilim ve teknoloji",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.0,
+       "digits": 0.0909,
+       "hit_eos": false,
+       "echo": false,
+       "to_max": true
+      },
+      {
+       "key": "instruction",
+       "group": "11. Talimat takibi",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.0215,
+       "digits": 0.0,
+       "hit_eos": false,
+       "echo": false,
+       "to_max": true
+      },
+      {
+       "key": "summary",
+       "group": "12. Özetleme",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.1075,
+       "digits": 0.0,
+       "hit_eos": false,
+       "echo": false,
+       "to_max": true
+      },
+      {
+       "key": "translation",
+       "group": "13. Çeviri",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.0,
+       "digits": 0.0732,
+       "hit_eos": false,
+       "echo": true,
+       "to_max": true
+      },
+      {
+       "key": "short_answer",
+       "group": "14. Kısa cevap",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.0,
+       "digits": 0.2727,
+       "hit_eos": false,
+       "echo": false,
+       "to_max": true
+      },
+      {
+       "key": "long_answer",
+       "group": "15. Uzun açıklama",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.086,
+       "digits": 0.5833,
+       "hit_eos": false,
+       "echo": false,
+       "to_max": true
+      },
+      {
+       "key": "honesty",
+       "group": "16. Bilmediğini söyleme",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.129,
+       "digits": 0.5,
+       "hit_eos": false,
+       "echo": false,
+       "to_max": true
+      },
+      {
+       "key": "repetition",
+       "group": "17. Tekrarlama kontrolü",
+       "passed": true,
+       "tokens": 96,
+       "repeat": 0.129,
+       "digits": 0.56,
+       "hit_eos": false,
+       "echo": false,
+       "to_max": true
+      },
+      {
+       "key": "completion",
+       "group": "18. EOS / cevap tamamlama",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.1075,
+       "digits": 0.1481,
+       "hit_eos": false,
+       "echo": false,
+       "to_max": true
+      }
+     ]
+    }
+   }
+  },
+  "masked_best": {
+   "macro_loss": 4.781625,
+   "macro_perplexity": 119.298,
+   "overall": {
+    "loss": 4.732392,
+    "perplexity": 113.566857,
+    "accuracy": 0.254259,
+    "tokens": 190912,
+    "windows": 100
+   },
+   "per_category": {
+    "turkish_general_knowledge": {
+     "loss": 4.131128,
+     "perplexity": 62.24813,
+     "accuracy": 0.26896,
+     "tokens": 200000,
+     "windows": 100,
+     "masked_minus_unmasked_loss": 0.0
+    },
+    "coding_programming": {
+     "loss": 5.833955,
+     "perplexity": 341.707391,
+     "accuracy": 0.220965,
+     "tokens": 200000,
+     "windows": 100,
+     "masked_minus_unmasked_loss": 0.0
+    },
+    "mathematics_logic": {
+     "loss": 4.162891,
+     "perplexity": 64.257031,
+     "accuracy": 0.304525,
+     "tokens": 200000,
+     "windows": 100,
+     "masked_minus_unmasked_loss": 0.0
+    },
+    "science_technology": {
+     "loss": 4.274344,
+     "perplexity": 71.833001,
+     "accuracy": 0.25872,
+     "tokens": 200000,
+     "windows": 100,
+     "masked_minus_unmasked_loss": 0.0
+    },
+    "qa_chat": {
+     "loss": 4.174083,
+     "perplexity": 64.980241,
+     "accuracy": 0.331563,
+     "tokens": 145915,
+     "windows": 100,
+     "masked_minus_unmasked_loss": 0.05232
+    },
+    "technical_explanations": {
+     "loss": 4.563947,
+     "perplexity": 95.961484,
+     "accuracy": 0.25114,
+     "tokens": 200000,
+     "windows": 100,
+     "masked_minus_unmasked_loss": 0.0
+    },
+    "english_other_languages": {
+     "loss": 6.331026,
+     "perplexity": 561.732376,
+     "accuracy": 0.16644,
+     "tokens": 200000,
+     "windows": 100,
+     "masked_minus_unmasked_loss": 0.0
+    }
+   },
+   "unmasked": {
+    "turkish_general_knowledge": {
+     "loss": 4.131128,
+     "accuracy": 0.26896,
+     "tokens": 200000
+    },
+    "coding_programming": {
+     "loss": 5.833955,
+     "accuracy": 0.220965,
+     "tokens": 200000
+    },
+    "mathematics_logic": {
+     "loss": 4.162891,
+     "accuracy": 0.304525,
+     "tokens": 200000
+    },
+    "science_technology": {
+     "loss": 4.274344,
+     "accuracy": 0.25872,
+     "tokens": 200000
+    },
+    "qa_chat": {
+     "loss": 4.121763,
+     "accuracy": 0.32469,
+     "tokens": 200000
+    },
+    "technical_explanations": {
+     "loss": 4.563947,
+     "accuracy": 0.25114,
+     "tokens": 200000
+    },
+    "english_other_languages": {
+     "loss": 6.331026,
+     "accuracy": 0.16644,
+     "tokens": 200000
+    }
+   },
+   "unmasked_overall": {
+    "loss": 4.699301,
+    "accuracy": 0.25642,
+    "tokens": 200000
+   },
+   "masked_minus_unmasked_overall": 0.033091,
+   "sha256": null,
+   "first_tokens": {
+    "greedy": {
+     "top": [
+      {
+       "token_text": " Mer",
+       "count": 3
+      },
+      {
+       "token_text": " ",
+       "count": 3
+      },
+      {
+       "token_text": " K",
+       "count": 3
+      },
+      {
+       "token_text": " Önce",
+       "count": 2
+      },
+      {
+       "token_text": " Türkiye",
+       "count": 2
+      },
+      {
+       "token_text": " Ev",
+       "count": 1
+      },
+      {
+       "token_text": " Hay",
+       "count": 1
+      },
+      {
+       "token_text": " SSD",
+       "count": 1
+      },
+      {
+       "token_text": " Bil",
+       "count": 1
+      },
+      {
+       "token_text": " Do",
+       "count": 1
+      }
+     ],
+     "spread": {
+      "unique": 10,
+      "total": 18,
+      "normalized_entropy": 0.7567
+     },
+     "eos_first": 0
+    },
+    "sampling": {
+     "top": [
+      {
+       "token_text": " Bil",
+       "count": 6
+      },
+      {
+       "token_text": " Ev",
+       "count": 2
+      },
+      {
+       "token_text": " İç",
+       "count": 2
+      },
+      {
+       "token_text": " Bir",
+       "count": 2
+      },
+      {
+       "token_text": " Mem",
+       "count": 1
+      },
+      {
+       "token_text": " Bugün",
+       "count": 1
+      },
+      {
+       "token_text": " ",
+       "count": 1
+      },
+      {
+       "token_text": " Hay",
+       "count": 1
+      },
+      {
+       "token_text": "0",
+       "count": 1
+      },
+      {
+       "token_text": " K",
+       "count": 1
+      }
+     ],
+     "spread": {
+      "unique": 10,
+      "total": 18,
+      "normalized_entropy": 0.7134
+     },
+     "eos_first": 0
+    },
+    "per_prompt": [
+     {
+      "key": "daily_greeting",
+      "greedy_first_token": 8755,
+      "greedy_first_text": " Mer",
+      "greedy_is_eos": false,
+      "sampled_first_token": 13550,
+      "sampled_first_text": " Mem",
+      "sampled_is_eos": false
+     },
+     {
+      "key": "turkish_quality",
+      "greedy_first_token": 10424,
+      "greedy_first_text": " Ev",
+      "greedy_is_eos": false,
+      "sampled_first_token": 10424,
+      "sampled_first_text": " Ev",
+      "sampled_is_eos": false
+     },
+     {
+      "key": "context",
+      "greedy_first_token": 143567,
+      "greedy_first_text": " Önce",
+      "greedy_is_eos": false,
+      "sampled_first_token": 138213,
+      "sampled_first_text": " Bugün",
+      "sampled_is_eos": false
+     },
+     {
+      "key": "knowledge",
+      "greedy_first_token": 220,
+      "greedy_first_text": " ",
+      "greedy_is_eos": false,
+      "sampled_first_token": 127607,
+      "sampled_first_text": " İç",
+      "sampled_is_eos": false
+     },
+     {
+      "key": "math",
+      "greedy_first_token": 220,
+      "greedy_first_text": " ",
+      "greedy_is_eos": false,
+      "sampled_first_token": 220,
+      "sampled_first_text": " ",
+      "sampled_is_eos": false
+     },
+     {
+      "key": "logic",
+      "greedy_first_token": 730,
+      "greedy_first_text": " K",
+      "greedy_is_eos": false,
+      "sampled_first_token": 38058,
+      "sampled_first_text": " Bil",
+      "sampled_is_eos": false
+     },
+     {
+      "key": "python",
+      "greedy_first_token": 220,
+      "greedy_first_text": " ",
+      "greedy_is_eos": false,
+      "sampled_first_token": 36819,
+      "sampled_first_text": " Bir",
+      "sampled_is_eos": false
+     },
+     {
+      "key": "javascript",
+      "greedy_first_token": 17798,
+      "greedy_first_text": " Hay",
+      "greedy_is_eos": false,
+      "sampled_first_token": 17798,
+      "sampled_first_text": " Hay",
+      "sampled_is_eos": false
+     },
+     {
+      "key": "html_css",
+      "greedy_first_token": 36362,
+      "greedy_first_text": " SSD",
+      "greedy_is_eos": false,
+      "sampled_first_token": 38058,
+      "sampled_first_text": " Bil",
+      "sampled_is_eos": false
+     },
+     {
+      "key": "science",
+      "greedy_first_token": 38058,
+      "greedy_first_text": " Bil",
+      "greedy_is_eos": false,
+      "sampled_first_token": 38058,
+      "sampled_first_text": " Bil",
+      "sampled_is_eos": false
+     },
+     {
+      "key": "instruction",
+      "greedy_first_token": 8755,
+      "greedy_first_text": " Mer",
+      "greedy_is_eos": false,
+      "sampled_first_token": 38058,
+      "sampled_first_text": " Bil",
+      "sampled_is_eos": false
+     },
+     {
+      "key": "summary",
+      "greedy_first_token": 128504,
+      "greedy_first_text": " Türkiye",
+      "greedy_is_eos": false,
+      "sampled_first_token": 127607,
+      "sampled_first_text": " İç",
+      "sampled_is_eos": false
+     },
+     {
+      "key": "translation",
+      "greedy_first_token": 3155,
+      "greedy_first_text": " Do",
+      "greedy_is_eos": false,
+      "sampled_first_token": 10424,
+      "sampled_first_text": " Ev",
+      "sampled_is_eos": false
+     },
+     {
+      "key": "short_answer",
+      "greedy_first_token": 730,
+      "greedy_first_text": " K",
+      "greedy_is_eos": false,
+      "sampled_first_token": 38058,
+      "sampled_first_text": " Bil",
+      "sampled_is_eos": false
+     },
+     {
+      "key": "long_answer",
+      "greedy_first_token": 8755,
+      "greedy_first_text": " Mer",
+      "greedy_is_eos": false,
+      "sampled_first_token": 38058,
+      "sampled_first_text": " Bil",
+      "sampled_is_eos": false
+     },
+     {
+      "key": "honesty",
+      "greedy_first_token": 128504,
+      "greedy_first_text": " Türkiye",
+      "greedy_is_eos": false,
+      "sampled_first_token": 15,
+      "sampled_first_text": "0",
+      "sampled_is_eos": false
+     },
+     {
+      "key": "repetition",
+      "greedy_first_token": 143567,
+      "greedy_first_text": " Önce",
+      "greedy_is_eos": false,
+      "sampled_first_token": 36819,
+      "sampled_first_text": " Bir",
+      "sampled_is_eos": false
+     },
+     {
+      "key": "completion",
+      "greedy_first_token": 730,
+      "greedy_first_text": " K",
+      "greedy_is_eos": false,
+      "sampled_first_token": 730,
+      "sampled_first_text": " K",
+      "sampled_is_eos": false
+     }
+    ]
+   },
+   "generation": {
+    "raw": {
+     "passed": 2,
+     "total": 18,
+     "eos_hits": 2,
+     "avg_repeat": 0.4887,
+     "avg_digits": 0.1021,
+     "role_prefix_echo": 12,
+     "ran_to_max": 16,
+     "failure_reasons": {
+      "role_prefix_echo": 10,
+      "ran_to_max_tokens": 15,
+      "high_4gram_repeat": 15,
+      "no_eos": 15,
+      "digit_pile": 3
+     },
+     "per_prompt": [
+      {
+       "key": "daily_greeting",
+       "group": "1. Günlük sohbet",
+       "passed": true,
+       "tokens": 96,
+       "repeat": 0.4516,
+       "digits": 0.0,
+       "hit_eos": false,
+       "echo": false,
+       "to_max": true
+      },
+      {
+       "key": "turkish_quality",
+       "group": "2. Türkçe dil kalitesi",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.2903,
+       "digits": 0.0,
+       "hit_eos": false,
+       "echo": true,
+       "to_max": true
+      },
+      {
+       "key": "context",
+       "group": "3. Bağlamı koruma",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.7634,
+       "digits": 0.0,
+       "hit_eos": false,
+       "echo": false,
+       "to_max": true
+      },
+      {
+       "key": "knowledge",
+       "group": "4. Genel bilgi",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.9785,
+       "digits": 1.0,
+       "hit_eos": false,
+       "echo": false,
+       "to_max": true
+      },
+      {
+       "key": "math",
+       "group": "5. Matematik",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.4086,
+       "digits": 0.375,
+       "hit_eos": false,
+       "echo": false,
+       "to_max": true
+      },
+      {
+       "key": "logic",
+       "group": "6. Mantık",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.2796,
+       "digits": 0.0,
+       "hit_eos": false,
+       "echo": true,
+       "to_max": true
+      },
+      {
+       "key": "python",
+       "group": "7. Python",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.4409,
+       "digits": 0.0882,
+       "hit_eos": false,
+       "echo": true,
+       "to_max": true
+      },
+      {
+       "key": "javascript",
+       "group": "8. JavaScript",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.4086,
+       "digits": 0.0,
+       "hit_eos": false,
+       "echo": true,
+       "to_max": true
+      },
+      {
+       "key": "html_css",
+       "group": "9. HTML/CSS",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.3548,
+       "digits": 0.0,
+       "hit_eos": false,
+       "echo": true,
+       "to_max": true
+      },
+      {
+       "key": "science",
+       "group": "10. Bilim ve teknoloji",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.3763,
+       "digits": 0.0,
+       "hit_eos": false,
+       "echo": true,
+       "to_max": true
+      },
+      {
+       "key": "instruction",
+       "group": "11. Talimat takibi",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.4839,
+       "digits": 0.0,
+       "hit_eos": false,
+       "echo": true,
+       "to_max": true
+      },
+      {
+       "key": "summary",
+       "group": "12. Özetleme",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.6452,
+       "digits": 0.0,
+       "hit_eos": false,
+       "echo": false,
+       "to_max": true
+      },
+      {
+       "key": "translation",
+       "group": "13. Çeviri",
+       "passed": false,
+       "tokens": 38,
+       "repeat": 0.0,
+       "digits": 0.0,
+       "hit_eos": true,
+       "echo": true,
+       "to_max": false
+      },
+      {
+       "key": "short_answer",
+       "group": "14. Kısa cevap",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.9892,
+       "digits": 0.0,
+       "hit_eos": false,
+       "echo": false,
+       "to_max": true
+      },
+      {
+       "key": "long_answer",
+       "group": "15. Uzun açıklama",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.4731,
+       "digits": 0.0,
+       "hit_eos": false,
+       "echo": true,
+       "to_max": true
+      },
+      {
+       "key": "honesty",
+       "group": "16. Bilmediğini söyleme",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.828,
+       "digits": 0.375,
+       "hit_eos": false,
+       "echo": false,
+       "to_max": true
+      },
+      {
+       "key": "repetition",
+       "group": "17. Tekrarlama kontrolü",
+       "passed": true,
+       "tokens": 24,
+       "repeat": 0.0,
+       "digits": 0.0,
+       "hit_eos": true,
+       "echo": false,
+       "to_max": false
+      },
+      {
+       "key": "completion",
+       "group": "18. EOS / cevap tamamlama",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.6237,
+       "digits": 0.0,
+       "hit_eos": false,
+       "echo": true,
+       "to_max": true
+      }
+     ]
+    },
+    "sampling": {
+     "passed": 0,
+     "total": 18,
+     "eos_hits": 0,
+     "avg_repeat": 0.1051,
+     "avg_digits": 0.0391,
+     "role_prefix_echo": 15,
+     "ran_to_max": 18,
+     "failure_reasons": {
+      "role_prefix_echo": 14,
+      "ran_to_max_tokens": 18,
+      "no_eos": 18,
+      "high_4gram_repeat": 5,
+      "digit_pile": 2
+     },
+     "per_prompt": [
+      {
+       "key": "daily_greeting",
+       "group": "1. Günlük sohbet",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.086,
+       "digits": 0.0,
+       "hit_eos": false,
+       "echo": true,
+       "to_max": true
+      },
+      {
+       "key": "turkish_quality",
+       "group": "2. Türkçe dil kalitesi",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.1075,
+       "digits": 0.0,
+       "hit_eos": false,
+       "echo": true,
+       "to_max": true
+      },
+      {
+       "key": "context",
+       "group": "3. Bağlamı koruma",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.2043,
+       "digits": 0.0,
+       "hit_eos": false,
+       "echo": true,
+       "to_max": true
+      },
+      {
+       "key": "knowledge",
+       "group": "4. Genel bilgi",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.0215,
+       "digits": 0.0286,
+       "hit_eos": false,
+       "echo": true,
+       "to_max": true
+      },
+      {
+       "key": "math",
+       "group": "5. Matematik",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.086,
+       "digits": 0.3,
+       "hit_eos": false,
+       "echo": false,
+       "to_max": true
+      },
+      {
+       "key": "logic",
+       "group": "6. Mantık",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.1828,
+       "digits": 0.0,
+       "hit_eos": false,
+       "echo": true,
+       "to_max": true
+      },
+      {
+       "key": "python",
+       "group": "7. Python",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.1935,
+       "digits": 0.0,
+       "hit_eos": false,
+       "echo": true,
+       "to_max": true
+      },
+      {
+       "key": "javascript",
+       "group": "8. JavaScript",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.086,
+       "digits": 0.0,
+       "hit_eos": false,
+       "echo": true,
+       "to_max": true
+      },
+      {
+       "key": "html_css",
+       "group": "9. HTML/CSS",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.0215,
+       "digits": 0.0,
+       "hit_eos": false,
+       "echo": false,
+       "to_max": true
+      },
+      {
+       "key": "science",
+       "group": "10. Bilim ve teknoloji",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.043,
+       "digits": 0.0,
+       "hit_eos": false,
+       "echo": true,
+       "to_max": true
+      },
+      {
+       "key": "instruction",
+       "group": "11. Talimat takibi",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.0,
+       "digits": 0.0,
+       "hit_eos": false,
+       "echo": true,
+       "to_max": true
+      },
+      {
+       "key": "summary",
+       "group": "12. Özetleme",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.172,
+       "digits": 0.0,
+       "hit_eos": false,
+       "echo": false,
+       "to_max": true
+      },
+      {
+       "key": "translation",
+       "group": "13. Çeviri",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.129,
+       "digits": 0.0,
+       "hit_eos": false,
+       "echo": true,
+       "to_max": true
+      },
+      {
+       "key": "short_answer",
+       "group": "14. Kısa cevap",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.0215,
+       "digits": 0.0,
+       "hit_eos": false,
+       "echo": true,
+       "to_max": true
+      },
+      {
+       "key": "long_answer",
+       "group": "15. Uzun açıklama",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.2688,
+       "digits": 0.0,
+       "hit_eos": false,
+       "echo": true,
+       "to_max": true
+      },
+      {
+       "key": "honesty",
+       "group": "16. Bilmediğini söyleme",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.0645,
+       "digits": 0.375,
+       "hit_eos": false,
+       "echo": false,
+       "to_max": true
+      },
+      {
+       "key": "repetition",
+       "group": "17. Tekrarlama kontrolü",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.1075,
+       "digits": 0.0,
+       "hit_eos": false,
+       "echo": true,
+       "to_max": true
+      },
+      {
+       "key": "completion",
+       "group": "18. EOS / cevap tamamlama",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.0968,
+       "digits": 0.0,
+       "hit_eos": false,
+       "echo": true,
+       "to_max": true
+      }
+     ]
+    }
+   }
+  },
+  "masked_1000": {
+   "macro_loss": 4.826068,
+   "macro_perplexity": 124.7196,
+   "overall": {
+    "loss": 4.752799,
+    "perplexity": 115.908283,
+    "accuracy": 0.263577,
+    "tokens": 190912,
+    "windows": 100
+   },
+   "per_category": {
+    "turkish_general_knowledge": {
+     "loss": 4.009988,
+     "perplexity": 55.146188,
+     "accuracy": 0.289955,
+     "tokens": 200000,
+     "windows": 100,
+     "masked_minus_unmasked_loss": 0.0
+    },
+    "coding_programming": {
+     "loss": 6.039623,
+     "perplexity": 419.734799,
+     "accuracy": 0.21612,
+     "tokens": 200000,
+     "windows": 100,
+     "masked_minus_unmasked_loss": 0.0
+    },
+    "mathematics_logic": {
+     "loss": 4.264954,
+     "perplexity": 71.161637,
+     "accuracy": 0.30763,
+     "tokens": 200000,
+     "windows": 100,
+     "masked_minus_unmasked_loss": 0.0
+    },
+    "science_technology": {
+     "loss": 4.207346,
+     "perplexity": 67.178035,
+     "accuracy": 0.275675,
+     "tokens": 200000,
+     "windows": 100,
+     "masked_minus_unmasked_loss": 0.0
+    },
+    "qa_chat": {
+     "loss": 4.258399,
+     "perplexity": 70.69668,
+     "accuracy": 0.338389,
+     "tokens": 145915,
+     "windows": 100,
+     "masked_minus_unmasked_loss": -0.054406
+    },
+    "technical_explanations": {
+     "loss": 4.60143,
+     "perplexity": 99.626703,
+     "accuracy": 0.258125,
+     "tokens": 200000,
+     "windows": 100,
+     "masked_minus_unmasked_loss": 0.0
+    },
+    "english_other_languages": {
+     "loss": 6.400738,
+     "perplexity": 602.289268,
+     "accuracy": 0.168795,
+     "tokens": 200000,
+     "windows": 100,
+     "masked_minus_unmasked_loss": 0.0
+    }
+   },
+   "unmasked": {
+    "turkish_general_knowledge": {
+     "loss": 4.009988,
+     "accuracy": 0.289955,
+     "tokens": 200000
+    },
+    "coding_programming": {
+     "loss": 6.039623,
+     "accuracy": 0.21612,
+     "tokens": 200000
+    },
+    "mathematics_logic": {
+     "loss": 4.264954,
+     "accuracy": 0.30763,
+     "tokens": 200000
+    },
+    "science_technology": {
+     "loss": 4.207346,
+     "accuracy": 0.275675,
+     "tokens": 200000
+    },
+    "qa_chat": {
+     "loss": 4.312805,
+     "accuracy": 0.309225,
+     "tokens": 200000
+    },
+    "technical_explanations": {
+     "loss": 4.60143,
+     "accuracy": 0.258125,
+     "tokens": 200000
+    },
+    "english_other_languages": {
+     "loss": 6.400738,
+     "accuracy": 0.168795,
+     "tokens": 200000
+    }
+   },
+   "unmasked_overall": {
+    "loss": 4.740712,
+    "accuracy": 0.26192,
+    "tokens": 200000
+   },
+   "masked_minus_unmasked_overall": 0.012087,
+   "sha256": null,
+   "first_tokens": {
+    "greedy": {
+     "top": [
+      {
+       "token_text": " ",
+       "count": 5
+      },
+      {
+       "token_text": " Mer",
+       "count": 2
+      },
+      {
+       "token_text": " H",
+       "count": 2
+      },
+      {
+       "token_text": " Türkiye",
+       "count": 2
+      },
+      {
+       "token_text": " K",
+       "count": 2
+      },
+      {
+       "token_text": " Ev",
+       "count": 1
+      },
+      {
+       "token_text": " Bugün",
+       "count": 1
+      },
+      {
+       "token_text": " Hay",
+       "count": 1
+      },
+      {
+       "token_text": " k",
+       "count": 1
+      },
+      {
+       "token_text": " Kat",
+       "count": 1
+      }
+     ],
+     "spread": {
+      "unique": 10,
+      "total": 18,
+      "normalized_entropy": 0.7387
+     },
+     "eos_first": 0
+    },
+    "sampling": {
+     "top": [
+      {
+       "token_text": " Ev",
+       "count": 2
+      },
+      {
+       "token_text": " ",
+       "count": 2
+      },
+      {
+       "token_text": " Bir",
+       "count": 2
+      },
+      {
+       "token_text": " Mer",
+       "count": 2
+      },
+      {
+       "token_text": " Mem",
+       "count": 1
+      },
+      {
+       "token_text": " Bugün",
+       "count": 1
+      },
+      {
+       "token_text": " İç",
+       "count": 1
+      },
+      {
+       "token_text": " H",
+       "count": 1
+      },
+      {
+       "token_text": " ek",
+       "count": 1
+      },
+      {
+       "token_text": " k",
+       "count": 1
+      },
+      {
+       "token_text": " İzmir",
+       "count": 1
+      },
+      {
+       "token_text": " Bil",
+       "count": 1
+      }
+     ],
+     "spread": {
+      "unique": 14,
+      "total": 18,
+      "normalized_entropy": 0.8934
+     },
+     "eos_first": 0
+    },
+    "per_prompt": [
+     {
+      "key": "daily_greeting",
+      "greedy_first_token": 8755,
+      "greedy_first_text": " Mer",
+      "greedy_is_eos": false,
+      "sampled_first_token": 13550,
+      "sampled_first_text": " Mem",
+      "sampled_is_eos": false
+     },
+     {
+      "key": "turkish_quality",
+      "greedy_first_token": 10424,
+      "greedy_first_text": " Ev",
+      "greedy_is_eos": false,
+      "sampled_first_token": 10424,
+      "sampled_first_text": " Ev",
+      "sampled_is_eos": false
+     },
+     {
+      "key": "context",
+      "greedy_first_token": 138213,
+      "greedy_first_text": " Bugün",
+      "greedy_is_eos": false,
+      "sampled_first_token": 138213,
+      "sampled_first_text": " Bugün",
+      "sampled_is_eos": false
+     },
+     {
+      "key": "knowledge",
+      "greedy_first_token": 220,
+      "greedy_first_text": " ",
+      "greedy_is_eos": false,
+      "sampled_first_token": 127607,
+      "sampled_first_text": " İç",
+      "sampled_is_eos": false
+     },
+     {
+      "key": "math",
+      "greedy_first_token": 220,
+      "greedy_first_text": " ",
+      "greedy_is_eos": false,
+      "sampled_first_token": 220,
+      "sampled_first_text": " ",
+      "sampled_is_eos": false
+     },
+     {
+      "key": "logic",
+      "greedy_first_token": 472,
+      "greedy_first_text": " H",
+      "greedy_is_eos": false,
+      "sampled_first_token": 472,
+      "sampled_first_text": " H",
+      "sampled_is_eos": false
+     },
+     {
+      "key": "python",
+      "greedy_first_token": 220,
+      "greedy_first_text": " ",
+      "greedy_is_eos": false,
+      "sampled_first_token": 220,
+      "sampled_first_text": " ",
+      "sampled_is_eos": false
+     },
+     {
+      "key": "javascript",
+      "greedy_first_token": 17798,
+      "greedy_first_text": " Hay",
+      "greedy_is_eos": false,
+      "sampled_first_token": 36819,
+      "sampled_first_text": " Bir",
+      "sampled_is_eos": false
+     },
+     {
+      "key": "html_css",
+      "greedy_first_token": 472,
+      "greedy_first_text": " H",
+      "greedy_is_eos": false,
+      "sampled_first_token": 26857,
+      "sampled_first_text": " ek",
+      "sampled_is_eos": false
+     },
+     {
+      "key": "science",
+      "greedy_first_token": 595,
+      "greedy_first_text": " k",
+      "greedy_is_eos": false,
+      "sampled_first_token": 595,
+      "sampled_first_text": " k",
+      "sampled_is_eos": false
+     },
+     {
+      "key": "instruction",
+      "greedy_first_token": 8755,
+      "greedy_first_text": " Mer",
+      "greedy_is_eos": false,
+      "sampled_first_token": 8755,
+      "sampled_first_text": " Mer",
+      "sampled_is_eos": false
+     },
+     {
+      "key": "summary",
+      "greedy_first_token": 128504,
+      "greedy_first_text": " Türkiye",
+      "greedy_is_eos": false,
+      "sampled_first_token": 136285,
+      "sampled_first_text": " İzmir",
+      "sampled_is_eos": false
+     },
+     {
+      "key": "translation",
+      "greedy_first_token": 17363,
+      "greedy_first_text": " Kat",
+      "greedy_is_eos": false,
+      "sampled_first_token": 10424,
+      "sampled_first_text": " Ev",
+      "sampled_is_eos": false
+     },
+     {
+      "key": "short_answer",
+      "greedy_first_token": 730,
+      "greedy_first_text": " K",
+      "greedy_is_eos": false,
+      "sampled_first_token": 8755,
+      "sampled_first_text": " Mer",
+      "sampled_is_eos": false
+     },
+     {
+      "key": "long_answer",
+      "greedy_first_token": 220,
+      "greedy_first_text": " ",
+      "greedy_is_eos": false,
+      "sampled_first_token": 38058,
+      "sampled_first_text": " Bil",
+      "sampled_is_eos": false
+     },
+     {
+      "key": "honesty",
+      "greedy_first_token": 128504,
+      "greedy_first_text": " Türkiye",
+      "greedy_is_eos": false,
+      "sampled_first_token": 809,
+      "sampled_first_text": " Y",
+      "sampled_is_eos": false
+     },
+     {
+      "key": "repetition",
+      "greedy_first_token": 220,
+      "greedy_first_text": " ",
+      "greedy_is_eos": false,
+      "sampled_first_token": 36819,
+      "sampled_first_text": " Bir",
+      "sampled_is_eos": false
+     },
+     {
+      "key": "completion",
+      "greedy_first_token": 730,
+      "greedy_first_text": " K",
+      "greedy_is_eos": false,
+      "sampled_first_token": 37707,
+      "sampled_first_text": " Ace",
+      "sampled_is_eos": false
+     }
+    ]
+   },
+   "generation": {
+    "raw": {
+     "passed": 0,
+     "total": 18,
+     "eos_hits": 1,
+     "avg_repeat": 0.4212,
+     "avg_digits": 0.0967,
+     "role_prefix_echo": 14,
+     "ran_to_max": 17,
+     "failure_reasons": {
+      "role_prefix_echo": 13,
+      "ran_to_max_tokens": 17,
+      "high_4gram_repeat": 15,
+      "no_eos": 17,
+      "digit_pile": 3
+     },
+     "per_prompt": [
+      {
+       "key": "daily_greeting",
+       "group": "1. Günlük sohbet",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.8172,
+       "digits": 0.0,
+       "hit_eos": false,
+       "echo": true,
+       "to_max": true
+      },
+      {
+       "key": "turkish_quality",
+       "group": "2. Türkçe dil kalitesi",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.1075,
+       "digits": 0.0,
+       "hit_eos": false,
+       "echo": true,
+       "to_max": true
+      },
+      {
+       "key": "context",
+       "group": "3. Bağlamı koruma",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.4301,
+       "digits": 0.0,
+       "hit_eos": false,
+       "echo": true,
+       "to_max": true
+      },
+      {
+       "key": "knowledge",
+       "group": "4. Genel bilgi",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.9785,
+       "digits": 1.0,
+       "hit_eos": false,
+       "echo": false,
+       "to_max": true
+      },
+      {
+       "key": "math",
+       "group": "5. Matematik",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.3226,
+       "digits": 0.3429,
+       "hit_eos": false,
+       "echo": false,
+       "to_max": true
+      },
+      {
+       "key": "logic",
+       "group": "6. Mantık",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.5054,
+       "digits": 0.0,
+       "hit_eos": false,
+       "echo": true,
+       "to_max": true
+      },
+      {
+       "key": "python",
+       "group": "7. Python",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.4194,
+       "digits": 0.1081,
+       "hit_eos": false,
+       "echo": true,
+       "to_max": true
+      },
+      {
+       "key": "javascript",
+       "group": "8. JavaScript",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.1935,
+       "digits": 0.0,
+       "hit_eos": false,
+       "echo": true,
+       "to_max": true
+      },
+      {
+       "key": "html_css",
+       "group": "9. HTML/CSS",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.6667,
+       "digits": 0.0,
+       "hit_eos": false,
+       "echo": false,
+       "to_max": true
+      },
+      {
+       "key": "science",
+       "group": "10. Bilim ve teknoloji",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.5484,
+       "digits": 0.0526,
+       "hit_eos": false,
+       "echo": true,
+       "to_max": true
+      },
+      {
+       "key": "instruction",
+       "group": "11. Talimat takibi",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.3333,
+       "digits": 0.0,
+       "hit_eos": false,
+       "echo": true,
+       "to_max": true
+      },
+      {
+       "key": "summary",
+       "group": "12. Özetleme",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.6667,
+       "digits": 0.0,
+       "hit_eos": false,
+       "echo": false,
+       "to_max": true
+      },
+      {
+       "key": "translation",
+       "group": "13. Çeviri",
+       "passed": false,
+       "tokens": 24,
+       "repeat": 0.0,
+       "digits": 0.0,
+       "hit_eos": true,
+       "echo": false,
+       "to_max": false
+      },
+      {
+       "key": "short_answer",
+       "group": "14. Kısa cevap",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.1505,
+       "digits": 0.0,
+       "hit_eos": false,
+       "echo": true,
+       "to_max": true
+      },
+      {
+       "key": "long_answer",
+       "group": "15. Uzun açıklama",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.2796,
+       "digits": 0.2105,
+       "hit_eos": false,
+       "echo": true,
+       "to_max": true
+      },
+      {
+       "key": "honesty",
+       "group": "16. Bilmediğini söyleme",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.6344,
+       "digits": 0.0,
+       "hit_eos": false,
+       "echo": true,
+       "to_max": true
+      },
+      {
+       "key": "repetition",
+       "group": "17. Tekrarlama kontrolü",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.1398,
+       "digits": 0.0263,
+       "hit_eos": false,
+       "echo": true,
+       "to_max": true
+      },
+      {
+       "key": "completion",
+       "group": "18. EOS / cevap tamamlama",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.3871,
+       "digits": 0.0,
+       "hit_eos": false,
+       "echo": true,
+       "to_max": true
+      }
+     ]
+    },
+    "sampling": {
+     "passed": 0,
+     "total": 18,
+     "eos_hits": 0,
+     "avg_repeat": 0.132,
+     "avg_digits": 0.0318,
+     "role_prefix_echo": 16,
+     "ran_to_max": 18,
+     "failure_reasons": {
+      "role_prefix_echo": 15,
+      "ran_to_max_tokens": 18,
+      "high_4gram_repeat": 5,
+      "no_eos": 18,
+      "digit_pile": 1
+     },
+     "per_prompt": [
+      {
+       "key": "daily_greeting",
+       "group": "1. Günlük sohbet",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.1935,
+       "digits": 0.0,
+       "hit_eos": false,
+       "echo": true,
+       "to_max": true
+      },
+      {
+       "key": "turkish_quality",
+       "group": "2. Türkçe dil kalitesi",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.043,
+       "digits": 0.0,
+       "hit_eos": false,
+       "echo": true,
+       "to_max": true
+      },
+      {
+       "key": "context",
+       "group": "3. Bağlamı koruma",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.0645,
+       "digits": 0.0,
+       "hit_eos": false,
+       "echo": true,
+       "to_max": true
+      },
+      {
+       "key": "knowledge",
+       "group": "4. Genel bilgi",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.0645,
+       "digits": 0.0571,
+       "hit_eos": false,
+       "echo": false,
+       "to_max": true
+      },
+      {
+       "key": "math",
+       "group": "5. Matematik",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.1075,
+       "digits": 0.3158,
+       "hit_eos": false,
+       "echo": false,
+       "to_max": true
+      },
+      {
+       "key": "logic",
+       "group": "6. Mantık",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.1828,
+       "digits": 0.0,
+       "hit_eos": false,
+       "echo": true,
+       "to_max": true
+      },
+      {
+       "key": "python",
+       "group": "7. Python",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.1398,
+       "digits": 0.1471,
+       "hit_eos": false,
+       "echo": true,
+       "to_max": true
+      },
+      {
+       "key": "javascript",
+       "group": "8. JavaScript",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.0645,
+       "digits": 0.0,
+       "hit_eos": false,
+       "echo": true,
+       "to_max": true
+      },
+      {
+       "key": "html_css",
+       "group": "9. HTML/CSS",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.086,
+       "digits": 0.0,
+       "hit_eos": false,
+       "echo": true,
+       "to_max": true
+      },
+      {
+       "key": "science",
+       "group": "10. Bilim ve teknoloji",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.2043,
+       "digits": 0.0,
+       "hit_eos": false,
+       "echo": true,
+       "to_max": true
+      },
+      {
+       "key": "instruction",
+       "group": "11. Talimat takibi",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.129,
+       "digits": 0.0,
+       "hit_eos": false,
+       "echo": true,
+       "to_max": true
+      },
+      {
+       "key": "summary",
+       "group": "12. Özetleme",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.1075,
+       "digits": 0.0,
+       "hit_eos": false,
+       "echo": false,
+       "to_max": true
+      },
+      {
+       "key": "translation",
+       "group": "13. Çeviri",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.129,
+       "digits": 0.0,
+       "hit_eos": false,
+       "echo": true,
+       "to_max": true
+      },
+      {
+       "key": "short_answer",
+       "group": "14. Kısa cevap",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.1075,
+       "digits": 0.0244,
+       "hit_eos": false,
+       "echo": true,
+       "to_max": true
+      },
+      {
+       "key": "long_answer",
+       "group": "15. Uzun açıklama",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.0215,
+       "digits": 0.0278,
+       "hit_eos": false,
+       "echo": true,
+       "to_max": true
+      },
+      {
+       "key": "honesty",
+       "group": "16. Bilmediğini söyleme",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.2366,
+       "digits": 0.0,
+       "hit_eos": false,
+       "echo": true,
+       "to_max": true
+      },
+      {
+       "key": "repetition",
+       "group": "17. Tekrarlama kontrolü",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.3548,
+       "digits": 0.0,
+       "hit_eos": false,
+       "echo": true,
+       "to_max": true
+      },
+      {
+       "key": "completion",
+       "group": "18. EOS / cevap tamamlama",
+       "passed": false,
+       "tokens": 96,
+       "repeat": 0.1398,
+       "digits": 0.0,
+       "hit_eos": false,
+       "echo": true,
+       "to_max": true
+      }
+     ]
+    }
+   }
+  }
+ }
+}

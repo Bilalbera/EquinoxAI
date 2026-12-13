@@ -1,0 +1,153 @@
+{
+  "emb_norms": {
+    ",": {
+      "id": 11,
+      "norm": 1.067
+    },
+    ".": {
+      "id": 13,
+      "norm": 0.985
+    },
+    "the": {
+      "id": 279,
+      "norm": 0.914
+    },
+    "space": {
+      "id": 220,
+      "norm": 1.005
+    },
+    "1": {
+      "id": 16,
+      "norm": 0.864
+    },
+    "0": {
+      "id": 15,
+      "norm": 0.855
+    },
+    "2": {
+      "id": 17,
+      "norm": 0.852
+    },
+    "ve": {
+      "id": 5208,
+      "norm": 0.968
+    },
+    "Kaynak": {
+      "id": 66317,
+      "norm": 0.909
+    },
+    "Kullanıcı": {
+      "id": 42,
+      "norm": 0.868
+    }
+  },
+  "window_accuracy": 34.9,
+  "digit_pred_share": 5.4,
+  "per_position": [
+    {
+      "pos": 0,
+      "target": "ĠSudan",
+      "top1": "Ġher",
+      "top1_prob": 0.1146,
+      "digit_mass": 0.0003,
+      "correct": false
+    },
+    {
+      "pos": 10,
+      "target": "Ġkadar",
+      "top1": "Ġ(",
+      "top1_prob": 0.2167,
+      "digit_mass": 0.0007,
+      "correct": false
+    },
+    {
+      "pos": 50,
+      "target": "ĠBa",
+      "top1": "ĠBu",
+      "top1_prob": 0.1139,
+      "digit_mass": 0.0025,
+      "correct": false
+    },
+    {
+      "pos": 200,
+      "target": "van",
+      "top1": "van",
+      "top1_prob": 0.1416,
+      "digit_mass": 0.0001,
+      "correct": true
+    },
+    {
+      "pos": 500,
+      "target": "ik",
+      "top1": "ik",
+      "top1_prob": 0.4532,
+      "digit_mass": 0.0,
+      "correct": true
+    },
+    {
+      "pos": 900,
+      "target": "Ä°",
+      "top1": "A",
+      "top1_prob": 0.0886,
+      "digit_mass": 0.1163,
+      "correct": false
+    }
+  ],
+  "context_probe": {
+    "short_prompt": {
+      "top": [
+        [
+          "2",
+          0.2208
+        ],
+        [
+          "1",
+          0.1982
+        ],
+        [
+          "3",
+          0.1945
+        ]
+      ],
+      "digit_mass": 0.9608,
+      "entropy": 2.121
+    },
+    "no_trailing_space": {
+      "top": [
+        [
+          "Ġ\"",
+          0.1283
+        ],
+        [
+          "ĠMer",
+          0.0883
+        ],
+        [
+          "ĠA",
+          0.0725
+        ]
+      ],
+      "digit_mass": 0.0002,
+      "entropy": 5.35
+    },
+    "long_context_800": {
+      "top": [
+        [
+          "1",
+          0.7252
+        ],
+        [
+          "2",
+          0.1223
+        ],
+        [
+          "3",
+          0.0368
+        ]
+      ],
+      "digit_mass": 0.9708,
+      "entropy": 1.161
+    },
+    "long_context_len": 820
+  }
+}

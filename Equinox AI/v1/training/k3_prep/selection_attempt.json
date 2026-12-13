@@ -1,0 +1,66 @@
+{
+  "policy": {
+    "baseline_macro": 4.797043338099889,
+    "macro_tolerance": 0.05,
+    "gate": "macro <= baseline + tolerance",
+    "order": [
+      "passed desc",
+      "eos_hits desc",
+      "avg_digits asc",
+      "avg_repeat asc",
+      "macro asc",
+      "step asc"
+    ],
+    "settings": {
+      "tokens": 96,
+      "temperature": 0.7,
+      "top_k": 40,
+      "seed": 1234,
+      "prompts": 18
+    }
+  },
+  "candidates": [
+    {
+      "checkpoint": "training\\checkpoints\\equinoxai_k3_refined.pt",
+      "step": 900,
+      "macro_val_loss": 4.792826094098772,
+      "gate_passed": true,
+      "passed": 2,
+      "total": 18,
+      "eos_hits": 0,
+      "avg_digits": 0.158,
+      "avg_repeat": 0.0508,
+      "avg_tokens": 96.0,
+      "empty": 0,
+      "ran_to_max": 18
+    },
+    {
+      "checkpoint": "training\\checkpoints\\equinoxai_k3_refined_best.pt",
+      "step": 100,
+      "macro_val_loss": 4.792826094098772,
+      "gate_passed": true,
+      "passed": 1,
+      "total": 18,
+      "eos_hits": 1,
+      "avg_digits": 0.3518,
+      "avg_repeat": 0.1062,
+      "avg_tokens": 94.8,
+      "empty": 0,
+      "ran_to_max": 17
+    }
+  ],
+  "chosen": {
+    "checkpoint": "training\\checkpoints\\equinoxai_k3_refined.pt",
+    "step": 900,
+    "macro_val_loss": 4.792826094098772,
+    "gate_passed": true,
+    "passed": 2,
+    "total": 18,
+    "eos_hits": 0,
+    "avg_digits": 0.158,
+    "avg_repeat": 0.0508,
+    "avg_tokens": 96.0,
+    "empty": 0,
+    "ran_to_max": 18
+  }
+}

@@ -1,0 +1,11 @@
+vocab=151669 <|im_end|>=151645 <|endoftext|>=151643 chat_format.eos=151645
+decode([151645]) = ''
+train: 835 belge | sonu EOS: 835 (100.00%)
+validation: 100 belge | sonu EOS: 100 (100.00%)
+qa_chat train: 129 belge | sonu EOS: 129
+fraction 0.00: son token EOS 1/1000 (0.1%) | en az bir EOS 111/1000 (11.1%) | boundary 0
+   kategori %: {'coding_programming': 9.5, 'english_other_languages': 21.0, 'mathematics_logic': 4.3, 'qa_chat': 5.8, 'science_technology': 22.2, 'technical_explanations': 14.4, 'turkish_general_knowledge': 22.8}
+fraction 0.25: son token EOS 246/1000 (24.6%) | en az bir EOS 335/1000 (33.5%) | boundary 244
+   kategori %: {'coding_programming': 9.4, 'english_other_languages': 21.4, 'mathematics_logic': 4.3, 'qa_chat': 6.7, 'science_technology': 22.5, 'technical_explanations': 14.3, 'turkish_general_knowledge': 21.4}
+fraction 0.50: son token EOS 475/1000 (47.5%) | en az bir EOS 541/1000 (54.1%) | boundary 475
+   kategori %: {'coding_programming': 9.1, 'english_other_languages': 20.6, 'mathematics_logic': 5.0, 'qa_chat': 6.0, 'science_technology': 23.9, 'technical_explanations': 13.8, 'turkish_general_knowledge': 21.6}

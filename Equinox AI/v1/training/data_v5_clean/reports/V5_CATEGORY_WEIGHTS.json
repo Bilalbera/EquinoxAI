@@ -1,0 +1,89 @@
+{
+  "formula": "weight_i = sqrt(train_token_count_i) / sum(sqrt(train_token_count_j))",
+  "total_train_tokens": 325250,
+  "total_validation_tokens": 35780,
+  "weight_sum": 1.0,
+  "validation_distribution": "natural (weights are train-only)",
+  "categories": {
+    "qa_chat": {
+      "train_tokens": 4159,
+      "validation_tokens": 437,
+      "raw_train_share": 0.012787086856264411,
+      "sqrt_weight": 0.056295599859893936,
+      "normalized_sampling_weight": 0.056295599859893936,
+      "expected_sampling_share": 0.056295599859893936,
+      "train_documents": 87,
+      "validation_documents": 9
+    },
+    "general_knowledge": {
+      "train_tokens": 8456,
+      "validation_tokens": 906,
+      "raw_train_share": 0.02599846272098386,
+      "sqrt_weight": 0.08027170323587787,
+      "normalized_sampling_weight": 0.08027170323587787,
+      "expected_sampling_share": 0.08027170323587787,
+      "train_documents": 225,
+      "validation_documents": 24
+    },
+    "mathematics_logic": {
+      "train_tokens": 263891,
+      "validation_tokens": 29053,
+      "raw_train_share": 0.811348193697156,
+      "sqrt_weight": 0.44842754373591465,
+      "normalized_sampling_weight": 0.44842754373591465,
+      "expected_sampling_share": 0.44842754373591465,
+      "train_documents": 7411,
+      "validation_documents": 823
+    },
+    "coding_programming": {
+      "train_tokens": 12999,
+      "validation_tokens": 1444,
+      "raw_train_share": 0.03996617986164489,
+      "sqrt_weight": 0.09952563629480514,
+      "normalized_sampling_weight": 0.09952563629480514,
+      "expected_sampling_share": 0.09952563629480514,
+      "train_documents": 238,
+      "validation_documents": 26
+    },
+    "science_technology": {
+      "train_tokens": 4853,
+      "validation_tokens": 588,
+      "raw_train_share": 0.014920830130668717,
+      "sqrt_weight": 0.06081141886884706,
+      "normalized_sampling_weight": 0.06081141886884706,
+      "expected_sampling_share": 0.06081141886884706,
+      "train_documents": 117,
+      "validation_documents": 13
+    },
+    "instruction_following": {
+      "train_tokens": 17906,
+      "validation_tokens": 1949,
+      "raw_train_share": 0.05505303612605688,
+      "sqrt_weight": 0.11680980018588245,
+      "normalized_sampling_weight": 0.11680980018588245,
+      "expected_sampling_share": 0.11680980018588245,
+      "train_documents": 361,
+      "validation_documents": 40
+    },
+    "english_translation": {
+      "train_tokens": 9029,
+      "validation_tokens": 949,
+      "raw_train_share": 0.027760184473481938,
+      "sqrt_weight": 0.08294683464654985,
+      "normalized_sampling_weight": 0.08294683464654985,
+      "expected_sampling_share": 0.08294683464654985,
+      "train_documents": 231,
+      "validation_documents": 25
+    },
+    "technical_explanations": {
+      "train_tokens": 3957,
+      "validation_tokens": 454,
+      "raw_train_share": 0.012166026133743275,
+      "sqrt_weight": 0.05491146317222911,
+      "normalized_sampling_weight": 0.05491146317222911,
+      "expected_sampling_share": 0.05491146317222911,
+      "train_documents": 98,
+      "validation_documents": 10
+    }
+  }
+}

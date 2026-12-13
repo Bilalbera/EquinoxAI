@@ -1,0 +1,427 @@
+{
+  "step": 2000,
+  "train_loss_at_milestone": 1.5374965611845255,
+  "overall_validation": {
+    "loss": 5.017494140625,
+    "perplexity": 151.03236334299137,
+    "accuracy": 0.2547,
+    "tokens": 20000,
+    "windows": 20
+  },
+  "per_category_validation": {
+    "turkish_general_knowledge": {
+      "loss": 4.182437524414063,
+      "perplexity": 65.52537842137366,
+      "accuracy": 0.2772,
+      "tokens": 10000,
+      "windows": 10
+    },
+    "coding_programming": {
+      "loss": 6.39631904296875,
+      "perplexity": 599.6337444829944,
+      "accuracy": 0.2067,
+      "tokens": 10000,
+      "windows": 10
+    },
+    "mathematics_logic": {
+      "loss": 4.786305810546875,
+      "perplexity": 119.85777248454667,
+      "accuracy": 0.3183,
+      "tokens": 10000,
+      "windows": 10
+    },
+    "science_technology": {
+      "loss": 4.496351513671875,
+      "perplexity": 89.6893034290836,
+      "accuracy": 0.267,
+      "tokens": 10000,
+      "windows": 10
+    },
+    "qa_chat": {
+      "loss": 4.77849111328125,
+      "perplexity": 118.92477058948472,
+      "accuracy": 0.3159,
+      "tokens": 10000,
+      "windows": 10
+    },
+    "technical_explanations": {
+      "loss": 4.697100927734375,
+      "perplexity": 109.6288892397213,
+      "accuracy": 0.261,
+      "tokens": 10000,
+      "windows": 10
+    },
+    "english_other_languages": {
+      "loss": 6.42188828125,
+      "perplexity": 615.1636200293404,
+      "accuracy": 0.1711,
+      "tokens": 10000,
+      "windows": 10
+    }
+  },
+  "prompt_sensitivity": {
+    "precision": "fp32",
+    "prompts": [
+      {
+        "name": "turkish_capital",
+        "tokens": 18,
+        "logit_std": 1.3765,
+        "entropy": 5.2846,
+        "top1_id": 8755,
+        "top1_text": " Mer",
+        "top5": [
+          " Mer",
+          " Şi",
+          " https",
+          " Gel",
+          " CC"
+        ]
+      },
+      {
+        "name": "water_formula",
+        "tokens": 17,
+        "logit_std": 2.0288,
+        "entropy": 3.006,
+        "top1_id": 472,
+        "top1_text": " H",
+        "top5": [
+          " H",
+          " Y",
+          " U",
+          " Ş",
+          " Bir"
+        ]
+      },
+      {
+        "name": "math_product",
+        "tokens": 17,
+        "logit_std": 1.4689,
+        "entropy": 2.1051,
+        "top1_id": 24917,
+        "top1_text": " Say",
+        "top5": [
+          " Say",
+          " x",
+          " Bir",
+          " İki",
+          " İş"
+        ]
+      },
+      {
+        "name": "python_print",
+        "tokens": 15,
+        "logit_std": 1.9661,
+        "entropy": 2.1067,
+        "top1_id": 84,
+        "top1_text": "u",
+        "top5": [
+          "u",
+          "lu",
+          "l",
+          " b",
+          "unu"
+        ]
+      },
+      {
+        "name": "javascript_definition",
+        "tokens": 10,
+        "logit_std": 1.8429,
+        "entropy": 3.5235,
+        "top1_id": 472,
+        "top1_text": " H",
+        "top5": [
+          " H",
+          " B",
+          " A",
+          " Y",
+          " Ş"
+        ]
+      }
+    ],
+    "cosine_matrix": [
+      [
+        1.0,
+        0.95544,
+        0.942933,
+        0.944318,
+        0.95512
+      ],
+      [
+        0.95544,
+        1.0,
+        0.977539,
+        0.981014,
+        0.986474
+      ],
+      [
+        0.942933,
+        0.977539,
+        1.0,
+        0.973553,
+        0.977058
+      ],
+      [
+        0.944318,
+        0.981014,
+        0.973553,
+        1.0,
+        0.981832
+      ],
+      [
+        0.95512,
+        0.986474,
+        0.977058,
+        0.981832,
+        1.0
+      ]
+    ],
+    "maxdiff_matrix": [
+      [
+        0.0,
+        10.301304,
+        12.584488,
+        14.752048,
+        8.835398
+      ],
+      [
+        10.301304,
+        0.0,
+        12.626328,
+        14.091001,
+        8.650564
+      ],
+      [
+        12.584488,
+        12.626328,
+        0.0,
+        14.838488,
+        9.772585
+      ],
+      [
+        14.752048,
+        14.091001,
+        14.838488,
+        0.0,
+        14.09461
+      ],
+      [
+        8.835398,
+        8.650564,
+        9.772585,
+        14.09461,
+        0.0
+      ]
+    ],
+    "min_offdiag_cosine": 0.942933,
+    "max_offdiag_maxdiff": 14.838488,
+    "mean_offdiag_cosine": 0.967528,
+    "reference_before_k1": {
+      "min_offdiag_cosine": 0.999992,
+      "max_maxdiff": 0.4454
+    }
+  },
+  "deltas": {
+    "windows": 20,
+    "tokens": 20000,
+    "baseline_loss": 5.017494140625,
+    "shuffled_input_loss": 11.653265234375,
+    "shuffle_delta": 6.635771093750001,
+    "zero_embedding_loss": 10.302521435546875,
+    "zero_embedding_delta": 5.285027294921876,
+    "note": "shuffle-delta: giriş sırası bozulunca loss artışı; zero-embedding-delta: token embedding sıfırlanınca loss artışı. Her ikisi de aynı 20 validation penceresinde ölçülür."
+  },
+  "generation": [
+    {
+      "name": "turkish_capital",
+      "category": "qa_chat",
+      "format": "qa_chat diyalog (Name: ...)",
+      "prompt": "Elif: Türkiye'nin başkenti neresidir?\nMehmet:",
+      "completion": " Merkür. Peki dışına peynirde sıvı boyunca susuzluk hissini söyler.\nMehmet: \"Elif: Uyarı boyunca fazla yarın karşısında; öğleden sonra içiyorum.\nMehmet",
+      "expected_any": [
+        "ankara"
+      ],
+      "matched": [],
+      "passed": false
+    },
+    {
+      "name": "water_formula",
+      "category": "qa_chat",
+      "format": "qa_chat diyalog (Name: ...)",
+      "prompt": "Ayla: Suyun kimyasal formülü nedir?\nBurak:",
+      "completion": " Hepsini somut sonuçlar, ilk adım neyorsan bir arada kalite ve uygulama üzerinden çönderebilir. Bütüpheli e-posta nelere ihtiyacı vardır. Bulut yemeğini görünüyor.\nSelin: Zayı da ne",
+      "expected_any": [
+        "h2o",
+        "h₂o"
+      ],
+      "matched": [],
+      "passed": false
+    },
+    {
+      "name": "math_product",
+      "category": "mathematics_logic",
+      "format": "mathematics_logic (Problem N: ... / Çözüm:)",
+      "prompt": "Problem 1: 12 × 8 kaçtır?\nÇözüm:",
+      "completion": " x yerine 3 yazılır: 3 yazılır. 3 yazılır. 1² = 3x = 12. x = 3.\nKontrol: 2 × 5 + 2 = 2.\n\nProblem 5x + 2 = ",
+      "expected_any": [
+        "96"
+      ],
+      "matched": [],
+      "passed": false
+    },
+    {
+      "name": "python_print",
+      "category": "coding_programming",
+      "format": "coding_programming düz metin",
+      "prompt": "Python'da ekrana yazı yazdırmak için kullanılan komut",
+      "completion": "u yapılmıştır.\n\nProblem 1: Dik dizisinin bir dizisinin 3. terimi nedir?\nÇözüm: Terimler kare sayılardır: 3! = 10'dür. aₙ = a₁ + r^(",
+      "expected_any": [
+        "print"
+      ],
+      "matched": [],
+      "passed": false
+    },
+    {
+      "name": "javascript_definition",
+      "category": "qa_chat",
+      "format": "qa_chat diyalog (Name: ...)",
+      "prompt": "Deniz: JavaScript nedir?\nSelin:",
+      "completion": " Hacim = neleri, toplamleri de anahtarıyla dikkat etmek etmek iyi bir plan olur. Uzunluğu genelde tutar. Ama bunu daha etkilerdi.\nDeniz: Bu akşam için sıcak ve h",
+      "expected_any": [
+        "program"
+      ],
+      "matched": [],
+      "passed": false
+    }
+  ],
+  "generation_summary": {
+    "passed": 0,
+    "failed": 5,
+    "skipped": 0
+  },
+  "finite": true,
+  "cuda_memory": {
+    "allocated_gb": 0.372,
+    "reserved_gb": 2.57,
+    "max_allocated_gb": 1.785,
+    "max_reserved_gb": 2.57
+  },
+  "prompt_format_note": "Promptlar korpustaki gerçek formatlardan alınmıştır: qa_chat diyalogları 'Ad: ...', matematik 'Problem N: ...' / 'Çözüm:', düz metin cümle başlangıçları. Korpusta 'Soru:', 'Cevap:' veya 'EquinoxAI:' geçmez.",
+  "checkpoints": {
+    "best": {
+      "path": "training\\checkpoints\\equinoxai_k1_best.pt",
+      "exists": true,
+      "size_mb": 1105.3,
+      "sha256": "899227ead55acb9201218a9fe844937f7896c703424b510537d59f797590c941",
+      "step": 1000,
+      "keys": [
+        "bad_evals",
+        "best_val_loss",
+        "config",
+        "last_val_loss",
+        "model",
+        "optimizer",
+        "optimizer_step",
+        "rng",
+        "scaler",
+        "scheduler",
+        "scheduler_total_steps",
+        "step"
+      ],
+      "model_parameters": 96569856,
+      "all_weights_finite": true,
+      "has_optimizer": true,
+      "has_scheduler": true,
+      "scheduler_total_steps": 10000,
+      "rng_streams": [
+        "cuda",
+        "dataset_train",
+        "dataset_validation",
+        "python",
+        "torch"
+      ],
+      "saved_config": {
+        "vocab_size": 151669,
+        "d_model": 512,
+        "n_layers": 6,
+        "n_heads": 8,
+        "ffn_dim": 2048,
+        "max_seq_len": 1000,
+        "dropout": 0.1,
+        "tie_embeddings": true,
+        "batch_size": 2,
+        "grad_accum_steps": 8
+      }
+    },
+    "final": {
+      "path": "training\\checkpoints\\equinoxai_k1_2000.pt",
+      "exists": true,
+      "size_mb": 1105.3,
+      "sha256": "237366a32a95464cec83db90f3b17b3a9840d1cd9c5142f0e77393deccd019e7",
+      "step": 2000,
+      "keys": [
+        "bad_evals",
+        "best_val_loss",
+        "config",
+        "last_val_loss",
+        "model",
+        "optimizer",
+        "optimizer_step",
+        "rng",
+        "scaler",
+        "scheduler",
+        "scheduler_total_steps",
+        "step"
+      ],
+      "model_parameters": 96569856,
+      "all_weights_finite": true,
+      "has_optimizer": true,
+      "has_scheduler": true,
+      "scheduler_total_steps": 10000,
+      "rng_streams": [
+        "cuda",
+        "dataset_train",
+        "dataset_validation",
+        "python",
+        "torch"
+      ],
+      "saved_config": {
+        "vocab_size": 151669,
+        "d_model": 512,
+        "n_layers": 6,
+        "n_heads": 8,
+        "ffn_dim": 2048,
+        "max_seq_len": 1000,
+        "dropout": 0.1,
+        "tie_embeddings": true,
+        "batch_size": 2,
+        "grad_accum_steps": 8
+      }
+    }
+  },
+  "checkpoint": "training/checkpoints/equinoxai_k1_2000.pt",
+  "comparison": {
+    "previous": {
+      "step": 1000,
+      "val_loss": 7.4918433349609375,
+      "perplexity": 1793.354800510455,
+      "accuracy": 0.02095,
+      "first_generation_completion": "0 ve of.1ı,, to  = 09ı:\n the)k.ı = ve7ı k ofir:1an2 the in (.334 ol,, in. in10.ını bir ve to =.,i ve:",
+      "note": "K1 öncesi 1000 adımlık koşu (ölçeklemesiz embedding)."
+    },
+    "current": {
+      "step": 2000,
+      "val_loss": 5.017494140625,
+      "perplexity": 151.03236334299137,
+      "accuracy": 0.2547
+    },
+    "val_loss_change": -2.4743491943359377,
+    "current_first_completion": " Merkür. Peki dışına peynirde sıvı boyunca susuzluk hissini söyler.\nMehmet: \"Elif: Uyarı boyunca fazla yarın karşısında; öğleden sonra içiyorum.\nMehmet"
+  },
+  "run_summary": {
+    "steps": 2000,
+    "avg_train_loss_last_100": 1.903734,
+    "elapsed_seconds": 2283.6,
+    "tokens_processed": 32000000
+  },
+  "reevaluation_note": "Delta ölçümü düzeltilmiş hook sırası ile yeniden çalıştırıldı; model yeniden eğitilmedi, yalnızca değerlendirme tekrarlandı."
+}

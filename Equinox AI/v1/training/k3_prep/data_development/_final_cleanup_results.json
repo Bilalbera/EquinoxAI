@@ -1,0 +1,72 @@
+{
+  "protected": {
+    "files_checked": 65,
+    "changed": [],
+    "missing": [],
+    "cache_before": 9173,
+    "cache_after": 9173
+  },
+  "k3_split": {
+    "train_documents": 144,
+    "train_tokens": 19668,
+    "validation_documents": 16,
+    "validation_tokens": 2182,
+    "validation_excluded_from_weights": true
+  },
+  "config_weights": {
+    "turkish_general_knowledge": 0.220928,
+    "coding_programming": 0.105638,
+    "mathematics_logic": 0.040842,
+    "science_technology": 0.204616,
+    "qa_chat": 0.075106,
+    "technical_explanations": 0.135389,
+    "english_other_languages": 0.217481
+  },
+  "config_weights_sum": 1.0,
+  "baseline_entries": 22,
+  "v2_baseline_entries": {
+    "training/checkpoints/equinoxai_k1_v2.pt": "3d138ca01064d327f2554e0a323c41bec19272271a9da663b85afa51a0f6e237",
+    "training/checkpoints/equinoxai_k1_v2_best.pt": "1d0df096fad4ed303b7a90950af234bc6bd26ffed3fe682d7ad678dc5357c0d7",
+    "training/checkpoints/equinoxai_k2_v2.pt": "3cd45e1693875c8645f6e1c9870f34537551cb9f8c67b65ceef8740196d81a22",
+    "training/checkpoints/equinoxai_k2_v2_best.pt": "6255c79aefd684d345d25df4025899a0afef0a3731e444f1f23fb2078f505bb0"
+  },
+  "checkpoint_set_matches_baseline": true,
+  "test_results": {
+    "test_k2_readiness.py": {
+      "passed": 23,
+      "total": 23
+    },
+    "test_release_gate.py": {
+      "passed": 25,
+      "total": 25
+    },
+    "test_dataset_quality.py": {
+      "passed": 27,
+      "total": 27
+    },
+    "test_p1_masking.py": {
+      "passed": 20,
+      "total": 20
+    },
+    "test_cache_identity.py": {
+      "passed": 10,
+      "total": 10
+    },
+    "test_k3_warning_resolution.py": {
+      "passed": 23,
+      "total": 23
+    },
+    "test_k3_chat_pipeline.py": {
+      "passed": 47,
+      "total": 47
+    },
+    "test_target_dataset.py": {
+      "passed": 8,
+      "total": 8
+    }
+  },
+  "test_results_total": {
+    "passed": 183,
+    "total": 183
+  }
+}

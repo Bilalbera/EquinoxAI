@@ -1,0 +1,84 @@
+{
+  "manifest": "C:\\Users\\musab\\OneDrive\\Belgeler\\VisualStudioCode\\EquinoxAI\\Equinox AI\\v1\\training\\dataset_core.json",
+  "cache_id": "c793ade1bde3e28a",
+  "total_train_documents": 1202,
+  "total_validation_documents": 139,
+  "total_train_tokens": 1352579,
+  "total_validation_tokens": 171964,
+  "per_category": {
+    "turkish_general_knowledge": {
+      "train_documents": 182,
+      "validation_documents": 20,
+      "train_tokens": 374240,
+      "validation_tokens": 45927,
+      "train_supervised_tokens": 374240,
+      "assistant_token_ratio": 1.0,
+      "validation_assistant_token_ratio": 1.0
+    },
+    "coding_programming": {
+      "train_documents": 85,
+      "validation_documents": 10,
+      "train_tokens": 88900,
+      "validation_tokens": 12145,
+      "train_supervised_tokens": 87692,
+      "assistant_token_ratio": 0.9864,
+      "validation_assistant_token_ratio": 0.9904
+    },
+    "mathematics_logic": {
+      "train_documents": 82,
+      "validation_documents": 9,
+      "train_tokens": 16224,
+      "validation_tokens": 2027,
+      "train_supervised_tokens": 14488,
+      "assistant_token_ratio": 0.893,
+      "validation_assistant_token_ratio": 0.9107
+    },
+    "science_technology": {
+      "train_documents": 162,
+      "validation_documents": 22,
+      "train_tokens": 321021,
+      "validation_tokens": 43888,
+      "train_supervised_tokens": 321021,
+      "assistant_token_ratio": 1.0,
+      "validation_assistant_token_ratio": 1.0
+    },
+    "qa_chat": {
+      "train_documents": 367,
+      "validation_documents": 37,
+      "train_tokens": 48134,
+      "validation_tokens": 5115,
+      "train_supervised_tokens": 32297,
+      "assistant_token_ratio": 0.671,
+      "validation_assistant_token_ratio": 0.697
+    },
+    "technical_explanations": {
+      "train_documents": 91,
+      "validation_documents": 16,
+      "train_tokens": 141404,
+      "validation_tokens": 23704,
+      "train_supervised_tokens": 141169,
+      "assistant_token_ratio": 0.9983,
+      "validation_assistant_token_ratio": 0.9994
+    },
+    "english_other_languages": {
+      "train_documents": 233,
+      "validation_documents": 25,
+      "train_tokens": 362656,
+      "validation_tokens": 39158,
+      "train_supervised_tokens": 362656,
+      "assistant_token_ratio": 1.0,
+      "validation_assistant_token_ratio": 1.0
+    }
+  },
+  "sqrt_token_weights": {
+    "turkish_general_knowledge": 0.218365,
+    "coding_programming": 0.106429,
+    "mathematics_logic": 0.045466,
+    "science_technology": 0.202243,
+    "qa_chat": 0.078313,
+    "technical_explanations": 0.134226,
+    "english_other_languages": 0.214958
+  },
+  "sqrt_token_weights_sum": 1.0,
+  "categories_without_validation": []
+}

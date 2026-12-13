@@ -1,0 +1,386 @@
+
+=== general ===
+[turkish_general_knowledge 1/50] Türkiye
+[turkish_general_knowledge 2/50] İstanbul
+[turkish_general_knowledge 3/50] Ankara
+[turkish_general_knowledge 4/50] İzmir
+[turkish_general_knowledge 5/50] Osmanlı İmparatorluğu
+[turkish_general_knowledge 6/50] Türkiye tarihi
+[turkish_general_knowledge 7/50] Türk edebiyatı
+[turkish_general_knowledge 8/50] Türk dili
+[turkish_general_knowledge 9/50] Türk mutfağı
+[turkish_general_knowledge 10/50] Türk müziği
+[turkish_general_knowledge 11/50] Karadeniz Bölgesi
+    HTTP 429; 19.0s bekleniyor (deneme 1/6)
+[turkish_general_knowledge 12/50] Ege Bölgesi
+[turkish_general_knowledge 13/50] Akdeniz Bölgesi
+[turkish_general_knowledge 14/50] İç Anadolu Bölgesi
+[turkish_general_knowledge 15/50] Doğu Anadolu Bölgesi
+[turkish_general_knowledge 16/50] Güneydoğu Anadolu Bölgesi
+[turkish_general_knowledge 17/50] Marmara Bölgesi
+[turkish_general_knowledge 18/50] Kapadokya
+[turkish_general_knowledge 19/50] Pamukkale
+[turkish_general_knowledge 20/50] Ayasofya
+[turkish_general_knowledge 21/50] Topkapı Sarayı
+    HTTP 429; 52.0s bekleniyor (deneme 1/6)
+
+=== general ===
+[turkish_general_knowledge 21/50] Topkapı Sarayı
+[turkish_general_knowledge 22/50] Efes
+[turkish_general_knowledge 23/50] Nemrut Dağı
+[turkish_general_knowledge 24/50] Türkiye ekonomisi
+[turkish_general_knowledge 25/50] Türkiye'de turizm
+[turkish_general_knowledge 26/50] Türkiye'de eğitim
+[turkish_general_knowledge 27/50] Türk sineması
+[turkish_general_knowledge 28/50] Nasreddin Hoca
+[turkish_general_knowledge 29/50] Yunus Emre
+[turkish_general_knowledge 30/50] Mevlânâ Celâleddîn-i Rûmî
+[turkish_general_knowledge 31/50] Orhan Pamuk
+    HTTP 429; 52.0s bekleniyor (deneme 1/6)
+[turkish_general_knowledge 32/50] Yaşar Kemal
+[turkish_general_knowledge 33/50] Barış Manço
+[turkish_general_knowledge 34/50] Türk halk müziği
+[turkish_general_knowledge 35/50] Türk sanat müziği
+[turkish_general_knowledge 36/50] Türkiye'de spor
+[turkish_general_knowledge 37/50] Türkiye millî futbol takımı
+[turkish_general_knowledge 38/50] Geleneksel Türk tiyatrosu
+    atlandı: sayfa yok veya çok kısa
+[turkish_general_knowledge 39/50] Türk mimarisi
+    atlandı: sayfa yok veya çok kısa
+[turkish_general_knowledge 40/50] Türkiye'de ulaşım
+[turkish_general_knowledge 41/50] Türkiye'de tarım
+    HTTP 429; 52.0s bekleniyor (deneme 1/6)
+[turkish_general_knowledge 42/50] Boğaziçi
+[turkish_general_knowledge 43/50] Çanakkale Savaşı
+[turkish_general_knowledge 44/50] Kurtuluş Savaşı
+[turkish_general_knowledge 45/50] Türkiye Büyük Millet Meclisi
+[turkish_general_knowledge 46/50] Anadolu
+[turkish_general_knowledge 47/50] Trakya
+[turkish_general_knowledge 48/50] Türk kahvesi
+[turkish_general_knowledge 49/50] Karagöz ve Hacivat
+[turkish_general_knowledge 50/50] Türkiye'de nüfus
+    atlandı: sayfa yok veya çok kısa
+    sonuç: {'category': 'turkish_general_knowledge', 'added_topics': 27, 'skipped': 20, 'failed': 3}
+
+=== science ===
+[science_technology 1/40] Fizik
+    HTTP 429; 51.0s bekleniyor (deneme 1/6)
+[science_technology 2/40] Kuantum mekaniği
+[science_technology 3/40] Görelilik teorisi
+[science_technology 4/40] Termodinamik
+[science_technology 5/40] Elektromanyetizma
+[science_technology 6/40] Kimya
+[science_technology 7/40] Periyodik tablo
+[science_technology 8/40] Organik kimya
+[science_technology 9/40] Biyoloji
+[science_technology 10/40] Hücre
+[science_technology 11/40] DNA
+    HTTP 429; 51.0s bekleniyor (deneme 1/6)
+[science_technology 12/40] Evrim
+[science_technology 13/40] Ekoloji
+[science_technology 14/40] İklim değişikliği
+[science_technology 15/40] Astronomi
+[science_technology 16/40] Güneş Sistemi
+[science_technology 17/40] Kara delik
+[science_technology 18/40] Büyük Patlama
+[science_technology 19/40] Tıp
+[science_technology 20/40] Aşı
+[science_technology 21/40] Antibiyotik
+    HTTP 429; 51.0s bekleniyor (deneme 1/6)
+[science_technology 22/40] Genetik
+[science_technology 23/40] Nörobilim
+[science_technology 24/40] Fotosentez
+[science_technology 25/40] Virüs
+[science_technology 26/40] Bakteri
+[science_technology 27/40] İnsan genomu
+[science_technology 28/40] Yenilenebilir enerji
+[science_technology 29/40] Nükleer enerji
+[science_technology 30/40] Elektrik
+[science_technology 31/40] Lazer
+    HTTP 429; 51.0s bekleniyor (deneme 1/6)
+[science_technology 32/40] Süper iletkenlik
+[science_technology 33/40] Nanoteknoloji
+[science_technology 34/40] Malzeme bilimi
+[science_technology 35/40] Oşinografi
+[science_technology 36/40] Jeoloji
+[science_technology 37/40] Deprem
+[science_technology 38/40] Yanardağ
+[science_technology 39/40] Atmosfer
+[science_technology 40/40] Biyoçeşitlilik
+    sonuç: {'category': 'science_technology', 'added_topics': 40, 'skipped': 0, 'failed': 0}
+
+=== technical ===
+[technical_explanations 1/40] Yapay zekâ
+    HTTP 429; 51.0s bekleniyor (deneme 1/6)
+[technical_explanations 2/40] Makine öğrenmesi
+[technical_explanations 3/40] Derin öğrenme
+[technical_explanations 4/40] Doğal dil işleme
+[technical_explanations 5/40] İnternet
+[technical_explanations 6/40] World Wide Web
+[technical_explanations 7/40] HTTP
+[technical_explanations 8/40] DNS
+[technical_explanations 9/40] TCP/IP
+[technical_explanations 10/40] TLS
+[technical_explanations 11/40] Kriptografi
+    HTTP 429; 52.0s bekleniyor (deneme 1/6)
+[technical_explanations 12/40] Açık anahtarlı şifreleme
+[technical_explanations 13/40] Veritabanı
+[technical_explanations 14/40] SQL
+[technical_explanations 15/40] NoSQL
+[technical_explanations 16/40] İşletim sistemi
+[technical_explanations 17/40] Linux
+[technical_explanations 18/40] İşlemci
+[technical_explanations 19/40] RAM
+[technical_explanations 20/40] SSD
+[technical_explanations 21/40] Derleyici
+    HTTP 429; 52.0s bekleniyor (deneme 1/6)
+[technical_explanations 22/40] Yorumlayıcı
+[technical_explanations 23/40] Programlama dili
+[technical_explanations 24/40] Nesne yönelimli programlama
+[technical_explanations 25/40] Algoritma
+[technical_explanations 26/40] Veri yapısı
+[technical_explanations 27/40] Sürüm kontrolü
+    atlandı: sayfa yok veya çok kısa
+[technical_explanations 28/40] Git
+    atlandı: sayfa yok veya çok kısa
+[technical_explanations 29/40] Bulut bilişim
+[technical_explanations 30/40] Sanallaştırma
+[technical_explanations 31/40] Docker
+    HTTP 429; 52.0s bekleniyor (deneme 1/6)
+[technical_explanations 32/40] Uygulama programlama arayüzü
+[technical_explanations 33/40] Mikroservis
+    atlandı: sayfa yok veya çok kısa
+[technical_explanations 34/40] Blok zinciri
+[technical_explanations 35/40] Büyük veri
+[technical_explanations 36/40] Bilgisayar ağı
+[technical_explanations 37/40] Ağ topolojisi
+[technical_explanations 38/40] Önbellek
+[technical_explanations 39/40] Elektronik imza
+[technical_explanations 40/40] Vekil sunucu
+    sonuç: {'category': 'technical_explanations', 'added_topics': 37, 'skipped': 0, 'failed': 3}
+
+=== english ===
+[english_other_languages 1/30] English language
+    HTTP 429; 50.0s bekleniyor (deneme 1/6)
+[english_other_languages 2/30] English grammar
+[english_other_languages 3/30] English literature
+[english_other_languages 4/30] William Shakespeare
+[english_other_languages 5/30] Linguistics
+[english_other_languages 6/30] Phonetics
+[english_other_languages 7/30] Syntax
+[english_other_languages 8/30] Semantics
+[english_other_languages 9/30] Translation
+[english_other_languages 10/30] Second-language acquisition
+[english_other_languages 11/30] History of England
+    HTTP 429; 47.0s bekleniyor (deneme 1/6)
+[english_other_languages 12/30] Culture of the United Kingdom
+[english_other_languages 13/30] American literature
+[english_other_languages 14/30] Mark Twain
+[english_other_languages 15/30] Jane Austen
+[english_other_languages 16/30] Charles Dickens
+[english_other_languages 17/30] World War II
+[english_other_languages 18/30] French language
+[english_other_languages 19/30] German language
+[english_other_languages 20/30] Spanish language
+[english_other_languages 21/30] Japanese language
+    HTTP 429; 50.0s bekleniyor (deneme 1/6)
+[english_other_languages 22/30] Arabic
+[english_other_languages 23/30] Russian language
+[english_other_languages 24/30] Language family
+[english_other_languages 25/30] Indo-European languages
+[english_other_languages 26/30] Writing system
+[english_other_languages 27/30] Latin
+[english_other_languages 28/30] Greek language
+[english_other_languages 29/30] Ottoman Turkish
+[english_other_languages 30/30] Turkish language
+    sonuç: {'category': 'english_other_languages', 'added_topics': 30, 'skipped': 0, 'failed': 0}
+
+=== coding ===
+[coding_programming 1/10] Python'e giriş ve gayri resmî anlatım
+[coding_programming 2/10] Kontrol akışı araçları
+[coding_programming 3/10] Veri yapıları
+[coding_programming 4/10] Girdi ve çıktı
+[coding_programming 5/10] Hatalar ve istisnalar
+[coding_programming 6/10] Sınıflar
+[coding_programming 7/10] Sanal ortamlar ve paketler
+[coding_programming 8/10] Standart kütüphane turu: ikinci bölüm
+[coding_programming 9/10] Kayan nokta aritmetiği: sorunlar ve sınırlar
+[coding_programming 10/10] Sonraki adımlar
+    sonuç: {'category': 'coding_programming', 'added_topics': 10, 'skipped': 0, 'failed': 0}
+
+[
+  {
+    "category": "turkish_general_knowledge",
+    "added_topics": 27,
+    "skipped": 20,
+    "failed": 3
+  },
+  {
+    "category": "science_technology",
+    "added_topics": 40,
+    "skipped": 0,
+    "failed": 0
+  },
+  {
+    "category": "technical_explanations",
+    "added_topics": 37,
+    "skipped": 0,
+    "failed": 3
+  },
+  {
+    "category": "english_other_languages",
+    "added_topics": 30,
+    "skipped": 0,
+    "failed": 0
+  },
+  {
+    "category": "coding_programming",
+    "added_topics": 10,
+    "skipped": 0,
+    "failed": 0
+  }
+]
+
+=== general ===
+[turkish_general_knowledge 38/50] Geleneksel Türk tiyatrosu
+[turkish_general_knowledge 39/50] Türk mimarisi
+[turkish_general_knowledge 50/50] Türkiye'de nüfus
+    sonuç: {'category': 'turkish_general_knowledge', 'added_topics': 3, 'skipped': 47, 'failed': 0}
+
+=== technical ===
+[technical_explanations 27/40] Sürüm kontrolü
+    atlandı: sayfa yok veya çok kısa
+[technical_explanations 28/40] Git
+[technical_explanations 33/40] Mikroservis
+    atlandı: sayfa yok veya çok kısa
+    sonuç: {'category': 'technical_explanations', 'added_topics': 1, 'skipped': 37, 'failed': 2}
+
+[
+  {
+    "category": "turkish_general_knowledge",
+    "added_topics": 3,
+    "skipped": 47,
+    "failed": 0
+  },
+  {
+    "category": "technical_explanations",
+    "added_topics": 1,
+    "skipped": 37,
+    "failed": 2
+  }
+]
+
+=== general ===
+[turkish_general_knowledge 8/50] Türk dili
+[turkish_general_knowledge 42/50] Boğaziçi
+    sonuç: {'category': 'turkish_general_knowledge', 'added_topics': 2, 'skipped': 48, 'failed': 0}
+
+=== science ===
+[science_technology 35/40] Oşinografi
+    sonuç: {'category': 'science_technology', 'added_topics': 1, 'skipped': 39, 'failed': 0}
+
+=== technical ===
+[technical_explanations 18/40] İşlemci
+[technical_explanations 22/40] Yorumlayıcı
+[technical_explanations 23/40] Programlama dili
+[technical_explanations 27/40] Sürüm kontrolü
+    atlandı: sayfa yok veya çok kısa
+[technical_explanations 32/40] Uygulama programlama arayüzü
+[technical_explanations 33/40] Mikroservis
+    atlandı: sayfa yok veya çok kısa
+    sonuç: {'category': 'technical_explanations', 'added_topics': 4, 'skipped': 34, 'failed': 2}
+
+=== english ===
+    sonuç: {'category': 'english_other_languages', 'added_topics': 0, 'skipped': 30, 'failed': 0}
+
+=== coding ===
+    sonuç: {'category': 'coding_programming', 'added_topics': 0, 'skipped': 10, 'failed': 0}
+
+[
+  {
+    "category": "turkish_general_knowledge",
+    "added_topics": 2,
+    "skipped": 48,
+    "failed": 0
+  },
+  {
+    "category": "science_technology",
+    "added_topics": 1,
+    "skipped": 39,
+    "failed": 0
+  },
+  {
+    "category": "technical_explanations",
+    "added_topics": 4,
+    "skipped": 34,
+    "failed": 2
+  },
+  {
+    "category": "english_other_languages",
+    "added_topics": 0,
+    "skipped": 30,
+    "failed": 0
+  },
+  {
+    "category": "coding_programming",
+    "added_topics": 0,
+    "skipped": 10,
+    "failed": 0
+  }
+]
+
+=== general ===
+[turkish_general_knowledge 8/50] Türk dili
+[turkish_general_knowledge 42/50] Boğaziçi
+    sonuç: {'category': 'turkish_general_knowledge', 'added_topics': 2, 'skipped': 48, 'failed': 0}
+
+=== technical ===
+[technical_explanations 18/40] İşlemci
+[technical_explanations 22/40] Yorumlayıcı
+[technical_explanations 23/40] Programlama dili
+[technical_explanations 27/40] Sürüm kontrolü
+    atlandı: sayfa yok veya çok kısa
+[technical_explanations 32/40] Uygulama programlama arayüzü
+[technical_explanations 33/40] Mikroservis
+    atlandı: sayfa yok veya çok kısa
+    sonuç: {'category': 'technical_explanations', 'added_topics': 4, 'skipped': 34, 'failed': 2}
+
+[
+  {
+    "category": "turkish_general_knowledge",
+    "added_topics": 2,
+    "skipped": 48,
+    "failed": 0
+  },
+  {
+    "category": "technical_explanations",
+    "added_topics": 4,
+    "skipped": 34,
+    "failed": 2
+  }
+]
+
+=== general ===
+    sonuç: {'category': 'turkish_general_knowledge', 'added_topics': 0, 'skipped': 50, 'failed': 0}
+
+=== technical ===
+[technical_explanations 27/40] Sürüm kontrolü
+    atlandı: sayfa yok veya çok kısa
+[technical_explanations 33/40] Mikroservis
+    atlandı: sayfa yok veya çok kısa
+    sonuç: {'category': 'technical_explanations', 'added_topics': 0, 'skipped': 38, 'failed': 2}
+
+[
+  {
+    "category": "turkish_general_knowledge",
+    "added_topics": 0,
+    "skipped": 50,
+    "failed": 0
+  },
+  {
+    "category": "technical_explanations",
+    "added_topics": 0,
+    "skipped": 38,
+    "failed": 2
+  }
+]

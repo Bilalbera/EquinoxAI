@@ -1,0 +1,47 @@
+C:\Users\musab\OneDrive\Belgeler\VisualStudioCode\EquinoxAI\Equinox AI\v1\training\train_chunks.py:86: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  scheduler.step()
+=== CHUNK TRAIN ===
+source: latest chunk checkpoint (step 1100)
+start_step=1100 target=10000 chunk=100
+batch=2 grad_accum=8 amp=bf16
+step 1101/10000 loss 3.7263 grad 0.6015 lr 0.00007763 t 1.94s gpu 3.10GB
+step 1110/10000 loss 3.7354 grad 0.5738 lr 0.00007759 t 1.45s gpu 3.10GB
+step 1120/10000 loss 3.0751 grad 0.5939 lr 0.00007755 t 1.53s gpu 3.10GB
+step 1130/10000 loss 3.4938 grad 0.5888 lr 0.00007751 t 1.70s gpu 3.10GB
+step 1140/10000 loss 3.2911 grad 0.6479 lr 0.00007746 t 1.64s gpu 3.10GB
+step 1150/10000 loss 2.8984 grad 0.5010 lr 0.00007742 t 1.73s gpu 3.10GB
+step 1160/10000 loss 2.8025 grad 0.5895 lr 0.00007737 t 1.57s gpu 3.10GB
+step 1170/10000 loss 2.9875 grad 0.6147 lr 0.00007733 t 1.69s gpu 3.10GB
+step 1180/10000 loss 2.9202 grad 0.7354 lr 0.00007728 t 1.88s gpu 3.10GB
+step 1190/10000 loss 3.0327 grad 0.6590 lr 0.00007724 t 1.68s gpu 3.10GB
+step 1200/10000 loss 2.7986 grad 0.6585 lr 0.00007719 t 1.76s gpu 3.10GB
+chunk done: step 1200, saved chunk_01200.pt, 173.2s
+C:\Users\musab\OneDrive\Belgeler\VisualStudioCode\EquinoxAI\Equinox AI\v1\training\train_chunks.py:86: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  scheduler.step()
+=== CHUNK TRAIN ===
+source: latest chunk checkpoint (step 1200)
+start_step=1200 target=10000 chunk=100
+batch=2 grad_accum=8 amp=bf16
+step 1201/10000 loss 2.8292 grad 0.6788 lr 0.00007719 t 2.38s gpu 3.10GB
+step 1210/10000 loss 2.8910 grad 0.5695 lr 0.00007714 t 1.83s gpu 3.10GB
+step 1220/10000 loss 2.3956 grad 0.5718 lr 0.00007710 t 1.79s gpu 3.10GB
+step 1230/10000 loss 2.7567 grad 0.5908 lr 0.00007705 t 1.80s gpu 3.10GB
+step 1240/10000 loss 2.6273 grad 0.6778 lr 0.00007700 t 1.81s gpu 3.10GB
+step 1250/10000 loss 2.3156 grad 0.6014 lr 0.00007696 t 1.56s gpu 3.10GB
+step 1260/10000 loss 2.2905 grad 0.5585 lr 0.00007691 t 1.80s gpu 3.10GB
+step 1270/10000 loss 2.4165 grad 0.5191 lr 0.00007686 t 1.41s gpu 3.10GB
+step 1280/10000 loss 2.3665 grad 0.6624 lr 0.00007681 t 1.50s gpu 3.10GB
+step 1290/10000 loss 2.5429 grad 0.5835 lr 0.00007676 t 2.30s gpu 3.10GB
+step 1300/10000 loss 2.3151 grad 0.5944 lr 0.00007671 t 2.39s gpu 3.10GB
+chunk done: step 1300, saved chunk_01300.pt, 181.4s
+C:\Users\musab\OneDrive\Belgeler\VisualStudioCode\EquinoxAI\Equinox AI\v1\training\train_chunks.py:86: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  scheduler.step()
+=== CHUNK TRAIN ===
+source: latest chunk checkpoint (step 1300)
+start_step=1300 target=10000 chunk=100
+batch=2 grad_accum=8 amp=bf16
+step 1301/10000 loss 2.3702 grad 0.6634 lr 0.00007671 t 3.14s gpu 3.10GB
+step 1310/10000 loss 2.4156 grad 0.6067 lr 0.00007666 t 2.64s gpu 3.10GB
+step 1320/10000 loss 2.0270 grad 0.5513 lr 0.00007661 t 2.00s gpu 3.10GB
+step 1330/10000 loss 2.3155 grad 0.6186 lr 0.00007656 t 10.27s gpu 3.10GB
+step 1340/10000 loss 2.2195 grad 0.6008 lr 0.00007651 t 7.53s gpu 3.10GB

@@ -1,0 +1,79 @@
+{
+  "train_docs": 8074,
+  "val_docs": 953,
+  "math_docs": 6324,
+  "instruction_docs": 1804,
+  "checks": [
+    {
+      "check": "JSONL/schema/encoding",
+      "ok": true,
+      "detail": "9027 belge, 0 sorun"
+    },
+    {
+      "check": "Token sayısı = tokenizer çıktısı",
+      "ok": true,
+      "detail": "0 uyumsuz"
+    },
+    {
+      "check": "Metinde özel token yok",
+      "ok": true,
+      "detail": "0 belge"
+    },
+    {
+      "check": "Train/val kimlik ayrımı",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "Aile (split_group) sızıntısı yok",
+      "ok": true,
+      "detail": "0 ortak aile"
+    },
+    {
+      "check": "Train/val tam metin sızıntısı yok",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "Matematik denklem doğrulaması",
+      "ok": true,
+      "detail": "9125 denklem denetlendi, 0 hatalı"
+    },
+    {
+      "check": "Python kodu yeniden çalıştırma",
+      "ok": true,
+      "detail": "47 kayıt, 0 hatalı, 6 çıktı tahmini atlandı"
+    },
+    {
+      "check": "Talimat cevaplarının yeniden hesabı",
+      "ok": true,
+      "detail": "272 kayıt, 0 hatalı"
+    },
+    {
+      "check": "EOS tur başına ve sonda",
+      "ok": true,
+      "detail": "0 sorun"
+    },
+    {
+      "check": "Cevap sonu noktalama",
+      "ok": true,
+      "detail": "0/9084 cevap noktalama ile bitmiyor"
+    },
+    {
+      "check": "Generation benchmark eğitimde yok",
+      "ok": true,
+      "detail": "0/45 çakışma"
+    },
+    {
+      "check": "Dataset loader",
+      "ok": true,
+      "detail": "train=8074, val=953, geçersiz=0, kısa=9027"
+    },
+    {
+      "check": "Loader split sayıları",
+      "ok": true,
+      "detail": "8074/953 != 8074/953"
+    }
+  ],
+  "all_pass": true
+}

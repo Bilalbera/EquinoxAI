@@ -1,0 +1,1006 @@
+{
+  "generated_by": "training/audit_k2.py",
+  "read_only": true,
+  "category_names": [
+    "turkish_general_knowledge",
+    "coding_programming",
+    "mathematics_logic",
+    "science_technology",
+    "qa_chat",
+    "technical_explanations",
+    "english_other_languages"
+  ],
+  "totals": {
+    "files": 21,
+    "documents": 827,
+    "characters": 5498661,
+    "train_tokens": 1424330,
+    "validation_tokens": 183955,
+    "broken_json_rows": 0,
+    "u_fffd_documents": 0,
+    "mojibake_documents": 0,
+    "empty_documents": 0,
+    "dataset_tokens": 1608285,
+    "validation_percent": 11.44
+  },
+  "per_file": [
+    {
+      "file": "training\\data\\coding_programming\\coding_python_01.jsonl",
+      "documents": 4,
+      "broken": 0
+    },
+    {
+      "file": "training\\data\\coding_programming\\coding_python_02.jsonl",
+      "documents": 4,
+      "broken": 0
+    },
+    {
+      "file": "training\\data\\coding_programming\\coding_python_03.jsonl",
+      "documents": 4,
+      "broken": 0
+    },
+    {
+      "file": "training\\data\\coding_programming\\coding_python_advanced.jsonl",
+      "documents": 27,
+      "broken": 0
+    },
+    {
+      "file": "training\\data\\english_other_languages\\wiki_en_language.jsonl",
+      "documents": 258,
+      "broken": 0
+    },
+    {
+      "file": "training\\data\\mathematics_logic\\math_original_01.jsonl",
+      "documents": 4,
+      "broken": 0
+    },
+    {
+      "file": "training\\data\\mathematics_logic\\math_original_02.jsonl",
+      "documents": 4,
+      "broken": 0
+    },
+    {
+      "file": "training\\data\\mathematics_logic\\math_original_03.jsonl",
+      "documents": 4,
+      "broken": 0
+    },
+    {
+      "file": "training\\data\\mathematics_logic\\math_original_04.jsonl",
+      "documents": 4,
+      "broken": 0
+    },
+    {
+      "file": "training\\data\\mathematics_logic\\math_original_05.jsonl",
+      "documents": 4,
+      "broken": 0
+    },
+    {
+      "file": "training\\data\\qa_chat\\qa_chat_01.jsonl",
+      "documents": 4,
+      "broken": 0
+    },
+    {
+      "file": "training\\data\\qa_chat\\qa_chat_02.jsonl",
+      "documents": 4,
+      "broken": 0
+    },
+    {
+      "file": "training\\data\\qa_chat\\qa_chat_03.jsonl",
+      "documents": 4,
+      "broken": 0
+    },
+    {
+      "file": "training\\data\\qa_chat\\qa_chat_04.jsonl",
+      "documents": 4,
+      "broken": 0
+    },
+    {
+      "file": "training\\data\\qa_chat\\qa_chat_05.jsonl",
+      "documents": 4,
+      "broken": 0
+    },
+    {
+      "file": "training\\data\\qa_chat\\qa_chat_06.jsonl",
+      "documents": 4,
+      "broken": 0
+    },
+    {
+      "file": "training\\data\\qa_chat\\qa_chat_07.jsonl",
+      "documents": 4,
+      "broken": 0
+    },
+    {
+      "file": "training\\data\\qa_chat\\qa_chat_08.jsonl",
+      "documents": 4,
+      "broken": 0
+    },
+    {
+      "file": "training\\data\\science_technology\\wiki_tr_science.jsonl",
+      "documents": 184,
+      "broken": 0
+    },
+    {
+      "file": "training\\data\\technical_explanations\\wiki_tr_technical.jsonl",
+      "documents": 92,
+      "broken": 0
+    },
+    {
+      "file": "training\\data\\turkish_general_knowledge\\wiki_tr_general.jsonl",
+      "documents": 202,
+      "broken": 0
+    }
+  ],
+  "file_stats": [
+    {
+      "category": "coding_programming",
+      "file": "training\\data\\coding_programming\\coding_python_01.jsonl",
+      "documents": 4,
+      "characters": 103989,
+      "char_min": 11563,
+      "char_max": 42134,
+      "char_avg": 25997.2,
+      "empty_documents": 0,
+      "whitespace_only": 0,
+      "paragraphs": 565,
+      "sentences": 674,
+      "u_fffd": 0,
+      "mojibake": 0,
+      "control_chars": 0,
+      "non_turkish_ascii_heavy": 4,
+      "has_metadata_header": 4
+    },
+    {
+      "category": "coding_programming",
+      "file": "training\\data\\coding_programming\\coding_python_02.jsonl",
+      "documents": 4,
+      "characters": 117621,
+      "char_min": 23324,
+      "char_max": 40278,
+      "char_avg": 29405.2,
+      "empty_documents": 0,
+      "whitespace_only": 0,
+      "paragraphs": 516,
+      "sentences": 741,
+      "u_fffd": 0,
+      "mojibake": 0,
+      "control_chars": 0,
+      "non_turkish_ascii_heavy": 4,
+      "has_metadata_header": 4
+    },
+    {
+      "category": "coding_programming",
+      "file": "training\\data\\coding_programming\\coding_python_03.jsonl",
+      "documents": 4,
+      "characters": 68682,
+      "char_min": 14157,
+      "char_max": 20091,
+      "char_avg": 17170.5,
+      "empty_documents": 0,
+      "whitespace_only": 0,
+      "paragraphs": 353,
+      "sentences": 343,
+      "u_fffd": 0,
+      "mojibake": 0,
+      "control_chars": 0,
+      "non_turkish_ascii_heavy": 4,
+      "has_metadata_header": 4
+    },
+    {
+      "category": "coding_programming",
+      "file": "training\\data\\coding_programming\\coding_python_advanced.jsonl",
+      "documents": 27,
+      "characters": 186546,
+      "char_min": 2338,
+      "char_max": 8891,
+      "char_avg": 6909.1,
+      "empty_documents": 0,
+      "whitespace_only": 0,
+      "paragraphs": 1135,
+      "sentences": 1447,
+      "u_fffd": 0,
+      "mojibake": 0,
+      "control_chars": 0,
+      "non_turkish_ascii_heavy": 27,
+      "has_metadata_header": 27
+    },
+    {
+      "category": "english_other_languages",
+      "file": "training\\data\\english_other_languages\\wiki_en_language.jsonl",
+      "documents": 258,
+      "characters": 1805126,
+      "char_min": 2295,
+      "char_max": 9395,
+      "char_avg": 6996.6,
+      "empty_documents": 0,
+      "whitespace_only": 0,
+      "paragraphs": 2432,
+      "sentences": 13173,
+      "u_fffd": 0,
+      "mojibake": 0,
+      "control_chars": 0,
+      "non_turkish_ascii_heavy": 256,
+      "has_metadata_header": 258
+    },
+    {
+      "category": "mathematics_logic",
+      "file": "training\\data\\mathematics_logic\\math_original_01.jsonl",
+      "documents": 4,
+      "characters": 6320,
+      "char_min": 1364,
+      "char_max": 1826,
+      "char_avg": 1580.0,
+      "empty_documents": 0,
+      "whitespace_only": 0,
+      "paragraphs": 37,
+      "sentences": 127,
+      "u_fffd": 0,
+      "mojibake": 0,
+      "control_chars": 0,
+      "non_turkish_ascii_heavy": 0,
+      "has_metadata_header": 4
+    },
+    {
+      "category": "mathematics_logic",
+      "file": "training\\data\\mathematics_logic\\math_original_02.jsonl",
+      "documents": 4,
+      "characters": 6285,
+      "char_min": 1140,
+      "char_max": 1872,
+      "char_avg": 1571.2,
+      "empty_documents": 0,
+      "whitespace_only": 0,
+      "paragraphs": 40,
+      "sentences": 125,
+      "u_fffd": 0,
+      "mojibake": 0,
+      "control_chars": 0,
+      "non_turkish_ascii_heavy": 0,
+      "has_metadata_header": 4
+    },
+    {
+      "category": "mathematics_logic",
+      "file": "training\\data\\mathematics_logic\\math_original_03.jsonl",
+      "documents": 4,
+      "characters": 6598,
+      "char_min": 1489,
+      "char_max": 1994,
+      "char_avg": 1649.5,
+      "empty_documents": 0,
+      "whitespace_only": 0,
+      "paragraphs": 40,
+      "sentences": 124,
+      "u_fffd": 0,
+      "mojibake": 0,
+      "control_chars": 0,
+      "non_turkish_ascii_heavy": 0,
+      "has_metadata_header": 4
+    },
+    {
+      "category": "mathematics_logic",
+      "file": "training\\data\\mathematics_logic\\math_original_04.jsonl",
+      "documents": 4,
+      "characters": 7339,
+      "char_min": 1726,
+      "char_max": 2039,
+      "char_avg": 1834.8,
+      "empty_documents": 0,
+      "whitespace_only": 0,
+      "paragraphs": 31,
+      "sentences": 122,
+      "u_fffd": 0,
+      "mojibake": 0,
+      "control_chars": 0,
+      "non_turkish_ascii_heavy": 0,
+      "has_metadata_header": 4
+    },
+    {
+      "category": "mathematics_logic",
+      "file": "training\\data\\mathematics_logic\\math_original_05.jsonl",
+      "documents": 4,
+      "characters": 7932,
+      "char_min": 1889,
+      "char_max": 2084,
+      "char_avg": 1983.0,
+      "empty_documents": 0,
+      "whitespace_only": 0,
+      "paragraphs": 32,
+      "sentences": 128,
+      "u_fffd": 0,
+      "mojibake": 0,
+      "control_chars": 0,
+      "non_turkish_ascii_heavy": 0,
+      "has_metadata_header": 4
+    },
+    {
+      "category": "qa_chat",
+      "file": "training\\data\\qa_chat\\qa_chat_01.jsonl",
+      "documents": 4,
+      "characters": 7049,
+      "char_min": 1572,
+      "char_max": 1922,
+      "char_avg": 1762.2,
+      "empty_documents": 0,
+      "whitespace_only": 0,
+      "paragraphs": 8,
+      "sentences": 171,
+      "u_fffd": 0,
+      "mojibake": 0,
+      "control_chars": 0,
+      "non_turkish_ascii_heavy": 0,
+      "has_metadata_header": 4
+    },
+    {
+      "category": "qa_chat",
+      "file": "training\\data\\qa_chat\\qa_chat_02.jsonl",
+      "documents": 4,
+      "characters": 6831,
+      "char_min": 1563,
+      "char_max": 1827,
+      "char_avg": 1707.8,
+      "empty_documents": 0,
+      "whitespace_only": 0,
+      "paragraphs": 8,
+      "sentences": 142,
+      "u_fffd": 0,
+      "mojibake": 0,
+      "control_chars": 0,
+      "non_turkish_ascii_heavy": 0,
+      "has_metadata_header": 4
+    },
+    {
+      "category": "qa_chat",
+      "file": "training\\data\\qa_chat\\qa_chat_03.jsonl",
+      "documents": 4,
+      "characters": 7306,
+      "char_min": 1731,
+      "char_max": 1990,
+      "char_avg": 1826.5,
+      "empty_documents": 0,
+      "whitespace_only": 0,
+      "paragraphs": 8,
+      "sentences": 142,
+      "u_fffd": 0,
+      "mojibake": 0,
+      "control_chars": 0,
+      "non_turkish_ascii_heavy": 0,
+      "has_metadata_header": 4
+    },
+    {
+      "category": "qa_chat",
+      "file": "training\\data\\qa_chat\\qa_chat_04.jsonl",
+      "documents": 4,
+      "characters": 7267,
+      "char_min": 1749,
+      "char_max": 1913,
+      "char_avg": 1816.8,
+      "empty_documents": 0,
+      "whitespace_only": 0,
+      "paragraphs": 8,
+      "sentences": 143,
+      "u_fffd": 0,
+      "mojibake": 0,
+      "control_chars": 0,
+      "non_turkish_ascii_heavy": 0,
+      "has_metadata_header": 4
+    },
+    {
+      "category": "qa_chat",
+      "file": "training\\data\\qa_chat\\qa_chat_05.jsonl",
+      "documents": 4,
+      "characters": 7341,
+      "char_min": 1765,
+      "char_max": 1915,
+      "char_avg": 1835.2,
+      "empty_documents": 0,
+      "whitespace_only": 0,
+      "paragraphs": 8,
+      "sentences": 150,
+      "u_fffd": 0,
+      "mojibake": 0,
+      "control_chars": 0,
+      "non_turkish_ascii_heavy": 0,
+      "has_metadata_header": 4
+    },
+    {
+      "category": "qa_chat",
+      "file": "training\\data\\qa_chat\\qa_chat_06.jsonl",
+      "documents": 4,
+      "characters": 7427,
+      "char_min": 1728,
+      "char_max": 1959,
+      "char_avg": 1856.8,
+      "empty_documents": 0,
+      "whitespace_only": 0,
+      "paragraphs": 8,
+      "sentences": 149,
+      "u_fffd": 0,
+      "mojibake": 0,
+      "control_chars": 0,
+      "non_turkish_ascii_heavy": 0,
+      "has_metadata_header": 4
+    },
+    {
+      "category": "qa_chat",
+      "file": "training\\data\\qa_chat\\qa_chat_07.jsonl",
+      "documents": 4,
+      "characters": 8052,
+      "char_min": 1842,
+      "char_max": 2088,
+      "char_avg": 2013.0,
+      "empty_documents": 0,
+      "whitespace_only": 0,
+      "paragraphs": 8,
+      "sentences": 140,
+      "u_fffd": 0,
+      "mojibake": 0,
+      "control_chars": 0,
+      "non_turkish_ascii_heavy": 0,
+      "has_metadata_header": 4
+    },
+    {
+      "category": "qa_chat",
+      "file": "training\\data\\qa_chat\\qa_chat_08.jsonl",
+      "documents": 4,
+      "characters": 8951,
+      "char_min": 1971,
+      "char_max": 2357,
+      "char_avg": 2237.8,
+      "empty_documents": 0,
+      "whitespace_only": 0,
+      "paragraphs": 8,
+      "sentences": 160,
+      "u_fffd": 0,
+      "mojibake": 0,
+      "control_chars": 0,
+      "non_turkish_ascii_heavy": 0,
+      "has_metadata_header": 4
+    },
+    {
+      "category": "science_technology",
+      "file": "training\\data\\science_technology\\wiki_tr_science.jsonl",
+      "documents": 184,
+      "characters": 1239195,
+      "char_min": 1155,
+      "char_max": 9246,
+      "char_avg": 6734.8,
+      "empty_documents": 0,
+      "whitespace_only": 0,
+      "paragraphs": 1747,
+      "sentences": 9948,
+      "u_fffd": 0,
+      "mojibake": 0,
+      "control_chars": 0,
+      "non_turkish_ascii_heavy": 5,
+      "has_metadata_header": 184
+    },
+    {
+      "category": "technical_explanations",
+      "file": "training\\data\\technical_explanations\\wiki_tr_technical.jsonl",
+      "documents": 92,
+      "characters": 574915,
+      "char_min": 1143,
+      "char_max": 8949,
+      "char_avg": 6249.1,
+      "empty_documents": 0,
+      "whitespace_only": 0,
+      "paragraphs": 844,
+      "sentences": 4339,
+      "u_fffd": 0,
+      "mojibake": 0,
+      "control_chars": 0,
+      "non_turkish_ascii_heavy": 0,
+      "has_metadata_header": 92
+    },
+    {
+      "category": "turkish_general_knowledge",
+      "file": "training\\data\\turkish_general_knowledge\\wiki_tr_general.jsonl",
+      "documents": 202,
+      "characters": 1307889,
+      "char_min": 661,
+      "char_max": 9333,
+      "char_avg": 6474.7,
+      "empty_documents": 0,
+      "whitespace_only": 0,
+      "paragraphs": 1899,
+      "sentences": 11441,
+      "u_fffd": 0,
+      "mojibake": 0,
+      "control_chars": 0,
+      "non_turkish_ascii_heavy": 0,
+      "has_metadata_header": 202
+    }
+  ],
+  "split": {
+    "turkish_general_knowledge": {
+      "train_documents": 182,
+      "validation_documents": 20,
+      "train_tokens": 407673,
+      "validation_tokens": 49742,
+      "total_tokens": 457415,
+      "validation_percent": 10.87,
+      "tokens_per_document_avg": 2264.4,
+      "tokens_per_document_min": 247,
+      "tokens_per_document_max": 3409,
+      "train_share_percent": 28.62,
+      "uniform_sampling_share_percent": 14.29,
+      "token_weighted_sampling_share_percent": 28.62,
+      "epochs_per_10000_steps_uniform": 56.07
+    },
+    "coding_programming": {
+      "train_documents": 34,
+      "validation_documents": 5,
+      "train_tokens": 103919,
+      "validation_tokens": 15058,
+      "total_tokens": 118977,
+      "validation_percent": 12.66,
+      "tokens_per_document_avg": 3050.7,
+      "tokens_per_document_min": 559,
+      "tokens_per_document_max": 10392,
+      "train_share_percent": 7.3,
+      "uniform_sampling_share_percent": 14.29,
+      "token_weighted_sampling_share_percent": 7.3,
+      "epochs_per_10000_steps_uniform": 219.95
+    },
+    "mathematics_logic": {
+      "train_documents": 18,
+      "validation_documents": 2,
+      "train_tokens": 13280,
+      "validation_tokens": 1713,
+      "total_tokens": 14993,
+      "validation_percent": 11.43,
+      "tokens_per_document_avg": 749.6,
+      "tokens_per_document_min": 589,
+      "tokens_per_document_max": 906,
+      "train_share_percent": 0.93,
+      "uniform_sampling_share_percent": 14.29,
+      "token_weighted_sampling_share_percent": 0.93,
+      "epochs_per_10000_steps_uniform": 1721.17
+    },
+    "science_technology": {
+      "train_documents": 162,
+      "validation_documents": 22,
+      "train_tokens": 361906,
+      "validation_tokens": 49550,
+      "total_tokens": 411456,
+      "validation_percent": 12.04,
+      "tokens_per_document_avg": 2236.2,
+      "tokens_per_document_min": 388,
+      "tokens_per_document_max": 3094,
+      "train_share_percent": 25.41,
+      "uniform_sampling_share_percent": 14.29,
+      "token_weighted_sampling_share_percent": 25.41,
+      "epochs_per_10000_steps_uniform": 63.16
+    },
+    "qa_chat": {
+      "train_documents": 29,
+      "validation_documents": 3,
+      "train_tokens": 18891,
+      "validation_tokens": 2222,
+      "total_tokens": 21113,
+      "validation_percent": 10.52,
+      "tokens_per_document_avg": 659.8,
+      "tokens_per_document_min": 572,
+      "tokens_per_document_max": 817,
+      "train_share_percent": 1.33,
+      "uniform_sampling_share_percent": 14.29,
+      "token_weighted_sampling_share_percent": 1.33,
+      "epochs_per_10000_steps_uniform": 1209.95
+    },
+    "technical_explanations": {
+      "train_documents": 77,
+      "validation_documents": 15,
+      "train_tokens": 157420,
+      "validation_tokens": 26631,
+      "total_tokens": 184051,
+      "validation_percent": 14.47,
+      "tokens_per_document_avg": 2000.6,
+      "tokens_per_document_min": 381,
+      "tokens_per_document_max": 2918,
+      "train_share_percent": 11.05,
+      "uniform_sampling_share_percent": 14.29,
+      "token_weighted_sampling_share_percent": 11.05,
+      "epochs_per_10000_steps_uniform": 145.2
+    },
+    "english_other_languages": {
+      "train_documents": 233,
+      "validation_documents": 25,
+      "train_tokens": 361241,
+      "validation_tokens": 39039,
+      "total_tokens": 400280,
+      "validation_percent": 9.75,
+      "tokens_per_document_avg": 1551.5,
+      "tokens_per_document_min": 538,
+      "tokens_per_document_max": 2656,
+      "train_share_percent": 25.36,
+      "uniform_sampling_share_percent": 14.29,
+      "token_weighted_sampling_share_percent": 25.36,
+      "epochs_per_10000_steps_uniform": 63.27
+    }
+  },
+  "split_leakage_groups": {
+    "turkish_general_knowledge": 0,
+    "coding_programming": 0,
+    "mathematics_logic": 0,
+    "science_technology": 0,
+    "qa_chat": 0,
+    "technical_explanations": 0,
+    "english_other_languages": 0
+  },
+  "duplicates": {
+    "exact_normalized": {
+      "groups": 0,
+      "documents_involved": 0,
+      "examples": []
+    },
+    "loose_formatting_insensitive": {
+      "groups": 0,
+      "documents_involved": 0,
+      "examples": []
+    },
+    "repeated_paragraphs": {
+      "groups": 123,
+      "documents_involved": 246,
+      "examples": [
+        {
+          "titles": [
+            "Python'a gayri resmi giriş",
+            "Python'e giriş ve gayri resmî anlatım (bölüm 1/3)"
+          ],
+          "categories": [
+            "coding_programming"
+          ],
+          "count": 2
+        },
+        {
+          "titles": [
+            "Python'a gayri resmi giriş",
+            "Python'e giriş ve gayri resmî anlatım (bölüm 1/3)"
+          ],
+          "categories": [
+            "coding_programming"
+          ],
+          "count": 2
+        },
+        {
+          "titles": [
+            "Python'a gayri resmi giriş",
+            "Python'e giriş ve gayri resmî anlatım (bölüm 1/3)"
+          ],
+          "categories": [
+            "coding_programming"
+          ],
+          "count": 2
+        },
+        {
+          "titles": [
+            "Python'a gayri resmi giriş",
+            "Python'e giriş ve gayri resmî anlatım (bölüm 1/3)"
+          ],
+          "categories": [
+            "coding_programming"
+          ],
+          "count": 2
+        },
+        {
+          "titles": [
+            "Python'a gayri resmi giriş",
+            "Python'e giriş ve gayri resmî anlatım (bölüm 1/3)"
+          ],
+          "categories": [
+            "coding_programming"
+          ],
+          "count": 2
+        }
+      ],
+      "extra_copy_tokens": 11588,
+      "extra_copy_tokens_by_category": {
+        "coding_programming": 11430,
+        "turkish_general_knowledge": 158
+      }
+    }
+  },
+  "qa_chat": {
+    "documents": 32,
+    "dialogue_turns": 711,
+    "turns_per_document": {
+      "min": 18,
+      "max": 24,
+      "avg": 22.22
+    },
+    "speakers": {
+      "Selin": 53,
+      "Ece": 44,
+      "Okan": 33,
+      "Zeynep": 33,
+      "Emre": 33,
+      "Mert": 33,
+      "Deniz": 31,
+      "Bora": 24,
+      "Burak": 23,
+      "Kerem": 22,
+      "Can": 22,
+      "Murat": 22,
+      "Merve": 21,
+      "Derya": 21,
+      "Ayşe": 20,
+      "Elif": 12,
+      "Ayla": 12,
+      "Görevli": 12,
+      "Sude": 12,
+      "Efe": 12,
+      "Naz": 12,
+      "Ebru": 12,
+      "Cem": 12,
+      "Buse": 12,
+      "İpek": 12,
+      "Aslı": 12,
+      "Hakan": 12,
+      "Ela": 12,
+      "Seda": 12,
+      "Oğuz": 12,
+      "Mehmet": 11,
+      "Kaan": 11,
+      "Onur": 11,
+      "Leyla": 11,
+      "Hale": 11,
+      "Kemal": 11,
+      "Hasta": 10,
+      "Doktor": 10,
+      "Ali": 10
+    },
+    "alternation_ok_documents": 32,
+    "questions": 302,
+    "answers_or_statements": 409,
+    "answer_words_min": 1,
+    "answer_words_max": 29,
+    "answer_words_avg": 13.64,
+    "answer_words_median": 13,
+    "short_answers_le3_words": 5,
+    "short_answer_ratio_percent": 1.22,
+    "duplicated_answers": 0,
+    "duplicated_answer_examples": [],
+    "problems": [],
+    "target_format_present": {
+      "Kullanıcı:": 0,
+      "EquinoxAI:": 0,
+      "Soru:": 0,
+      "Cevap:": 0,
+      "Kullanıcı :": 0
+    },
+    "target_format_note": "Hedef 'Kullanıcı: ... / EquinoxAI: ...' biçimi korpusta hiç yok; mevcut diyaloglar 'Ad: ...' biçiminde."
+  },
+  "coding_programming": {
+    "documents": 39,
+    "documents_with_code_block": 37,
+    "code_blocks": 1485,
+    "doctest_sessions": 1252,
+    "plain_blocks": 233,
+    "blocks_per_document": 38.08,
+    "python_compile_ok": 1272,
+    "python_compile_fail": 213,
+    "python_compile_ok_percent": 85.66,
+    "doctest_examples": 1252,
+    "doctest_ok": 1160,
+    "doctest_fail": 92,
+    "plain_blocks_ok": 112,
+    "plain_blocks_fail": 121,
+    "syntax_check_note": "Doctest örnekleri yalnızca >>> girdilerinden oluşur; yorumlayıcı çıktısı denetime sokulmaz. Başarısız doctest örneklerinin çoğu belgede bilinçli olarak gösterilen hatalı kod örnekleridir (ör. 'while True print(...)'). Düz bloklar HTML->metin dönüşümünde boş satırla bölünebilir; bu yüzden düz blok oranı alt sınırdır.",
+    "syntax_errors": [
+      {
+        "title": "Python'a gayri resmi giriş",
+        "kind": "doctest",
+        "error": "SyntaxError: invalid syntax (<corpus-block>, line 1)",
+        "snippet": "prefix 'thon'  # can't concatenate a variable and a string literal"
+      },
+      {
+        "title": "Python'a gayri resmi giriş",
+        "kind": "doctest",
+        "error": "SyntaxError: invalid syntax (<corpus-block>, line 1)",
+        "snippet": "('un' * 3) 'ium'"
+      },
+      {
+        "title": "Python'a gayri resmi giriş",
+        "kind": "plain",
+        "error": "SyntaxError: invalid syntax (<corpus-block>, line 1)",
+        "snippet": "NameError: name 'n' is not defined"
+      },
+      {
+        "title": "Python'a gayri resmi giriş",
+        "kind": "plain",
+        "error": "IndentationError: unexpected indent (<corpus-block>, line 1)",
+        "snippet": "-H hostname               Hostname to connect to"
+      },
+      {
+        "title": "Python'a gayri resmi giriş",
+        "kind": "plain",
+        "error": "SyntaxError: invalid syntax (<corpus-block>, line 1)",
+        "snippet": ">>>"
+      },
+      {
+        "title": "Python'a gayri resmi giriş",
+        "kind": "plain",
+        "error": "SyntaxError: invalid syntax (<corpus-block>, line 1)",
+        "snippet": ">>> # 3 times 'un', followed by 'ium'"
+      },
+      {
+        "title": "Python'a gayri resmi giriş",
+        "kind": "plain",
+        "error": "IndentationError: unexpected indent (<corpus-block>, line 1)",
+        "snippet": "^^^^^^"
+      },
+      {
+        "title": "Python'a gayri resmi giriş",
+        "kind": "plain",
+        "error": "IndentationError: unexpected indent (<corpus-block>, line 1)",
+        "snippet": "+---+---+---+---+---+---+"
+      }
+    ],
+    "javascript_mentions": 4,
+    "javascript_code_blocks": 7,
+    "python_mentions": 1087,
+    "advanced_keyword_hits": {
+      "class ": 274,
+      "yield": 9,
+      "lambda": 21,
+      "generator": 33,
+      "__init__": 55,
+      "dataclass": 13
+    },
+    "basic_keyword_hits": {
+      "print(": 310,
+      "for ": 835,
+      "if ": 368,
+      "while ": 70,
+      "input(": 10,
+      "list": 448,
+      "dict": 114,
+      "string": 344
+    },
+    "english_documents": 39,
+    "source_urls": [
+      "https://docs.python.org/3/tutorial/appetite.html",
+      "https://docs.python.org/3/tutorial/classes.html",
+      "https://docs.python.org/3/tutorial/controlflow.html",
+      "https://docs.python.org/3/tutorial/datastructures.html",
+      "https://docs.python.org/3/tutorial/errors.html",
+      "https://docs.python.org/3/tutorial/floatingpoint.html",
+      "https://docs.python.org/3/tutorial/inputoutput.html",
+      "https://docs.python.org/3/tutorial/introduction.html",
+      "https://docs.python.org/3/tutorial/modules.html",
+      "https://docs.python.org/3/tutorial/stdlib.html",
+      "https://docs.python.org/3/tutorial/stdlib2.html",
+      "https://docs.python.org/3/tutorial/venv.html",
+      "https://docs.python.org/3/tutorial/whatnow.html"
+    ],
+    "titles": [
+      "Python'e giriş ve yorumlayıcı",
+      "Python'a gayri resmi giriş",
+      "Kontrol akışı araçları",
+      "Veri yapıları",
+      "Modüller",
+      "Girdi ve çıktı",
+      "Hatalar ve istisnalar",
+      "Sınıflar",
+      "Standart kütüphane turu",
+      "Standart kütüphane turu II",
+      "Sanal ortamlar ve paketler",
+      "Kayan noktalı aritmetik ve ek",
+      "Python'e giriş ve gayri resmî anlatım (bölüm 1/3)",
+      "Python'e giriş ve gayri resmî anlatım (bölüm 2/3)",
+      "Kontrol akışı araçları (bölüm 1/5)",
+      "Kontrol akışı araçları (bölüm 2/5)",
+      "Kontrol akışı araçları (bölüm 3/5)",
+      "Kontrol akışı araçları (bölüm 4/5)",
+      "Kontrol akışı araçları (bölüm 5/5)",
+      "Veri yapıları (bölüm 1/4)",
+      "Veri yapıları (bölüm 2/4)",
+      "Veri yapıları (bölüm 3/4)",
+      "Girdi ve çıktı (bölüm 1/3)",
+      "Girdi ve çıktı (bölüm 2/3)",
+      "Girdi ve çıktı (bölüm 3/3)",
+      "Hatalar ve istisnalar (bölüm 1/3)",
+      "Hatalar ve istisnalar (bölüm 2/3)",
+      "Hatalar ve istisnalar (bölüm 3/3)",
+      "Sınıflar (bölüm 1/5)",
+      "Sınıflar (bölüm 2/5)",
+      "Sınıflar (bölüm 3/5)",
+      "Sınıflar (bölüm 4/5)",
+      "Sınıflar (bölüm 5/5)",
+      "Sanal ortamlar ve paketler",
+      "Standart kütüphane turu: ikinci bölüm (bölüm 1/2)",
+      "Standart kütüphane turu: ikinci bölüm (bölüm 2/2)",
+      "Kayan nokta aritmetiği: sorunlar ve sınırlar (bölüm 1/2)",
+      "Kayan nokta aritmetiği: sorunlar ve sınırlar (bölüm 2/2)",
+      "Sonraki adımlar"
+    ],
+    "duplicate_code_blocks": 640
+  },
+  "training_strategy": {
+    "step_log": "C:\\Users\\musab\\OneDrive\\Belgeler\\VisualStudioCode\\EquinoxAI\\Equinox AI\\v1\\training\\stage_reports\\train_steps_k1.jsonl",
+    "rows": 2000,
+    "steps": [
+      1,
+      2000
+    ],
+    "train_loss_first_window": 7.8119,
+    "train_loss_last_window": 1.9325,
+    "train_loss_last": 1.5375,
+    "train_loss_min": 1.0503,
+    "train_loss_min_step": 1880,
+    "last_200_slope_per_step": -0.000951,
+    "gradient_norm_avg": 0.5349,
+    "gradient_norm_max": 1.461,
+    "lr_first": 2.9999999999999997e-06,
+    "lr_1000": 0.00029393734923372704,
+    "lr_last": 0.00027357847297960705,
+    "lr_horizon": 10000,
+    "warmup_steps_in_schedule": 100,
+    "config": {
+      "learning_rate": 0.0003,
+      "weight_decay": 0.01,
+      "batch_size": 2,
+      "grad_accum_steps": 8,
+      "max_seq_len": 1000,
+      "scheduler_total_steps": 10000,
+      "eval_every_default": 100,
+      "early_stopping_patience": 5
+    },
+    "tokens_per_step": 16000
+  },
+  "k1_results": {
+    "step_1000": {
+      "overall": {
+        "loss": 4.7350436889648435,
+        "perplexity": 113.86843340352364,
+        "accuracy": 0.24395,
+        "tokens": 20000,
+        "windows": 20
+      },
+      "per_category": {
+        "turkish_general_knowledge": 4.385813134765625,
+        "coding_programming": 5.769783154296875,
+        "mathematics_logic": 4.0815197265625,
+        "science_technology": 4.596339477539063,
+        "qa_chat": 4.3380453125,
+        "technical_explanations": 4.549781982421875,
+        "english_other_languages": 6.2581955078125
+      }
+    },
+    "step_2000": {
+      "overall": {
+        "loss": 5.017494140625,
+        "perplexity": 151.03236334299137,
+        "accuracy": 0.2547,
+        "tokens": 20000,
+        "windows": 20
+      },
+      "per_category": {
+        "turkish_general_knowledge": 4.182437524414063,
+        "coding_programming": 6.39631904296875,
+        "mathematics_logic": 4.786305810546875,
+        "science_technology": 4.496351513671875,
+        "qa_chat": 4.77849111328125,
+        "technical_explanations": 4.697100927734375,
+        "english_other_languages": 6.42188828125
+      }
+    },
+    "loss_change_1000_to_2000": {
+      "turkish_general_knowledge": -0.2034,
+      "coding_programming": 0.6265,
+      "mathematics_logic": 0.7048,
+      "science_technology": -0.1,
+      "qa_chat": 0.4404,
+      "technical_explanations": 0.1473,
+      "english_other_languages": 0.1637
+    }
+  },
+  "config_snapshot": {
+    "vocab_size": 151669,
+    "d_model": 512,
+    "n_layers": 6,
+    "n_heads": 8,
+    "ffn_dim": 2048,
+    "max_seq_len": 1000,
+    "tie_embeddings": true
+  }
+}

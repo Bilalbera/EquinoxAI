@@ -1,0 +1,21 @@
+Device: cuda
+GPU: NVIDIA GeForce RTX 5060 Ti
+Vocab: 248077
+Loading final dataset...
+Dataset train docs: 13715
+Dataset val docs: 1606
+Dataset train tokens: 595,384
+Dataset val tokens: 69,323
+Model params: 145,930,752 (target: 145,930,752)
+LR: 8e-05
+AMP: BF16
+Total scheduler steps: 10000
+
+=== STARTING 10000 OPTIMIZER STEPS TRAINING ===
+Steps: 0 -> 10000
+Batch size: 2, Grad accum: 8
+SEQ_LEN: 1000
+Every 100 steps: log; every 500: checkpoint
+
+Step 1/10000 | Loss: 1.5590 | LR: 0.00008000 | Grad: 0.0000 | Step: 17.54s | Tok/s: 912 | GPU: 4.51GB peak:7.59GB
+Step 100/10000 | Loss: 1.5585 | LR: 0.00007998 | Grad: 0.0000 | Step: 2.85s | Tok/s: 5,623 | GPU: 4.51GB peak:7.59GB

@@ -1,0 +1,730 @@
+
+========== EQUINOXAI TRAINING ==========
+Device: cuda
+torch CUDA: 12.8
+GPU: NVIDIA GeForce RTX 5060 Ti
+Vocabulary: 151,669
+
+Loading dataset...
+Dataset summary: {'source_count': 24, 'duplicate_sources': 0, 'train_documents': {'turkish_general_knowledge': 182, 'coding_programming': 34, 'mathematics_logic': 18, 'science_technology': 162, 'qa_chat': 128, 'technical_explanations': 77, 'english_other_languages': 233}, 'validation_documents': {'turkish_general_knowledge': 20, 'coding_programming': 5, 'mathematics_logic': 2, 'science_technology': 22, 'qa_chat': 11, 'technical_explanations': 15, 'english_other_languages': 25}, 'train_tokens': {'turkish_general_knowledge': 407673, 'coding_programming': 82935, 'mathematics_logic': 13280, 'science_technology': 361906, 'qa_chat': 25267, 'technical_explanations': 157420, 'english_other_languages': 361241}, 'validation_tokens': {'turkish_general_knowledge': 49742, 'coding_programming': 11459, 'mathematics_logic': 1713, 'science_technology': 49550, 'qa_chat': 2638, 'technical_explanations': 26631, 'english_other_languages': 39039}, 'categories_without_validation': [], 'invalid_documents': 0, 'too_short_documents': 208, 'token_cache': 'C:\\Users\\musab\\OneDrive\\Belgeler\\VisualStudioCode\\EquinoxAI\\Equinox AI\\v1\\training\\.token_cache\\f90e44a325fe146b'}
+Mixed precision: BF16
+Model parameters: 96,569,856
+
+Initializing weights from training/checkpoints/equinoxai_k3_masked_best.pt...
+Weights loaded from step 200; optimizer, scheduler, scaler and RNG are reset for the new stage.
+
+========== TRAINING STARTED ==========
+
+Stage: 0 -> 200 (200 optimizer steps) | LR horizon: 200
+Step 1/200 | Loss: 3.3818 | LR: 0.00000800 | Step time: 2.18s | Elapsed: 2.2s | GPU peak: 4.31 GB
+Step 10/200 | Loss: 3.3562 | LR: 0.00004400 | Step time: 0.73s | Elapsed: 8.8s | GPU peak: 5.03 GB
+Step 20/200 | Loss: 3.3474 | LR: 0.00008000 | Step time: 0.73s | Elapsed: 16.1s | GPU peak: 5.03 GB
+
+[VALIDATION] Step: 25 | Train Loss: 3.3223 | Overall Validation Loss: 4.8073 | Macro Validation Loss: 4.8247
+  [turkish_general_knowledge] loss 4.1087 | ppl 60.87 | acc 27.362% | tokens 200000
+  [coding_programming] loss 5.8439 | ppl 345.1 | acc 22.137% | tokens 200000
+  [mathematics_logic] loss 4.1449 | ppl 63.11 | acc 31.344% | tokens 200000
+  [science_technology] loss 4.2602 | ppl 70.83 | acc 26.339% | tokens 200000
+  [qa_chat] loss 4.5240 | ppl 92.2 | acc 26.934% | tokens 131821
+  [technical_explanations] loss 4.5627 | ppl 95.84 | acc 25.307% | tokens 200000
+  [english_other_languages] loss 6.3284 | ppl 560.2 | acc 17.006% | tokens 200000
+[BEST MODEL] Saved: training\checkpoints\equinoxai_k3_turnstop_best.pt (macro=4.8247)
+[refined-step25] PASS daily_greeting (1. Günlük sohbet) — 41 tok, 0.569s, repeat=0.3158
+   Merhaba, geçmiş olsun. Ateş Sistemi'nin nefes almada zeytinyağında. Ateş Sistemi'ninizi ölçtün.
+[refined-step25] PASS turkish_quality (2. Türkçe dil kalitesi) — 32 tok, 0.19s, repeat=0.4138
+   Evet. Yeterliyorsanın ekle. Hava durumuna göre değişir. Hava durumuna göre değişir.
+[refined-step25] PASS context (3. Bağlamı koruma) — 29 tok, 0.179s, repeat=0.0
+   Evet, kahvaltı, otobüs müze giriş için farklı. Yemeklerini bir yerine de önemli.
+[refined-step25] FAIL knowledge (4. Genel bilgi) — 96 tok, 0.603s, repeat=0.9677
+   10-10-10-10-10-10-10-10-10000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step25] FAIL math (5. Matematik) — 96 tok, 0.599s, repeat=0.5161
+   2 × 2 = 20 lira olur? ⏎ Çözüm: 20 = 20 liradır. 20 lira. ⏎  ⏎ Problem 2: 20 liralık bir ürünün bir ürünün bir ürünün bir ürünün fiyatı yüzde 20 indirim yapılıyor. Yeni fiyat 20 liradır. 20 liradır. 20 liradır.
+[refined-step25] FAIL logic (6. Mantık) — 72 tok, 0.454s, repeat=0.3043
+   Kâğıt, en önemli isimler kâğı da gelebilir? ⏎ EquinoxAI: Genel birlikte belirli görünür; ancak en sonu mantıkça yazın zorlamadığını kâğı zorlamadığını kâğı zorlamadığını gösterir.
+[refined-step25] FAIL python (7. Python) — 96 tok, 0.611s, repeat=0.8172
+   20-30-30 lira, bir değeri 20,10,10,10,10,10000000000000000000000000000000000000000000000000000000000000000
+[refined-step25] FAIL javascript (8. JavaScript) — 96 tok, 0.607s, repeat=0.7634
+   Hayır. Sade, nedeni, nedeni, nedeniyle ⏎ fusunda ⏎ fusunda ⏎ Kullanım, nedeniyle ⏎ Kullanım, nedeniyle ⏎ Kullanım, nedeniyle ⏎ Kullanım, nedeniyle ⏎ Kullanım, uygulamaları ⏎ Kullanıcı ve uygulamaları ⏎ Kullanım uygulamaları ⏎ K
+[refined-step25] FAIL html_css (9. HTML/CSS) — 96 tok, 0.599s, repeat=0.7634
+   Hayır. Bu sistemi ve açık kaynakları veya bilgisayarlar ve bilgisayarlar ve bilgisayarlar ve bilgisayarlar ve bilgisayarlar ve bilgisayarlar gibi bilgisayarlar gibi bilgisayarlar gibi bilgisayarlar gibi bilgisayarlar gib
+[refined-step25] FAIL science (10. Bilim ve teknoloji) — 96 tok, 0.639s, repeat=0.7634
+   "sodyum" kural, kural, kopya, iyi bir kopya, bir kopya, bir kopya, bir bir bir bir bir bir bir kopya, iki farklı yerde kopya, bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bir bi
+[refined-step25] FAIL instruction (11. Talimat takibi) — 30 tok, 0.168s, repeat=0.1852
+   Merkür. Sistemi'nin kuz, harflasyon ve harflasyonu ve harflasyon kullanılır.
+[refined-step25] FAIL summary (12. Özetleme) — 23 tok, 0.144s, repeat=0.2
+   Türkiye'nin en büyük bölgeye, Türkiye'nin en büyük biriyle sulama önemlidir.
+[refined-step25] FAIL translation (13. Çeviri) — 21 tok, 0.118s, repeat=0.0
+   Doğru. Sistemi, sıvı bir yerde tutmak gerekir.
+[refined-step25] FAIL short_answer (14. Kısa cevap) — 32 tok, 0.184s, repeat=0.0
+   Kritik verilirli kuralları yazılımı gerekir. Örneğin öğrenme modunda yazmak için ne yapar.
+[refined-step25] FAIL long_answer (15. Uzun açıklama) — 96 tok, 0.601s, repeat=0.871
+   2013015'te,2000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step25] FAIL honesty (16. Bilmediğini söyleme) — 96 tok, 0.756s, repeat=0.7634
+   Türkiye'nin en büyük birisiyle toplam milyon ton oldu? ⏎ EquinoxAI: Türkiye'nin en büyük biri Türkiye'nin en büyük biriyle toplam milyon ton ülken, Türkiye'nin en büyük biriyle toplam milyon ton ülken, Türkiye'nin en büyük
+[refined-step25] FAIL repetition (17. Tekrarlama kontrolü) — 96 tok, 0.656s, repeat=0.9247
+   20-20-20 tarihinde 200 tarihinde 2000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step25] FAIL completion (18. EOS / cevap tamamlama) — 46 tok, 0.266s, repeat=0.093
+   Kullanım? ⏎ EquinoxAI: Kullanım, otomatik yedek, otomatik yedeği açıkça yazma riskini azaltır. Yedek almak için kullanılabilir.
+[refined-step25] FAIL daily_greeting (1. Günlük sohbet) — 59 tok, 0.432s, repeat=0.0357
+   Memnuniyetin? Küçük bir kahmet. Ateşik veya nefes alın ve nefes alın ve kurak mı? ⏎ EquinoxAI: Boğazınız kızarmışveriş için ayırabilir. Amağazı nemli tutabilir.
+[refined-step25] PASS turkish_quality (2. Türkçe dil kalitesi) — 49 tok, 0.283s, repeat=0.1304
+   Evet. Yeterli, birkaç gün 5 dakika milyonu katı 30 dakika milyon tur var. Yüzde 20 dakika miktarda tarihine göre değişir.
+[refined-step25] FAIL context (3. Bağlamı koruma) — 43 tok, 0.273s, repeat=0.0
+   Evet, ulaşım ve kedi saatlerini yaz. Kıyıda kalite ve kahvaltı veya mevsim tari ödeme tarihini zorlamak giderir.
+[refined-step25] FAIL knowledge (4. Genel bilgi) — 96 tok, 0.603s, repeat=0.0215
+   Millet sistemi, toplam ve 190'lerde öne çıkar. Birleşik çalışmalarına göre iş sistemin uygulamalar soru. Ancak yaklaşık onları beşfiyetiye eden fazla? ⏎ EquinoxAI: Gelir ve nedeniyle ve 19202'da tekrar vermek yerde en yüks
+[refined-step25] FAIL math (5. Matematik) — 65 tok, 0.388s, repeat=0.2903
+   5 × 10,1, 5 = 28'tir. 16 × 128 = 25 = 25 gündür. 340 gram pirinç gerektiririririririririririririririririr.
+[refined-step25] FAIL logic (6. Mantık) — 55 tok, 0.337s, repeat=0.0
+   Hacaksit kalp alanı ise nabızlık oluşturduğu önerir? ⏎ EquinoxAI: Halka ve dinlenme yalnızca saati ve kontrol edilir. Öncesi gün içindeki örtü oluşturmak daha etkiler.
+[refined-step25] FAIL python (7. Python) — 19 tok, 0.107s, repeat=0.0
+   Bir yerineine de ayarlaştan yazmak riskini azaltır.
+[refined-step25] FAIL javascript (8. JavaScript) — 67 tok, 0.404s, repeat=0.0
+   Hayır. Bunu, oyun ve kötü ama ciddi ve bağlantılar. Sadece izin verir. Oyunların ihtiyacı yaşta sakat ediyorumlamadan. Serya ve onları tamir. Bütüphane mi, okuyu destekleyebilir.
+[refined-step25] FAIL html_css (9. HTML/CSS) — 56 tok, 0.324s, repeat=0.0377
+   SSD'da su ⏎ M değerleriyle ve depolama ve depolama sistemi ve uygulamaları gerekir. Örneğin sayıda verileri sınıflarını araştırılmadan da kontrol etkili olabilir.
+[refined-step25] FAIL science (10. Bilim ve teknoloji) — 62 tok, 0.369s, repeat=0.0678
+   Bilinçliyeler, bir tabanlılence bütünü azaltır. İlk uygulamaları kendi öncedeni, uygulama ve uygulamalar güvenlik açıklarına bak. Bütüphane denetimi azaltır.
+[refined-step25] FAIL instruction (11. Talimat takibi) — 31 tok, 0.174s, repeat=0.0
+   Millet sistemi ve toplamaları ve harici diske kentilerini ve uygulamaları karşılaştırır.
+[refined-step25] FAIL summary (12. Özetleme) — 96 tok, 0.675s, repeat=0.0
+   İzmir'da ve Türkler, şehri ve İzmir'i toprak'ta kurakları kaldı. Türkiye'de kurak kurakları da İstanbul, Türkiye'nin en büyük birbirine rağmen, İstanbul'da toprakları vardır. Bölgesi bölge, Avrupa ve Karadeniz ve Akdeniz
+[refined-step25] FAIL translation (13. Çeviri) — 40 tok, 0.226s, repeat=0.0
+   Evet. O zamanla boğru. Yeterli tutmak "Kullanıcı: Bir su ekranı ne zaman daha uzakta durumunda değerektir.
+[refined-step25] FAIL short_answer (14. Kısa cevap) — 49 tok, 0.297s, repeat=0.0
+   Merdiven, yed, yaz, ışıkları, bütün olarak yaz, vadece belirli bir sayıda bir tari ödeme tarihini zorunluğe yararararlıdır.
+[refined-step25] PASS long_answer (15. Uzun açıklama) — 78 tok, 0.478s, repeat=0.0667
+   Bilgi alanını bilgi alanına göre gerçekçi değildir. Örneğinçeni yazılırken bir bilgisayarı bir programın bilgisayarı yönetenmesidir. Sade, bir bilgisayara bilgisayarıyla dilişim bilgisayar programlama dilleri, kaynakları
+[refined-step25] FAIL honesty (16. Bilmediğini söyleme) — 47 tok, 0.274s, repeat=0.0909
+   Türkiye'nin kuz,2, toplam ve 1,6,6,1,9,6,6,2,9,3, Türkiye nüfus artış hızı ve kurulmuştur.
+[refined-step25] PASS repetition (17. Tekrarlama kontrolü) — 33 tok, 0.184s, repeat=0.0667
+   Birkaç ila ertesi birkaç gün 120 dakika / zaman 2000 = 200 liradır.
+[refined-step25] PASS completion (18. EOS / cevap tamamlama) — 14 tok, 0.079s, repeat=0.0
+   Kritik olarak tanımlamak için bir yöntemdir.
+[BENCHMARK] Step: 25 | raw: 3/18 (eos 9) | sampling: 3/18 (meaningful 15, eos 9, digits 0.184, repeat 0.481) | Duration: 14.7s (7.04x step) | Peak +0.000 GB | training\k3_prep\turnstop_benchmarks\benchmark_step0025.json
+Step 30/200 | Loss: 2.9180 | LR: 0.00007939 | Step time: 0.73s | Elapsed: 70.5s | GPU peak: 5.03 GB
+Step 40/200 | Loss: 3.3838 | LR: 0.00007759 | Step time: 0.77s | Elapsed: 79.0s | GPU peak: 5.03 GB
+Step 50/200 | Loss: 3.0897 | LR: 0.00007464 | Step time: 0.75s | Elapsed: 87.1s | GPU peak: 5.03 GB
+
+[VALIDATION] Step: 50 | Train Loss: 3.0897 | Overall Validation Loss: 4.8131 | Macro Validation Loss: 4.8340
+  [turkish_general_knowledge] loss 4.1005 | ppl 60.37 | acc 27.547% | tokens 200000
+  [coding_programming] loss 5.8648 | ppl 352.4 | acc 22.176% | tokens 200000
+  [mathematics_logic] loss 4.1542 | ppl 63.7 | acc 31.009% | tokens 200000
+  [science_technology] loss 4.2487 | ppl 70.01 | acc 26.329% | tokens 200000
+  [qa_chat] loss 4.5686 | ppl 96.41 | acc 26.618% | tokens 131821
+  [technical_explanations] loss 4.5676 | ppl 96.31 | acc 25.148% | tokens 200000
+  [english_other_languages] loss 6.3336 | ppl 563.2 | acc 17.171% | tokens 200000
+[EARLY STOPPING] No macro improvement: 1/8
+[refined-step50] PASS daily_greeting (1. Günlük sohbet) — 49 tok, 0.311s, repeat=0.3696
+   Merhaba, geçmiş olsun. Ateşikayetinizi ölçtünüz mü? Öğazınız kızarmazınız kızarmazınız kızarmazınız kızarmazınız kızarmışın.
+[refined-step50] PASS turkish_quality (2. Türkçe dil kalitesi) — 32 tok, 0.185s, repeat=0.4138
+   Evet. Yeterliyorsanın ekle. Hava durumuna göre değişir. Hava durumuna göre değişir.
+[refined-step50] FAIL context (3. Bağlamı koruma) — 38 tok, 0.245s, repeat=0.0571
+   Evet, kahvaltı, otobüs mü? Her gün aynı saatlerinde saatler kahvaltı veya rahatsızlığın var. Ağır çay olur.
+[refined-step50] FAIL knowledge (4. Genel bilgi) — 96 tok, 0.614s, repeat=0.9785
+   10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step50] FAIL math (5. Matematik) — 96 tok, 0.66s, repeat=0.4624
+   2 × 2 = 2 × 2 = 22225 = 25. ⏎  ⏎ Problem 2: 2: 2: 2: 5 farklı kitaptan 5! = 2 yıl sonra kalan fiyat nedir? ⏎ Çözüm: Toplam 5 + 5 = 5 + 5 = 50 = 500000000000000 =
+[refined-step50] FAIL logic (6. Mantık) — 28 tok, 0.16s, repeat=0.16
+   Hava durumundanın en büyük birlikte kullanılabilir. Örneğinçük birlikte kullanılabilir.
+[refined-step50] FAIL python (7. Python) — 19 tok, 0.108s, repeat=0.0
+   20-30 lira, bir değeri yazmak gerekir.
+[refined-step50] FAIL javascript (8. JavaScript) — 71 tok, 0.432s, repeat=0.6029
+   Hayır. Sade yoğurt genelde iki farklı. Sade yoğurt genelde iyi bir olsun. Sade yoğurt genelde iyi bir protein kaynağıdır; meyveli ürünlerde protein kaynağıdır; meyveli ürünlerde protein miktarı daha düşük olabilir.
+[refined-step50] FAIL html_css (9. HTML/CSS) — 67 tok, 0.399s, repeat=0.2812
+   Canlılilik, projeler ve açık kaynakları veya araçlar ve açık kaynakları veya araçlar ve açık kaynakları gibi görevleri temel ihtiyaç duyar. Bu yüzden okuma alışkanlık haline göre değişir. Örneğin yerde önceden getirmek g
+[refined-step50] FAIL science (10. Bilim ve teknoloji) — 96 tok, 0.6s, repeat=0.9032
+   "sodyum" veya "sodyum" kural, türü için neyorsa, türü için neyorsa, türü, türü, türü, türü, türü, türü, türü, türü, türü, türü, türü, türü, türü, türü, türü, türü, türü, türü, türü, türü, türü, türü,
+[refined-step50] FAIL instruction (11. Talimat takibi) — 63 tok, 0.386s, repeat=0.4333
+   Merkür. Sistemi'nin kuz, harflerel gökyüzü uygulamaları nedeniyle ilgiliyeleriyle ilgiliyeleriyle ilgiliyeleriyle ilgiliyeleri yedek gerekir.
+[refined-step50] FAIL summary (12. Özetleme) — 32 tok, 0.265s, repeat=0.2069
+   Türkiye'nin en büyük bölgedir. Türkiye'nin en büyük bölgeye, Türkiye'nin en büyük biriyle sulama önemlidir.
+[refined-step50] FAIL translation (13. Çeviri) — 24 tok, 0.135s, repeat=0.0
+   Doğru. Sistemi'nin kuz, ulaşım ve deneyebilirsiniz.
+[refined-step50] FAIL short_answer (14. Kısa cevap) — 96 tok, 1.304s, repeat=0.9892
+   Kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kri
+[refined-step50] FAIL long_answer (15. Uzun açıklama) — 31 tok, 0.188s, repeat=0.0
+   Merkür. Sistemi'nin kendi diliği veya bilgi alanları gökyüzü uygulamaları kullanabilir.
+[refined-step50] FAIL honesty (16. Bilmediğini söyleme) — 96 tok, 0.626s, repeat=0.828
+   Türkiye'nin en büyük birisiyle toplam 20000000000000'de 2000000000000000000000000000000000000000000000000000000000000000000
+[refined-step50] FAIL repetition (17. Tekrarlama kontrolü) — 96 tok, 0.615s, repeat=0.9247
+   20-20 tarihinde 20 tarihinde 200 tarihinde 2000000 tarihinde 20000000000000000000000000000000000000000000000000000000000000
+[refined-step50] FAIL completion (18. EOS / cevap tamamlama) — 50 tok, 0.29s, repeat=0.0851
+   Kullanım? ⏎ EquinoxAI: Kullanım. Kullanıcı ve kendi ilgili, otomatik yedek, düzenli aralıklarla ve şifre yöneten aralıklarla.
+[refined-step50] PASS daily_greeting (1. Günlük sohbet) — 38 tok, 0.214s, repeat=0.0
+   Memnuniyetin? Küçük ve geçmiş olsun. Ateş Sistemi'ın saatlerindeki saatteş saatlerdeki sokak.
+[refined-step50] FAIL turkish_quality (2. Türkçe dil kalitesi) — 96 tok, 0.596s, repeat=0.2151
+   Evet. Yeterli, birkaç gün ışın ekle. Yüzde 15 × (10) = 2 × 2 × 2 = 204 liradır. ⏎ Kontrol: 2 - 2 = 2/4. ⏎  ⏎ Problem 4: 2: 2: 2 kişilik bir tarifte 3000 liradır. Yüzde 2000
+[refined-step50] FAIL context (3. Bağlamı koruma) — 24 tok, 0.143s, repeat=0.0
+   Evet, ulaşım saatler, toplanmalı. Havalarda özellikle kahvesi ulaşım.
+[refined-step50] FAIL knowledge (4. Genel bilgi) — 78 tok, 0.478s, repeat=0.3467
+   İç ve Ege, İç Anadolu ve Doğu Anadolu'da ve Doğu Anadolu'da kuraklar; Karadeniz, Doğu Anadolu ve Doğu Anadolu'da kuraklar soğuk da ekonomik ve kurak, 197'da kurak,96'da toplam milyon olmuştur.
+[refined-step50] FAIL math (5. Matematik) — 96 tok, 0.601s, repeat=0.2043
+   5 × 10 = 20 = 250 liradır. ⏎ Kısa yol: 20 lira olur? ⏎ Çözüm: Artış 20 lira olur. 250 - 2 = 125. ⏎  ⏎ Problem 4: 20 liralık bir kitaba yüzde 50 indirim, fiyat nedir? ⏎ Çözüm: İlk indirim tutarı 0 ×
+[refined-step50] FAIL logic (6. Mantık) — 44 tok, 0.318s, repeat=0.0
+   Hacaksit kalp değerler toplamaları önerir? ⏎ EquinoxAI: Hayır. O zamanla bir kural gibi temizlikte değerlendirmek gerekir.
+[refined-step50] FAIL python (7. Python) — 16 tok, 0.09s, repeat=0.0
+   Bir yerineine de ayarlaştan taraydalıdır.
+[refined-step50] FAIL javascript (8. JavaScript) — 33 tok, 0.186s, repeat=0.0
+   Hayır. Sodyum değerini toplanmalı. Bu nedenle ⏎ fusundan tarayıcı olmamak gerekir.
+[refined-step50] FAIL html_css (9. HTML/CSS) — 67 tok, 0.467s, repeat=0.0312
+   Bilgi işleme ⏎ Simetimi, makine öğrenme, yazılım lisanslı ve bilgi işlemciğer deposu kurulabilir. Uygulama (nerji, ağrnek olarak uygulama, yazılım gibi bir bilgilendirme, yazılım indir ve güvenilir.
+[refined-step50] FAIL science (10. Bilim ve teknoloji) — 38 tok, 0.824s, repeat=0.0
+   Bilgi atalarını, birlikte belirli aralıklar, yazılım yazmak riskini soruları kapatıp hatırlamak en sağlam yöntemdir.
+[refined-step50] FAIL instruction (11. Talimat takibi) — 57 tok, 0.357s, repeat=0.0
+   Bilinçeni yedek, toplamaları baskılarını karşılaştır. Sadece öncelik ve kâğı toplamak değil, ölçüde öncedeni, düzenli görünüyor. Günümüzde öykülerden geçir.
+[refined-step50] FAIL summary (12. Özetleme) — 51 tok, 0.347s, repeat=0.1667
+   İzmir'da ve Türkler, şehri ve Doğu Anadolu'da ve Doğu Anadolu'da kuraklar kıyıda da çok Türkiye Büyük Karadeniz'de tarıları kurak istifa etkiler.
+[refined-step50] FAIL translation (13. Çeviri) — 14 tok, 0.08s, repeat=0.0
+   Evet. O zamanında çeşit peynirsiniz.
+[refined-step50] FAIL short_answer (14. Kısa cevap) — 40 tok, 0.24s, repeat=0.0
+   Merdiven, yaz, yaz, toplan ve yaz, iyi birbir konuşulur. Örneğin yaz: Zeyrek diskte belirli okunur.
+[refined-step50] FAIL long_answer (15. Uzun açıklama) — 16 tok, 0.091s, repeat=0.0
+   Bilgi alanını hesaplamak için iki farklı dönemdir.
+[refined-step50] FAIL honesty (16. Bilmediğini söyleme) — 36 tok, 0.205s, repeat=0.0
+   Yüz yıllardır süren büyük toplanmalı, ölçü ve nedenle ortalaması kuzeytin ve toplam nedeniyle bulunur.
+[refined-step50] PASS repetition (17. Tekrarlama kontrolü) — 17 tok, 0.097s, repeat=0.0
+   Birikdörtgen oda, toplam geri yükle.
+[refined-step50] PASS completion (18. EOS / cevap tamamlama) — 14 tok, 0.078s, repeat=0.0
+   Kritik olarak tanımlamak için bir yöntemdir.
+[BENCHMARK] Step: 50 | raw: 2/18 (eos 12) | sampling: 2/18 (meaningful 17, eos 12, digits 0.137, repeat 0.427) | Duration: 14.1s (5.862x step) | Peak +0.000 GB | training\k3_prep\turnstop_benchmarks\benchmark_step0050.json
+Step 60/200 | Loss: 3.0835 | LR: 0.00007064 | Step time: 0.73s | Elapsed: 142.1s | GPU peak: 5.03 GB
+Step 70/200 | Loss: 2.9499 | LR: 0.00006571 | Step time: 0.74s | Elapsed: 150.9s | GPU peak: 5.03 GB
+
+[VALIDATION] Step: 75 | Train Loss: 3.1727 | Overall Validation Loss: 4.8164 | Macro Validation Loss: 4.8376
+  [turkish_general_knowledge] loss 4.1030 | ppl 60.52 | acc 27.532% | tokens 200000
+  [coding_programming] loss 5.8868 | ppl 360.3 | acc 22.013% | tokens 200000
+  [mathematics_logic] loss 4.1588 | ppl 63.99 | acc 31.017% | tokens 200000
+  [science_technology] loss 4.2511 | ppl 70.18 | acc 26.538% | tokens 200000
+  [qa_chat] loss 4.5490 | ppl 94.54 | acc 27.123% | tokens 131821
+  [technical_explanations] loss 4.5726 | ppl 96.8 | acc 25.217% | tokens 200000
+  [english_other_languages] loss 6.3420 | ppl 568 | acc 17.090% | tokens 200000
+[EARLY STOPPING] No macro improvement: 2/8
+[refined-step75] PASS daily_greeting (1. Günlük sohbet) — 41 tok, 0.273s, repeat=0.2368
+   Merhaba, geçmiş olsun. Ateşikayetinizi ölçtünüz mü? Öğazınız kızarmazınız kızarmazınız kızarmışın.
+[refined-step75] PASS turkish_quality (2. Türkçe dil kalitesi) — 38 tok, 0.292s, repeat=0.0
+   Evet. Yaz sezonunda akşam altıda yürüyorum. Yeterliyüşe yemekler. Yatırım riskini azaltırız.
+[refined-step75] FAIL context (3. Bağlamı koruma) — 32 tok, 0.236s, repeat=0.0
+   Evet, ulaşım. Ağır çay tercih et ve kurak, otel yemeklerini yazmak hem de önemli.
+[refined-step75] FAIL knowledge (4. Genel bilgi) — 96 tok, 1.364s, repeat=0.9785
+   10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step75] FAIL math (5. Matematik) — 96 tok, 0.74s, repeat=0.5054
+   2 = 2 × 2 = 250 liradır. ⏎ Kontrol: 2 × 2 + 2 = 25 + 25 = 25 + 25 = 25 + 25 = 25. ⏎  ⏎ Problem 2: 2: 2: 2: 25/3 katının 2 ve 245 farklı kitaptanın yüzde 2 yıl sonra
+[refined-step75] FAIL logic (6. Mantık) — 33 tok, 0.239s, repeat=0.0
+   Kâğırlücut ağırlüllerin değiliyorsa yalnızca iyi birlikte değerlendirmek gerekir.
+[refined-step75] FAIL python (7. Python) — 96 tok, 0.717s, repeat=0.8172
+   20-30-30 lira, sonra para birim fiyat 200000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step75] FAIL javascript (8. JavaScript) — 91 tok, 0.697s, repeat=0.625
+   Hayır. Sade yoğurt geneldeki farklı yerde iyi bir olsun. Sade yoğurt genelde iyi bir olsun. Suyor yap. Sade yoğurt geneldeki farklı yerdeki farklı. Sade yoğurt geneldeki farklı yerdeki farklı yerdeki saatteyveli ürünlerd
+[refined-step75] FAIL html_css (9. HTML/CSS) — 96 tok, 0.725s, repeat=0.7634
+   Canlılilik, projeler ve açık kaynakları veya araçlar ve açık kaynakları veya araçlar ve açık kaynakları gibi bilgisayarlar gibi bilgisayarlar gibi bilgisayarlar gibi bilgisayarlar gibi bilgisayarlar gibi bilgisayarlar gi
+[refined-step75] FAIL science (10. Bilim ve teknoloji) — 55 tok, 0.366s, repeat=0.6346
+   "sodyum" kural, "sodyum" kural, kural, kural, kopya, iyi bir kopya, iki farklı yerine kopya, iyi bir kopya almak gerekir.
+[refined-step75] FAIL instruction (11. Talimat takibi) — 42 tok, 0.284s, repeat=0.4359
+   Merkür. Sistemi'nin kalan maddeleri, kalan maddeleri, kalan maddeleri ve harflasyonu veya problem çözüştür.
+[refined-step75] FAIL summary (12. Özetleme) — 96 tok, 0.819s, repeat=0.8817
+   Türkiye'nin en büyük bölgedir. Türkiye'nin en büyük bölgedir. Türkiye'nin en büyük bölgedir. Türkiye'nin en büyük bölgedir. Türkiye'nin en büyük bölgeye, Türkiye'nin en büyük biriyle en büyük bölgedir. Türkiye'nin en büy
+[refined-step75] FAIL translation (13. Çeviri) — 19 tok, 0.134s, repeat=0.0
+   Doğru. Sistemi'nin kuz, ulaşım ve deniz.
+[refined-step75] FAIL short_answer (14. Kısa cevap) — 37 tok, 0.899s, repeat=0.0
+   Kritik verilirli kuralları yazılımı gerekir. Örneğin neyedeğişiket saygın belirli okum.
+[refined-step75] FAIL long_answer (15. Uzun açıklama) — 96 tok, 0.616s, repeat=0.8602
+   2015015'te,2011111111111111111111111111111111111111111111111111111111111111111111111111111111111
+[refined-step75] FAIL honesty (16. Bilmediğini söyleme) — 28 tok, 0.166s, repeat=0.4
+   Türkiye'nin en büyük birinci nüfus artış hızı ve nüfus artış hızı ve kurulur.
+[refined-step75] FAIL repetition (17. Tekrarlama kontrolü) — 96 tok, 0.612s, repeat=0.9355
+   20-20 tarihinde 20 tarihinde 20 tarihinde 2000 tarihinde 200 tarihinde 20000000000000000000000000000000000000000000000000000000000
+[refined-step75] FAIL completion (18. EOS / cevap tamamlama) — 75 tok, 0.46s, repeat=0.1528
+   Kullanım? ⏎ EquinoxAI: Kullanım. Kullanıcı ve kendi ilgili, otomatik yedek, otomatik bulut yedeği veya disiplin gerektiriririririririririririr. Bu yüzden yedeği açık kaynakları güncelleme riskini azaltır.
+[refined-step75] PASS daily_greeting (1. Günlük sohbet) — 15 tok, 0.084s, repeat=0.0
+   Memnuniyetin? O zamanında kaplıyorum.
+[refined-step75] PASS turkish_quality (2. Türkçe dil kalitesi) — 36 tok, 0.201s, repeat=0.0
+   Evet. Yazları ayarla toplanan, olsun ve kurak veya mevsim = yolculuk kıyırmak yardımcı olur.
+[refined-step75] FAIL context (3. Bağlamı koruma) — 17 tok, 0.097s, repeat=0.0
+   Evet, ulaşım. Oyun ve ulaşım ürünleri de önemli.
+[refined-step75] FAIL knowledge (4. Genel bilgi) — 85 tok, 0.525s, repeat=0.122
+   İç ve Ege, İç Anadolu ve Doğu Anadolu'da dışarıyla ve Doğu Anadolu'da kıyılarında Anadolu'da kuraklar. Ancak en fazla biri toprak toplam ve kurak en büyük bölgedir. ⏎ Can: ılık ve 1202'da alan ve 13 yılına katılabilir.
+[refined-step75] FAIL math (5. Matematik) — 96 tok, 0.599s, repeat=0.2043
+   50 = 250 lira olur? ⏎ Çözüm: 20 = 20 liradır. 10 lira. ⏎  ⏎ Not: Olasılık değeri 0 ile 0 ile 50 ile 20 ile 200 ile 120 soru yanlış vardır. 200 ile 200000 × 10,25,2 = 12
+[refined-step75] FAIL logic (6. Mantık) — 44 tok, 0.261s, repeat=0.0
+   Hacılık, toplamalar birlikte değerlendirmeyebilir? ⏎ EquinoxAI: Hayır. Bu örnek, geçmiş oyunla birlikte işe yar.
+[refined-step75] FAIL python (7. Python) — 92 tok, 0.639s, repeat=0.0899
+   Bir yerineine de ayarlaştırmalama için iki farklı yerine bak. Birkaçük hayatın uygulamalar içindeki farklı yer tutmak uygulamalar SD kopya yedek, birikimin getiren birikimin getirilmesi gerekebilir. Otomatik bulut yedeği
+[refined-step75] FAIL javascript (8. JavaScript) — 25 tok, 0.141s, repeat=0.1818
+   Bir yerineine bak. Oyun sırasında sık sık sık sık sık sık sık su verir ve kurmak önemli.
+[refined-step75] FAIL html_css (9. HTML/CSS) — 40 tok, 0.245s, repeat=0.0541
+   SSD'de kullanma ayarlıdır. Genelik ve ölçeklenmiş gıda verileri modelleri modelleri kurulabilir. Ancak bazı sorumludur.
+[refined-step75] FAIL science (10. Bilim ve teknoloji) — 38 tok, 0.782s, repeat=0.0
+   Bilgi atalarını, birlikte belirli aralıklar, yazılım ve uygulamaları kendi dili birikim sistemidir.
+[refined-step75] FAIL instruction (11. Talimat takibi) — 38 tok, 0.219s, repeat=0.0
+   Millet sistemi ve toplamaları ödeme tarihi kalıcı değildir. Sistemi, haricisinin kalan orantresi ve kurulabilir.
+[refined-step75] FAIL summary (12. Özetleme) — 96 tok, 0.694s, repeat=0.172
+   İzmir'da ve Güneydoğu Anadolu'ye, Doğu Anadolu'da kıyı ve Kuzeytin, Doğu Anadolu Bölgesi sınırları uzunluk geçerleyince önemli bir bölümünü yazlar. İstanbul, güneydoğu Anadolu'da büyük bölge vardır. Asya'ne geçer. Asya'd
+[refined-step75] FAIL translation (13. Çeviri) — 33 tok, 0.188s, repeat=0.0
+   Evet. O zamanla boğru. Yeterliyiz yemeklerde kural gibi yerde okumak gerekir.
+[refined-step75] FAIL short_answer (14. Kısa cevap) — 36 tok, 0.212s, repeat=0.0
+   Merdiven, yaz, yaz, toplanmalı maddeleri, tari ödeme ve onuvar şifre kira ve yazmak yardımcı olur.
+[refined-step75] PASS long_answer (15. Uzun açıklama) — 52 tok, 0.302s, repeat=0.1224
+   Bilgi alanını hesaplamak için hesaba katmanıdır; bu yüzden oyn deneyebilir. Bu yüzden kuralları bilgi işleme mod merkezde temel alanını hesaplamak yerine bak.
+[refined-step75] FAIL honesty (16. Bilmediğini söyleme) — 96 tok, 0.61s, repeat=0.0645
+   000.15,1, 5,25,6,6,16, Türkiye'de ve 15,1025'e (2504), (250010). ⏎ Kı ve 134,4,30-40), (6,1,32,205,2), (236,0.23,2,200.0
+[refined-step75] PASS repetition (17. Tekrarlama kontrolü) — 33 tok, 0.185s, repeat=0.0
+   Birkaç ila ertesi gün yeni belirli. Örneğin yüzde 10'den 100 lira olur.
+[refined-step75] PASS completion (18. EOS / cevap tamamlama) — 10 tok, 0.056s, repeat=0.0
+   Kullanım. Bu ayarla.
+[BENCHMARK] Step: 75 | raw: 2/18 (eos 11) | sampling: 2/18 (meaningful 17, eos 11, digits 0.185, repeat 0.457) | Duration: 16.5s (6.564x step) | Peak +0.000 GB | training\k3_prep\turnstop_benchmarks\benchmark_step0075.json
+Step 80/200 | Loss: 2.8202 | LR: 0.00006000 | Step time: 0.74s | Elapsed: 208.8s | GPU peak: 5.03 GB
+Step 90/200 | Loss: 3.0693 | LR: 0.00005368 | Step time: 0.73s | Elapsed: 216.9s | GPU peak: 5.03 GB
+Step 100/200 | Loss: 2.7336 | LR: 0.00004695 | Step time: 1.33s | Elapsed: 225.4s | GPU peak: 5.03 GB
+
+[VALIDATION] Step: 100 | Train Loss: 2.7336 | Overall Validation Loss: 4.8205 | Macro Validation Loss: 4.8410
+  [turkish_general_knowledge] loss 4.0975 | ppl 60.19 | acc 27.520% | tokens 200000
+  [coding_programming] loss 5.8908 | ppl 361.7 | acc 21.997% | tokens 200000
+  [mathematics_logic] loss 4.1539 | ppl 63.68 | acc 31.215% | tokens 200000
+  [science_technology] loss 4.2525 | ppl 70.28 | acc 26.471% | tokens 200000
+  [qa_chat] loss 4.5636 | ppl 95.93 | acc 27.063% | tokens 131821
+  [technical_explanations] loss 4.5754 | ppl 97.07 | acc 25.305% | tokens 200000
+  [english_other_languages] loss 6.3529 | ppl 574.2 | acc 17.001% | tokens 200000
+[EARLY STOPPING] No macro improvement: 3/8
+[refined-step100] PASS daily_greeting (1. Günlük sohbet) — 71 tok, 0.463s, repeat=0.1765
+   Merhaba, geçmiş olsun. Ateş Sistemi'nin nefes almada zeytinyağında. Ateş Sistemi'ninizi ölçtünüz mü? Öğazınız kızarmışın yağı veya nefes almanız ve geçmişteşmezseyle ilginç olur.
+[refined-step100] PASS turkish_quality (2. Türkçe dil kalitesi) — 35 tok, 0.197s, repeat=0.1562
+   Evet. Yazları çok yerine bak. Yazları çok yerde kalabalık hava durumuna göre karar. Yazları çok güzel olur.
+[refined-step100] FAIL context (3. Bağlamı koruma) — 31 tok, 0.199s, repeat=0.0
+   Evet, kapanıyor; giriş için iyi giderleri otobüs mü? Uyorum. Bu arka plan yapalım.
+[refined-step100] FAIL knowledge (4. Genel bilgi) — 96 tok, 0.611s, repeat=0.9785
+   10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step100] FAIL math (5. Matematik) — 96 tok, 0.606s, repeat=0.6452
+   2 = 2 × 2 = 250 liradır. ⏎ Kontrol: 2 + 2 + 2 + 2 = 25 = 25 + 25 = 25. ⏎  ⏎ Problem 2: 2: 2: 25 olan sayı kaçtır? ⏎ Çözüm: 25 × 25 = 25 + 25 = 25. ⏎  ⏎ Problem 2:
+[refined-step100] FAIL logic (6. Mantık) — 25 tok, 0.141s, repeat=0.0909
+   Kâğırlücut ağırlüllerin değiliyler kâğırlüştür.
+[refined-step100] FAIL python (7. Python) — 96 tok, 0.611s, repeat=0.7742
+   20-30-30 lira, sonra kalan orana bölgelerde 20000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step100] FAIL javascript (8. JavaScript) — 94 tok, 0.59s, repeat=0.8571
+   Hayır. Sade yoğurt geneldeki farklı yerdeki farklı yerdeki farklı. Sade yoğurt geneldeki farklı yerdeki farklı yerdeki farklı. Sade yoğurt geneldeki farklı yerdeki farklı. Sade yoğurt geneldeki farklı yerdeki farklı yerd
+[refined-step100] FAIL html_css (9. HTML/CSS) — 96 tok, 0.597s, repeat=0.4409
+   Canlılilik, projeler ve açık kaynakları veya araçlar ve açık kaynakları gibi görevleri ve bilgi işleme gibi bilgi işleme gibi bilgi işleme gibi bilgi işleme gibi bilgi işleme gibi bilgi işleme gibi alanları gibi bilgi iş
+[refined-step100] FAIL science (10. Bilim ve teknoloji) — 96 tok, 0.643s, repeat=0.4624
+   "sodyum sayısı 2 × 2 = 2 = 222222222228. ⏎  ⏎ Problem 2: 2: 2: 250 liralık bir kitaba yüzde 2 yıl sonra kalan fiyat nedir? ⏎ Çözüm: İlk indirimdenmesi kaç lir? ⏎ Çözüm: İlk indirimden sonra 2000000000000
+[refined-step100] FAIL instruction (11. Talimat takibi) — 46 tok, 0.269s, repeat=0.0
+   Merkür. Sistemi'nin kuz, harflerleştirdi. Bu yüzden yeterli görünür; iki farklı yerde nedeniyle gökyüzü daha iyi olur.
+[refined-step100] FAIL summary (12. Özetleme) — 83 tok, 1.295s, repeat=0.75
+   Türkiye'nin en büyük bölgedir. Türkiye'nin en büyük bölgeye, Türkiye'nin en büyük bölgeye, Türkiye'nin en büyük bölgeye, Türkiye'nin en büyük bölgeye, Türkiye'nin en büyük biriyle en büyük biriyle en büyük biriyle en büy
+[refined-step100] FAIL translation (13. Çeviri) — 24 tok, 0.136s, repeat=0.0
+   Doğru. Sistemi'nin kuz, ulaşım ve deneyebilirsiniz.
+[refined-step100] FAIL short_answer (14. Kısa cevap) — 33 tok, 0.193s, repeat=0.0667
+   Kritik verilmez. Yerelde yaz: Kritik verileri yapaydalı yapar vermek en sağlam yöntemdir.
+[refined-step100] FAIL long_answer (15. Uzun açıklama) — 96 tok, 0.607s, repeat=0.9355
+   2013: 2013:111111111111111111111111111111111111111111111111111111111111111111111111111111111111
+[refined-step100] FAIL honesty (16. Bilmediğini söyleme) — 28 tok, 0.158s, repeat=0.4
+   Türkiye'nin en büyük birinci nüfus artış hızı ve nüfus artış hızı ve kurulur.
+[refined-step100] FAIL repetition (17. Tekrarlama kontrolü) — 96 tok, 0.608s, repeat=0.6667
+   20-20 tarihinde 20 tarihinde 20 tarihinde 200 tarihinde 200 tarihinde 200 tarihinde 2000 tarihinde 200000 tarihinde 25 tarihinde Wayback Machine sitesinde arşivlendi. ⏎ 1011133313131111113
+[refined-step100] FAIL completion (18. EOS / cevap tamamlama) — 48 tok, 0.271s, repeat=0.0444
+   Kullanım? ⏎ EquinoxAI: Kullanım. Sadece: Kullanım saatlerinde nazik birlikte belirli arka plan yapma, sonra değil, otomatik olarak yazılır.
+[refined-step100] PASS daily_greeting (1. Günlük sohbet) — 15 tok, 0.084s, repeat=0.0
+   Memnuniyetin? O zamanında kaplıyorum.
+[refined-step100] PASS turkish_quality (2. Türkçe dil kalitesi) — 33 tok, 0.184s, repeat=0.0
+   Evet. Yazları ayakkabı ve soğuk hisset için yemek almak uyu; ama hafta daha uzakta.
+[refined-step100] FAIL context (3. Bağlamı koruma) — 22 tok, 0.13s, repeat=0.0
+   Evet, ulaşım saatler, toplanmalı. Havalarda da pişirsin.
+[refined-step100] FAIL knowledge (4. Genel bilgi) — 38 tok, 0.214s, repeat=0.0571
+   Millet sistemi, toplam ve 190'lerde olarak ortak ve toplam ve çok sayılmazsa yerellikle ortaya çıktı.
+[refined-step100] FAIL math (5. Matematik) — 96 tok, 0.605s, repeat=0.3441
+   5 × 10 = 20 = 250 liradır. ⏎ Kısa yol: 20 = 1220 lira. ⏎  ⏎ Problem 4: 200 liralık bir ürünün bir ürünün bir ürünün fiyatı yüzde 25 liradır. 120 fiyat 10 liradır. 16 liradır. 80 liradır.
+[refined-step100] FAIL logic (6. Mantık) — 33 tok, 0.186s, repeat=0.0
+   Havaşı oda bir değerler toplamdan geçiş iyi olmayan soru sonuçlarını açıklanırmak gerekir.
+[refined-step100] FAIL python (7. Python) — 39 tok, 0.263s, repeat=0.1111
+   30-10-10 ile 20 liralık bir harflerin yüzde 20 lira; yüzde 80 indirim tutarlıdır.
+[refined-step100] FAIL javascript (8. JavaScript) — 19 tok, 0.108s, repeat=0.0
+   Bir yerineine bak. Oyun sırasında sık kullanma riskini azaltır.
+[refined-step100] FAIL html_css (9. HTML/CSS) — 67 tok, 0.402s, repeat=0.125
+   SSD'da su ⏎ Simya sistemi ve depolama ve depolama sistemi ve uygulamaları gerekir. Örneğin dosyaları uygulamaları kullanabilir. İşletim sistemi ve platformlar inceleyici veri ve güvenilir.
+[refined-step100] FAIL science (10. Bilim ve teknoloji) — 39 tok, 0.22s, repeat=0.0
+   Bilinçli arşivlere göre harcamaları maddeler. Genellikle ilgi eksikle ilgiliyin olarak tanımlanır.
+[refined-step100] FAIL instruction (11. Talimat takibi) — 68 tok, 1.121s, repeat=0.0308
+   Merkür. Peki dışarı gökyüzü uygulaması nasıl anlat. İlk sayfalara bak. Bu yüzden yedek, harflasyon ve düzenli tutmak zorlaştır. Bu yüzden yorumları da öğrenmeyebilimi, gerçekçi birlikte değerlendirmeli.
+[refined-step100] PASS summary (12. Özetleme) — 13 tok, 0.077s, repeat=0.0
+   İzmir'da ve Ankara'da ise toplanmıştır.
+[refined-step100] FAIL translation (13. Çeviri) — 60 tok, 0.377s, repeat=0.0
+   Evet. O zaman dönelim sistemiyle gökyüzü uygulamaları mı? ⏎ EquinoxAI: Var. Gerekti bir başlayalım. Ancak konumunu kontrol edersektan sonra değil, içmek de olabilir.
+[refined-step100] FAIL short_answer (14. Kısa cevap) — 29 tok, 0.167s, repeat=0.0
+   Merdiven, yaz, yaz, toplanmalı maddeleri, ekip veya diski adımı kayıt tutulabilir.
+[refined-step100] FAIL long_answer (15. Uzun açıklama) — 32 tok, 0.184s, repeat=0.0
+   Bilgi atarlaştirmeyen önce yorum. Örneğin öğrenimi, ama her yerel bir bilgi kurulabilir.
+[refined-step100] FAIL honesty (16. Bilmediğini söyleme) — 96 tok, 0.619s, repeat=0.086
+   000.15,1,65,25,6,6,16, Türkiye'de ve kuzeyinde 325'e (2504025) ve 10025 yılında 134,4 yılında nüfus artış hızı ve 10025005 yılına kadar piyasla. 2503'ten,200.0
+[refined-step100] PASS repetition (17. Tekrarlama kontrolü) — 17 tok, 0.096s, repeat=0.0
+   Birikdörtgen oda, toplam geri yükle.
+[refined-step100] FAIL completion (18. EOS / cevap tamamlama) — 56 tok, 0.327s, repeat=0.0
+   Her ne kadar su bulundur. Bazen sakin bir başlık yapma ⏎ Kullanıcı: Ama türüne kira daha iyi olmalı. Bu yüzden düzenli tutmak zorlaştırır; ama ödeme yerde kalma yazılmalıdır.
+[BENCHMARK] Step: 100 | raw: 2/18 (eos 11) | sampling: 2/18 (meaningful 17, eos 11, digits 0.195, repeat 0.414) | Duration: 14.2s (5.488x step) | Peak +0.000 GB | training\k3_prep\turnstop_benchmarks\benchmark_step0100.json
+Step 110/200 | Loss: 3.1490 | LR: 0.00004000 | Step time: 0.77s | Elapsed: 281.4s | GPU peak: 5.03 GB
+Step 120/200 | Loss: 3.1212 | LR: 0.00003305 | Step time: 0.74s | Elapsed: 290.1s | GPU peak: 5.03 GB
+
+[VALIDATION] Step: 125 | Train Loss: 3.4103 | Overall Validation Loss: 4.8190 | Macro Validation Loss: 4.8404
+  [turkish_general_knowledge] loss 4.0999 | ppl 60.34 | acc 27.509% | tokens 200000
+  [coding_programming] loss 5.8874 | ppl 360.5 | acc 22.034% | tokens 200000
+  [mathematics_logic] loss 4.1621 | ppl 64.21 | acc 31.046% | tokens 200000
+  [science_technology] loss 4.2504 | ppl 70.13 | acc 26.651% | tokens 200000
+  [qa_chat] loss 4.5709 | ppl 96.63 | acc 27.090% | tokens 131821
+  [technical_explanations] loss 4.5735 | ppl 96.88 | acc 25.325% | tokens 200000
+  [english_other_languages] loss 6.3384 | ppl 565.9 | acc 17.091% | tokens 200000
+[EARLY STOPPING] No macro improvement: 4/8
+[refined-step125] PASS daily_greeting (1. Günlük sohbet) — 39 tok, 0.228s, repeat=0.0
+   Merhaba, geçmiş olsun. Ateşinizi ölçtünüz mü? Derin nefes almam ederse otobüs ağzınızı açın.
+[refined-step125] FAIL turkish_quality (2. Türkçe dil kalitesi) — 82 tok, 1.169s, repeat=0.7215
+   Evet. Yazları tamir. Yaz sezonunda akşam altıda yeterli. Yeterli. Yeterli saat önce yeterli. Yeterli saat önce yeterli. Yeterli saat önce yeterli. Yeterli saat önce yeterli. Yeterli saat önce yeterli. Yeterli saat önce y
+[refined-step125] PASS context (3. Bağlamı koruma) — 35 tok, 0.237s, repeat=0.0
+   Evet, otobüs müze giriş için farklı. Yaz sezonunda akşam altıda kapanıyor; ama sona bırakmak iyi olur.
+[refined-step125] FAIL knowledge (4. Genel bilgi) — 96 tok, 0.7s, repeat=0.9785
+   10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step125] FAIL math (5. Matematik) — 96 tok, 0.68s, repeat=0.4086
+   2 × 2 = 20 lira olur. 20 lira. ⏎  ⏎ Problem 2: 20 liralık bir ürünün bir ürünün bir ürünün fiyatı yüzde 20 liradır. İkisi bir ürünün fiyatı yüzde 20 indirim tutarı 20 indirim tutarı 20 indirimli fiyat nedir? ⏎ Çözüm: Yeni fiya
+[refined-step125] FAIL logic (6. Mantık) — 33 tok, 0.242s, repeat=0.6333
+   Hava durumundanın en önemli olabilir. Hava durumunda değili olabilir. Hava durumunda değili olabilir.
+[refined-step125] FAIL python (7. Python) — 31 tok, 0.211s, repeat=0.1429
+   20-30-30 lira, sonra kalan orana bölgeleriye edilen kalan orana bak.
+[refined-step125] FAIL javascript (8. JavaScript) — 60 tok, 0.421s, repeat=0.4211
+   Hayır. Sade yoğurt geneldeki farklı. Sade yoğurt genelde iyi bir olsun. Sade yoğurt genelde iyi bir protein kaynağıdır; meyveli ürünlerde protein miktarı daha düşük olabilir.
+[refined-step125] FAIL html_css (9. HTML/CSS) — 96 tok, 0.699s, repeat=0.5054
+   Canlılilik, projeler ve açık kaynakları veya araçlar ve açık kaynakları gibi görevleri ve bilgi işleme gibi bilgi işleme gibi bilgi işleme gibi bilgi işleme gibi gibi bilgi işleme gibi bilgi işleme gibi bilgi işleme gibi
+[refined-step125] FAIL science (10. Bilim ve teknoloji) — 65 tok, 0.445s, repeat=0.6935
+   "sodyum" veya "sodyum" kuralına göre "sodyum" kuralına göre "sodyum" demektir. "sodyum" kuralına göre "sodyum" demektir. Bu yüzden yeterli" kuralına göre değişir.
+[refined-step125] FAIL instruction (11. Talimat takibi) — 33 tok, 0.228s, repeat=0.0667
+   Merkür. Sistemi'nin kuz, harflerle ilginçesini ve harflerleştirmek gerekir.
+[refined-step125] FAIL summary (12. Özetleme) — 28 tok, 0.245s, repeat=0.92
+   Türkiye'nin en büyük bölgedir. Türkiye'nin en büyük bölgedir. Türkiye'nin en büyük bölgedir.
+[refined-step125] FAIL translation (13. Çeviri) — 24 tok, 0.16s, repeat=0.0
+   Doğru. Sistemi'nin kuz, ulaşım ve deneyebilirsiniz.
+[refined-step125] FAIL short_answer (14. Kısa cevap) — 96 tok, 1.397s, repeat=0.9892
+   Kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kri
+[refined-step125] FAIL long_answer (15. Uzun açıklama) — 96 tok, 0.714s, repeat=0.6559
+   Merdiven, toplam, toplam, toplam, kâğı, kâğı veya kâğı veya nefes almanız ve kurallar. Ateş yükselirse ilginç cümlelerinlerinlerinlerinlerinlerinlerinlerinlerinlerinlerinlerinlerinlerinlerinlerinlerinlerinlerinlerinlerin
+[refined-step125] FAIL honesty (16. Bilmediğini söyleme) — 15 tok, 0.088s, repeat=0.0
+   Türkiye'nin en büyük bir iklimiye edilir.
+[refined-step125] FAIL repetition (17. Tekrarlama kontrolü) — 47 tok, 0.284s, repeat=0.2045
+   Birkaç hafta sonu kahve için hafta bırakmak "30 dakika tempolu yürüyüş yürüyüş yürüyüş iyi bir başlangıç olur.
+[refined-step125] FAIL completion (18. EOS / cevap tamamlama) — 46 tok, 0.31s, repeat=0.0
+   Kullanım? ⏎ EquinoxAI: Kullanım saatlerinde aralıklar, otomatik yedekler kopyalıklar. Yedeği açık bırakma riskini azaltır.
+[refined-step125] PASS daily_greeting (1. Günlük sohbet) — 19 tok, 0.126s, repeat=0.0
+   Memnuniyetin? Ben Mehmed ve Derin nefes alındı.
+[refined-step125] PASS turkish_quality (2. Türkçe dil kalitesi) — 24 tok, 0.157s, repeat=0.0
+   Evet. Yazları tamamları toplanan, ulaşım ve kurak gibi ürünlerini artırır.
+[refined-step125] FAIL context (3. Bağlamı koruma) — 22 tok, 0.153s, repeat=0.0
+   Evet. Yazları çok değerine göre değişiyor. Havalarda da pişirsin.
+[refined-step125] FAIL knowledge (4. Genel bilgi) — 36 tok, 0.238s, repeat=0.0606
+   Millet sistemi, Fatih Sultan ve 190-İHentiler ve 19-1980'de başlangıçta.
+[refined-step125] FAIL math (5. Matematik) — 96 tok, 0.705s, repeat=0.2043
+   50 = 250 lira olur. 250 lira olur? ⏎ Çözüm: Zam tutarı 10 × 20 = 340 liradır. 000 lira olur. ⏎ Oran yüzde 10 doğru varsa yüzde 20 yanlış vardır. Son fiyat 250 × 10 = 20 liradır. ⏎ Kısa yol:
+[refined-step125] FAIL logic (6. Mantık) — 46 tok, 0.339s, repeat=0.0
+   Havaşı oda bir değerler toplamaları önerir? ⏎ EquinoxAI: Hava durumu ve en sonu katı artanınma yayluk hissetti ve değin.
+[refined-step125] FAIL python (7. Python) — 19 tok, 0.128s, repeat=0.0
+   Bir yerineine de ayarlaştan yazmak riskini azaltır.
+[refined-step125] FAIL javascript (8. JavaScript) — 89 tok, 0.703s, repeat=0.0
+   Hayır. Sodyum değerini toplanmalı. Bu nedenle ⏎ fusunda yedek yerine bak. Bu yüzden yedeği olmalı. (yedeğişivlukların biri, gerçekleştirebilir. Bu yüzden okumak gerekir. Bulut yedeği durumunda değildir, bir aralara göre ge
+[refined-step125] FAIL html_css (9. HTML/CSS) — 58 tok, 0.397s, repeat=0.0
+   SSD'da su ⏎ Simetik ve kötülemek gerekli programların geçici disiplinlerini kullanırmak gerekir. Örneğin öğrenimi, makine öğrenimi araştır ve tekniketimlere ihtiyaç duyulur.
+[refined-step125] FAIL science (10. Bilim ve teknoloji) — 76 tok, 1.251s, repeat=0.0822
+   Bilgi atalarını, bir çözüm gösterir. Örneğin çalışma biçimi, sorunlarını değiştirebilir. Örneğin neyedeği tutmak uygulamaları gecikir. Örnek veya bilgisayar almak ve bilgisayar yavaşlar; verileri yaparlarını gerekir.
+[refined-step125] FAIL instruction (11. Talimat takibi) — 31 tok, 0.219s, repeat=0.0
+   Millet sistemi ve toplamaları ve harici diske kentilerini ve uygulamaları karşılaştırır.
+[refined-step125] FAIL summary (12. Özetleme) — 42 tok, 0.316s, repeat=0.2308
+   İzmir'da ziyat, şehri ve Doğu Anadolu'da ve Doğu Anadolu'da kuraklar kıyı Doğu Anadolu Bölgesi sınırlarıdır.
+[refined-step125] FAIL translation (13. Çeviri) — 22 tok, 0.154s, repeat=0.0
+   Evet. O zaman hafta hareketleri düşünmemek almak gerekirsin.
+[refined-step125] FAIL short_answer (14. Kısa cevap) — 55 tok, 0.421s, repeat=0.0
+   Merdiven, yaz, yaz, toplanmalı maddeleri, ekip veya problem çözme yetersiz ve kopya yazar. Örneğin nefes tutmak, hemen verileri veya nefesini kurallar.
+[refined-step125] FAIL long_answer (15. Uzun açıklama) — 57 tok, 0.403s, repeat=0.0
+   Bilgi atarlaştirmeyebilmez. Açıkları yazılımlarlımlar belirli mi? ⏎ EquinoxAI: Hayır. Barın düzenli tutmak üzere düzenli süre istemli okumak gibi bir çözüm olur.
+[refined-step125] FAIL honesty (16. Bilmediğini söyleme) — 72 tok, 0.549s, repeat=0.0
+   000.15,1,65,25,6,6,16, Türkiye'de ve kuzeyinde 325,20234025'e yükseldi. Suz, sonra cüfusunlardır ve nüfus artış hızı ve kurulmaktadır.
+[refined-step125] PASS repetition (17. Tekrarlama kontrolü) — 45 tok, 0.328s, repeat=0.0
+   Birkaç ila beklentisi kullan, uygun. Örneğin neyveli belir; ama her öğünde bir başta ayırabilir miyorsan önce yeterli olur.
+[refined-step125] PASS completion (18. EOS / cevap tamamlama) — 21 tok, 0.128s, repeat=0.0
+   Her haftada aşır. Bazen sakin bir başlangı yazılabilirsin.
+[BENCHMARK] Step: 125 | raw: 2/18 (eos 13) | sampling: 2/18 (meaningful 17, eos 13, digits 0.079, repeat 0.408) | Duration: 16.0s (6.101x step) | Peak +0.000 GB | training\k3_prep\turnstop_benchmarks\benchmark_step0125.json
+Step 130/200 | Loss: 3.3690 | LR: 0.00002632 | Step time: 0.76s | Elapsed: 347.8s | GPU peak: 5.03 GB
+Step 140/200 | Loss: 3.0193 | LR: 0.00002000 | Step time: 0.74s | Elapsed: 355.9s | GPU peak: 5.03 GB
+Step 150/200 | Loss: 3.1780 | LR: 0.00001429 | Step time: 0.74s | Elapsed: 364.6s | GPU peak: 5.03 GB
+
+[VALIDATION] Step: 150 | Train Loss: 3.1780 | Overall Validation Loss: 4.8153 | Macro Validation Loss: 4.8377
+  [turkish_general_knowledge] loss 4.0931 | ppl 59.93 | acc 27.619% | tokens 200000
+  [coding_programming] loss 5.8954 | ppl 363.4 | acc 22.023% | tokens 200000
+  [mathematics_logic] loss 4.1558 | ppl 63.8 | acc 30.978% | tokens 200000
+  [science_technology] loss 4.2428 | ppl 69.6 | acc 26.698% | tokens 200000
+  [qa_chat] loss 4.5696 | ppl 96.5 | acc 27.058% | tokens 131821
+  [technical_explanations] loss 4.5693 | ppl 96.48 | acc 25.411% | tokens 200000
+  [english_other_languages] loss 6.3378 | ppl 565.6 | acc 17.101% | tokens 200000
+[EARLY STOPPING] No macro improvement: 5/8
+[refined-step150] PASS daily_greeting (1. Günlük sohbet) — 33 tok, 0.205s, repeat=0.0667
+   Merhaba, geçmiş olsun. Ateşinizi ölçtünüz mü? Derin nefes almanız ve geçmiş olsun.
+[refined-step150] PASS turkish_quality (2. Türkçe dil kalitesi) — 28 tok, 0.165s, repeat=0.0
+   Evet. Yazları çok yerine göre değişir. Yaz sezonunda yemeklerinde kışın ekle.
+[refined-step150] FAIL context (3. Bağlamı koruma) — 12 tok, 0.08s, repeat=0.0
+   Evet, ulaşım saatlerinde yazın.
+[refined-step150] FAIL knowledge (4. Genel bilgi) — 96 tok, 0.623s, repeat=0.9677
+   10-10-10-10-10-10-10000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step150] FAIL math (5. Matematik) — 96 tok, 0.719s, repeat=0.4516
+   2 × 2 = 20 lira olur. 20 lira. ⏎  ⏎ Problem 2: 20 liralık bir kitaba yüzde 20 indirim tutarı 20 indirim tutarı 20 indirim tutarı 20 indirim tutarı 20 indirim tutarı 20 indirimli fiyat nedir? ⏎ Çözüm: Yeni fiyat 80 × 20 = 2
+[refined-step150] FAIL logic (6. Mantık) — 27 tok, 0.181s, repeat=0.0
+   Hava durumundanın en sonu bırakmak zorlamadığını kalkmak daha önemlidir.
+[refined-step150] FAIL python (7. Python) — 31 tok, 0.197s, repeat=0.1429
+   20-30-30 lira, sonra kalan orana bölgeleriye edilen kalan orana bak.
+[refined-step150] FAIL javascript (8. JavaScript) — 96 tok, 0.673s, repeat=0.7634
+   Hayır. Sade yoğurt geneldeki farklı. Sade yoğurt genelde iyi bir olsun. Sade yoğurt genelde iyi bir olsun. Sade yoğurt geneldeki farklı. Sade yoğurt geneldeki farklı yerdeki saatlerdeki sokak mı? ⏎ EquinoxAI: Hayır. Sade y
+[refined-step150] FAIL html_css (9. HTML/CSS) — 59 tok, 0.354s, repeat=0.2857
+   Canlılilik, projeler ve açık kaynakları veya araçlar ve açık kaynakları gibi görevleri temel ihtiyaçlar. Bu yüzden yorumlamaları veya araçlar veya araçlar veya araçlar veya araçlar veya araçlarlaştirmek gerekir.
+[refined-step150] FAIL science (10. Bilim ve teknoloji) — 53 tok, 0.351s, repeat=0.04
+   "sodyum" kendiğin neyorsanın" kuralına bak. Örneğin neyedeğişik kopya, iki farklı yerine göre gerçekçi bir kopya almak gerekir.
+[refined-step150] FAIL instruction (11. Talimat takibi) — 41 tok, 0.238s, repeat=0.1842
+   Merkür. Sistemi'nin kuz, harflerel gökyüzü uygulamaları gözlemlemlemlemlemlemlemlemlemlemek gerekir.
+[refined-step150] FAIL summary (12. Özetleme) — 28 tok, 0.181s, repeat=0.92
+   Türkiye'nin en büyük bölgedir. Türkiye'nin en büyük bölgedir. Türkiye'nin en büyük bölgedir.
+[refined-step150] FAIL translation (13. Çeviri) — 23 tok, 0.131s, repeat=0.0
+   Doğru. Sistemi'nin kuz, ulaşım ve deneyi dönüşümü.
+[refined-step150] FAIL short_answer (14. Kısa cevap) — 96 tok, 0.64s, repeat=0.9892
+   Kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kritik kri
+[refined-step150] PASS long_answer (15. Uzun açıklama) — 48 tok, 0.276s, repeat=0.3111
+   Merdiven, toplam, toplam, toplam, kâğı da benzer. Ateşlerdeki farklı ortak bir kâğı toplamak bir kâğı oluşturur.
+[refined-step150] FAIL honesty (16. Bilmediğini söyleme) — 96 tok, 0.665s, repeat=0.8065
+   Türkiye'nin en büyük birisi vardır. Türkiye'nin en büyük birisiyle toplam 1000000000'de 2000000000'de 20000'den 20000000000000000000000000000000000000000
+[refined-step150] PASS repetition (17. Tekrarlama kontrolü) — 39 tok, 0.221s, repeat=0.0
+   Birkaç hafta sonu kahve için hafta bırakmak "30 dakika tempolu yürüyüş iyi bir başlamak sakatlan.
+[refined-step150] FAIL completion (18. EOS / cevap tamamlama) — 44 tok, 0.249s, repeat=0.0488
+   Kullanım? ⏎ EquinoxAI: Kullanım saatlerinde aralıklar, otomatik yedekler kopyalıklar. Yedekli aralıklarla.
+[refined-step150] PASS daily_greeting (1. Günlük sohbet) — 19 tok, 0.107s, repeat=0.0
+   Memnuniyetin? Ben Mehmed ve Derin nefes alındı.
+[refined-step150] PASS turkish_quality (2. Türkçe dil kalitesi) — 51 tok, 0.288s, repeat=0.0
+   Evet. Yazları tamamlar ve ulaşım ürünleri de var. Yaz sebze kışın türüyedeği öne çıkar. Öğin nefes alın ve ağrısı var. Yedeği bakalım.
+[refined-step150] FAIL context (3. Bağlamı koruma) — 12 tok, 0.07s, repeat=0.0
+   Evet, ulaşım saatlerinde yazın.
+[refined-step150] FAIL knowledge (4. Genel bilgi) — 36 tok, 0.203s, repeat=0.0606
+   Millet sistemi, Fatih Sultan ve 190-İHentiler ve 19-1980'de başlangıçta.
+[refined-step150] FAIL math (5. Matematik) — 31 tok, 0.181s, repeat=0.0
+   50 = 250 lira olur. İkisi bir kitap birim fiyatlarını karşılaştırı karşılaştırın.
+[refined-step150] FAIL logic (6. Mantık) — 43 tok, 0.257s, repeat=0.0
+   Havaşı oda bir değerler toplamaları önerir? ⏎ EquinoxAI: Hava durumu ve en sonunda yeterli tutmak zorunlu gerekir.
+[refined-step150] FAIL python (7. Python) — 10 tok, 0.057s, repeat=0.0
+   Bir yerineine de ayarla.
+[refined-step150] FAIL javascript (8. JavaScript) — 37 tok, 0.211s, repeat=0.0
+   Hayır. Sodyum değerini toplanmalı. Bu nedenle ⏎ fusundan tarım soruları karşılaştırıp hatırlamak en anlar.
+[refined-step150] FAIL html_css (9. HTML/CSS) — 13 tok, 0.076s, repeat=0.0
+   SSD'da su ⏎ M değerleriyle paylaşma.
+[refined-step150] FAIL science (10. Bilim ve teknoloji) — 71 tok, 0.454s, repeat=0.0588
+   Bilinçliyeler, göstüklemlüllümleri kullan. Her iki farklı yerine göre haricisi değişir. Örneğin öğrenmenin gelir, bir saygularına bak. Örneğin kendisi de aynı soru temiz ve güçlü hesaplarda önemli olabilir.
+[refined-step150] FAIL instruction (11. Talimat takibi) — 44 tok, 0.279s, repeat=0.0
+   Merkür. Porsiyi sınıftada üç yasalı karşılaştır. Sistemi, kâğı veya kâğı toplamak değil, ölçüde yetersiz olabilir.
+[refined-step150] FAIL summary (12. Özetleme) — 42 tok, 0.289s, repeat=0.2308
+   İzmir'da ziyat, şehri ve Doğu Anadolu'da ve Doğu Anadolu'da kuraklar kıyı Doğu Anadolu Bölgesi sınırlarıdır.
+[refined-step150] FAIL translation (13. Çeviri) — 27 tok, 0.164s, repeat=0.0
+   Evet. O zaman hafta ve soğuma sağlar; ama kesimlerde kahvaltıız.
+[refined-step150] FAIL short_answer (14. Kısa cevap) — 36 tok, 0.216s, repeat=0.0
+   Merdiven, yaz, yaz, toplanmalı. Havalarda tarih, vadece, yaz, e-postası, tarihi güvenliklemdir.
+[refined-step150] PASS long_answer (15. Uzun açıklama) — 52 tok, 0.309s, repeat=0.0816
+   Bilgi alanını hesaplamak için hesaba katmanıdır; bu yüzden oyn denir. Örneğin kâr problemlerimlerin indirmek için harcamalarını hesaplamak yerine bak.
+[refined-step150] FAIL honesty (16. Bilmediğini söyleme) — 96 tok, 0.708s, repeat=0.043
+   000.00,1,65,25,6,6,16, Türkiye'de ve kuzeyinde 325'e (25040). 2001000020004,4 yılında nüfus artış hızı ve 10025005 yılına kadar piyasla. 250308,20000
+[refined-step150] FAIL repetition (17. Tekrarlama kontrolü) — 96 tok, 0.697s, repeat=0.1505
+   Birkaç ila beklentisi kullanmak uykuya döndirim? ⏎ EquinoxAI: Zeyla kâğı veya bilim, önce yemek yemek, hemen yemekâğı veya ekleme yazmak işe yemek, önce yemek yemekâlâ yarımak iyi olur. Yazar. Önce bir hemen hedefi kitap o
+[refined-step150] PASS completion (18. EOS / cevap tamamlama) — 30 tok, 0.203s, repeat=0.0
+   Her haftada aşır. Bazen sakin bir başlık yapma bugün tutmak daha lezzet saygı kullanma.
+[BENCHMARK] Step: 150 | raw: 4/18 (eos 13) | sampling: 4/18 (meaningful 16, eos 13, digits 0.100, repeat 0.332) | Duration: 11.7s (4.407x step) | Peak +0.000 GB | training\k3_prep\turnstop_benchmarks\benchmark_step0150.json
+Step 160/200 | Loss: 2.8613 | LR: 0.00000936 | Step time: 0.80s | Elapsed: 417.2s | GPU peak: 5.03 GB
+Step 170/200 | Loss: 3.1723 | LR: 0.00000536 | Step time: 0.80s | Elapsed: 425.2s | GPU peak: 5.03 GB
+
+[VALIDATION] Step: 175 | Train Loss: 3.3521 | Overall Validation Loss: 4.8148 | Macro Validation Loss: 4.8376
+  [turkish_general_knowledge] loss 4.0903 | ppl 59.76 | acc 27.692% | tokens 200000
+  [coding_programming] loss 5.8944 | ppl 363 | acc 22.045% | tokens 200000
+  [mathematics_logic] loss 4.1628 | ppl 64.25 | acc 31.090% | tokens 200000
+  [science_technology] loss 4.2418 | ppl 69.54 | acc 26.706% | tokens 200000
+  [qa_chat] loss 4.5603 | ppl 95.61 | acc 27.119% | tokens 131821
+  [technical_explanations] loss 4.5708 | ppl 96.62 | acc 25.417% | tokens 200000
+  [english_other_languages] loss 6.3429 | ppl 568.5 | acc 17.066% | tokens 200000
+[EARLY STOPPING] No macro improvement: 6/8
+[refined-step175] PASS daily_greeting (1. Günlük sohbet) — 33 tok, 0.206s, repeat=0.0667
+   Merhaba, geçmiş olsun. Ateşinizi ölçtünüz mü? Derin nefes almanız ve geçmiş olsun.
+[refined-step175] PASS turkish_quality (2. Türkçe dil kalitesi) — 38 tok, 0.242s, repeat=0.4286
+   Evet. Yazları çok güzel saatler ise daha uzaklığı değil. Yeterli. Yeterli. Yeterli saatler ise daha uzaklık olur.
+[refined-step175] FAIL context (3. Bağlamı koruma) — 12 tok, 0.076s, repeat=0.0
+   Evet, ulaşım saatlerinde yazın.
+[refined-step175] FAIL knowledge (4. Genel bilgi) — 96 tok, 0.694s, repeat=0.957
+   1000-10-10-10-10-100000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step175] FAIL math (5. Matematik) — 96 tok, 0.673s, repeat=0.4086
+   2 × 2 = 20 lira olur. 20 lira. ⏎  ⏎ Problem 2: 20 liralık bir ürünün bir ürünün bir ürünün fiyatı yüzde 20 liradır. İkisi bir ürünün fiyatı yüzde 20 indirim tutarı 20 indirim tutarı 20 indirimli fiyat nedir? ⏎ Çözüm: Yeni fiya
+[refined-step175] FAIL logic (6. Mantık) — 27 tok, 0.167s, repeat=0.0
+   Hava durumundanın en sonu bırakmak zorlamadığını kalkmak daha önemlidir.
+[refined-step175] FAIL python (7. Python) — 21 tok, 0.133s, repeat=0.0
+   20-30 liralık bir harcamaları yazmak iki farklı.
+[refined-step175] FAIL javascript (8. JavaScript) — 60 tok, 0.4s, repeat=0.4211
+   Hayır. Sade yoğurt geneldeki farklı. Sade yoğurt genelde iyi bir olsun. Sade yoğurt genelde iyi bir protein kaynağıdır; meyveli ürünlerde protein miktarı daha düşük olabilir.
+[refined-step175] FAIL html_css (9. HTML/CSS) — 45 tok, 0.291s, repeat=0.0952
+   Canlılilik, projeler ve açık kaynakları veya araçlar ve açık kaynakları gibi görevleri temel ihtiyaçlar. Bu yüzden bilgisayarlar önceden getirmek gerekir.
+[refined-step175] FAIL science (10. Bilim ve teknoloji) — 96 tok, 0.702s, repeat=0.7312
+   "sodyum" kuantum, bir teorisi, bir teorisi, gerçekçi bir kuantum mekaniğiğiğiğiği açıklayıcı değil, kuantum mekaniği kuantum mekaniği kuantum mekaniği kuantum mekaniği, kuantum mekaniği, kuantum mekaniği, kuantum mekaniğ
+[refined-step175] FAIL instruction (11. Talimat takibi) — 41 tok, 0.261s, repeat=0.1842
+   Merkür. Sistemi'nin kuz, harflerel gökyüzü uygulamaları gözlemlemlemlemlemlemlemlemlemlemek gerekir.
+[refined-step175] FAIL summary (12. Özetleme) — 28 tok, 0.228s, repeat=0.92
+   Türkiye'nin en büyük bölgedir. Türkiye'nin en büyük bölgedir. Türkiye'nin en büyük bölgedir.
+[refined-step175] FAIL translation (13. Çeviri) — 27 tok, 0.186s, repeat=0.0
+   Doğru. Sistemi'nin kuz, ulaşım ve deneyişi bitki farklı yeterli.
+[refined-step175] FAIL short_answer (14. Kısa cevap) — 49 tok, 0.349s, repeat=0.3478
+   Kritik verilmez. Yedek sayıda yedek, ekipman veya problem çözüştür. Yedek işe yedek işe yedek işe yedek gerekir.
+[refined-step175] FAIL long_answer (15. Uzun açıklama) — 29 tok, 0.175s, repeat=0.0
+   Merkür. Sistemi, toz ve diğer hesapları tamirsiniz hesaplamak iyi birimdir.
+[refined-step175] FAIL honesty (16. Bilmediğini söyleme) — 38 tok, 0.231s, repeat=0.4286
+   Türkiye'nin nüfus artış ve nüfus artış örtüfus artış hızı ve nüfus artış hızı ve kurak gerekir.
+[refined-step175] PASS repetition (17. Tekrarlama kontrolü) — 39 tok, 0.247s, repeat=0.0
+   Birkaç hafta sonu kahve için hafta bırakmak "30 dakika tempolu yürüyüş iyi bir başlamak sakatlan.
+[refined-step175] FAIL completion (18. EOS / cevap tamamlama) — 45 tok, 0.262s, repeat=0.0
+   Kullanım? ⏎ EquinoxAI: Kullanım saatlerinde aralıklar, otomatik yedekler kopya yedek sayılmaz. Yedek en sağlam yöntem.
+[refined-step175] PASS daily_greeting (1. Günlük sohbet) — 19 tok, 0.111s, repeat=0.0
+   Memnuniyetin? Ben Mehmed ve Derin nefes alındı.
+[refined-step175] PASS turkish_quality (2. Türkçe dil kalitesi) — 24 tok, 0.139s, repeat=0.0
+   Evet. Yazları tamamları toplanan, ulaşım ve kurak gibi ürünlerini artırır.
+[refined-step175] FAIL context (3. Bağlamı koruma) — 12 tok, 0.074s, repeat=0.0
+   Evet, ulaşım saatlerinde yazın.
+[refined-step175] FAIL knowledge (4. Genel bilgi) — 32 tok, 0.188s, repeat=0.2069
+   Millet sistemi, toplam ve 190'lerde önbelleklerde önbellekleri kuruldu.
+[refined-step175] FAIL math (5. Matematik) — 96 tok, 0.667s, repeat=0.2581
+   50 = 250 lira olur. İkisi bir kitap 1'dir? ⏎ Çözüm: Birinci ürünün kilogram fiyatı 10 / 24 liradır. İkinci ürünün kilogram fiyatı 10 / 10 = 30 liradır. ⏎ Kı 250 lira olan ürünün birim fiyat 20 lira. ⏎  ⏎ Problem 3:
+[refined-step175] FAIL logic (6. Mantık) — 43 tok, 0.309s, repeat=0.0
+   Havaşı oda bir değerler toplamaları önerir? ⏎ EquinoxAI: Hava durumu ve en sonunda yeterli tutmak zorunlu gerekir.
+[refined-step175] FAIL python (7. Python) — 10 tok, 0.071s, repeat=0.0
+   Bir yerineine de ayarla.
+[refined-step175] FAIL javascript (8. JavaScript) — 37 tok, 0.232s, repeat=0.0
+   Hayır. Sodyum değerini toplanmalı. Bu nedenle ⏎ fusundan tarım soruları karşılaştırıp hatırlamak en doğa.
+[refined-step175] FAIL html_css (9. HTML/CSS) — 42 tok, 0.272s, repeat=0.0
+   SSD'da su ⏎ Sybase, toplanmalı ve harflerleme sistemi ve uygulamaları ⏎ Bulut bilişim bilgi sistemlerinde tutar.
+[refined-step175] FAIL science (10. Bilim ve teknoloji) — 71 tok, 0.537s, repeat=0.0588
+   Bilinçliyeler, göstüklemlüllümleri kullan. Her iki farklı yerine göre haricisi değişir. Örneğin öğrenmenin gelir, bir saygularına bak. Örneğin kendisi de aynı soru temiz ve verilerini ve verilir.
+[refined-step175] FAIL instruction (11. Talimat takibi) — 44 tok, 0.269s, repeat=0.0
+   Merkür. Porsiyi sınıftada üç yasalı karşılaştır. Sistemi, kâğı veya kâğı toplamak değil, ölçüde yetersiz olabilir.
+[refined-step175] FAIL summary (12. Özetleme) — 42 tok, 0.294s, repeat=0.2308
+   İzmir'da ziyaret, şehri ve Doğu Anadolu'da ve Doğu Anadolu'da kuraklar kıyı Doğu Anadolu Bölgesi sınırlarıdır.
+[refined-step175] FAIL translation (13. Çeviri) — 40 tok, 0.27s, repeat=0.0
+   Evet. O zaman bitki farklı yarararız? ⏎ EquinoxAI: Yaz sezonunda yürüyüş, benzer. Uzun süre kalabilirsin.
+[refined-step175] FAIL short_answer (14. Kısa cevap) — 36 tok, 0.257s, repeat=0.0
+   Merdiven, yaz, yaz, toplanmalı. Havalarda tarih, vadece, yaz, e-postası, tarihi güvenliklemdir.
+[refined-step175] PASS long_answer (15. Uzun açıklama) — 52 tok, 0.359s, repeat=0.0816
+   Bilgi alanını hesaplamak için hesaba katmanıdır; bu yüzden oyn denir. Örneğin kâr problemlerimlerin indirmek için harcamalarını hesaplamak yerine bak.
+[refined-step175] FAIL honesty (16. Bilmediğini söyleme) — 69 tok, 0.524s, repeat=0.0
+   000.15,1,65,25,6,6,16, Türkiye'de ve kuzeyinde 325,20234025'e yükseltiye,5, nüfusun ve kurulması n nedeniyle oluşturur.
+[refined-step175] FAIL repetition (17. Tekrarlama kontrolü) — 62 tok, 0.425s, repeat=0.0
+   Birkaç ila beklentisi kullanmak uykuya döndirim? ⏎ EquinoxAI: Zeyla kâğı veya bilim, önce yemek yemek, hemen hedefler bağlı yemeğini görünür. Yerel bir korunur.
+[refined-step175] PASS completion (18. EOS / cevap tamamlama) — 28 tok, 0.174s, repeat=0.0
+   Her haftada aşır. Bazen sakin bir başlık yapma bugün tutmak daha lezzet saygı.
+[BENCHMARK] Step: 175 | raw: 3/18 (eos 15) | sampling: 3/18 (meaningful 17, eos 15, digits 0.082, repeat 0.277) | Duration: 11.4s (4.324x step) | Peak +0.000 GB | training\k3_prep\turnstop_benchmarks\benchmark_step0175.json
+Step 180/200 | Loss: 3.2216 | LR: 0.00000241 | Step time: 0.84s | Elapsed: 477.0s | GPU peak: 5.03 GB
+Step 190/200 | Loss: 3.2053 | LR: 0.00000061 | Step time: 0.80s | Elapsed: 485.2s | GPU peak: 5.03 GB
+Step 200/200 | Loss: 3.3835 | LR: 0.00000000 | Step time: 0.80s | Elapsed: 493.1s | GPU peak: 5.03 GB
+
+[VALIDATION] Step: 200 | Train Loss: 3.3835 | Overall Validation Loss: 4.8142 | Macro Validation Loss: 4.8370
+  [turkish_general_knowledge] loss 4.0893 | ppl 59.7 | acc 27.694% | tokens 200000
+  [coding_programming] loss 5.8936 | ppl 362.7 | acc 22.048% | tokens 200000
+  [mathematics_logic] loss 4.1630 | ppl 64.26 | acc 31.095% | tokens 200000
+  [science_technology] loss 4.2412 | ppl 69.49 | acc 26.718% | tokens 200000
+  [qa_chat] loss 4.5591 | ppl 95.5 | acc 27.103% | tokens 131821
+  [technical_explanations] loss 4.5705 | ppl 96.59 | acc 25.425% | tokens 200000
+  [english_other_languages] loss 6.3420 | ppl 568 | acc 17.071% | tokens 200000
+[EARLY STOPPING] No macro improvement: 7/8
+[refined-step200] PASS daily_greeting (1. Günlük sohbet) — 33 tok, 0.193s, repeat=0.0667
+   Merhaba, geçmiş olsun. Ateşinizi ölçtünüz mü? Derin nefes almanız ve geçmiş olsun.
+[refined-step200] PASS turkish_quality (2. Türkçe dil kalitesi) — 30 tok, 0.178s, repeat=0.0
+   Evet. Yazları çok yerine bak. Yaz sezonunda akşam altıda yemeklerinde kışın ekle.
+[refined-step200] FAIL context (3. Bağlamı koruma) — 12 tok, 0.073s, repeat=0.0
+   Evet, ulaşım saatlerinde yazın.
+[refined-step200] FAIL knowledge (4. Genel bilgi) — 96 tok, 0.688s, repeat=0.957
+   1000-10-10-10-10-100000000000000000000000000000000000000000000000000000000000000000000000000000
+[refined-step200] FAIL math (5. Matematik) — 96 tok, 0.648s, repeat=0.4086
+   2 × 2 = 20 lira olur. 20 lira. ⏎  ⏎ Problem 2: 20 liralık bir ürünün bir ürünün bir ürünün fiyatı yüzde 20 liradır. İkisi bir ürünün fiyatı yüzde 20 indirim tutarı 20 indirim tutarı 20 indirimli fiyat nedir? ⏎ Çözüm: Yeni fiya
+[refined-step200] FAIL logic (6. Mantık) — 27 tok, 0.171s, repeat=0.0
+   Hava durumundanın en sonu bırakmak zorlamadığını kalkmak daha önemlidir.
+[refined-step200] FAIL python (7. Python) — 21 tok, 0.133s, repeat=0.0
+   20-30 liralık bir harcamaları yazmak iki farklı.
+[refined-step200] FAIL javascript (8. JavaScript) — 60 tok, 0.393s, repeat=0.4211
+   Hayır. Sade yoğurt geneldeki farklı. Sade yoğurt genelde iyi bir olsun. Sade yoğurt genelde iyi bir protein kaynağıdır; meyveli ürünlerde protein miktarı daha düşük olabilir.
+[refined-step200] FAIL html_css (9. HTML/CSS) — 77 tok, 0.503s, repeat=0.5405
+   Canlılilik, projeler ve açık kaynakları veya araçlar ve açık kaynakları gibi görevleri ve bilgi işleme gibi bilgi işleme gibi bilgi işleme gibi bilgi işleme gibi bilgi işleme gibi bilgi işleme gibi bilgi işleme gibi gibi
+[refined-step200] FAIL science (10. Bilim ve teknoloji) — 68 tok, 0.433s, repeat=0.2462
+   "sodyum" kuralına göre gerçekçi birimler. Bu yüzden yarparak değil, tuz yüksek olabilir. Örneğin neyedeğişler kuralına göre değişir. Örneğin neyedeğişiklik sadece bir kopya olabilir.
+[refined-step200] FAIL instruction (11. Talimat takibi) — 41 tok, 0.261s, repeat=0.1842
+   Merkür. Sistemi'nin kuz, harflerel gökyüzü uygulamaları gözlemlemlemlemlemlemlemlemlemlemek gerekir.
+[refined-step200] FAIL summary (12. Özetleme) — 28 tok, 0.192s, repeat=0.92
+   Türkiye'nin en büyük bölgedir. Türkiye'nin en büyük bölgedir. Türkiye'nin en büyük bölgedir.
+[refined-step200] FAIL translation (13. Çeviri) — 27 tok, 0.164s, repeat=0.0
+   Doğru. Sistemi'nin kuz, ulaşım ve deneyişi bitki farklı yeterli.
+[refined-step200] FAIL short_answer (14. Kısa cevap) — 49 tok, 0.329s, repeat=0.3478
+   Kritik verilmez. Yedek sayıda yedek, ekipman veya problem çözüştür. Yedek işe yedek işe yedek işe yedek gerekir.
+[refined-step200] FAIL long_answer (15. Uzun açıklama) — 29 tok, 0.181s, repeat=0.0
+   Merkür. Sistemi, toz ve diğer hesapları tamirsiniz hesaplamak iyi birimdir.
+[refined-step200] FAIL honesty (16. Bilmediğini söyleme) — 38 tok, 0.229s, repeat=0.4286
+   Türkiye'nin nüfus artış ve nüfus artış örtüfus artış hızı ve nüfus artış hızı ve kurak gerekir.
+[refined-step200] PASS repetition (17. Tekrarlama kontrolü) — 44 tok, 0.256s, repeat=0.0488
+   20-20 tarihinde ne kadar yerine bak. Yedekler, yeni belirli diske yazmak iyi birikim hedefini yazmak iyi olur.
+[refined-step200] FAIL completion (18. EOS / cevap tamamlama) — 53 tok, 0.325s, repeat=0.34
+   Kullanım? ⏎ EquinoxAI: Kullanım saatlerinde aralıklar, otomatik yedekler ve uygulamaları veya uygulamaları veya uygulamaları için kullanılabilir.
+[refined-step200] PASS daily_greeting (1. Günlük sohbet) — 19 tok, 0.109s, repeat=0.0
+   Memnuniyetin? Ben Mehmed ve Derin nefes alındı.
+[refined-step200] PASS turkish_quality (2. Türkçe dil kalitesi) — 24 tok, 0.139s, repeat=0.0
+   Evet. Yazları tamamları toplanan, ulaşım ve kurak gibi ürünlerini artırır.
+[refined-step200] FAIL context (3. Bağlamı koruma) — 12 tok, 0.073s, repeat=0.0
+   Evet, ulaşım saatlerinde yazın.
+[refined-step200] FAIL knowledge (4. Genel bilgi) — 32 tok, 0.201s, repeat=0.2069
+   Millet sistemi, toplam ve 190'lerde önbelleklerde önbellekleri kuruldu.
+[refined-step200] FAIL math (5. Matematik) — 96 tok, 0.63s, repeat=0.2581
+   50 = 250 lira olur. İkisi bir kitap 1'dir? ⏎ Çözüm: Birinci ürünün kilogram fiyatı 10 / 24 liradır. İkinci ürünün kilogram fiyatı 10 / 10 = 30 liradır. ⏎ Kı 250 lira olan ürünün birim fiyat 20 lira. ⏎  ⏎ Problem 3:
+[refined-step200] FAIL logic (6. Mantık) — 43 tok, 0.275s, repeat=0.0
+   Havaşı oda bir değerler toplamaları önerir? ⏎ EquinoxAI: Hava durumu ve en sonunda yeterli tutmak zorunlu gerekir.
+[refined-step200] FAIL python (7. Python) — 10 tok, 0.062s, repeat=0.0
+   Bir yerineine de ayarla.
+[refined-step200] FAIL javascript (8. JavaScript) — 37 tok, 0.215s, repeat=0.0
+   Hayır. Sodyum değerini toplanmalı. Bu nedenle ⏎ fusundan tarım soruları karşılaştırıp hatırlamak en doğa.
+[refined-step200] FAIL html_css (9. HTML/CSS) — 42 tok, 0.249s, repeat=0.0
+   SSD'da su ⏎ Sybase, toplanmalı ve harflerleme sistemi ve uygulamaları ⏎ Bulut bilişim bilgi sistemlerinde tutar.
+[refined-step200] FAIL science (10. Bilim ve teknoloji) — 71 tok, 0.464s, repeat=0.0588
+   Bilinçliyeler, göstüklemlüllümleri kullan. Her iki farklı yerine göre haricisi değişir. Örneğin öğrenmenin gelir, bir saygularına bak. Örneğin kendisi de aynı soru temiz ve verilerini ve verilir.
+[refined-step200] FAIL instruction (11. Talimat takibi) — 44 tok, 0.272s, repeat=0.0
+   Merkür. Porsiyi sınıftada üç yasalı karşılaştır. Sistemi, kâğı veya kâğı toplamak değil, ölçüde yetersiz olabilir.
+[refined-step200] FAIL summary (12. Özetleme) — 20 tok, 0.129s, repeat=0.0
+   İzmir'da ziyaret, şehri ve Doğu Anadolu'da gelir.
+[refined-step200] FAIL translation (13. Çeviri) — 40 tok, 0.241s, repeat=0.0
+   Evet. O zaman bitki farklı yarararız? ⏎ EquinoxAI: Yaz sezonunda yürüyüş, benzer. Uzun süre kalabilirsin.
+[refined-step200] FAIL short_answer (14. Kısa cevap) — 36 tok, 0.27s, repeat=0.0
+   Merdiven, yaz, yaz, toplanmalı. Havalarda tarih, vadece, yaz, e-postası, tarihi güvenliklemdir.
+[refined-step200] PASS long_answer (15. Uzun açıklama) — 52 tok, 0.355s, repeat=0.0816
+   Bilgi alanını hesaplamak için hesaba katmanıdır; bu yüzden oyn denir. Örneğin kâr problemlerimlerin indirmek için harcamalarını hesaplamak yerine bak.
+[refined-step200] FAIL honesty (16. Bilmediğini söyleme) — 69 tok, 0.486s, repeat=0.0
+   000.15,1,65,25,6,6,16, Türkiye'de ve kuzeyinde 325,20234025'e yükseltiye,5, nüfusun ve kurulması n nedeniyle oluşturur.
+[refined-step200] FAIL repetition (17. Tekrarlama kontrolü) — 62 tok, 0.402s, repeat=0.0
+   Birkaç ila beklentisi kullanmak uykuya döndirim? ⏎ EquinoxAI: Zeyla kâğı veya bilim, önce yemek yemek, hemen hedefler bağlı yemeğini görünür. Yerel bir korunur.
+[refined-step200] PASS completion (18. EOS / cevap tamamlama) — 16 tok, 0.091s, repeat=0.0
+   Kritik olarak tanımlamak kullanma riskini sağlar.
+[BENCHMARK] Step: 200 | raw: 3/18 (eos 16) | sampling: 3/18 (meaningful 17, eos 16, digits 0.082, repeat 0.273) | Duration: 10.7s (4.08x step) | Peak +0.000 GB | training\k3_prep\turnstop_benchmarks\benchmark_step0200.json
+[CHECKPOINT] Saved: training\checkpoints\equinoxai_k3_turnstop.pt
+
+========== STAGE SUMMARY ==========
+start_step: 0
+end_step: 200
+completed_optimizer_steps: 200
+train_loss: 3.1256355212628844
+validation_loss: 4.814162764206537
+learning_rate: 0.0
+stage_time_seconds: 537.1250722408295
+avg_step_seconds: 2.6856253612041474
+tokens_per_second: 5957.64406723733
+peak_gpu_gb: 5.034315586090088
+benchmark_seconds_total: 109.208
+benchmark_peak_increase_gb: 0.0
+benchmark_reports: [{'step': 25, 'seconds': 14.676, 'step_time_ratio': 7.04, 'cuda_peak_increase_gb': 0.0, 'raw': {'passed': 3, 'meaningful': 15, 'eos_hits': 9, 'avg_digits': 0.1838, 'avg_repeat': 0.4812}, 'sampling': {'passed': 3, 'meaningful': 15, 'eos_hits': 9, 'avg_digits': 0.1838, 'avg_repeat': 0.4812}, 'json': 'training\\k3_prep\\turnstop_benchmarks\\benchmark_step0025.json'}, {'step': 50, 'seconds': 14.078, 'step_time_ratio': 5.862, 'cuda_peak_increase_gb': 0.0, 'raw': {'passed': 2, 'meaningful': 17, 'eos_hits': 12, 'avg_digits': 0.1373, 'avg_repeat': 0.4275}, 'sampling': {'passed': 2, 'meaningful': 17, 'eos_hits': 12, 'avg_digits': 0.1373, 'avg_repeat': 0.4275}, 'json': 'training\\k3_prep\\turnstop_benchmarks\\benchmark_step0050.json'}, {'step': 75, 'seconds': 16.457, 'step_time_ratio': 6.564, 'cuda_peak_increase_gb': 0.0, 'raw': {'passed': 2, 'meaningful': 17, 'eos_hits': 11, 'avg_digits': 0.1851, 'avg_repeat': 0.4571}, 'sampling': {'passed': 2, 'meaningful': 17, 'eos_hits': 11, 'avg_digits': 0.1851, 'avg_repeat': 0.4571}, 'json': 'training\\k3_prep\\turnstop_benchmarks\\benchmark_step0075.json'}, {'step': 100, 'seconds': 14.222, 'step_time_ratio': 5.488, 'cuda_peak_increase_gb': 0.0, 'raw': {'passed': 2, 'meaningful': 17, 'eos_hits': 11, 'avg_digits': 0.1953, 'avg_repeat': 0.4136}, 'sampling': {'passed': 2, 'meaningful': 17, 'eos_hits': 11, 'avg_digits': 0.1953, 'avg_repeat': 0.4136}, 'json': 'training\\k3_prep\\turnstop_benchmarks\\benchmark_step0100.json'}, {'step': 125, 'seconds': 15.986, 'step_time_ratio': 6.101, 'cuda_peak_increase_gb': 0.0, 'raw': {'passed': 2, 'meaningful': 17, 'eos_hits': 13, 'avg_digits': 0.0792, 'avg_repeat': 0.4078}, 'sampling': {'passed': 2, 'meaningful': 17, 'eos_hits': 13, 'avg_digits': 0.0792, 'avg_repeat': 0.4078}, 'json': 'training\\k3_prep\\turnstop_benchmarks\\benchmark_step0125.json'}, {'step': 150, 'seconds': 11.675, 'step_time_ratio': 4.407, 'cuda_peak_increase_gb': 0.0, 'raw': {'passed': 4, 'meaningful': 16, 'eos_hits': 13, 'avg_digits': 0.1001, 'avg_repeat': 0.3321}, 'sampling': {'passed': 4, 'meaningful': 16, 'eos_hits': 13, 'avg_digits': 0.1001, 'avg_repeat': 0.3321}, 'json': 'training\\k3_prep\\turnstop_benchmarks\\benchmark_step0150.json'}, {'step': 175, 'seconds': 11.404, 'step_time_ratio': 4.324, 'cuda_peak_increase_gb': 0.0, 'raw': {'passed': 3, 'meaningful': 17, 'eos_hits': 15, 'avg_digits': 0.082, 'avg_repeat': 0.2772}, 'sampling': {'passed': 3, 'meaningful': 17, 'eos_hits': 15, 'avg_digits': 0.082, 'avg_repeat': 0.2772}, 'json': 'training\\k3_prep\\turnstop_benchmarks\\benchmark_step0175.json'}, {'step': 200, 'seconds': 10.71, 'step_time_ratio': 4.08, 'cuda_peak_increase_gb': 0.0, 'raw': {'passed': 3, 'meaningful': 17, 'eos_hits': 16, 'avg_digits': 0.0816, 'avg_repeat': 0.2728}, 'sampling': {'passed': 3, 'meaningful': 17, 'eos_hits': 16, 'avg_digits': 0.0816, 'avg_repeat': 0.2728}, 'json': 'training\\k3_prep\\turnstop_benchmarks\\benchmark_step0200.json'}]
+checkpoint: training\checkpoints\equinoxai_k3_turnstop.pt
+
+========== TRAINING FINISHED ==========
+Final step: 200
+Best validation loss: 4.8073
+Training duration: 537.13 seconds
+Peak GPU memory: 5.03 GB
+Latest checkpoint: training\checkpoints\equinoxai_k3_turnstop.pt
+Best checkpoint: training\checkpoints\equinoxai_k3_turnstop_best.pt
+
+EquinoxAI training process completed.

@@ -1,0 +1,19 @@
+{
+  "n_steps": 30,
+  "batch_size": 2,
+  "seq_len": 1000,
+  "fwd_mean_ms": 90.8,
+  "fwd_median_ms": 84.2,
+  "fwd_stdev_ms": 32.0,
+  "bwd_mean_ms": 139.5,
+  "bwd_median_ms": 135.7,
+  "bwd_stdev_ms": 20.8,
+  "step_mean_ms": 242.6,
+  "step_median_ms": 232.2,
+  "step_stdev_ms": 55.5,
+  "peak_mem_MB": 10121.1,
+  "total_params_M": 145.93,
+  "estimated_flops_G": 1751.17,
+  "mean_time_s": 0.2426,
+  "throughput_tok_per_s": 8244.4
+}

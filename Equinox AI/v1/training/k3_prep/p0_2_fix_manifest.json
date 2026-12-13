@@ -1,0 +1,414 @@
+{
+  "applied": true,
+  "backup_dir": "C:\\Users\\musab\\OneDrive\\Belgeler\\VisualStudioCode\\EquinoxAI\\Equinox AI\\v1\\training\\k3_prep\\backup_before_p0_2",
+  "sha256_before": {
+    "qa_chat_01.jsonl": "51f892af713d766d5b3b7e6e5cdf4d92121d01d0894b2dab23d56b2bdf7cfaf4",
+    "qa_chat_02.jsonl": "ff3e8c5a032bdc52f2285c998fb544e744d92c1988a64aab325651937de1ddfc",
+    "qa_chat_03.jsonl": "6270c144808cf93a559e56dfab8d50d3136f1c16c5376c3c39f448929e64c2d3",
+    "qa_chat_04.jsonl": "893042b4a5ec553a353ff93949b3cd8d85908f6ac3ed6729d72931f9dbfd319c",
+    "qa_chat_05.jsonl": "97a0bc594de0562e52c9b975a970df98888be069dc376a1243101e49c8dd737e",
+    "qa_chat_06.jsonl": "817917e8e683927def97803c2bb61a999f787c15c198895f98b44bcd375be419",
+    "qa_chat_07.jsonl": "f4a518b4a59322325a3858ccf4effaf61b1110963a290bd555c0c0f64e06cd72",
+    "qa_chat_08.jsonl": "eb9ea65085e3c52e9fc5ba80bb1cd97a22a14920bdae555e17802791e787d11c"
+  },
+  "sha256_after": {
+    "qa_chat_01.jsonl": "b9c963ec1a6dd6aaa69f322a95186a1cd464020bf7ddf7190d04add4370b797c",
+    "qa_chat_02.jsonl": "15f0b51ce996a0143885171b46349184239dd0acf84c852596aaec61c4729521",
+    "qa_chat_03.jsonl": "515894ee49615e6250098cd57a1640024183e6e3f442c535a3170e4f677d2a76",
+    "qa_chat_04.jsonl": "f05e9654d0087b5d77053918d461e607ce6176767c78fb99de867c9846fe1062",
+    "qa_chat_05.jsonl": "122400e3aa91a6b41938d2e697c20309d3544d2fdd9764cf7f1618dcfbea0290",
+    "qa_chat_06.jsonl": "8be8d450967bd33fccba395a27a8828ac04c39df7b0da4c8605793a03f88cd11",
+    "qa_chat_07.jsonl": "263fc1a138eaf9aa125db599827ca70ab35aa8bf39e705c82759e95f7bd08c42",
+    "qa_chat_08.jsonl": "97dcab9eaa2129859ebcc9e38d291eeba0a64326f5de9c9e10bb76af4f4aed50"
+  },
+  "converted": 31,
+  "quarantined": 1,
+  "split_counts": {
+    "train": 28,
+    "validation": 3
+  },
+  "records": [
+    {
+      "file": "qa_chat_01.jsonl",
+      "index": 0,
+      "title": "Mahallede ilk gün",
+      "status": "quarantined",
+      "problems": [
+        "missing_assistant"
+      ]
+    },
+    {
+      "file": "qa_chat_01.jsonl",
+      "index": 1,
+      "title": "Kahvaltı sofrası",
+      "status": "converted",
+      "roles": {
+        "Ayla": "Kullanıcı",
+        "Burak": "EquinoxAI"
+      },
+      "split": "train",
+      "turns": 24
+    },
+    {
+      "file": "qa_chat_01.jsonl",
+      "index": 2,
+      "title": "Hava durumu ve mevsimler",
+      "status": "converted",
+      "roles": {
+        "Deniz": "Kullanıcı",
+        "Selin": "EquinoxAI"
+      },
+      "split": "train",
+      "turns": 18
+    },
+    {
+      "file": "qa_chat_01.jsonl",
+      "index": 3,
+      "title": "Şehirde yol tarifi",
+      "status": "converted",
+      "roles": {
+        "Kerem": "Kullanıcı",
+        "Görevli": "EquinoxAI"
+      },
+      "split": "train",
+      "turns": 24
+    },
+    {
+      "file": "qa_chat_02.jsonl",
+      "index": 0,
+      "title": "Alışveriş ve bütçe",
+      "status": "converted",
+      "roles": {
+        "Merve": "Kullanıcı",
+        "Okan": "EquinoxAI"
+      },
+      "split": "train",
+      "turns": 20
+    },
+    {
+      "file": "qa_chat_02.jsonl",
+      "index": 1,
+      "title": "Doktor randevusu",
+      "status": "converted",
+      "roles": {
+        "Hasta": "Kullanıcı",
+        "Doktor": "EquinoxAI"
+      },
+      "split": "train",
+      "turns": 20
+    },
+    {
+      "file": "qa_chat_02.jsonl",
+      "index": 2,
+      "title": "Kapadokya seyahat planı",
+      "status": "converted",
+      "roles": {
+        "Zeynep": "Kullanıcı",
+        "Emre": "EquinoxAI"
+      },
+      "split": "train",
+      "turns": 22
+    },
+    {
+      "file": "qa_chat_02.jsonl",
+      "index": 3,
+      "title": "Tarih sohbeti",
+      "status": "converted",
+      "roles": {
+        "Ali": "Kullanıcı",
+        "Ayşe": "EquinoxAI"
+      },
+      "split": "train",
+      "turns": 20
+    },
+    {
+      "file": "qa_chat_03.jsonl",
+      "index": 0,
+      "title": "Türkiye'nin coğrafi bölgeleri",
+      "status": "converted",
+      "roles": {
+        "Can": "Kullanıcı",
+        "Ece": "EquinoxAI"
+      },
+      "split": "train",
+      "turns": 22
+    },
+    {
+      "file": "qa_chat_03.jsonl",
+      "index": 1,
+      "title": "Güneş Sistemi sohbeti",
+      "status": "converted",
+      "roles": {
+        "Bora": "Kullanıcı",
+        "Sude": "EquinoxAI"
+      },
+      "split": "train",
+      "turns": 24
+    },
+    {
+      "file": "qa_chat_03.jsonl",
+      "index": 2,
+      "title": "Bilgisayar nasıl çalışır",
+      "status": "converted",
+      "roles": {
+        "Efe": "Kullanıcı",
+        "Naz": "EquinoxAI"
+      },
+      "split": "train",
+      "turns": 24
+    },
+    {
+      "file": "qa_chat_03.jsonl",
+      "index": 3,
+      "title": "Ders çalışma yöntemi",
+      "status": "converted",
+      "roles": {
+        "Selin": "Kullanıcı",
+        "Kaan": "EquinoxAI"
+      },
+      "split": "train",
+      "turns": 22
+    },
+    {
+      "file": "qa_chat_04.jsonl",
+      "index": 0,
+      "title": "Geri dönüşüm ve çevre",
+      "status": "converted",
+      "roles": {
+        "Derya": "Kullanıcı",
+        "Onur": "EquinoxAI"
+      },
+      "split": "train",
+      "turns": 22
+    },
+    {
+      "file": "qa_chat_04.jsonl",
+      "index": 1,
+      "title": "Kitap ve edebiyat",
+      "status": "converted",
+      "roles": {
+        "Leyla": "Kullanıcı",
+        "Mert": "EquinoxAI"
+      },
+      "split": "train",
+      "turns": 22
+    },
+    {
+      "file": "qa_chat_04.jsonl",
+      "index": 2,
+      "title": "Müzik ve sanat",
+      "status": "converted",
+      "roles": {
+        "Ebru": "Kullanıcı",
+        "Cem": "EquinoxAI"
+      },
+      "split": "validation",
+      "turns": 24
+    },
+    {
+      "file": "qa_chat_04.jsonl",
+      "index": 3,
+      "title": "Spor ve sağlıklı yaşam",
+      "status": "converted",
+      "roles": {
+        "Buse": "Kullanıcı",
+        "Emre": "EquinoxAI"
+      },
+      "split": "train",
+      "turns": 24
+    },
+    {
+      "file": "qa_chat_05.jsonl",
+      "index": 0,
+      "title": "İş görüşmesine hazırlık",
+      "status": "converted",
+      "roles": {
+        "Selin": "Kullanıcı",
+        "Murat": "EquinoxAI"
+      },
+      "split": "train",
+      "turns": 22
+    },
+    {
+      "file": "qa_chat_05.jsonl",
+      "index": 1,
+      "title": "Para yönetimi ve banka",
+      "status": "converted",
+      "roles": {
+        "Okan": "Kullanıcı",
+        "İpek": "EquinoxAI"
+      },
+      "split": "train",
+      "turns": 24
+    },
+    {
+      "file": "qa_chat_05.jsonl",
+      "index": 2,
+      "title": "İnternet güvenliği",
+      "status": "converted",
+      "roles": {
+        "Deniz": "Kullanıcı",
+        "Ece": "EquinoxAI"
+      },
+      "split": "train",
+      "turns": 24
+    },
+    {
+      "file": "qa_chat_05.jsonl",
+      "index": 3,
+      "title": "Mercimek çorbası tarifi",
+      "status": "converted",
+      "roles": {
+        "Aslı": "Kullanıcı",
+        "Hakan": "EquinoxAI"
+      },
+      "split": "train",
+      "turns": 24
+    },
+    {
+      "file": "qa_chat_06.jsonl",
+      "index": 0,
+      "title": "Tatil anıları",
+      "status": "converted",
+      "roles": {
+        "Zeynep": "Kullanıcı",
+        "Mert": "EquinoxAI"
+      },
+      "split": "train",
+      "turns": 22
+    },
+    {
+      "file": "qa_chat_06.jsonl",
+      "index": 1,
+      "title": "Komşuluk ve günlük yaşam",
+      "status": "converted",
+      "roles": {
+        "Hale": "Kullanıcı",
+        "Kemal": "EquinoxAI"
+      },
+      "split": "train",
+      "turns": 22
+    },
+    {
+      "file": "qa_chat_06.jsonl",
+      "index": 2,
+      "title": "Hayvanlar ve doğa",
+      "status": "converted",
+      "roles": {
+        "Ela": "Kullanıcı",
+        "Bora": "EquinoxAI"
+      },
+      "split": "train",
+      "turns": 24
+    },
+    {
+      "file": "qa_chat_06.jsonl",
+      "index": 3,
+      "title": "Günlük matematik",
+      "status": "converted",
+      "roles": {
+        "Seda": "Kullanıcı",
+        "Oğuz": "EquinoxAI"
+      },
+      "split": "train",
+      "turns": 24
+    },
+    {
+      "file": "qa_chat_07.jsonl",
+      "index": 0,
+      "title": "Uyku düzeni ve dinlenme",
+      "status": "converted",
+      "roles": {
+        "Deniz": "Kullanıcı",
+        "Ece": "EquinoxAI"
+      },
+      "split": "train",
+      "turns": 20
+    },
+    {
+      "file": "qa_chat_07.jsonl",
+      "index": 1,
+      "title": "Spora başlama planı",
+      "status": "converted",
+      "roles": {
+        "Burak": "Kullanıcı",
+        "Selin": "EquinoxAI"
+      },
+      "split": "train",
+      "turns": 22
+    },
+    {
+      "file": "qa_chat_07.jsonl",
+      "index": 2,
+      "title": "Besin etiketi okuma",
+      "status": "converted",
+      "roles": {
+        "Ayşe": "Kullanıcı",
+        "Kerem": "EquinoxAI"
+      },
+      "split": "train",
+      "turns": 20
+    },
+    {
+      "file": "qa_chat_07.jsonl",
+      "index": 3,
+      "title": "Su tüketimi ve günlük alışkanlıklar",
+      "status": "converted",
+      "roles": {
+        "Emre": "Kullanıcı",
+        "Derya": "EquinoxAI"
+      },
+      "split": "train",
+      "turns": 20
+    },
+    {
+      "file": "qa_chat_08.jsonl",
+      "index": 0,
+      "title": "Telefon depolama alanı yönetimi",
+      "status": "converted",
+      "roles": {
+        "Zeynep": "Kullanıcı",
+        "Mert": "EquinoxAI"
+      },
+      "split": "train",
+      "turns": 22
+    },
+    {
+      "file": "qa_chat_08.jsonl",
+      "index": 1,
+      "title": "Güçlü şifre ve hesap güvenliği",
+      "status": "converted",
+      "roles": {
+        "Can": "Kullanıcı",
+        "Ece": "EquinoxAI"
+      },
+      "split": "validation",
+      "turns": 22
+    },
+    {
+      "file": "qa_chat_08.jsonl",
+      "index": 2,
+      "title": "Veri yedekleme alışkanlığı",
+      "status": "converted",
+      "roles": {
+        "Selin": "Kullanıcı",
+        "Murat": "EquinoxAI"
+      },
+      "split": "train",
+      "turns": 22
+    },
+    {
+      "file": "qa_chat_08.jsonl",
+      "index": 3,
+      "title": "Yavaş internet sorununu teşhis etme",
+      "status": "converted",
+      "roles": {
+        "Okan": "Kullanıcı",
+        "Merve": "EquinoxAI"
+      },
+      "split": "validation",
+      "turns": 22
+    }
+  ],
+  "quarantine_file": "C:\\Users\\musab\\OneDrive\\Belgeler\\VisualStudioCode\\EquinoxAI\\Equinox AI\\v1\\training\\k3_prep\\p0_2_quarantine.jsonl"
+}

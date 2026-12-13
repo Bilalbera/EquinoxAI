@@ -1,0 +1,134 @@
+{
+  "train_docs": 78770,
+  "val_docs": 9263,
+  "train_tokens": 3350764,
+  "val_tokens": 392527,
+  "checks": [
+    {
+      "check": "JSONL/şema/kodlama",
+      "ok": true,
+      "detail": "88033 belge, 0 sorun"
+    },
+    {
+      "check": "Token sayısı = tokenizer çıktısı",
+      "ok": true,
+      "detail": "0 uyumsuz"
+    },
+    {
+      "check": "Metinde özel token yok",
+      "ok": true,
+      "detail": "0 belge"
+    },
+    {
+      "check": "Train/val kimlik ayrımı",
+      "ok": true,
+      "detail": "0 ortak kimlik"
+    },
+    {
+      "check": "Aile (split_group) sızıntısı yok",
+      "ok": true,
+      "detail": "0 ortak aile"
+    },
+    {
+      "check": "Train/val tam metin sızıntısı yok",
+      "ok": true,
+      "detail": "0 ortak metin"
+    },
+    {
+      "check": "Tokenizer PAD/BOS/EOS kimlikleri",
+      "ok": true,
+      "detail": "pad=248044, bos=248045, eos=248046"
+    },
+    {
+      "check": "PAD kimliği 0 değil",
+      "ok": true,
+      "detail": "pad=248044"
+    },
+    {
+      "check": "0 kimliği geçerli bir token",
+      "ok": true,
+      "detail": "id_to_token(0)='!'"
+    },
+    {
+      "check": "Veri metninde PAD tokenı yok",
+      "ok": true,
+      "detail": "0 PAD"
+    },
+    {
+      "check": "Veri metninde BOS tokenı yok",
+      "ok": true,
+      "detail": "0 BOS"
+    },
+    {
+      "check": "Her belge EOS ile bitiyor ve maske hizalı",
+      "ok": true,
+      "detail": "0 sorunlu belge"
+    },
+    {
+      "check": "Matematik denklem doğrulaması",
+      "ok": true,
+      "detail": "9125 denklem, 0 hatalı"
+    },
+    {
+      "check": "Python kodu yeniden çalıştırma",
+      "ok": true,
+      "detail": "59 kayıt, 59 çalıştırıldı, 0 hatalı"
+    },
+    {
+      "check": "JavaScript örnekleri etiketli",
+      "ok": true,
+      "detail": "15 kayıt"
+    },
+    {
+      "check": "Talimat cevaplarının yeniden hesabı",
+      "ok": true,
+      "detail": "240 kayıt, 0 hatalı"
+    },
+    {
+      "check": "Lisans izin listesi",
+      "ok": true,
+      "detail": "0 izinsiz lisans"
+    },
+    {
+      "check": "Tatoeba lisans kaydı",
+      "ok": true,
+      "detail": "records=78820, tokens=3050016"
+    },
+    {
+      "check": "Dış kayıtlarda atıf ve kaynak bağlantısı",
+      "ok": true,
+      "detail": "78820 kayıt, 0 eksik"
+    },
+    {
+      "check": "Generation benchmark eğitimde yok",
+      "ok": true,
+      "detail": "0/45 çakışma"
+    },
+    {
+      "check": "Dataset loader",
+      "ok": true,
+      "detail": "train=78770, val=9263, geçersiz=0, kısa=88033"
+    },
+    {
+      "check": "Loader split sayıları",
+      "ok": true,
+      "detail": "78770/9263 beklenen 78770/9263"
+    },
+    {
+      "check": "Her kategori validation içeriyor",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "check": "Loader PAD üretmiyor",
+      "ok": true,
+      "detail": "0 PAD hedef"
+    },
+    {
+      "check": "Batch maskesi en az bir hedef içeriyor",
+      "ok": true,
+      "detail": "mask oranı=0.437"
+    }
+  ],
+  "all_pass": true
+}

@@ -1,0 +1,432 @@
+{
+  "cache_id": "1ea5ad6e8cb6ce7b",
+  "cache_version": "token-cache-v3",
+  "identity": {
+    "cache_version": "token-cache-v3",
+    "categories": {
+      "coding_programming": {
+        "documents": [
+          {
+            "document_count": 4,
+            "license": "Python Software Foundation License 2.0",
+            "path": "data/coding_programming/coding_python_01.jsonl",
+            "source": "Python Software Foundation, The Python Tutorial",
+            "sources": [
+              {
+                "license": "Python Software Foundation License 2.0",
+                "source": "Python Software Foundation, The Python Tutorial",
+                "url": "https://docs.python.org/3/tutorial/appetite.html"
+              },
+              {
+                "license": "Python Software Foundation License 2.0",
+                "source": "Python Software Foundation, The Python Tutorial",
+                "url": "https://docs.python.org/3/tutorial/interpreter.html"
+              }
+            ],
+            "title": "Python'e giriş ve yorumlayıcı ve 3 belge daha",
+            "url": "https://docs.python.org/3/tutorial/appetite.html"
+          },
+          {
+            "document_count": 4,
+            "license": "Python Software Foundation License 2.0",
+            "path": "data/coding_programming/coding_python_02.jsonl",
+            "source": "Python Software Foundation, The Python Tutorial",
+            "sources": [
+              {
+                "license": "Python Software Foundation License 2.0",
+                "source": "Python Software Foundation, The Python Tutorial",
+                "url": "https://docs.python.org/3/tutorial/modules.html"
+              }
+            ],
+            "title": "Modüller ve 3 belge daha",
+            "url": "https://docs.python.org/3/tutorial/modules.html"
+          },
+          {
+            "document_count": 4,
+            "license": "Python Software Foundation License 2.0",
+            "path": "data/coding_programming/coding_python_03.jsonl",
+            "source": "Python Software Foundation, The Python Tutorial",
+            "sources": [
+              {
+                "license": "Python Software Foundation License 2.0",
+                "source": "Python Software Foundation, The Python Tutorial",
+                "url": "https://docs.python.org/3/tutorial/stdlib.html"
+              }
+            ],
+            "title": "Standart kütüphane turu ve 3 belge daha",
+            "url": "https://docs.python.org/3/tutorial/stdlib.html"
+          },
+          {
+            "document_count": 27,
+            "license": "Python Software Foundation License 2.0",
+            "path": "data/coding_programming/coding_python_advanced.jsonl",
+            "source": "Python Software Foundation, The Python Tutorial",
+            "title": "Python'e giriş ve gayri resmî anlatım (bölüm 1/3) ve 26 belge daha",
+            "url": "https://docs.python.org/3/tutorial/introduction.html"
+          }
+        ],
+        "target_score_percent": 85
+      },
+      "english_other_languages": {
+        "documents": [
+          {
+            "document_count": 258,
+            "license": "CC BY-SA 4.0",
+            "path": "data/english_other_languages/wiki_en_language.jsonl",
+            "source": "Wikipedia (English), the free encyclopedia",
+            "title": "English language (bölüm 1/13) ve 257 belge daha",
+            "url": "https://en.wikipedia.org/wiki/English_language"
+          }
+        ],
+        "target_score_percent": 15
+      },
+      "mathematics_logic": {
+        "documents": [
+          {
+            "document_count": 4,
+            "license": "Proje içi özgün içerik",
+            "path": "data/mathematics_logic/math_original_01.jsonl",
+            "source": "EquinoxAI proje içi özgün matematik içeriği",
+            "title": "Yüzdeler ve alışveriş problemleri ve 3 belge daha"
+          },
+          {
+            "document_count": 4,
+            "license": "Proje içi özgün içerik",
+            "path": "data/mathematics_logic/math_original_02.jsonl",
+            "source": "EquinoxAI proje içi özgün matematik içeriği",
+            "title": "Mantık ve önermeler ve 3 belge daha"
+          },
+          {
+            "document_count": 4,
+            "license": "Proje içi özgün içerik",
+            "path": "data/mathematics_logic/math_original_03.jsonl",
+            "source": "EquinoxAI proje içi özgün matematik içeriği",
+            "title": "Kombinatorik ve permütasyon ve 3 belge daha"
+          },
+          {
+            "document_count": 4,
+            "license": "Proje içi özgün içerik",
+            "path": "data/mathematics_logic/math_original_04.jsonl",
+            "source": "EquinoxAI proje içi özgün matematik içeriği",
+            "title": "Olasılık temelleri ve 3 belge daha"
+          },
+          {
+            "document_count": 4,
+            "license": "Proje içi özgün içerik",
+            "path": "data/mathematics_logic/math_original_05.jsonl",
+            "source": "EquinoxAI proje içi özgün matematik içeriği",
+            "title": "İstatistik: merkezi eğilim ve yayılım ve 3 belge daha"
+          }
+        ],
+        "target_score_percent": 80
+      },
+      "qa_chat": {
+        "documents": [
+          {
+            "document_count": 45,
+            "license": "Proje içi özgün içerik",
+            "path": "data/qa_chat/k2_qa_dialogues.jsonl",
+            "provenance": "k2_prep/qa_chat_k2_dialogues.jsonl",
+            "source": "EquinoxAI proje içi K2 hazırlık diyalogları",
+            "source_type": "generated",
+            "split": "train",
+            "title": "K2 hedef formatlı QA diyalogları (45 diyalog)"
+          },
+          {
+            "document_count": 55,
+            "license": "Proje içi özgün içerik",
+            "path": "data/qa_chat/k3_chat_train.jsonl",
+            "provenance": "K3 oturumunda yazıldı (2026-11-29)",
+            "source": "EquinoxAI proje içi K3 sohbet verisi",
+            "source_type": "authored_for_k3",
+            "split": "train",
+            "title": "K3 Türkçe sohbet diyalogları (55 diyalog)"
+          },
+          {
+            "document_count": 8,
+            "license": "Proje içi özgün içerik",
+            "path": "data/qa_chat/k3_chat_validation.jsonl",
+            "provenance": "K3 oturumunda yazıldı (2026-11-29)",
+            "source": "EquinoxAI proje içi K3 sohbet verisi",
+            "source_type": "authored_for_k3",
+            "split": "validation",
+            "title": "K3 Türkçe sohbet doğrulama seti (8 diyalog)"
+          },
+          {
+            "document_count": 3,
+            "license": "Proje içi özgün içerik",
+            "path": "data/qa_chat/qa_chat_01.jsonl",
+            "source": "EquinoxAI proje içi üretilmiş eğitim diyaloğu",
+            "title": "Kahvaltı sofrası ve 2 belge daha"
+          },
+          {
+            "document_count": 4,
+            "license": "Proje içi özgün içerik",
+            "path": "data/qa_chat/qa_chat_02.jsonl",
+            "source": "EquinoxAI proje içi üretilmiş eğitim diyaloğu",
+            "title": "Alışveriş ve bütçe ve 3 belge daha"
+          },
+          {
+            "document_count": 4,
+            "license": "Proje içi özgün içerik",
+            "path": "data/qa_chat/qa_chat_03.jsonl",
+            "source": "EquinoxAI proje içi üretilmiş eğitim diyaloğu",
+            "title": "Türkiye'nin coğrafi bölgeleri ve 3 belge daha"
+          },
+          {
+            "document_count": 4,
+            "license": "Proje içi özgün içerik",
+            "path": "data/qa_chat/qa_chat_04.jsonl",
+            "source": "EquinoxAI proje içi üretilmiş eğitim diyaloğu",
+            "title": "Geri dönüşüm ve çevre ve 3 belge daha"
+          },
+          {
+            "document_count": 4,
+            "license": "Proje içi özgün içerik",
+            "path": "data/qa_chat/qa_chat_05.jsonl",
+            "source": "EquinoxAI proje içi üretilmiş eğitim diyaloğu",
+            "title": "İş görüşmesine hazırlık ve 3 belge daha"
+          },
+          {
+            "document_count": 4,
+            "license": "Proje içi özgün içerik",
+            "path": "data/qa_chat/qa_chat_06.jsonl",
+            "source": "EquinoxAI proje içi üretilmiş eğitim diyaloğu",
+            "title": "Tatil anıları ve 3 belge daha"
+          },
+          {
+            "document_count": 4,
+            "license": "Proje içi özgün içerik",
+            "path": "data/qa_chat/qa_chat_07.jsonl",
+            "source": "EquinoxAI proje içi üretilmiş eğitim diyaloğu",
+            "title": "Uyku düzeni ve dinlenme ve 3 belge daha"
+          },
+          {
+            "document_count": 4,
+            "license": "Proje içi özgün içerik",
+            "path": "data/qa_chat/qa_chat_08.jsonl",
+            "source": "EquinoxAI proje içi üretilmiş eğitim diyaloğu",
+            "title": "Telefon depolama alanı yönetimi ve 3 belge daha"
+          },
+          {
+            "document_count": 144,
+            "path": "k3_prep/data_development/k3_generated/k3_split/train.jsonl",
+            "source": "EquinoxAI K3 veri üretimi",
+            "split": "train",
+            "title": "K3 eğitim split (144 belge)"
+          },
+          {
+            "document_count": 16,
+            "path": "k3_prep/data_development/k3_generated/k3_split/validation.jsonl",
+            "source": "EquinoxAI K3 veri üretimi",
+            "split": "validation",
+            "title": "K3 validation split (16 belge)"
+          }
+        ],
+        "target_score_percent": 95
+      },
+      "science_technology": {
+        "documents": [
+          {
+            "document_count": 184,
+            "license": "CC BY-SA 4.0",
+            "path": "data/science_technology/wiki_tr_science.jsonl",
+            "source": "Vikipedi (Türkçe), özgür ansiklopedi",
+            "title": "Fizik (bölüm 1/4) ve 183 belge daha",
+            "url": "https://tr.wikipedia.org/wiki/Fizik"
+          }
+        ],
+        "target_score_percent": 90
+      },
+      "technical_explanations": {
+        "documents": [
+          {
+            "document_count": 92,
+            "license": "CC BY-SA 4.0",
+            "path": "data/technical_explanations/wiki_tr_technical.jsonl",
+            "source": "Vikipedi (Türkçe), özgür ansiklopedi",
+            "title": "Yapay zekâ (bölüm 1/4) ve 91 belge daha",
+            "url": "https://tr.wikipedia.org/wiki/Yapay_zek%C3%A2"
+          }
+        ],
+        "target_score_percent": 85
+      },
+      "turkish_general_knowledge": {
+        "documents": [
+          {
+            "document_count": 202,
+            "license": "CC BY-SA 4.0",
+            "path": "data/turkish_general_knowledge/wiki_tr_general.jsonl",
+            "source": "Vikipedi (Türkçe), özgür ansiklopedi",
+            "title": "Türkiye (bölüm 1/11) ve 201 belge daha",
+            "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye"
+          }
+        ],
+        "target_score_percent": 95
+      }
+    },
+    "eos": 248046,
+    "masking": "p1-structural-v1",
+    "seed": 42,
+    "seq_len": 1000,
+    "source_files": {
+      "combined_sha256": "5b235530286214df8104aaffed9fa274194abf4928b96c349b03a0f0b1b91d4c",
+      "count": 26,
+      "files": [
+        {
+          "path": "data/coding_programming/coding_python_01.jsonl",
+          "sha256": "6cab1ed9ae637b858064aa69ac5607e103f78ce6fac5633d9e9b19445607d5a6",
+          "size": 71754
+        },
+        {
+          "path": "data/coding_programming/coding_python_02.jsonl",
+          "sha256": "1d0622cc47d26294b40370da7176eb9de309075a227721ed0dab9352854e25f5",
+          "size": 87957
+        },
+        {
+          "path": "data/coding_programming/coding_python_03.jsonl",
+          "sha256": "d4f9d646879d34d5f4b2e63358bbb09515d3bebe149553e5f3bf9144ea9f63ef",
+          "size": 55193
+        },
+        {
+          "path": "data/coding_programming/coding_python_advanced.jsonl",
+          "sha256": "440ef8639cdaedd841ea7aa43c0904d10daf12cb7f1e7c64706786fb1daeaaf8",
+          "size": 201598
+        },
+        {
+          "path": "data/english_other_languages/wiki_en_language.jsonl",
+          "sha256": "2e3f1a7f09ce34f12a0a3bfd62223641584347dbad63319606d394fb0f937bff",
+          "size": 1890530
+        },
+        {
+          "path": "data/mathematics_logic/math_original_01.jsonl",
+          "sha256": "b16aff32f54c1b934fc8eac89b0e33f081e8deb02d4e6f8d23038e3e1c4e6f7a",
+          "size": 8071
+        },
+        {
+          "path": "data/mathematics_logic/math_original_02.jsonl",
+          "sha256": "c73ecba5178aeb8fba1c9d3ad1a2b44d98d1db00f8ec038b44d6b9e4b89888b2",
+          "size": 8197
+        },
+        {
+          "path": "data/mathematics_logic/math_original_03.jsonl",
+          "sha256": "02f08434c24db8cc591113d9d3a523ef77f4aae92af5de0970db2e5e189d7d86",
+          "size": 8315
+        },
+        {
+          "path": "data/mathematics_logic/math_original_04.jsonl",
+          "sha256": "2eee849bb7edf481e92763cb265eca54fffee7c9a81b53099db35fc32d355eae",
+          "size": 9149
+        },
+        {
+          "path": "data/mathematics_logic/math_original_05.jsonl",
+          "sha256": "5740b40d854310a4f98525612f11e51bbd721007a015ca15b4fc0a7a54fdd519",
+          "size": 9882
+        },
+        {
+          "path": "data/qa_chat/k2_qa_dialogues.jsonl",
+          "sha256": "75f500e66284fab3139cacf39803b0e2dbff01545fd74eb8f66c25e4f4be0d99",
+          "size": 16773
+        },
+        {
+          "path": "data/qa_chat/k3_chat_train.jsonl",
+          "sha256": "4d24ae36aae748dff875ee736556cb71427e7c4566e98243c4e97a8b038de457",
+          "size": 25841
+        },
+        {
+          "path": "data/qa_chat/k3_chat_validation.jsonl",
+          "sha256": "cf7f36a2b994b596613a729ae337025228ee88b922b73989ea4d8ec23b82e69b",
+          "size": 3525
+        },
+        {
+          "path": "data/qa_chat/qa_chat_01.jsonl",
+          "sha256": "b9c963ec1a6dd6aaa69f322a95186a1cd464020bf7ddf7190d04add4370b797c",
+          "size": 6398
+        },
+        {
+          "path": "data/qa_chat/qa_chat_02.jsonl",
+          "sha256": "15f0b51ce996a0143885171b46349184239dd0acf84c852596aaec61c4729521",
+          "size": 8576
+        },
+        {
+          "path": "data/qa_chat/qa_chat_03.jsonl",
+          "sha256": "515894ee49615e6250098cd57a1640024183e6e3f442c535a3170e4f677d2a76",
+          "size": 9317
+        },
+        {
+          "path": "data/qa_chat/qa_chat_04.jsonl",
+          "sha256": "f05e9654d0087b5d77053918d461e607ce6176767c78fb99de867c9846fe1062",
+          "size": 9143
+        },
+        {
+          "path": "data/qa_chat/qa_chat_05.jsonl",
+          "sha256": "122400e3aa91a6b41938d2e697c20309d3544d2fdd9764cf7f1618dcfbea0290",
+          "size": 9231
+        },
+        {
+          "path": "data/qa_chat/qa_chat_06.jsonl",
+          "sha256": "8be8d450967bd33fccba395a27a8828ac04c39df7b0da4c8605793a03f88cd11",
+          "size": 9285
+        },
+        {
+          "path": "data/qa_chat/qa_chat_07.jsonl",
+          "sha256": "263fc1a138eaf9aa125db599827ca70ab35aa8bf39e705c82759e95f7bd08c42",
+          "size": 9895
+        },
+        {
+          "path": "data/qa_chat/qa_chat_08.jsonl",
+          "sha256": "97dcab9eaa2129859ebcc9e38d291eeba0a64326f5de9c9e10bb76af4f4aed50",
+          "size": 10952
+        },
+        {
+          "path": "data/science_technology/wiki_tr_science.jsonl",
+          "sha256": "91d4be0b05590c55e7c96f519832d1abf8b8ba977f492ed6e5fa607dc955ef40",
+          "size": 1395216
+        },
+        {
+          "path": "data/technical_explanations/wiki_tr_technical.jsonl",
+          "sha256": "4b45854f30a58a3212453f49ec0fa950127bae08cc94653c8bef9a1deadb8dc1",
+          "size": 649066
+        },
+        {
+          "path": "data/turkish_general_knowledge/wiki_tr_general.jsonl",
+          "sha256": "f4100c6a0673f3915a65cefab13f532c265da6538e781e3da6d4a869fdb07eda",
+          "size": 1491041
+        },
+        {
+          "path": "k3_prep/data_development/k3_generated/k3_split/train.jsonl",
+          "sha256": "adb21abaf44ec39b3c9ee6549c6674e2ef018c2c5945e97588c86163507a8e07",
+          "size": 120364
+        },
+        {
+          "path": "k3_prep/data_development/k3_generated/k3_split/validation.jsonl",
+          "sha256": "ffd2b140bd478fa36c2d77ab2132760eb9034d46baf98a3b450c84b83e636296",
+          "size": 13706
+        }
+      ],
+      "version": "source-files-v1"
+    },
+    "tokenizer": {
+      "bos_id": 248045,
+      "cache_eos_id": 248046,
+      "eos_id": 248046,
+      "fingerprint_version": "tokenizer-fingerprint-v1",
+      "pad_id": 248044,
+      "sha256_source": "file",
+      "tokenizer_sha256": "2495c99f8cb85c286c11867e4dc49852dfa02c7efa696a3dcafc1a216b498f8e",
+      "vocab_size": 248077
+    },
+    "validation_fraction": 0.1
+  },
+  "masking_schema_version": "p1-structural-v1",
+  "tokenizer_fingerprint": {
+    "bos_id": 248045,
+    "cache_eos_id": 248046,
+    "eos_id": 248046,
+    "fingerprint_version": "tokenizer-fingerprint-v1",
+    "pad_id": 248044,
+    "sha256_source": "file",
+    "tokenizer_sha256": "2495c99f8cb85c286c11867e4dc49852dfa02c7efa696a3dcafc1a216b498f8e",
+    "vocab_size": 248077
+  }
+}

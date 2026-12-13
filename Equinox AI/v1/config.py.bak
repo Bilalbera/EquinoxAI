@@ -1,0 +1,105 @@
+VOCAB_SIZE = 248077
+
+# Decoder-only Transformer
+D_MODEL = 512
+N_LAYERS = 6
+N_HEADS = 8
+FFN_DIM = 2048
+MAX_SEQ_LEN = 1000
+DROPOUT = 0.1
+TIE_EMBEDDINGS = True
+
+# Training
+# K3 refinement (training/K3_REFINEMENT_PLAN.md §4): K3 best ağırlıklarından
+# 1000 adım. 2e-4, warmup 100 = bütçenin %10'u; cosine horizon = 1000 adım,
+# yani LR son adımda gerçekten sıfıra iner (horizon 2000 olsaydı 1000. adımda
+# LR 3,4e-5'te kalırdı).
+LEARNING_RATE = 8e-5
+WEIGHT_DECAY = 0.01
+# Staged training: first run, then one 200-step stage per user "devam".
+FIRST_STAGE_STEPS = 1000
+RESUME_STAGE_STEPS = 200
+SCHEDULER_TOTAL_STEPS = 1000
+TRAIN_STEPS = 1000
+WARMUP_STEPS = 100
+EVAL_EVERY = 100
+EARLY_STOPPING_PATIENCE = 8
+# Chosen by 1000-token benchmark: 2 x 8 keeps the 16-sequence effective
+# batch while using ~4 GB instead of ~2 GB and running faster than 1 x 16.
+BATCH_SIZE = 2
+GRAD_ACCUM_STEPS = 8
+GRADIENT_CHECKPOINTING = True
+GRAD_CLIP = 1.0
+# K3: eğitim pencerelerinin bu oranı belge sonunda (EOS ile) bitecek biçimde
+# örneklenir. EOS'un hedef dizinin SON tokenı olması, cevabı bitirmeyi
+# öğrenmenin tek yoludur; K1/K2'de ölçülen oran yalnızca %0,50'ydi.
+# K3 refinement: 0,25 -> 0,50. Ölçüm (training/k3_prep/eos_measure.py):
+#   0,25 -> pencerelerin %24,6'sı EOS ile bitiyor, %33,5'inde en az bir EOS
+#   0,50 -> %47,5'i EOS ile bitiyor, %54,1'inde en az bir EOS
+# Kategori payları iki oranda da ±1,5 puan içinde kaldı (dağılım bozulmuyor).
+EOS_BOUNDARY_FRACTION = 0.75
+PIN_MEMORY = True
+LOG_EVERY = 10
+SAVE_EVERY = 500
+# K3 refinement: her 100 adımda, diske checkpoint yazmadan, bellekteki güncel
+# model üzerinde 18 istemlik generation benchmark (training/in_memory_benchmark.py).
+BENCHMARK_EVERY = 100
+
+# K2: eğitim örneklemesi için karekök-token ağırlıkları (toplam = 1.0).
+# Yalnızca train split'inde kullanılır; validation doğal dağılımını korur.
+# K3: 144/16 split sonrası karekök-token ağırlıkları güncellendi
+# (qa_chat train token 23.583 -> 43.251; kaynak: k3_generated/k3_split/).
+# Toplam tam 1,0.
+# EquinoxAI 1.0 cekirdek iyilestirme: gerçek sohbet testlerinde modelin sayi/
+# sembol uretmesinin baslica nedeni, sohbet verisinin korpusta yalnizca ~%3,5
+# olmasi ve eski agirliklarin wiki/Ingilizce metne agirlik vermesiydi. Bu
+# ayarlar SFT dengesini sohbete kaydirir; train split'inde uygulanir, validation
+# dogal dagilimini korur. Toplam tam 1,0.
+TRAIN_CATEGORY_WEIGHTS = {
+    "turkish_general_knowledge": 0.18,
+    "coding_programming": 0.16,
+    "mathematics_logic": 0.08,
+    "science_technology": 0.16,
+    "qa_chat": 0.20,
+    "technical_explanations": 0.10,
+    "english_other_languages": 0.12,
+}
+
+# V2 korpusu (training/dataset_v2.json) 8 kategori kullanır; V1 ağırlıklarındaki
+# adlar (turkish_general_knowledge, english_other_languages) V2 manifestiyle
+# uyuşmaz ve dataset.py bilinmeyen anahtarı reddeder. V2 ağırlıkları V2
+# adlarıyla tanımlıdır; train.py --category-weights v2 ile seçilir.
+# Toplam tam 1,0.
+TRAIN_CATEGORY_WEIGHTS_V2 = {
+    "qa_chat": 0.20,
+    "instruction_following": 0.15,
+    "general_knowledge": 0.13,
+    "mathematics_logic": 0.12,
+    "coding_programming": 0.12,
+    "science_technology": 0.12,
+    "technical_explanations": 0.08,
+    "english_translation": 0.08,
+}
+
+# Değerlendirmede kullanılan sabit validation penceresi sayısı (her pencere
+# MAX_SEQ_LEN token içerir). Pencereler dataset.validation_windows ile üretilir
+# ve eğitim örneklemesinden bağımsızdır.
+VALIDATION_WINDOWS = 100
+VALIDATION_EVAL_BATCHES = 1
+# train.py'nin varsayılan değerlendirme penceresi; sabit pencerelerle kullanılır.
+EVAL_BATCHES = VALIDATION_WINDOWS
+
+
+def konfigurasyon():
+    return {
+        "vocab_size": VOCAB_SIZE,
+        "d_model": D_MODEL,
+        "n_layers": N_LAYERS,
+        "n_heads": N_HEADS,
+        "ffn_dim": FFN_DIM,
+        "max_seq_len": MAX_SEQ_LEN,
+        "dropout": DROPOUT,
+        "learning_rate": LEARNING_RATE,
+        "weight_decay": WEIGHT_DECAY,
+        "tie_embeddings": TIE_EMBEDDINGS,
+    }

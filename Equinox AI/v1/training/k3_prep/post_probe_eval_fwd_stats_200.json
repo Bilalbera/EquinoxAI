@@ -1,0 +1,14 @@
+{
+  "runs": 200,
+  "batch_size": 2,
+  "seq_len": 1000,
+  "mean_ms": 86.4,
+  "median_ms": 87.1,
+  "stdev_ms": 12.4,
+  "min_ms": 80.3,
+  "max_ms": 253.5,
+  "total_params_M": 145.93,
+  "forward_flops_G": 583.72,
+  "mean_time_s": 0.0864,
+  "throughput_tok_per_s": 23144.4
+}

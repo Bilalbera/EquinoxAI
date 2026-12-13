@@ -1,0 +1,18 @@
+
+========== EQUINOXAI TRAINING ==========
+Device: cuda
+torch CUDA: 13.4
+GPU: NVIDIA GeForce RTX 5060 Ti
+Vocabulary: 248,077
+
+Loading dataset...
+Dataset summary: {'source_count': 26, 'duplicate_sources': 0, 'cache_id': '1ea5ad6e8cb6ce7b', 'cache_version': 'token-cache-v3', 'cache_metadata_status': 'reused', 'stale_cache_files_discarded': 0, 'tokenizer_fingerprint': {'fingerprint_version': 'tokenizer-fingerprint-v1', 'tokenizer_sha256': '2495c99f8cb85c286c11867e4dc49852dfa02c7efa696a3dcafc1a216b498f8e', 'sha256_source': 'file', 'vocab_size': 248077, 'pad_id': 248044, 'bos_id': 248045, 'eos_id': 248046, 'cache_eos_id': 248046}, 'train_documents': {'turkish_general_knowledge': 182, 'coding_programming': 34, 'mathematics_logic': 18, 'science_technology': 162, 'qa_chat': 272, 'technical_explanations': 77, 'english_other_languages': 233}, 'validation_documents': {'turkish_general_knowledge': 20, 'coding_programming': 5, 'mathematics_logic': 2, 'science_technology': 22, 'qa_chat': 27, 'technical_explanations': 15, 'english_other_languages': 25}, 'train_tokens': {'turkish_general_knowledge': 374240, 'coding_programming': 85565, 'mathematics_logic': 12790, 'science_technology': 321021, 'qa_chat': 43251, 'technical_explanations': 140547, 'english_other_languages': 362656}, 'validation_tokens': {'turkish_general_knowledge': 45927, 'coding_programming': 11825, 'mathematics_logic': 1661, 'science_technology': 43888, 'qa_chat': 4593, 'technical_explanations': 23654, 'english_other_languages': 39158}, 'categories_without_validation': [], 'invalid_documents': 0, 'too_short_documents': 371, 'token_cache': 'training\\.token_cache_k3\\1ea5ad6e8cb6ce7b'}
+Mixed precision: BF16
+Model parameters: 145,930,752
+
+Initializing weights from training/checkpoints/equinoxai_k3_chat_a_best.pt...
+Weights loaded from step 200; optimizer, scheduler, scaler and RNG are reset for the new stage.
+
+========== TRAINING STARTED ==========
+
+Stage: 0 -> 200 (200 optimizer steps) | LR horizon: 200

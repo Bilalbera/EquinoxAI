@@ -1,0 +1,672 @@
+{
+  "run": {
+    "data": "C:\\Users\\musab\\OneDrive\\Belgeler\\VisualStudioCode\\EquinoxAI\\Equinox AI\\v1\\training\\dataset_v5_clean.json",
+    "checkpoint": "training\\checkpoints\\equinoxai_v5_clean_300.pt",
+    "best_checkpoint": "training\\checkpoints\\equinoxai_v5_clean_300_best.pt",
+    "category_weights_profile": "v5-clean",
+    "category_weights": {
+      "qa_chat": 0.0562956,
+      "general_knowledge": 0.080271703,
+      "mathematics_logic": 0.448427544,
+      "coding_programming": 0.099525636,
+      "science_technology": 0.060811419,
+      "instruction_following": 0.1168098,
+      "english_translation": 0.082946835,
+      "technical_explanations": 0.054911463
+    },
+    "target_successful_steps": 300,
+    "batch_size": 2,
+    "grad_accum": 8,
+    "seq_len": 1000,
+    "scheduler_total_steps": 10000,
+    "learning_rate": 8e-05,
+    "best_selection_metric": "assistant_answer_macro_loss"
+  },
+  "evaluations": [
+    {
+      "step": 100,
+      "successful_optimizer_steps": 100,
+      "skipped_optimizer_steps_total": 0,
+      "skipped_optimizer_steps_since_last_eval": 0,
+      "train_loss_mean_since_last_eval": 9.784330604672432,
+      "learning_rate": 8e-05,
+      "gradient_norm": 2.924949884414673,
+      "tokens_processed_total": 1600000,
+      "tokens_per_second_mean": 6009.81733129964,
+      "avg_step_seconds": 2.6623105359077455,
+      "gpu_allocated_gb": 2.5598464012145996,
+      "gpu_peak_gb": 7.995766639709473,
+      "validation": {
+        "assistant_answer": {
+          "token_set": "assistant_answer",
+          "loss": 8.387955717875212,
+          "perplexity": 4393.826286339216,
+          "accuracy": 0.12909906085299813,
+          "tokens": 96577,
+          "windows": 100
+        },
+        "all_token": {
+          "token_set": "all_token",
+          "loss": 9.086155092773437,
+          "perplexity": 8832.161841316745,
+          "accuracy": 0.077,
+          "tokens": 200000,
+          "windows": 100
+        },
+        "per_category": {
+          "qa_chat": {
+            "assistant_answer": {
+              "token_set": "assistant_answer",
+              "loss": 8.944242659822855,
+              "perplexity": 7663.642407422092,
+              "accuracy": 0.09796268162518017,
+              "tokens": 128355,
+              "windows": 100
+            },
+            "all_token": {
+              "token_set": "all_token",
+              "loss": 9.391952197265624,
+              "perplexity": 11991.486243543808,
+              "accuracy": 0.067145,
+              "tokens": 200000,
+              "windows": 100
+            }
+          },
+          "general_knowledge": {
+            "assistant_answer": {
+              "token_set": "assistant_answer",
+              "loss": 8.241420045431168,
+              "perplexity": 3794.9254502397007,
+              "accuracy": 0.17472784159094806,
+              "tokens": 93328,
+              "windows": 100
+            },
+            "all_token": {
+              "token_set": "all_token",
+              "loss": 9.21372044921875,
+              "perplexity": 10033.857961452788,
+              "accuracy": 0.08297,
+              "tokens": 200000,
+              "windows": 100
+            }
+          },
+          "mathematics_logic": {
+            "assistant_answer": {
+              "token_set": "assistant_answer",
+              "loss": 4.738381171913054,
+              "perplexity": 114.24910224287827,
+              "accuracy": 0.4007793382583182,
+              "tokens": 86227,
+              "windows": 100
+            },
+            "all_token": {
+              "token_set": "all_token",
+              "loss": 6.896637763671875,
+              "perplexity": 988.9440558789594,
+              "accuracy": 0.242205,
+              "tokens": 200000,
+              "windows": 100
+            }
+          },
+          "coding_programming": {
+            "assistant_answer": {
+              "token_set": "assistant_answer",
+              "loss": 7.40535825187514,
+              "perplexity": 1644.7739739011017,
+              "accuracy": 0.11667748053503693,
+              "tokens": 80144,
+              "windows": 100
+            },
+            "all_token": {
+              "token_set": "all_token",
+              "loss": 8.421962412109375,
+              "perplexity": 4545.815471135296,
+              "accuracy": 0.07425,
+              "tokens": 200000,
+              "windows": 100
+            }
+          },
+          "science_technology": {
+            "assistant_answer": {
+              "token_set": "assistant_answer",
+              "loss": 8.943100357833137,
+              "perplexity": 7654.893211514919,
+              "accuracy": 0.09204339383435238,
+              "tokens": 124626,
+              "windows": 100
+            },
+            "all_token": {
+              "token_set": "all_token",
+              "loss": 9.463527060546875,
+              "perplexity": 12881.237323672527,
+              "accuracy": 0.060575,
+              "tokens": 200000,
+              "windows": 100
+            }
+          },
+          "instruction_following": {
+            "assistant_answer": {
+              "token_set": "assistant_answer",
+              "loss": 7.733302669778733,
+              "perplexity": 2283.130187789154,
+              "accuracy": 0.17527377943815697,
+              "tokens": 54606,
+              "windows": 100
+            },
+            "all_token": {
+              "token_set": "all_token",
+              "loss": 9.044610625,
+              "perplexity": 8472.751819310191,
+              "accuracy": 0.07393,
+              "tokens": 200000,
+              "windows": 100
+            }
+          },
+          "english_translation": {
+            "assistant_answer": {
+              "token_set": "assistant_answer",
+              "loss": 8.3917686400796,
+              "perplexity": 4410.611584330428,
+              "accuracy": 0.16582101044401887,
+              "tokens": 50651,
+              "windows": 100
+            },
+            "all_token": {
+              "token_set": "all_token",
+              "loss": 9.3488018359375,
+              "perplexity": 11485.054218680234,
+              "accuracy": 0.060475,
+              "tokens": 200000,
+              "windows": 100
+            }
+          },
+          "technical_explanations": {
+            "assistant_answer": {
+              "token_set": "assistant_answer",
+              "loss": 8.891402639999722,
+              "perplexity": 7269.208118193415,
+              "accuracy": 0.09874129875083437,
+              "tokens": 125844,
+              "windows": 100
+            },
+            "all_token": {
+              "token_set": "all_token",
+              "loss": 9.459405283203125,
+              "perplexity": 12828.25300131483,
+              "accuracy": 0.06213,
+              "tokens": 200000,
+              "windows": 100
+            }
+          }
+        },
+        "assistant_answer_macro_loss": 7.911122054591676,
+        "assistant_answer_macro_perplexity": 2727.4490968273444,
+        "all_token_macro_loss": 8.90507720336914,
+        "all_token_macro_perplexity": 7369.294121834724,
+        "categories": 8
+      },
+      "sampling": {
+        "cumulative": {
+          "coding_programming": 150,
+          "mathematics_logic": 742,
+          "instruction_following": 187,
+          "technical_explanations": 79,
+          "english_translation": 132,
+          "qa_chat": 81,
+          "general_knowledge": 125,
+          "science_technology": 104
+        },
+        "delta_since_last_eval": {
+          "coding_programming": 150,
+          "mathematics_logic": 742,
+          "instruction_following": 187,
+          "technical_explanations": 79,
+          "english_translation": 132,
+          "qa_chat": 81,
+          "general_knowledge": 125,
+          "science_technology": 104
+        },
+        "cumulative_shares": {
+          "coding_programming": 0.09375,
+          "mathematics_logic": 0.46375,
+          "instruction_following": 0.116875,
+          "technical_explanations": 0.049375,
+          "english_translation": 0.0825,
+          "qa_chat": 0.050625,
+          "general_knowledge": 0.078125,
+          "science_technology": 0.065
+        }
+      }
+    },
+    {
+      "step": 200,
+      "successful_optimizer_steps": 200,
+      "skipped_optimizer_steps_total": 0,
+      "skipped_optimizer_steps_since_last_eval": 0,
+      "train_loss_mean_since_last_eval": 4.752176056951284,
+      "learning_rate": 7.997986169532741e-05,
+      "gradient_norm": 0.579936146736145,
+      "tokens_processed_total": 3200000,
+      "tokens_per_second_mean": 6141.9522189982345,
+      "avg_step_seconds": 2.6050349187850954,
+      "gpu_allocated_gb": 2.5598464012145996,
+      "gpu_peak_gb": 7.995766639709473,
+      "validation": {
+        "assistant_answer": {
+          "token_set": "assistant_answer",
+          "loss": 6.152515342609152,
+          "perplexity": 469.89785561642236,
+          "accuracy": 0.17861395570373897,
+          "tokens": 96577,
+          "windows": 100
+        },
+        "all_token": {
+          "token_set": "all_token",
+          "loss": 7.085225678710938,
+          "perplexity": 1194.1927089512433,
+          "accuracy": 0.107115,
+          "tokens": 200000,
+          "windows": 100
+        },
+        "per_category": {
+          "qa_chat": {
+            "assistant_answer": {
+              "token_set": "assistant_answer",
+              "loss": 7.138464016424175,
+              "perplexity": 1259.4923430586614,
+              "accuracy": 0.09772116395933154,
+              "tokens": 128355,
+              "windows": 100
+            },
+            "all_token": {
+              "token_set": "all_token",
+              "loss": 7.661014331054687,
+              "perplexity": 2123.910684901552,
+              "accuracy": 0.06337,
+              "tokens": 200000,
+              "windows": 100
+            }
+          },
+          "general_knowledge": {
+            "assistant_answer": {
+              "token_set": "assistant_answer",
+              "loss": 5.563027033813205,
+              "perplexity": 260.61052040566136,
+              "accuracy": 0.2641436653523058,
+              "tokens": 93328,
+              "windows": 100
+            },
+            "all_token": {
+              "token_set": "all_token",
+              "loss": 6.789349282226563,
+              "perplexity": 888.3353181340335,
+              "accuracy": 0.160705,
+              "tokens": 200000,
+              "windows": 100
+            }
+          },
+          "mathematics_logic": {
+            "assistant_answer": {
+              "token_set": "assistant_answer",
+              "loss": 1.8847625756134607,
+              "perplexity": 6.584790866474969,
+              "accuracy": 0.4605286047293771,
+              "tokens": 86227,
+              "windows": 100
+            },
+            "all_token": {
+              "token_set": "all_token",
+              "loss": 4.717125649414062,
+              "perplexity": 111.84630470234968,
+              "accuracy": 0.274815,
+              "tokens": 200000,
+              "windows": 100
+            }
+          },
+          "coding_programming": {
+            "assistant_answer": {
+              "token_set": "assistant_answer",
+              "loss": 3.5553317048112225,
+              "perplexity": 34.99942752094525,
+              "accuracy": 0.3883759233379916,
+              "tokens": 80144,
+              "windows": 100
+            },
+            "all_token": {
+              "token_set": "all_token",
+              "loss": 5.84682875,
+              "perplexity": 346.1349576433667,
+              "accuracy": 0.19718,
+              "tokens": 200000,
+              "windows": 100
+            }
+          },
+          "science_technology": {
+            "assistant_answer": {
+              "token_set": "assistant_answer",
+              "loss": 7.050063391229057,
+              "perplexity": 1152.931826232422,
+              "accuracy": 0.10874937813939306,
+              "tokens": 124626,
+              "windows": 100
+            },
+            "all_token": {
+              "token_set": "all_token",
+              "loss": 7.693109125976562,
+              "perplexity": 2193.182854609052,
+              "accuracy": 0.069245,
+              "tokens": 200000,
+              "windows": 100
+            }
+          },
+          "instruction_following": {
+            "assistant_answer": {
+              "token_set": "assistant_answer",
+              "loss": 4.961589131831896,
+              "perplexity": 142.82057638139833,
+              "accuracy": 0.27854081969014394,
+              "tokens": 54606,
+              "windows": 100
+            },
+            "all_token": {
+              "token_set": "all_token",
+              "loss": 6.899294174804687,
+              "perplexity": 991.574590222214,
+              "accuracy": 0.12704,
+              "tokens": 200000,
+              "windows": 100
+            }
+          },
+          "english_translation": {
+            "assistant_answer": {
+              "token_set": "assistant_answer",
+              "loss": 6.588146815763447,
+              "perplexity": 726.4334067973884,
+              "accuracy": 0.1486249037531342,
+              "tokens": 50651,
+              "windows": 100
+            },
+            "all_token": {
+              "token_set": "all_token",
+              "loss": 7.381259692382812,
+              "perplexity": 1605.6110704907032,
+              "accuracy": 0.056955,
+              "tokens": 200000,
+              "windows": 100
+            }
+          },
+          "technical_explanations": {
+            "assistant_answer": {
+              "token_set": "assistant_answer",
+              "loss": 6.971939922580238,
+              "perplexity": 1066.2892640723207,
+              "accuracy": 0.11271892183973808,
+              "tokens": 125844,
+              "windows": 100
+            },
+            "all_token": {
+              "token_set": "all_token",
+              "loss": 7.717543657226562,
+              "perplexity": 2247.432330773304,
+              "accuracy": 0.070925,
+              "tokens": 200000,
+              "windows": 100
+            }
+          }
+        },
+        "assistant_answer_macro_loss": 5.464165574008337,
+        "assistant_answer_macro_perplexity": 236.07878262679083,
+        "all_token_macro_loss": 6.838190582885742,
+        "all_token_macro_perplexity": 932.7997829276843,
+        "categories": 8
+      },
+      "sampling": {
+        "cumulative": {
+          "coding_programming": 304,
+          "mathematics_logic": 1474,
+          "instruction_following": 369,
+          "technical_explanations": 157,
+          "english_translation": 287,
+          "qa_chat": 155,
+          "general_knowledge": 244,
+          "science_technology": 210
+        },
+        "delta_since_last_eval": {
+          "coding_programming": 154,
+          "mathematics_logic": 732,
+          "instruction_following": 182,
+          "technical_explanations": 78,
+          "english_translation": 155,
+          "qa_chat": 74,
+          "general_knowledge": 119,
+          "science_technology": 106
+        },
+        "cumulative_shares": {
+          "coding_programming": 0.095,
+          "mathematics_logic": 0.460625,
+          "instruction_following": 0.115312,
+          "technical_explanations": 0.049063,
+          "english_translation": 0.089688,
+          "qa_chat": 0.048438,
+          "general_knowledge": 0.07625,
+          "science_technology": 0.065625
+        }
+      }
+    },
+    {
+      "step": 300,
+      "successful_optimizer_steps": 300,
+      "skipped_optimizer_steps_total": 0,
+      "skipped_optimizer_steps_since_last_eval": 0,
+      "train_loss_mean_since_last_eval": 3.49553385168314,
+      "learning_rate": 7.991946705887539e-05,
+      "gradient_norm": 0.5169038772583008,
+      "tokens_processed_total": 4800000,
+      "tokens_per_second_mean": 6186.426656740766,
+      "avg_step_seconds": 2.586307231585185,
+      "gpu_allocated_gb": 2.5598464012145996,
+      "gpu_peak_gb": 7.995766639709473,
+      "validation": {
+        "assistant_answer": {
+          "token_set": "assistant_answer",
+          "loss": 5.525736549238641,
+          "perplexity": 251.07119623232956,
+          "accuracy": 0.26019652712343516,
+          "tokens": 96577,
+          "windows": 100
+        },
+        "all_token": {
+          "token_set": "all_token",
+          "loss": 6.453058505859375,
+          "perplexity": 634.640378794915,
+          "accuracy": 0.171945,
+          "tokens": 200000,
+          "windows": 100
+        },
+        "per_category": {
+          "qa_chat": {
+            "assistant_answer": {
+              "token_set": "assistant_answer",
+              "loss": 6.677633519462623,
+              "perplexity": 794.4368663630481,
+              "accuracy": 0.15180553932452961,
+              "tokens": 128355,
+              "windows": 100
+            },
+            "all_token": {
+              "token_set": "all_token",
+              "loss": 7.1947163525390625,
+              "perplexity": 1332.3723479498556,
+              "accuracy": 0.09955,
+              "tokens": 200000,
+              "windows": 100
+            }
+          },
+          "general_knowledge": {
+            "assistant_answer": {
+              "token_set": "assistant_answer",
+              "loss": 4.5191907720829025,
+              "perplexity": 91.76131210964267,
+              "accuracy": 0.44211812103548775,
+              "tokens": 93328,
+              "windows": 100
+            },
+            "all_token": {
+              "token_set": "all_token",
+              "loss": 5.810692788085937,
+              "perplexity": 333.85033310970675,
+              "accuracy": 0.29226,
+              "tokens": 200000,
+              "windows": 100
+            }
+          },
+          "mathematics_logic": {
+            "assistant_answer": {
+              "token_set": "assistant_answer",
+              "loss": 1.645760877606311,
+              "perplexity": 5.184953521478513,
+              "accuracy": 0.4872603708815104,
+              "tokens": 86227,
+              "windows": 100
+            },
+            "all_token": {
+              "token_set": "all_token",
+              "loss": 4.4603954248046875,
+              "perplexity": 86.52171516524007,
+              "accuracy": 0.28511,
+              "tokens": 200000,
+              "windows": 100
+            }
+          },
+          "coding_programming": {
+            "assistant_answer": {
+              "token_set": "assistant_answer",
+              "loss": 2.7656300644313867,
+              "perplexity": 15.889047961418601,
+              "accuracy": 0.4825189658614494,
+              "tokens": 80144,
+              "windows": 100
+            },
+            "all_token": {
+              "token_set": "all_token",
+              "loss": 5.16940208984375,
+              "perplexity": 175.80968765430666,
+              "accuracy": 0.246755,
+              "tokens": 200000,
+              "windows": 100
+            }
+          },
+          "science_technology": {
+            "assistant_answer": {
+              "token_set": "assistant_answer",
+              "loss": 6.440044801546226,
+              "perplexity": 626.4348644333517,
+              "accuracy": 0.18446391603678206,
+              "tokens": 124626,
+              "windows": 100
+            },
+            "all_token": {
+              "token_set": "all_token",
+              "loss": 7.100717255859375,
+              "perplexity": 1212.8366768045219,
+              "accuracy": 0.128405,
+              "tokens": 200000,
+              "windows": 100
+            }
+          },
+          "instruction_following": {
+            "assistant_answer": {
+              "token_set": "assistant_answer",
+              "loss": 3.763867170510395,
+              "perplexity": 43.1148364265751,
+              "accuracy": 0.42154708273816066,
+              "tokens": 54606,
+              "windows": 100
+            },
+            "all_token": {
+              "token_set": "all_token",
+              "loss": 6.017022817382813,
+              "perplexity": 410.3550733144267,
+              "accuracy": 0.224085,
+              "tokens": 200000,
+              "windows": 100
+            }
+          },
+          "english_translation": {
+            "assistant_answer": {
+              "token_set": "assistant_answer",
+              "loss": 6.0679136066384425,
+              "perplexity": 431.77888055572566,
+              "accuracy": 0.19792304199324792,
+              "tokens": 50651,
+              "windows": 100
+            },
+            "all_token": {
+              "token_set": "all_token",
+              "loss": 6.6635079443359375,
+              "perplexity": 783.2938745887684,
+              "accuracy": 0.141205,
+              "tokens": 200000,
+              "windows": 100
+            }
+          },
+          "technical_explanations": {
+            "assistant_answer": {
+              "token_set": "assistant_answer",
+              "loss": 6.399924805370389,
+              "perplexity": 601.7997840588195,
+              "accuracy": 0.19961221830202472,
+              "tokens": 125844,
+              "windows": 100
+            },
+            "all_token": {
+              "token_set": "all_token",
+              "loss": 7.185621025390625,
+              "perplexity": 1320.3089290942846,
+              "accuracy": 0.13153,
+              "tokens": 200000,
+              "windows": 100
+            }
+          }
+        },
+        "assistant_answer_macro_loss": 4.784995702206085,
+        "assistant_answer_macro_perplexity": 119.70084863317447,
+        "all_token_macro_loss": 6.200259462280274,
+        "all_token_macro_perplexity": 492.8769074705945,
+        "categories": 8
+      },
+      "sampling": {
+        "cumulative": {
+          "coding_programming": 463,
+          "mathematics_logic": 2172,
+          "instruction_following": 560,
+          "technical_explanations": 246,
+          "english_translation": 414,
+          "qa_chat": 245,
+          "general_knowledge": 384,
+          "science_technology": 316
+        },
+        "delta_since_last_eval": {
+          "coding_programming": 159,
+          "mathematics_logic": 698,
+          "instruction_following": 191,
+          "technical_explanations": 89,
+          "english_translation": 127,
+          "qa_chat": 90,
+          "general_knowledge": 140,
+          "science_technology": 106
+        },
+        "cumulative_shares": {
+          "coding_programming": 0.096458,
+          "mathematics_logic": 0.4525,
+          "instruction_following": 0.116667,
+          "technical_explanations": 0.05125,
+          "english_translation": 0.08625,
+          "qa_chat": 0.051042,
+          "general_knowledge": 0.08,
+          "science_technology": 0.065833
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,388 @@
+{
+  "schema": "equinox_v3_build_v1",
+  "created_at": "2026-12-07T15:34:25.566339+00:00",
+  "source": {
+    "v2_dir": "training/data_v2",
+    "v2_documents": 137660,
+    "authored_documents": 65,
+    "external_sources": [],
+    "note": "Dis veri toplanmadi; tum icerik proje ici V2 turetimi veya bu calisma icin elle yazilmis orneklerdir."
+  },
+  "rules": {
+    "filler_min_titles": 1000,
+    "answer_cap": 6,
+    "family_cap": {
+      "qa_chat": 12,
+      "general_knowledge": 12,
+      "mathematics_logic": 60,
+      "coding_programming": 12,
+      "science_technology": 12,
+      "instruction_following": 12,
+      "english_translation": 12,
+      "technical_explanations": 12
+    },
+    "title_cap": {
+      "qa_chat": 250,
+      "general_knowledge": 300,
+      "mathematics_logic": 250,
+      "coding_programming": 300,
+      "science_technology": 300,
+      "instruction_following": 250,
+      "english_translation": 250,
+      "technical_explanations": 300
+    },
+    "min_answer_alnum": 4,
+    "validation_percent": 10,
+    "category_share_cap": 0.25,
+    "greeting_template_dropped": true,
+    "filler_sentences": 3
+  },
+  "filler_sentences_removed": {
+    "birlikte öğrenildiğinde daha kalıcı olurlar.": true,
+    "her ikisi de genel kültürün önemli parçalarıdır.": true,
+    "tarihsel ve coğrafi bağlamda ilişkilendirilebilirler.": true
+  },
+  "overall": {
+    "documents": 6521,
+    "tokens": 763300,
+    "tokens_with_turn_eos": 773782,
+    "assistant_answers": 10482,
+    "unique_answers": 6058,
+    "duplicate_answer_rate": 0.422057,
+    "unique_answer_skeletons": 4589,
+    "skeleton_duplicate_rate": 0.562202,
+    "answer_chars_mean": 116.3,
+    "answer_chars_median": 100.0,
+    "answer_words_mean": 15.9,
+    "answer_words_median": 13.0,
+    "single_word_answer_ratio": 0.001813,
+    "top_opening_share": 0.041881,
+    "top3_opening_share": 0.124118,
+    "multi_turn_documents": 2370,
+    "max_turns": 3,
+    "train_documents": 5869,
+    "validation_documents": 652,
+    "train_tokens": 692693,
+    "validation_tokens": 70607
+  },
+  "per_category": {
+    "qa_chat": {
+      "documents": 244,
+      "tokens": 22426,
+      "tokens_with_turn_eos": 22926,
+      "assistant_answers": 500,
+      "unique_answers": 210,
+      "duplicate_answer_rate": 0.58,
+      "unique_answer_skeletons": 179,
+      "skeleton_duplicate_rate": 0.642,
+      "answer_chars_mean": 72.5,
+      "answer_chars_median": 53.0,
+      "answer_words_mean": 10.2,
+      "answer_words_median": 8.0,
+      "single_word_answer_ratio": 0.0,
+      "top_opening_share": 0.012,
+      "top3_opening_share": 0.036,
+      "multi_turn_documents": 244,
+      "max_turns": 3,
+      "train_documents": 220,
+      "validation_documents": 24,
+      "train_tokens": 20494,
+      "validation_tokens": 1932,
+      "source_types": {
+        "synthetic_authored": 22,
+        "synthetic_derived": 222
+      }
+    },
+    "general_knowledge": {
+      "documents": 893,
+      "tokens": 59926,
+      "tokens_with_turn_eos": 61163,
+      "assistant_answers": 1237,
+      "unique_answers": 555,
+      "duplicate_answer_rate": 0.551334,
+      "unique_answer_skeletons": 555,
+      "skeleton_duplicate_rate": 0.551334,
+      "answer_chars_mean": 95.6,
+      "answer_chars_median": 92,
+      "answer_words_mean": 12.4,
+      "answer_words_median": 12,
+      "single_word_answer_ratio": 0.000808,
+      "top_opening_share": 0.042037,
+      "top3_opening_share": 0.081649,
+      "multi_turn_documents": 344,
+      "max_turns": 2,
+      "train_documents": 852,
+      "validation_documents": 41,
+      "train_tokens": 57654,
+      "validation_tokens": 2272,
+      "source_types": {
+        "synthetic_authored": 8,
+        "synthetic_derived": 885
+      }
+    },
+    "mathematics_logic": {
+      "documents": 1420,
+      "tokens": 97783,
+      "tokens_with_turn_eos": 99203,
+      "assistant_answers": 1420,
+      "unique_answers": 1420,
+      "duplicate_answer_rate": 0.0,
+      "unique_answer_skeletons": 40,
+      "skeleton_duplicate_rate": 0.971831,
+      "answer_chars_mean": 68.6,
+      "answer_chars_median": 58.0,
+      "answer_words_mean": 15.7,
+      "answer_words_median": 14.0,
+      "single_word_answer_ratio": 0.0,
+      "top_opening_share": 0.023239,
+      "top3_opening_share": 0.060563,
+      "multi_turn_documents": 0,
+      "max_turns": 1,
+      "train_documents": 1175,
+      "validation_documents": 245,
+      "train_tokens": 79898,
+      "validation_tokens": 17885,
+      "source_types": {
+        "synthetic_authored": 8,
+        "synthetic_derived": 1412
+      }
+    },
+    "coding_programming": {
+      "documents": 181,
+      "tokens": 15760,
+      "tokens_with_turn_eos": 15956,
+      "assistant_answers": 196,
+      "unique_answers": 191,
+      "duplicate_answer_rate": 0.02551,
+      "unique_answer_skeletons": 191,
+      "skeleton_duplicate_rate": 0.02551,
+      "answer_chars_mean": 165.0,
+      "answer_chars_median": 181.5,
+      "answer_words_mean": 22.9,
+      "answer_words_median": 23.0,
+      "single_word_answer_ratio": 0.0,
+      "top_opening_share": 0.030612,
+      "top3_opening_share": 0.076531,
+      "multi_turn_documents": 9,
+      "max_turns": 3,
+      "train_documents": 157,
+      "validation_documents": 24,
+      "train_tokens": 13788,
+      "validation_tokens": 1972,
+      "source_types": {
+        "synthetic_authored": 4,
+        "synthetic_derived": 177
+      }
+    },
+    "science_technology": {
+      "documents": 383,
+      "tokens": 33654,
+      "tokens_with_turn_eos": 34233,
+      "assistant_answers": 579,
+      "unique_answers": 437,
+      "duplicate_answer_rate": 0.24525,
+      "unique_answer_skeletons": 393,
+      "skeleton_duplicate_rate": 0.321244,
+      "answer_chars_mean": 111.7,
+      "answer_chars_median": 120,
+      "answer_words_mean": 15.1,
+      "answer_words_median": 16,
+      "single_word_answer_ratio": 0.0,
+      "top_opening_share": 0.020725,
+      "top3_opening_share": 0.053541,
+      "multi_turn_documents": 196,
+      "max_turns": 2,
+      "train_documents": 352,
+      "validation_documents": 31,
+      "train_tokens": 30839,
+      "validation_tokens": 2815,
+      "source_types": {
+        "synthetic_authored": 5,
+        "synthetic_derived": 378
+      }
+    },
+    "instruction_following": {
+      "documents": 1630,
+      "tokens": 262571,
+      "tokens_with_turn_eos": 264701,
+      "assistant_answers": 2130,
+      "unique_answers": 1992,
+      "duplicate_answer_rate": 0.064789,
+      "unique_answer_skeletons": 1981,
+      "skeleton_duplicate_rate": 0.069953,
+      "answer_chars_mean": 127.0,
+      "answer_chars_median": 109.0,
+      "answer_words_mean": 17.3,
+      "answer_words_median": 15.0,
+      "single_word_answer_ratio": 0.000469,
+      "top_opening_share": 0.006103,
+      "top3_opening_share": 0.01784,
+      "multi_turn_documents": 250,
+      "max_turns": 3,
+      "train_documents": 1474,
+      "validation_documents": 156,
+      "train_tokens": 239322,
+      "validation_tokens": 23249,
+      "source_types": {
+        "synthetic_authored": 10,
+        "synthetic_derived": 1620
+      }
+    },
+    "english_translation": {
+      "documents": 140,
+      "tokens": 6332,
+      "tokens_with_turn_eos": 6516,
+      "assistant_answers": 184,
+      "unique_answers": 133,
+      "duplicate_answer_rate": 0.277174,
+      "unique_answer_skeletons": 133,
+      "skeleton_duplicate_rate": 0.277174,
+      "answer_chars_mean": 39.3,
+      "answer_chars_median": 22.0,
+      "answer_words_mean": 6.5,
+      "answer_words_median": 4.0,
+      "single_word_answer_ratio": 0.092391,
+      "top_opening_share": 0.032609,
+      "top3_opening_share": 0.097826,
+      "multi_turn_documents": 22,
+      "max_turns": 3,
+      "train_documents": 136,
+      "validation_documents": 4,
+      "train_tokens": 6167,
+      "validation_tokens": 165,
+      "source_types": {
+        "synthetic_authored": 4,
+        "synthetic_derived": 136
+      }
+    },
+    "technical_explanations": {
+      "documents": 1630,
+      "tokens": 264848,
+      "tokens_with_turn_eos": 269084,
+      "assistant_answers": 4236,
+      "unique_answers": 1163,
+      "duplicate_answer_rate": 0.725449,
+      "unique_answer_skeletons": 1160,
+      "skeleton_duplicate_rate": 0.726157,
+      "answer_chars_mean": 139.9,
+      "answer_chars_median": 113.0,
+      "answer_words_mean": 17.2,
+      "answer_words_median": 13.0,
+      "single_word_answer_ratio": 0.0,
+      "top_opening_share": 0.103636,
+      "top3_opening_share": 0.307129,
+      "multi_turn_documents": 1305,
+      "max_turns": 3,
+      "train_documents": 1503,
+      "validation_documents": 127,
+      "train_tokens": 244531,
+      "validation_tokens": 20317,
+      "source_types": {
+        "synthetic_authored": 4,
+        "synthetic_derived": 1626
+      }
+    }
+  },
+  "dropped": {
+    "english_translation:too_short_answer": 9,
+    "qa_chat:duplicate_document": 1108,
+    "qa_chat:answer_cap": 19579,
+    "general_knowledge:answer_cap": 14681,
+    "general_knowledge:duplicate_document": 285,
+    "mathematics_logic:family_cap": 25513,
+    "mathematics_logic:title_cap": 3471,
+    "coding_programming:duplicate_document": 2497,
+    "coding_programming:answer_cap": 13060,
+    "science_technology:family_cap": 2141,
+    "science_technology:answer_cap": 10850,
+    "science_technology:duplicate_document": 5854,
+    "instruction_following:family_cap": 17,
+    "instruction_following:title_cap": 11518,
+    "english_translation:answer_cap": 10866,
+    "english_translation:duplicate_document": 38,
+    "technical_explanations:duplicate_document": 5880,
+    "technical_explanations:answer_cap": 3130,
+    "instruction_following:category_cap": 198,
+    "technical_explanations:category_cap": 509
+  },
+  "v2_baseline": {
+    "documents": 137660,
+    "assistant_answers": 315194,
+    "normalized_duplicate_rate": 0.578418,
+    "near_duplicate_rate": 0.931055,
+    "length": {
+      "chars_mean": 93.78,
+      "chars_median": 88.0,
+      "chars_percentiles": {
+        "p10": 41,
+        "p25": 62,
+        "p50": 88,
+        "p75": 110,
+        "p90": 148,
+        "p99": 258
+      },
+      "words_mean": 13.57,
+      "words_median": 12.0,
+      "words_percentiles": {
+        "p10": 7,
+        "p25": 10,
+        "p50": 12,
+        "p75": 16,
+        "p90": 22,
+        "p99": 37
+      },
+      "single_word_ratio": 0.001767,
+      "under_20_chars_ratio": 0.018979,
+      "under_40_chars_ratio": 0.081417
+    }
+  },
+  "leakage": {
+    "group_overlap": 0,
+    "answer_overlap": 0,
+    "groups_spanning_splits": 0,
+    "validation_ratio": 0.099985
+  },
+  "protection": {
+    "v2_files": {
+      "training/data_v2/chat.jsonl": {
+        "unchanged": true,
+        "size": 15414112
+      },
+      "training/data_v2/general_knowledge.jsonl": {
+        "unchanged": true,
+        "size": 11680795
+      },
+      "training/data_v2/math_logic.jsonl": {
+        "unchanged": true,
+        "size": 13259182
+      },
+      "training/data_v2/programming.jsonl": {
+        "unchanged": true,
+        "size": 13544737
+      },
+      "training/data_v2/science_technology.jsonl": {
+        "unchanged": true,
+        "size": 12356201
+      },
+      "training/data_v2/instruction_following.jsonl": {
+        "unchanged": true,
+        "size": 14680896
+      },
+      "training/data_v2/english_translation.jsonl": {
+        "unchanged": true,
+        "size": 6423870
+      },
+      "training/data_v2/technical_explanations.jsonl": {
+        "unchanged": true,
+        "size": 10725542
+      },
+      "training/dataset_v2.json": {
+        "unchanged": true,
+        "size": 3333
+      }
+    },
+    "checkpoints_unchanged": true,
+    "checkpoint_files": 35
+  },
+  "manifest": "training/dataset_v3.json"
+}
